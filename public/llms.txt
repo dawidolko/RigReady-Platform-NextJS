@@ -1,0 +1,24 @@
+# RigReady
+
+> RigReady is a free site, in Polish and English, by Dawid Olko: PC game deals and all-time lows across stores, checked against the visitor's own processor, graphics card and memory, with the cheapest single upgrade when a game will not run. Deals come from CheapShark, requirements and regional prices from the Steam store, parts and scores from ZbudujKompa. Data refreshes every six hours.
+
+## Pages
+
+- [Deals](https://rigready.dawidolko.pl/): current deals with a verdict for the visitor's build (Polish)
+- [Deals in English](https://rigready.dawidolko.pl/en/): the same in English
+- [My rig](https://rigready.dawidolko.pl/en/my-rig/): set the processor, graphics card, memory and disk space
+- [Sources and method](https://rigready.dawidolko.pl/en/sources/): where the data comes from and how a verdict is made
+- [Support](https://rigready.dawidolko.pl/en/support/): how to support the project
+
+## Data
+
+- [Snapshots](https://github.com/dawidolko/RigReady-Platform-NextJS/tree/main/data): the JSON the site is built from
+- [Data jobs](https://github.com/dawidolko/RigReady-Platform-NextJS/tree/main/scripts/fetch): one script per source
+
+## Related
+
+- [ZbudujKompa](https://zbudujkompa.dawidolko.pl): plan and build a PC, the source of RigReady's parts catalogue
+
+## Author
+
+- [Dawid Olko](https://dawidolko.pl): Fullstack / AI Developer who built this site
