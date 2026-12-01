@@ -4,8 +4,10 @@
  * schema.org Dataset.
  */
 
+import credits from '../../../public/credits.json';
+import { PageLayout } from '@/components/layout/PageLayout';
 import { JsonLd } from '@/components/common/JsonLd';
-import { catalogue, snapshotStats, sources } from '@/lib/data';
+import { catalogue, sources } from '@/lib/data';
 import { INTL_LOCALE, translator, type MessageKey } from '@/lib/i18n';
 import { formatDateTime } from '@/lib/price';
 import { PAGES, type Locale } from '@/lib/routes';
@@ -45,7 +47,19 @@ function Updated({ locale, source }: { locale: Locale; source: SourceStatus }) {
 export function SourcesPage({ locale }: { locale: Locale }) {
   const t = translator(locale);
   return (
-    <div className="shell space-y-10 pt-8 sm:pt-12">
+    <PageLayout
+      locale={locale}
+      title={t('sources.title')}
+      lead={t('sources.lead')}
+      updated={sources.cheapshark.updatedAt}
+      next={['home', 'rig', 'support']}
+      sections={[
+        { id: 'data', label: t('section.data') },
+        { id: 'method', label: t('sources.methodTitle') },
+        { id: 'refresh', label: t('sources.refreshTitle') },
+        { id: 'credits', label: t('credits.title') },
+      ]}
+    >
       <JsonLd
         data={{
           '@context': 'https://schema.org',
@@ -70,24 +84,15 @@ export function SourcesPage({ locale }: { locale: Locale }) {
           ),
         }}
       />
-      <header className="space-y-3">
-        <h1>{t('sources.title')}</h1>
-        <p className="muted prose-measure text-lg">{t('sources.lead')}</p>
-        <p className="faint text-sm">
-          {t('home.stats', {
-            games: snapshotStats.games,
-            offers: snapshotStats.offers,
-            stores: snapshotStats.stores,
-          })}
-        </p>
-      </header>
-      <ul className="grid gap-5 md:grid-cols-2" role="list">
+      <ul id="data" tabIndex={-1} className="grid gap-5 md:grid-cols-2" role="list">
         {ENTRIES.map((entry) => {
           const source = sources[entry.key];
           return (
             <li key={entry.key} className="glass space-y-2 p-5">
               <h2 className="text-xl">
-                <a href={source.url}>{source.name}</a>
+                <a href={source.url} rel="noopener noreferrer">
+                  {source.name}
+                </a>
               </h2>
               <p>{t(entry.what)}</p>
               <p className="muted text-sm">{t(entry.terms)}</p>
@@ -96,7 +101,12 @@ export function SourcesPage({ locale }: { locale: Locale }) {
           );
         })}
       </ul>
-      <section aria-labelledby="method-title" className="glass space-y-3 p-5 sm:p-6">
+      <section
+        id="method"
+        tabIndex={-1}
+        aria-labelledby="method-title"
+        className="glass space-y-3 p-5 sm:p-6"
+      >
         <h2 id="method-title">{t('sources.methodTitle')}</h2>
         <p className="prose-measure">{t('sources.method1')}</p>
         <p className="prose-measure">{t('sources.method2')}</p>
@@ -105,14 +115,38 @@ export function SourcesPage({ locale }: { locale: Locale }) {
           {t('sources.catalogueCommit', { commit: catalogue.commit.slice(0, 7) })}
         </p>
       </section>
-      <section aria-labelledby="refresh-title" className="space-y-3">
+      <section id="refresh" tabIndex={-1} aria-labelledby="refresh-title" className="space-y-3">
         <h2 id="refresh-title">{t('sources.refreshTitle')}</h2>
         <p className="prose-measure">{t('sources.refresh')}</p>
         <p className="prose-measure">
           {t('sources.code')}{' '}
-          <a href={`${REPOSITORY_URL}/tree/main/scripts/fetch`}>scripts/fetch</a>
+          <a href={`${REPOSITORY_URL}/tree/main/scripts/fetch`} rel="noopener noreferrer">
+            scripts/fetch
+          </a>
         </p>
       </section>
-    </div>
+      <section id="credits" tabIndex={-1} aria-labelledby="credits-title" className="space-y-3">
+        <h2 id="credits-title">{t('credits.title')}</h2>
+        <p className="muted prose-measure">{t('credits.text')}</p>
+        <ul className="space-y-2" role="list">
+          {credits.images.map((image) => (
+            <li key={image.file} className="prose-measure">
+              {t('credits.line', {
+                title: image.title,
+                author: image.author,
+                license: image.license,
+              })}{' '}
+              <a href={image.source} rel="noopener noreferrer">
+                {t('credits.source')}
+              </a>
+              {', '}
+              <a href={image.licenseUrl} rel="noopener noreferrer">
+                {image.license}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </PageLayout>
   );
 }

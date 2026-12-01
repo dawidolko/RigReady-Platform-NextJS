@@ -3,6 +3,7 @@
  * come from.
  */
 
+import { PageLayout } from '@/components/layout/PageLayout';
 import { SourceNote } from '@/components/common/SourceNote';
 import { RigForm } from '@/components/rig/RigForm';
 import { catalogue, sources } from '@/lib/data';
@@ -28,25 +29,44 @@ export function RigPage({ locale }: { locale: Locale }) {
     .filter((part) => part.kind === 'ram')
     .map((part) => ({ id: part.id, capacity: part.capacity ?? 0 }));
   return (
-    <div className="shell space-y-8 pt-8 sm:pt-12">
-      <header className="space-y-3">
-        <h1>{t('rig.title')}</h1>
-        <p className="muted prose-measure text-lg">{t('rig.lead')}</p>
-      </header>
-      <RigForm ramKits={ramKits} />
-      <section className="glass space-y-3 p-5" aria-labelledby="rig-zk-title">
+    <PageLayout
+      locale={locale}
+      title={t('rig.title')}
+      lead={t('rig.lead')}
+      updated={sources.zbudujkompa.updatedAt}
+      next={['home', 'wishlist', 'sources']}
+      sections={[
+        { id: 'form', label: t('section.form') },
+        { id: 'link', label: t('rig.zkTitle') },
+        { id: 'sources', label: t('section.sources') },
+      ]}
+    >
+      <div id="form" tabIndex={-1}>
+        <RigForm ramKits={ramKits} />
+      </div>
+      <section
+        id="link"
+        tabIndex={-1}
+        className="glass space-y-3 p-5"
+        aria-labelledby="rig-zk-title"
+      >
         <h2 id="rig-zk-title" className="text-xl">
           {t('rig.zkTitle')}
         </h2>
         <p className="prose-measure">
-          {t('rig.zkText')} <a href={ZBUDUJKOMPA_URL}>ZbudujKompa</a>
+          {t('rig.zkText')}{' '}
+          <a href={ZBUDUJKOMPA_URL} rel="noopener noreferrer">
+            ZbudujKompa
+          </a>
         </p>
         <p className="muted prose-measure text-sm">{t('rig.linkFormat')}</p>
         <p>
           <Link href={pagePath('home', locale)}>{t('rig.back')}</Link>
         </p>
       </section>
-      <SourceNote locale={locale} items={[sources.zbudujkompa]} />
-    </div>
+      <div id="sources" tabIndex={-1}>
+        <SourceNote locale={locale} items={[sources.zbudujkompa]} />
+      </div>
+    </PageLayout>
   );
 }

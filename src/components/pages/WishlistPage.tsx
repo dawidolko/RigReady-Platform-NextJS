@@ -2,6 +2,7 @@
  * Wishlist: the games saved on this device, with their price and alert state.
  */
 
+import { PageLayout } from '@/components/layout/PageLayout';
 import { SourceNote } from '@/components/common/SourceNote';
 import { WishlistView } from '@/components/wishlist/WishlistView';
 import { games, sources } from '@/lib/data';
@@ -24,13 +25,23 @@ export function wishlistMetadata(locale: Locale) {
 export function WishlistPage({ locale }: { locale: Locale }) {
   const t = translator(locale);
   return (
-    <div className="shell space-y-8 pt-8 sm:pt-12">
-      <header className="space-y-3">
-        <h1>{t('wishlist.title')}</h1>
-        <p className="muted prose-measure text-lg">{t('wishlist.lead')}</p>
-      </header>
-      <WishlistView games={games.map(toSummary)} />
-      <SourceNote locale={locale} items={[sources.cheapshark, sources.steam]} />
-    </div>
+    <PageLayout
+      locale={locale}
+      title={t('wishlist.title')}
+      lead={t('wishlist.lead')}
+      updated={sources.cheapshark.updatedAt}
+      next={['home', 'rig', 'sources']}
+      sections={[
+        { id: 'list', label: t('section.list') },
+        { id: 'sources', label: t('section.sources') },
+      ]}
+    >
+      <div id="list" tabIndex={-1}>
+        <WishlistView games={games.map(toSummary)} />
+      </div>
+      <div id="sources" tabIndex={-1}>
+        <SourceNote locale={locale} items={[sources.cheapshark, sources.steam]} />
+      </div>
+    </PageLayout>
   );
 }

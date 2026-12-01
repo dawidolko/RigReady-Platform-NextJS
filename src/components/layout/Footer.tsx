@@ -9,6 +9,8 @@ import { sources } from '@/lib/data';
 import { INTL_LOCALE, translator } from '@/lib/i18n';
 import { formatDateTime } from '@/lib/price';
 import { pagePath, type Locale } from '@/lib/routes';
+import { BackToTop } from './BackToTop';
+import { LanguageSwitch } from './LanguageSwitch';
 import {
   AUTHOR,
   AUTHOR_URL,
@@ -22,7 +24,7 @@ export function Footer({ locale }: { locale: Locale }) {
   const t = translator(locale);
   const updated = sources.cheapshark.updatedAt;
   return (
-    <footer className="mt-20 border-t border-[var(--glass-edge)]">
+    <footer className="site-footer mt-20">
       <div className="shell grid gap-10 py-10 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="space-y-3">
           <p className="font-[family-name:var(--font-display)] text-lg font-semibold">RigReady</p>
@@ -50,10 +52,14 @@ export function Footer({ locale }: { locale: Locale }) {
               <Link href={pagePath('support', locale)}>{t('nav.support')}</Link>
             </li>
             <li>
-              <a href={ZBUDUJKOMPA_URL}>{t('footer.zbudujkompa')}</a>
+              <a href={ZBUDUJKOMPA_URL} rel="noopener noreferrer">
+                {t('footer.zbudujkompa')}
+              </a>
             </li>
             <li>
-              <a href={REPOSITORY_URL}>{t('footer.code')}</a>
+              <a href={REPOSITORY_URL} rel="noopener noreferrer">
+                {t('footer.code')}
+              </a>
             </li>
           </ul>
         </nav>
@@ -62,17 +68,34 @@ export function Footer({ locale }: { locale: Locale }) {
           <p className="muted mb-3 text-sm">{t('support.short')}</p>
           <ul className="space-y-2" role="list">
             <li>
-              <a href={SPONSORS_URL}>{t('support.sponsors')}</a>
+              <a href={SPONSORS_URL} rel="noopener noreferrer">
+                {t('support.sponsors')}
+              </a>
             </li>
             {PATRONITE_URL ? (
               <li>
-                <a href={PATRONITE_URL}>{t('support.patronite')}</a>
+                <a href={PATRONITE_URL} rel="noopener noreferrer">
+                  {t('support.patronite')}
+                </a>
               </li>
             ) : null}
           </ul>
           <p className="muted mt-6 text-sm">
-            {t('footer.author')} <a href={AUTHOR_URL}>{AUTHOR}</a>
+            {t('footer.author')}{' '}
+            <a href={AUTHOR_URL} rel="noopener noreferrer">
+              {AUTHOR}
+            </a>
           </p>
+        </div>
+      </div>
+      <div className="shell footer-bar">
+        <p className="faint text-sm">
+          &copy; {new Date().getFullYear()} {AUTHOR}. MIT.
+        </p>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="muted text-sm">{t('footer.language')}</span>
+          <LanguageSwitch />
+          <BackToTop />
         </div>
       </div>
     </footer>

@@ -211,7 +211,10 @@ export function GameCheck({ game, parts }: { game: Game; parts: CataloguePart[] 
             </ul>
             {plan.picks.length > 1 ? <p className="muted text-sm">{t('upgrade.several')}</p> : null}
             <p className="faint text-sm">
-              {t('upgrade.source')} <a href={ZBUDUJKOMPA_URL}>ZbudujKompa</a>
+              {t('upgrade.source')}{' '}
+              <a href={ZBUDUJKOMPA_URL} rel="noopener noreferrer">
+                ZbudujKompa
+              </a>
             </p>
           </div>
         )}

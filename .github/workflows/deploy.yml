@@ -87,6 +87,14 @@ jobs:
         run: npm run test:a11y
         env:
           TEST_BASE_URL: http://localhost:3000
+      - name: Overflow and interaction test
+        run: npm run test:layout
+        env:
+          TEST_BASE_URL: http://localhost:3000
+      - name: Link crawl and redirects
+        run: npm run test:crawl
+      - name: Dependency audit
+        run: npm run audit
 
   build:
     name: Build

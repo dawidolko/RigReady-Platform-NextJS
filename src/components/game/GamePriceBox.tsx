@@ -65,7 +65,7 @@ export function GamePriceBox({ game }: { game: Game }) {
         <a
           href={offer.dealUrl}
           className="btn btn-primary w-full"
-          rel="nofollow noopener"
+          rel="nofollow noopener noreferrer"
           target="_blank"
         >
           {t('deal.goTo', { store: offer.storeName, price: formatMoney(intl, 'USD', offer.price) })}

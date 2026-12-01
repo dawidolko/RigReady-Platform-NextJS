@@ -6,8 +6,10 @@
 import { JsonLd } from '@/components/common/JsonLd';
 import { SourceNote } from '@/components/common/SourceNote';
 import { DealExplorer } from '@/components/deals/DealExplorer';
-import { RigSummary } from '@/components/rig/RigSummary';
-import { games, snapshotStats, sources, stores } from '@/lib/data';
+import { Hero } from '@/components/hero/Hero';
+import { HomeSections } from '@/components/home/HomeSections';
+import { HomeWidgets } from '@/components/home/HomeWidgets';
+import { games, sources, stores } from '@/lib/data';
 import { translator } from '@/lib/i18n';
 import { PAGES, type Locale } from '@/lib/routes';
 import { absolute, pageMetadata } from '@/lib/seo';
@@ -31,61 +33,49 @@ export function HomePage({ locale }: { locale: Locale }) {
     games.some((game) => game.offers[0]?.storeId === store.id),
   );
   return (
-    <div className="shell space-y-10 pt-8 sm:pt-12">
-      <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@graph': [
-            {
-              '@type': 'WebSite',
-              name: SITE_NAME,
-              url: absolute(PAGES.home[locale]),
-              inLanguage: locale,
-              description: t('meta.homeDescription'),
-            },
-            {
-              '@type': 'WebApplication',
-              name: SITE_NAME,
-              url: absolute(PAGES.home[locale]),
-              applicationCategory: 'GameApplication',
-              operatingSystem: 'Any',
-              inLanguage: locale,
-              description: t('meta.homeDescription'),
-              offers: {
-                '@type': 'Offer',
-                price: '0',
-                priceCurrency: locale === 'pl' ? 'PLN' : 'USD',
+    <>
+      <div className="shell space-y-12 pt-6 sm:pt-10">
+        <JsonLd
+          data={{
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'WebSite',
+                name: SITE_NAME,
+                url: absolute(PAGES.home[locale]),
+                inLanguage: locale,
+                description: t('meta.homeDescription'),
               },
-              author: { '@type': 'Person', name: AUTHOR, url: AUTHOR_URL },
-            },
-          ],
-        }}
-      />
-      <section
-        className="grid items-start gap-6 lg:grid-cols-[1.6fr_1fr]"
-        aria-labelledby="page-title"
-      >
-        <div className="space-y-4">
-          <h1 id="page-title">{t('home.title')}</h1>
-          <p className="muted prose-measure text-lg">{t('home.lead')}</p>
-          <p className="faint text-sm">
-            {t('home.stats', {
-              games: snapshotStats.games,
-              offers: snapshotStats.offers,
-              stores: snapshotStats.stores,
-            })}
-          </p>
-        </div>
-        <RigSummary />
-      </section>
-      <section aria-labelledby="deals-title" className="space-y-5">
-        <h2 id="deals-title">{t('home.dealsTitle')}</h2>
-        <DealExplorer games={games.map(toSummary)} stores={usedStores} />
-      </section>
-      <SourceNote
-        locale={locale}
-        items={[sources.cheapshark, sources.steam, sources.zbudujkompa]}
-      />
-    </div>
+              {
+                '@type': 'WebApplication',
+                name: SITE_NAME,
+                url: absolute(PAGES.home[locale]),
+                applicationCategory: 'GameApplication',
+                operatingSystem: 'Any',
+                inLanguage: locale,
+                description: t('meta.homeDescription'),
+                offers: {
+                  '@type': 'Offer',
+                  price: '0',
+                  priceCurrency: locale === 'pl' ? 'PLN' : 'USD',
+                },
+                author: { '@type': 'Person', name: AUTHOR, url: AUTHOR_URL },
+              },
+            ],
+          }}
+        />
+        <Hero locale={locale} />
+        <HomeWidgets locale={locale} />
+        <section id="deals" aria-labelledby="deals-title" className="space-y-5">
+          <h2 id="deals-title">{t('home.dealsTitle')}</h2>
+          <DealExplorer games={games.map(toSummary)} stores={usedStores} />
+        </section>
+        <SourceNote
+          locale={locale}
+          items={[sources.cheapshark, sources.steam, sources.zbudujkompa]}
+        />
+      </div>
+      <HomeSections locale={locale} />
+    </>
   );
 }

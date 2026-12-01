@@ -20,7 +20,9 @@ export function SourceNote({ locale, items }: { locale: Locale; items: SourceSta
                 date: formatDateTime(INTL_LOCALE[locale], source.updatedAt),
               })
             : t('source.notConnected', { name: source.name })}{' '}
-          <a href={source.url}>{new URL(source.url).hostname}</a>
+          <a href={source.url} rel="noopener noreferrer">
+            {new URL(source.url).hostname}
+          </a>
         </li>
       ))}
     </ul>

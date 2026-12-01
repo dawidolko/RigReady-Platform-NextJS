@@ -36,7 +36,7 @@ const browser = await chromium.launch();
 {
   const context = await browser.newContext({ colorScheme: 'dark' });
   const page = await context.newPage();
-  await page.goto(`${BASE}/zrodla/`);
+  await page.goto(`${BASE}/sources/`);
   await page.click('button[aria-pressed]');
   const before = await page.getAttribute('html', 'data-theme');
   await page.click('a[hreflang="en"]');
@@ -78,9 +78,7 @@ const browser = await chromium.launch();
 {
   const context = await browser.newContext();
   const page = await context.newPage();
-  await page.goto(
-    `${BASE}/moj-komputer/?cpu=ryzen-7-7800x3d&gpu=rx-9070-xt&ram=fury-beast-32-6000`,
-  );
+  await page.goto(`${BASE}/my-rig/?cpu=ryzen-7-7800x3d&gpu=rx-9070-xt&ram=fury-beast-32-6000`);
   await page.waitForFunction(() => localStorage.getItem('rigready:build') !== null);
   const build = await page.evaluate(() => JSON.parse(localStorage.getItem('rigready:build')));
   check(

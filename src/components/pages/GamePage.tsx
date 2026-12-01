@@ -6,6 +6,7 @@
 
 import Link from 'next/link';
 import { JsonLd } from '@/components/common/JsonLd';
+import { PageLayout } from '@/components/layout/PageLayout';
 import { SourceNote } from '@/components/common/SourceNote';
 import { GameCheck } from '@/components/game/GameCheck';
 import { GamePriceBox } from '@/components/game/GamePriceBox';
@@ -32,41 +33,58 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
   const intl = INTL_LOCALE[locale];
   const parts = catalogue.parts.filter((part) => part.kind !== 'storage');
   return (
-    <div className="shell space-y-10 pt-6 sm:pt-10">
-      <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'VideoGame',
-          name: game.title,
-          url: absolute(gamePath(game.slug, locale)),
-          image: game.image,
-          gamePlatform: 'PC',
-          genre: game.genres,
-          ...(game.developers.length
-            ? { author: game.developers.map((name) => ({ '@type': 'Organization', name })) }
-            : {}),
-          offers: game.offers.slice(0, 5).map((offer) => ({
-            '@type': 'Offer',
-            price: offer.price.toFixed(2),
-            priceCurrency: 'USD',
-            seller: { '@type': 'Organization', name: offer.storeName },
-          })),
-        }}
-      />
-      <nav aria-label={t('breadcrumb.label')} className="text-sm">
-        <ol className="flex flex-wrap gap-2" role="list">
-          <li>
-            <Link href={pagePath('home', locale)}>{t('nav.deals')}</Link>
-            <span aria-hidden="true" className="faint ml-2">
-              /
-            </span>
-          </li>
-          <li aria-current="page" className="muted">
-            {game.title}
-          </li>
-        </ol>
-      </nav>
+    <PageLayout
+      locale={locale}
+      updated={sources.cheapshark.updatedAt}
+      next={['home', 'rig', 'wishlist']}
+      sections={[
+        { id: 'overview', label: t('section.overview') },
+        { id: 'check', label: t('game.checkTitle') },
+        { id: 'stores', label: t('game.storesTitle') },
+        { id: 'regional', label: t('game.regionalTitle') },
+        { id: 'sources', label: t('section.sources') },
+      ]}
+      before={
+        <>
+          <JsonLd
+            data={{
+              '@context': 'https://schema.org',
+              '@type': 'VideoGame',
+              name: game.title,
+              url: absolute(gamePath(game.slug, locale)),
+              image: game.image,
+              gamePlatform: 'PC',
+              genre: game.genres,
+              ...(game.developers.length
+                ? { author: game.developers.map((name) => ({ '@type': 'Organization', name })) }
+                : {}),
+              offers: game.offers.slice(0, 5).map((offer) => ({
+                '@type': 'Offer',
+                price: offer.price.toFixed(2),
+                priceCurrency: 'USD',
+                seller: { '@type': 'Organization', name: offer.storeName },
+              })),
+            }}
+          />
+          <nav aria-label={t('breadcrumb.label')} className="text-sm">
+            <ol className="flex flex-wrap gap-2" role="list">
+              <li>
+                <Link href={pagePath('home', locale)}>{t('nav.deals')}</Link>
+                <span aria-hidden="true" className="faint ml-2">
+                  /
+                </span>
+              </li>
+              <li aria-current="page" className="muted">
+                {game.title}
+              </li>
+            </ol>
+          </nav>
+        </>
+      }
+    >
       <section
+        id="overview"
+        tabIndex={-1}
         className="grid items-start gap-6 lg:grid-cols-[1.5fr_1fr]"
         aria-labelledby="page-title"
       >
@@ -113,12 +131,12 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
         <GamePriceBox game={game} />
       </section>
 
-      <section aria-labelledby="check-title" className="space-y-4">
+      <section id="check" tabIndex={-1} aria-labelledby="check-title" className="space-y-4">
         <h2 id="check-title">{t('game.checkTitle')}</h2>
         <GameCheck game={game} parts={parts} />
       </section>
 
-      <section aria-labelledby="stores-title" className="space-y-4">
+      <section id="stores" tabIndex={-1} aria-labelledby="stores-title" className="space-y-4">
         <h2 id="stores-title">{t('game.storesTitle')}</h2>
         <div
           className="glass table-wrap"
@@ -178,7 +196,7 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
         <p className="faint text-sm">{t('game.redirectNote')}</p>
       </section>
 
-      <section aria-labelledby="regional-title" className="space-y-4">
+      <section id="regional" tabIndex={-1} aria-labelledby="regional-title" className="space-y-4">
         <h2 id="regional-title">{t('game.regionalTitle')}</h2>
         <div
           className="glass table-wrap"
@@ -231,10 +249,12 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
         {!sources.itad.connected ? <p className="faint text-sm">{t('game.itadNote')}</p> : null}
       </section>
 
-      <SourceNote
-        locale={locale}
-        items={[sources.cheapshark, sources.steam, sources.zbudujkompa, sources.itad]}
-      />
-    </div>
+      <div id="sources" tabIndex={-1}>
+        <SourceNote
+          locale={locale}
+          items={[sources.cheapshark, sources.steam, sources.zbudujkompa, sources.itad]}
+        />
+      </div>
+    </PageLayout>
   );
 }

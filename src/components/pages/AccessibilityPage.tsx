@@ -4,6 +4,7 @@
  * accessibility panel makes the site compliant.
  */
 
+import { PageLayout } from '@/components/layout/PageLayout';
 import { translator } from '@/lib/i18n';
 import { PAGES, type Locale } from '@/lib/routes';
 import { pageMetadata } from '@/lib/seo';
@@ -29,12 +30,24 @@ export function AccessibilityPage({ locale }: { locale: Locale }) {
     'a11y.point5',
   ] as const;
   return (
-    <div className="shell space-y-8 pt-8 sm:pt-12">
-      <header className="space-y-3">
-        <h1>{t('a11y.title')}</h1>
-        <p className="muted prose-measure text-lg">{t('a11y.lead')}</p>
-      </header>
-      <section className="glass space-y-3 p-5 sm:p-6" aria-labelledby="a11y-done">
+    <PageLayout
+      locale={locale}
+      title={t('a11y.title')}
+      lead={t('a11y.lead')}
+      next={['home', 'support', 'sources']}
+      sections={[
+        { id: 'done', label: t('a11y.doneTitle') },
+        { id: 'panel', label: t('a11y.panelTitle') },
+        { id: 'limits', label: t('a11y.limitsTitle') },
+        { id: 'report', label: t('a11y.reportTitle') },
+      ]}
+    >
+      <section
+        id="done"
+        tabIndex={-1}
+        className="glass space-y-3 p-5 sm:p-6"
+        aria-labelledby="a11y-done"
+      >
         <h2 id="a11y-done">{t('a11y.doneTitle')}</h2>
         <ul className="prose-measure list-disc space-y-2 pl-5">
           {points.map((key) => (
@@ -42,20 +55,23 @@ export function AccessibilityPage({ locale }: { locale: Locale }) {
           ))}
         </ul>
       </section>
-      <section className="space-y-3" aria-labelledby="a11y-panel">
+      <section id="panel" tabIndex={-1} className="space-y-3" aria-labelledby="a11y-panel">
         <h2 id="a11y-panel">{t('a11y.panelTitle')}</h2>
         <p className="prose-measure">{t('a11y.panelText')}</p>
       </section>
-      <section className="space-y-3" aria-labelledby="a11y-limits">
+      <section id="limits" tabIndex={-1} className="space-y-3" aria-labelledby="a11y-limits">
         <h2 id="a11y-limits">{t('a11y.limitsTitle')}</h2>
         <p className="prose-measure">{t('a11y.limitsText')}</p>
       </section>
-      <section className="space-y-3" aria-labelledby="a11y-report">
+      <section id="report" tabIndex={-1} className="space-y-3" aria-labelledby="a11y-report">
         <h2 id="a11y-report">{t('a11y.reportTitle')}</h2>
         <p className="prose-measure">
-          {t('a11y.reportText')} <a href={`${REPOSITORY_URL}/issues`}>GitHub Issues</a>
+          {t('a11y.reportText')}{' '}
+          <a href={`${REPOSITORY_URL}/issues`} rel="noopener noreferrer">
+            GitHub Issues
+          </a>
         </p>
       </section>
-    </div>
+    </PageLayout>
   );
 }

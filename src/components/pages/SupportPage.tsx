@@ -3,6 +3,7 @@
  * The Patronite option appears only once PATRONITE_URL is set.
  */
 
+import { PageLayout } from '@/components/layout/PageLayout';
 import { translator } from '@/lib/i18n';
 import { PAGES, type Locale } from '@/lib/routes';
 import { pageMetadata } from '@/lib/seo';
@@ -21,40 +22,63 @@ export function supportMetadata(locale: Locale) {
 export function SupportPage({ locale }: { locale: Locale }) {
   const t = translator(locale);
   return (
-    <div className="shell space-y-8 pt-8 sm:pt-12">
-      <header className="space-y-3">
-        <h1>{t('support.pageTitle')}</h1>
-        <p className="muted prose-measure text-lg">{t('support.lead')}</p>
-      </header>
+    <PageLayout
+      locale={locale}
+      title={t('support.pageTitle')}
+      lead={t('support.lead')}
+      next={['home', 'sources', 'accessibility']}
+      sections={[
+        { id: 'sponsors', label: 'GitHub Sponsors' },
+        ...(PATRONITE_URL ? [{ id: 'patronite', label: 'Patronite' }] : []),
+        { id: 'other', label: t('support.otherTitle') },
+      ]}
+    >
       <div className="grid gap-5 md:grid-cols-2">
-        <section className="glass space-y-3 p-5" aria-labelledby="sponsors-title">
+        <section
+          id="sponsors"
+          tabIndex={-1}
+          className="glass space-y-3 p-5"
+          aria-labelledby="sponsors-title"
+        >
           <h2 id="sponsors-title" className="text-xl">
             GitHub Sponsors
           </h2>
           <p>{t('support.sponsorsText')}</p>
-          <a href={SPONSORS_URL} className="btn btn-primary">
+          <a href={SPONSORS_URL} rel="noopener noreferrer" className="btn btn-primary">
             {t('support.sponsors')}
           </a>
         </section>
         {PATRONITE_URL ? (
-          <section className="glass space-y-3 p-5" aria-labelledby="patronite-title">
+          <section
+            id="patronite"
+            tabIndex={-1}
+            className="glass space-y-3 p-5"
+            aria-labelledby="patronite-title"
+          >
             <h2 id="patronite-title" className="text-xl">
               Patronite
             </h2>
             <p>{t('support.patroniteText')}</p>
-            <a href={PATRONITE_URL} className="btn btn-primary">
+            <a href={PATRONITE_URL} rel="noopener noreferrer" className="btn btn-primary">
               {t('support.patronite')}
             </a>
           </section>
         ) : null}
-        <section className="glass space-y-3 p-5" aria-labelledby="other-title">
+        <section
+          id="other"
+          tabIndex={-1}
+          className="glass space-y-3 p-5"
+          aria-labelledby="other-title"
+        >
           <h2 id="other-title" className="text-xl">
             {t('support.otherTitle')}
           </h2>
           <p>{t('support.otherText')}</p>
-          <a href={REPOSITORY_URL}>{t('footer.code')}</a>
+          <a href={REPOSITORY_URL} rel="noopener noreferrer">
+            {t('footer.code')}
+          </a>
         </section>
       </div>
-    </div>
+    </PageLayout>
   );
 }

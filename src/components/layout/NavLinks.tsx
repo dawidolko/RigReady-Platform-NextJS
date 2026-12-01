@@ -18,12 +18,15 @@ const ITEMS: { page: PageKey; label: MessageKey }[] = [
   { page: 'sources', label: 'nav.sources' },
 ];
 
-export function NavLinks() {
+export function NavLinks({ vertical = false }: { vertical?: boolean }) {
   const { locale, t, wishlist, ready } = useApp();
   const pathname = usePathname() ?? '/';
   const current = pathname.endsWith('/') ? pathname : `${pathname}/`;
   return (
-    <ul className="flex flex-wrap items-center gap-1" role="list">
+    <ul
+      className={vertical ? 'nav-list-vertical' : 'flex flex-wrap items-center gap-1'}
+      role="list"
+    >
       {ITEMS.map((item) => {
         const href = pagePath(item.page, locale);
         return (

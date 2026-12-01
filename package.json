@@ -1,6 +1,6 @@
 {
   "name": "rigready",
-  "version": "1.0.0-rc.1",
+  "version": "1.0.0-rc.2",
   "private": true,
   "description": "RigReady: PC game deals and all-time lows checked against your own build. Next.js 16 static export.",
   "type": "module",
@@ -11,12 +11,18 @@
     "type": "git",
     "url": "https://github.com/dawidolko/RigReady-Platform-NextJS.git"
   },
+  "browserslist": [
+    "chrome >= 111",
+    "edge >= 111",
+    "firefox >= 111",
+    "safari >= 16.4"
+  ],
   "engines": {
     "node": ">=24.0.0"
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node .tools/scripts/harden-csp.mjs && node .tools/scripts/write-redirects.mjs",
     "serve": "npx --yes serve@14.2.4 out -l 3000",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
@@ -34,7 +40,11 @@
     "test:theme": "node tests/theme.spec.mjs",
     "test:a11y": "node tests/a11y.spec.mjs",
     "test": "npm run check:lang && npm run test:unit",
-    "test:browser": "npm run test:theme && npm run test:a11y",
+    "test:browser": "npm run test:theme && npm run test:a11y && npm run test:layout && npm run test:crawl",
+    "test:crawl": "node tests/crawl.spec.mjs",
+    "test:layout": "node tests/layout.spec.mjs",
+    "lighthouse": "node .tools/scripts/lighthouse.mjs",
+    "audit": "npm audit --audit-level=high",
     "screenshots": "node .tools/scripts/screenshots.mjs",
     "brand:assets": "node .tools/scripts/generate-brand-assets.mjs",
     "verify": "npm run check:secrets && npm run typecheck && npm run lint && npm run format:check && npm run test && npm run build",

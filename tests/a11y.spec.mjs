@@ -30,17 +30,17 @@ const slug = deals.games[0].title
 const PAGES = [
   '/',
   '/en/',
-  '/moj-komputer/',
+  '/my-rig/',
   '/en/my-rig/',
-  `/gry/${slug}/`,
+  `/games/${slug}/`,
   `/en/games/${slug}/`,
-  '/lista-zyczen/',
+  '/wishlist/',
   '/en/wishlist/',
-  '/zrodla/',
+  '/sources/',
   '/en/sources/',
-  '/wsparcie/',
+  '/support/',
   '/en/support/',
-  '/dostepnosc/',
+  '/accessibility/',
   '/en/accessibility/',
 ];
 
