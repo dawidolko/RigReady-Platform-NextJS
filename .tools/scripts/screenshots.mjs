@@ -56,8 +56,16 @@ for (const theme of ['light', 'dark']) {
       const file = join(OUT, `${shot.name}-${viewport.name}-${theme}.webp`);
       await sharp(buffer).webp({ quality: 82 }).toFile(file);
       if (theme === 'dark' && viewport.name === 'desktop' && shot.name === 'home') {
-        await sharp(buffer)
-          .extract({ left: 0, top: 0, width: 1440, height: 560 })
+        await page
+          .locator('.deal-card')
+          .first()
+          .evaluate((card) => {
+            window.scrollTo(0, card.getBoundingClientRect().top + window.scrollY - 96);
+          });
+        await page.waitForLoadState('networkidle');
+        await page.waitForTimeout(800);
+        await sharp(await page.screenshot({ fullPage: false }))
+          .extract({ left: 0, top: 72, width: 1440, height: 560 })
           .resize(1280)
           .webp({ quality: 84 })
           .toFile(join(OUT, 'banner.webp'));
