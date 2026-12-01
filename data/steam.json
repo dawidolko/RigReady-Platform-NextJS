@@ -1,0 +1,2505 @@
+{
+  "source": "Steam store",
+  "sourceUrl": "https://store.steampowered.com",
+  "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
+  "updatedAt": "2026-12-01T17:01:11.455Z",
+  "apps": {
+    "3900": {
+      "appId": "3900",
+      "name": "Sid Meier's Civilization® IV",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3900/header.jpg?t=1724341287",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Oct 25, 2006",
+      "developers": [
+        "Firaxis Games"
+      ],
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:58:18.696Z"
+    },
+    "6850": {
+      "appId": "6850",
+      "name": "Hitman 2: Silent Assassin",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Mar 15, 2007",
+      "developers": [
+        "Io-Interactive A/S"
+      ],
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:47.545Z"
+    },
+    "8870": {
+      "appId": "8870",
+      "name": "BioShock Infinite",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/header.jpg?t=1728673518",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Mar 25, 2013",
+      "developers": [
+        "Irrational Games",
+        "Virtual Programming (Linux)"
+      ],
+      "minimum": {
+        "os": "Windows Vista Service Pack 2 32-bit",
+        "processor": "Intel Core 2 DUO 2.4 GHz / AMD Athlon X2 2.7 GHz",
+        "memory": "2GB",
+        "storage": "20 GB free",
+        "graphics": "DirectX10 Compatible ATI Radeon HD 3870 / NVIDIA 8800 GT / Intel HD 3000 Integrated Graphics"
+      },
+      "recommended": {
+        "os": "Windows 7 Service Pack 1 64-bit",
+        "processor": "Quad Core Processor",
+        "memory": "4GB",
+        "storage": "30 GB free",
+        "graphics": "DirectX11 Compatible, AMD Radeon HD 6950 / NVIDIA GeForce GTX 560"
+      },
+      "fetchedAt": "2026-12-01T16:59:17.918Z"
+    },
+    "8930": {
+      "appId": "8930",
+      "name": "Sid Meier's Civilization® V",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg?t=1724341158",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Sep 21, 2010",
+      "developers": [
+        "Firaxis Games",
+        "Aspyr (Mac)",
+        "Aspyr (Linux)"
+      ],
+      "minimum": {
+        "os": "Windows Vista SP2/ Windows 7",
+        "processor": "Intel Core 2 Duo 1.8 GHz or AMD Athlon X2 64 2.0 GHz",
+        "memory": "2GB RAM",
+        "graphics": "256 MB ATI HD2600 XT or better, 256 MB nVidia 7900 GS or better, or Core i3 or better integrated graphics",
+        "directx": "DirectX version 9.0c",
+        "storage": "8 GB Free"
+      },
+      "recommended": {
+        "os": "Windows Vista SP2/ Windows 7",
+        "processor": "1.8 GHz Quad Core CPU",
+        "memory": "4 GB RAM",
+        "graphics": "512 MB ATI 4800 series or better, 512 MB nVidia 9800 series or better",
+        "directx": "DirectX version 11",
+        "storage": "8 GB Free"
+      },
+      "fetchedAt": "2026-12-01T16:58:33.817Z"
+    },
+    "46510": {
+      "appId": "46510",
+      "name": "Syberia II",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "May 19, 2011",
+      "developers": [
+        "Microids"
+      ],
+      "minimum": {
+        "os": "Windows XP/Vista/7/10",
+        "processor": "1.5GHz CPU",
+        "memory": "512MB",
+        "storage": "1.5GB",
+        "graphics": "DirectX compatible graphics card with 128 MB memory",
+        "directx": "9.0c"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:04.363Z"
+    },
+    "49520": {
+      "appId": "49520",
+      "name": "Borderlands 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg?t=1795638461",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Sep 17, 2012",
+      "developers": [
+        "Gearbox Software",
+        "Aspyr (Mac)",
+        "Aspyr (Linux)"
+      ],
+      "minimum": {
+        "os": "Windows XP SP3",
+        "processor": "2.4 GHz Dual Core Processor",
+        "memory": "2 GB(XP)/ 2 GB(Vista)",
+        "storage": "13 GB free",
+        "graphics": "256 MB",
+        "notes": "Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include Steam Client, DirectX 9, Microsoft .NET 4 Framework, Visual C++ Redistributable 2005, Visual C++ Redistributable 2008, Visual C++ Redistributable 2010, and AMD CPU Drivers (XP Only/AMD Only)"
+      },
+      "recommended": {
+        "os": "Windows XP SP3/Vista/Win 7",
+        "processor": "2.3 GHz Quad Core processor",
+        "memory": "2 GB",
+        "storage": "20 GB free",
+        "graphics": "512MB",
+        "notes": "Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include Steam Client, DirectX 9, Microsoft .NET 4 Framework, Visual C++ Redistributable 2005, Visual C++ Redistributable 2008, Visual C++ Redistributable 2010, and AMD CPU Drivers (XP Only/AMD Only)"
+      },
+      "fetchedAt": "2026-12-01T16:59:06.299Z"
+    },
+    "64000": {
+      "appId": "64000",
+      "name": "Men of War: Assault Squad",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/64000/ed5aeebf0ae481317594e2a168c1729dda365220/header.jpg?t=1773656168",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Feb 24, 2011",
+      "developers": [
+        "Digitalmindsoft"
+      ],
+      "minimum": {
+        "os": "Windows XP/Vista/7",
+        "processor": "2.6GHz Processor or higher",
+        "memory": "1GB or higher",
+        "graphics": "DX9c compatible GPU",
+        "directx": "DX9c",
+        "storage": "4GB"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:43.838Z"
+    },
+    "200510": {
+      "appId": "200510",
+      "name": "XCOM: Enemy Unknown",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200510/header.jpg?t=1777585174",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Oct 8, 2012",
+      "developers": [
+        "Firaxis Games",
+        "Feral Interactive (Linux)"
+      ],
+      "minimum": {
+        "os": "Windows Vista",
+        "processor": "2 GHz Dual Core",
+        "memory": "2 GB RAM",
+        "graphics": "NVIDIA GeForce 8600 GT / ATI Radeon HD 2600 XT or greater",
+        "directx": "9.0",
+        "storage": "20 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "2 GHz Dual Core (Intel Core 2 Duo 2.4 GHz or Athlon X2 2.7 GHz)",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce 9000 series / ATI Radeon HD 3000 series or greater",
+        "directx": "9.0",
+        "storage": "20 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "fetchedAt": "2026-12-01T16:59:11.929Z"
+    },
+    "204120": {
+      "appId": "204120",
+      "name": "LEGO® Harry Potter: Years 5-7",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204120/header.jpg?t=1780599993",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Jan 5, 2012",
+      "developers": [
+        "Traveller's Tales"
+      ],
+      "minimum": {
+        "os": "Windows XP SP3 Vista or Windows 7",
+        "processor": "Dual Core CPU @ 2GHz (Pentium D or better)",
+        "memory": "1GB RAM",
+        "storage": "8.5 GB free HDD space",
+        "graphics": "Shader Model 3 graphics card (NVIDIA GeForce 6800, 7800, 8xxx or better; ATI X1950 or better)"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:49.413Z"
+    },
+    "209190": {
+      "appId": "209190",
+      "name": "Stealth Bastard Deluxe",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209190/header.jpg?t=1747738814",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Nov 28, 2012",
+      "developers": [
+        "Curve Studios"
+      ],
+      "minimum": {
+        "os": "Windows XP SP2 or better, Vista, Win7",
+        "processor": "Dual Core 2.5Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "DirectX 8.0 compatible",
+        "directx": "8.0",
+        "storage": "250 MB HD space"
+      },
+      "recommended": {
+        "notes": "Broadband Internet connection"
+      },
+      "fetchedAt": "2026-12-01T16:59:02.477Z"
+    },
+    "222880": {
+      "appId": "222880",
+      "name": "Insurgency",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222880/header.jpg?t=1758742858",
+      "genres": [
+        "Action",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Jan 22, 2014",
+      "developers": [
+        "New World Interactive"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo E6600 or AMD Phenom X3 8750 processor or better",
+        "memory": "4 GB RAM",
+        "graphics": "Video card must be 512 MB or more and should be a DirectX 9-compatible with support for Pixel Shader 3.0",
+        "storage": "10 GB HD space",
+        "directx": "9.0c"
+      },
+      "recommended": {
+        "memory": "8 GB RAM",
+        "graphics": "Video card 2048 MB or more",
+        "storage": "10 GB HD space on a SSD"
+      },
+      "fetchedAt": "2026-12-01T16:59:51.254Z"
+    },
+    "238010": {
+      "appId": "238010",
+      "name": "Deus Ex: Human Revolution - Director's Cut",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg?t=1779722099",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Oct 25, 2013",
+      "developers": [
+        "Eidos Montreal"
+      ],
+      "minimum": {
+        "os": "Windows XP, Windows Vista, Windows 7 or Windows 8",
+        "processor": "2 GHz dual core",
+        "memory": "2 GB RAM",
+        "graphics": "NVIDIA GeForce 8000 series or ATI Radeon HD 2000 series or better",
+        "directx": "Version 9.0c",
+        "storage": "17 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 or Windows 8",
+        "processor": "AMD Phenom II X4 or Intel Core 2 Quad or better",
+        "memory": "2 GB RAM",
+        "graphics": "AMD Radeon HD 5850",
+        "directx": "Version 9.0c",
+        "storage": "17 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:28.015Z"
+    },
+    "241600": {
+      "appId": "241600",
+      "name": "Rogue Legacy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241600/header.jpg?t=1743078622",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jun 27, 2013",
+      "developers": [
+        "Cellar Door Games"
+      ],
+      "minimum": {
+        "os": "Windows XP/Vista/7",
+        "processor": "1.6 Ghz",
+        "memory": "1 GB RAM",
+        "graphics": "X1950 Pro, 7900 GT",
+        "directx": "9.0c",
+        "storage": "400 MB HD space",
+        "notes": "Only available in desktop mode for Windows 8."
+      },
+      "recommended": {
+        "os": "Windows XP/Vista/7",
+        "processor": "2 Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "HD 4770, 8800 GTX",
+        "directx": "9.0c",
+        "storage": "400 MB HD space",
+        "notes": "Only available in desktop mode for Windows 8."
+      },
+      "fetchedAt": "2026-12-01T16:58:56.764Z"
+    },
+    "242110": {
+      "appId": "242110",
+      "name": "Joe Danger 2: The Movie",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242110/header.jpg?t=1727078711",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Racing"
+      ],
+      "releaseDate": "Jun 24, 2013",
+      "developers": [
+        "Hello Games"
+      ],
+      "minimum": {
+        "os": "Windows 7 (32/64-bit)/Vista/XP",
+        "processor": "2.0Ghz Dual core processor",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia GeForce GT 640M/equivalent or higher",
+        "storage": "2 GB HD space"
+      },
+      "recommended": {
+        "os": "Windows 7 (32/64-bit)/Vista/XP",
+        "processor": "High-range Intel Core i5",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia Geforce GTX 660 with 1GB/equivalent or higher",
+        "storage": "2 GB HD space",
+        "notes": "Microsoft Xbox 360 Controller or Direct Input compatible controller"
+      },
+      "fetchedAt": "2026-12-01T16:58:35.743Z"
+    },
+    "244160": {
+      "appId": "244160",
+      "name": "Homeworld Remastered Collection",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/header.jpg?t=1781819205",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Feb 25, 2015",
+      "developers": [
+        "Gearbox Software",
+        "Aspyr (Mac)"
+      ],
+      "minimum": {
+        "os": "Windows Vista",
+        "processor": "2.2GHz Dual Core Processor",
+        "memory": "1 GB RAM",
+        "graphics": "NVIDIA GeForce 8800 GTS (512MB) / ATI Radeon HD4800 (512MB)",
+        "storage": "20 GB available space",
+        "notes": "* Game engine uses OpenGL3.3 It is important that you get the latest drivers for your video card to ensure compatibility with this product."
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "2.3 GHz Quad Core Processor",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 560 / ATI Radeon HD 5850 (1GB VRAM)",
+        "storage": "20 GB available space",
+        "notes": "* Game engine uses OpenGL3.3 It is important that you get the latest drivers for your video card to ensure compatibility with this product."
+      },
+      "fetchedAt": "2026-12-01T16:59:25.337Z"
+    },
+    "279440": {
+      "appId": "279440",
+      "name": "Joe Dever's Lone Wolf HD Remastered",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/279440/header.jpg?t=1725898599",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Nov 27, 2014",
+      "developers": [
+        "Reply Game Studios"
+      ],
+      "minimum": {
+        "os": "Windows XP SP3",
+        "processor": "Dual core 2.0 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "256 MB VRAM",
+        "directx": "Version 9.0c",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "Dual core 3.0 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "512 MB VRAM",
+        "directx": "Version 9.0c",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:28.952Z"
+    },
+    "281610": {
+      "appId": "281610",
+      "name": "Homeworld: Deserts of Kharak",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281610/header.jpg?t=1781819254",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Jan 20, 2016",
+      "developers": [
+        "Blackbird Interactive"
+      ],
+      "minimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i3-2100 (3.1 GHz) / AMD A10 5800k (3.8 GHz)",
+        "memory": "3 GB RAM",
+        "graphics": "GeForce GT 440 (1024 MB) / Radeon HD 4890 (1024 MB)",
+        "storage": "8 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "Intel Core i7-950 (3.0 GHz) / AMD FX-4300 (3.8 GHz)",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 770 (2048 MB) / Radeon HD 7770 (1024 MB)",
+        "storage": "12 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:04.268Z"
+    },
+    "282070": {
+      "appId": "282070",
+      "name": "This War of Mine",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1795519118",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Nov 14, 2014",
+      "developers": [
+        "11 bit studios"
+      ],
+      "minimum": {
+        "os": "Windows 7/8/10",
+        "processor": "2.4 GHz Dual Core",
+        "memory": "2 GB RAM",
+        "graphics": "GeForce GTX 260, Radeon HD 5770, 1024 MB, Shader Model 3.0"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10",
+        "processor": "2.5+ GHz Quad Core",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GTX 660 or better, Radeon HD 7950 or better, Shader Model 3.0",
+        "directx": "Version 9.0c"
+      },
+      "fetchedAt": "2026-12-01T17:00:09.928Z"
+    },
+    "289070": {
+      "appId": "289070",
+      "name": "Sid Meier’s Civilization® VI",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Oct 20, 2016",
+      "developers": [
+        "Firaxis Games",
+        "Aspyr (Mac)",
+        "Aspyr (Linux)"
+      ],
+      "minimum": {
+        "os": "Windows 7x64 / Windows 8.1x64 / Windows 10x64",
+        "processor": "Intel Core i3 2.5 Ghz or AMD Phenom II 2.6 Ghz or greater",
+        "memory": "4 GB RAM",
+        "graphics": "1 GB & AMD 5570 or nVidia 450 or Intel Integrated Graphics 530",
+        "directx": "Version 11",
+        "storage": "17 GB available space",
+        "notes": "Initial installation requires one-time Internet connection for Steam authentication; software installations required (included with the game) include Steam Client, Microsoft Visual C++ 2012 and 2015 Runtime Libraries, and Microsoft DirectX. Internet connection and acceptance of Steam Subscriber Agreement required for activation. See for details."
+      },
+      "recommended": {
+        "os": "Windows 7x64 / Windows 8.1x64 / Windows 10x64",
+        "processor": "Fourth Generation Intel Core i5 2.5 Ghz or AMD FX8350 4.0 Ghz or greater",
+        "memory": "8 GB RAM",
+        "graphics": "2GB & AMD 7970 or nVidia 770 or greater",
+        "directx": "Version 11",
+        "storage": "23 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:20.584Z"
+    },
+    "292030": {
+      "appId": "292030",
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1793900434",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "May 18, 2015",
+      "developers": [
+        "CD PROJEKT RED"
+      ],
+      "minimum": {
+        "os": "64-bit Windows 11",
+        "processor": "Core i5-8400 / Ryzen 5 2600",
+        "memory": "12 GB RAM",
+        "graphics": "GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580",
+        "storage": "60 SSD GB available space",
+        "notes": "VRAM 6 GB"
+      },
+      "recommended": {
+        "os": "64-bit Windows 11",
+        "processor": "Intel Core i7 8700K / AMD Ryzen 5 3600X",
+        "memory": "16 GB RAM",
+        "graphics": "RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580",
+        "storage": "60 SSD GB available space",
+        "notes": "VRAM 8 GB"
+      },
+      "fetchedAt": "2026-12-01T16:59:34.578Z"
+    },
+    "315210": {
+      "appId": "315210",
+      "name": "Suicide Squad: Kill the Justice League",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg?t=1777940046",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Feb 2, 2024",
+      "developers": [
+        "Rocksteady Studios"
+      ],
+      "minimum": {
+        "os": "Win 10 (64 bit)",
+        "processor": "Intel i5-8400 or AMD Ryzen 5 1600 3.20 GHz",
+        "graphics": "NVIDIA GTX 1070 or AMD Radeon RX Vega 56",
+        "directx": "Version 12",
+        "storage": "65 GB available space",
+        "notes": "RAM: 16 GB (2x8); SSD Recommended"
+      },
+      "recommended": {
+        "os": "Win 10 (64 bit)",
+        "processor": "Intel i7-10700K or AMD Ryzen 7 5800 X3D",
+        "graphics": "NVIDIA RTX 2080 or AMD RX 6800-XT (16GiB)",
+        "directx": "Version 12",
+        "storage": "65 GB available space",
+        "notes": "RAM: 16 GB (2x8); SSD Recommended"
+      },
+      "fetchedAt": "2026-12-01T16:58:11.221Z"
+    },
+    "322190": {
+      "appId": "322190",
+      "name": "SteamWorld Heist",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322190/header.jpg?t=1726132166",
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Jun 7, 2016",
+      "developers": [
+        "Image & Form Games"
+      ],
+      "minimum": {
+        "os": "Windows Vista 32 bit",
+        "processor": "2 GHz, SSE2 support",
+        "memory": "1024 MB RAM",
+        "graphics": "OpenGL 2.1-compatible, 512 MB video memory, framebuffer object support. E.g. Intel HD 4600 or better.",
+        "storage": "320 MB available space",
+        "notes": "You may need to update your graphics drivers for OpenGL 2.1 support."
+      },
+      "recommended": {
+        "processor": "2 GHz dual-core",
+        "graphics": "Geforce GTX 660 / Radeon 7870 or better."
+      },
+      "fetchedAt": "2026-12-01T16:58:54.872Z"
+    },
+    "323190": {
+      "appId": "323190",
+      "name": "Frostpunk",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg?t=1795519075",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 24, 2018",
+      "developers": [
+        "11 bit studios"
+      ],
+      "minimum": {
+        "os": "Windows 7/8/10 64-bit",
+        "processor": "3.2 GHz Dual Core Processor",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 660, Radeon R7 370 or equivalent with 2 GB of video RAM",
+        "directx": "Version 11",
+        "storage": "8 GB available space",
+        "notes": "Please make sure that you have the latest VC package installed, and - if you're using Windows 7 or 8 - that you have the KB4019990 update applied."
+      },
+      "recommended": {
+        "os": "Windows 7/8/10 64-bit",
+        "processor": "3.2 GHz Quad Core Processor",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce 970, Radeon RX 580 or equivalent with 4GB of video RAM",
+        "directx": "Version 11",
+        "storage": "8 GB available space",
+        "notes": "Please make sure that you have the latest VC package installed, and - if you're using Windows 7 or 8 - that you have the KB4019990 update applied."
+      },
+      "fetchedAt": "2026-12-01T17:00:07.949Z"
+    },
+    "329380": {
+      "appId": "329380",
+      "name": "Stealth Inc 2: A Game of Clones",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329380/header.jpg?t=1747738919",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Apr 30, 2015",
+      "developers": [
+        "Carbon"
+      ],
+      "minimum": {
+        "os": "Windows 7 and above",
+        "processor": "Intel Core 2 Quad @ 2.40Ghz",
+        "memory": "3 GB RAM",
+        "graphics": "Nvidia GTS 275",
+        "directx": "Version 10",
+        "storage": "410 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:53.164Z"
+    },
+    "330820": {
+      "appId": "330820",
+      "name": "2064: Read Only Memories",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330820/cb874e858c4c91614f7719d6ac8d9fe0d3617a55/header.jpg?t=1779486023",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 6, 2015",
+      "developers": [
+        "MidBoss, LLC."
+      ],
+      "minimum": {
+        "os": "Windows XP",
+        "processor": "2.0 GHz with SSE2 instruction support",
+        "memory": "1 GB RAM",
+        "graphics": "Direct X or Open GL 2.0 compatible card",
+        "directx": "Version 9.0c",
+        "storage": "1000 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7"
+      },
+      "fetchedAt": "2026-12-01T16:58:43.456Z"
+    },
+    "337000": {
+      "appId": "337000",
+      "name": "Deus Ex: Mankind Divided",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337000/39cf848b5d93541865bdf81e1f415cc615de5d80/header.jpg?t=1780670420",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Aug 23, 2016",
+      "developers": [
+        "Eidos Montreal",
+        "Feral Interactive (Linux/Mac)"
+      ],
+      "minimum": {
+        "os": "Windows 7.1SP1 or above (64-bit Operating System Required)",
+        "processor": "Intel Core i3-2100 or AMD equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "AMD Radeon HD 7870 (2GB) or NVIDIA GeForce GTX 660 (2GB)",
+        "storage": "45 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i7-3770K or AMD FX 8350 Wraith",
+        "memory": "16 GB RAM",
+        "graphics": "AMD Radeon RX 480 - 1920 x 1080 or NVIDIA GTX 970 - 1920 x 1080",
+        "storage": "55 GB available space",
+        "notes": "55GB HD space includes DLC"
+      },
+      "fetchedAt": "2026-12-01T16:58:45.357Z"
+    },
+    "397540": {
+      "appId": "397540",
+      "name": "Borderlands 3",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg?t=1795638441",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Mar 13, 2020",
+      "developers": [
+        "Gearbox Software"
+      ],
+      "minimum": {
+        "os": "Windows 7/10 (latest service pack)",
+        "processor": "AMD FX-8350 or Intel i5-3570",
+        "memory": "6 GB RAM",
+        "graphics": "AMD Radeon HD 7970 or NVIDIA GeForce GTX 680 2 GB",
+        "directx": "Version 11",
+        "storage": "75 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/10 (latest service pack)",
+        "processor": "AMD Ryzen 5 2600 (Intel i7-4770)",
+        "memory": "16 GB RAM",
+        "graphics": "AMD Radeon RX 590 or NVIDIA GeForce GTX 1060 6GB",
+        "directx": "Version 12",
+        "storage": "75 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:08.144Z"
+    },
+    "416600": {
+      "appId": "416600",
+      "name": "Full Metal Furies",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/416600/header.jpg?t=1689347261",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jan 17, 2018",
+      "developers": [
+        "Cellar Door Games"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "2.0 Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "8800 GTS, HD 2900 Pro, Intel HD 530",
+        "directx": "Version 9.0",
+        "storage": "900 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "2.4 Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "GTX 285, HD 6850, Intel Iris 6200",
+        "directx": "Version 9.0",
+        "storage": "900 MB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:58.717Z"
+    },
+    "433340": {
+      "appId": "433340",
+      "name": "Slime Rancher",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Aug 1, 2017",
+      "developers": [
+        "Monomi Park"
+      ],
+      "minimum": {
+        "os": "Windows 7+",
+        "processor": "2.2GHz Dual Core",
+        "memory": "4 GB RAM",
+        "graphics": "512MB VRAM",
+        "directx": "Version 11",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:41.644Z"
+    },
+    "447820": {
+      "appId": "447820",
+      "name": "Day of Infamy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447820/header.jpg?t=1738783161",
+      "genres": [
+        "Action",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Mar 23, 2017",
+      "developers": [
+        "New World Interactive"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo E6600, AMD Phenom X3 8750 processor or better",
+        "memory": "4 GB RAM",
+        "graphics": "1024MB VRAM, DirectX 9-compatible with support for Pixel Shader 3.0",
+        "directx": "Version 9.0c",
+        "storage": "12 GB available space",
+        "notes": "Minimum Resolution: 1280x720"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "4+ cores",
+        "memory": "8 GB RAM",
+        "graphics": "2048MB VRAM or more",
+        "storage": "15 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:14.100Z"
+    },
+    "465200": {
+      "appId": "465200",
+      "name": "Fury Unleashed",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/header.jpg?t=1773911906",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "May 8, 2020",
+      "developers": [
+        "Awesome Games Studio"
+      ],
+      "minimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Dual Core 2Ghz",
+        "memory": "4 GB RAM",
+        "graphics": "DirectX 9 compatible",
+        "storage": "1600 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:19.786Z"
+    },
+    "508440": {
+      "appId": "508440",
+      "name": "Totally Accurate Battle Simulator",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/508440/header.jpg?t=1730715415",
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 1, 2021",
+      "developers": [
+        "Landfall"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i5-2400 @ 3.1 GHz or AMD FX-6300 @ 3.5 GHz or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 670 or AMD R9 270 (2GB VRAM with Shader Model 5.0 or better)",
+        "directx": "Version 10",
+        "storage": "4 GB available space",
+        "notes": "Only runs on 64 bit systems"
+      },
+      "recommended": {
+        "os": "Win 10",
+        "processor": "Intel Core i7-4770 @ 3.4 GHz or AMD Ryzen 5 1600 @ 3.2 GHz or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970 or AMD R9 290X (4GB VRAM with Shader Model 5.0 or better)",
+        "directx": "Version 11",
+        "storage": "6 GB available space",
+        "notes": "Only runs on 64 bit systems"
+      },
+      "fetchedAt": "2026-12-01T17:00:39.803Z"
+    },
+    "571310": {
+      "appId": "571310",
+      "name": "SteamWorld Dig 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571310/header.jpg?t=1726132098",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 22, 2017",
+      "developers": [
+        "Image & Form Games"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "2 GHz, SSE2 support",
+        "memory": "1024 MB RAM",
+        "graphics": "OpenGL 2.1-compatible, 512 MB video memory, framebuffer object support. E.g. Intel HD 4600 or better.",
+        "storage": "350 MB available space",
+        "notes": "You may need to update your graphics drivers for OpenGL 2.1 support."
+      },
+      "recommended": {
+        "processor": "2 GHz dual-core",
+        "graphics": "Geforce GTX 660 / Radeon 7870 or better."
+      },
+      "fetchedAt": "2026-12-01T16:58:31.887Z"
+    },
+    "578330": {
+      "appId": "578330",
+      "name": "LEGO® City Undercover",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578330/header.jpg?t=1780600124",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Apr 4, 2017",
+      "developers": [
+        "Traveller's Tales"
+      ],
+      "minimum": {
+        "os": "Windows 7/8/8.1/10 x64",
+        "processor": "Intel Core i5-760 (4 * 2800) or equivalent, AMD Athlon X4 740 (2 * 3200) or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce 560 Ti (1024 MB), Radeon HD 5850 (1024 MB)",
+        "directx": "Version 11",
+        "storage": "18 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/8.1/10 x64",
+        "processor": "Intel Core i7-950 (4 * 3000) or equivalent, AMD FX-6100 (6 * 3300) or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 660 (2048 MB), Radeon HD 7850 (2048 MB)",
+        "directx": "Version 11",
+        "storage": "18 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:06.116Z"
+    },
+    "585450": {
+      "appId": "585450",
+      "name": "Shadows: Awakening",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585450/header.jpg?t=1730810569",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Aug 31, 2018",
+      "developers": [
+        "Games Farm"
+      ],
+      "minimum": {
+        "os": "Windows 7/8/10 64Bit Versions",
+        "processor": "Intel Compatible 2.1 GHz Dual Core",
+        "memory": "4 GB RAM",
+        "graphics": "GTX460 2GB or compatible",
+        "storage": "13 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10 64Bit Versions",
+        "processor": "Intel Core i7 or better",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970 or better",
+        "directx": "Version 11",
+        "storage": "13 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:11.777Z"
+    },
+    "597220": {
+      "appId": "597220",
+      "name": "West of Loathing",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597220/header.jpg?t=1671704325",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Aug 10, 2017",
+      "developers": [
+        "Asymmetric"
+      ],
+      "minimum": {
+        "os": "Windows XP SP2+",
+        "processor": "2.8 GHz Intel Core2 Duo or better",
+        "memory": "2 GB RAM",
+        "graphics": "512 MB",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 SP1+",
+        "processor": "3.3 GHz Intel Core2 Duo or better",
+        "memory": "4 GB RAM",
+        "graphics": "1 GB",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:58.533Z"
+    },
+    "610370": {
+      "appId": "610370",
+      "name": "Desperados III",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/header.jpg?t=1725010859",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Jun 16, 2020",
+      "developers": [
+        "Mimimi Games"
+      ],
+      "minimum": {
+        "os": "Windows 7 64-bit or higher",
+        "processor": "3.0 GHz Dual Core (Intel i3-530 / AMD Athlon II X3 460)",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 560 / Radeon HD 5850, 2GB",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "3.0 GHz Quad Core (Intel i5-750 / AMD Athlon X4 740)",
+        "memory": "12 GB RAM",
+        "graphics": "Nvidia GTX 760, AMD Radeon HD 7870, 3GB",
+        "directx": "Version 11",
+        "storage": "20 GB available space",
+        "notes": "It is recommended to install the game on an SSD to improve loading times"
+      },
+      "fetchedAt": "2026-12-01T16:59:40.098Z"
+    },
+    "632470": {
+      "appId": "632470",
+      "name": "Disco Elysium - The Final Cut",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "Oct 15, 2019",
+      "developers": [
+        "ZA/UM"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo",
+        "memory": "2 GB RAM",
+        "graphics": "DirectX 11 compatible video card (integrated or dedicated with min 512MB memory)",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i7 or AMD 1800 equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA Geforce 1060 or equivalent",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:26.110Z"
+    },
+    "638000": {
+      "appId": "638000",
+      "name": "When Ski Lifts Go Wrong",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638000/header.jpg?t=1743421609",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Sports"
+      ],
+      "releaseDate": "Jan 23, 2019",
+      "developers": [
+        "Hugecalf Studios"
+      ],
+      "minimum": {
+        "os": "Windows 7 64bit",
+        "processor": "2 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "1GB",
+        "storage": "500 MB available space",
+        "notes": "Requires a 64-bit processor and operating system"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:10.092Z"
+    },
+    "673880": {
+      "appId": "673880",
+      "name": "Warhammer 40,000: Mechanicus",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673880/header.jpg?t=1747933345",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Nov 15, 2018",
+      "developers": [
+        "Bulwark Studios"
+      ],
+      "minimum": {
+        "os": "64-bit Windows 7, 64-bit Windows 8 (8.1) or 64-bit Windows 10",
+        "processor": "Intel Core i3 with minimum 3.30 GHz (if the GHz is lower than 3.30 12 GB RAM is required)",
+        "memory": "8 GB RAM",
+        "graphics": "2GB AMD Radeon HD 7970, 2GB NVIDIA GeForce GTX 770 or better",
+        "storage": "11 GB available space"
+      },
+      "recommended": {
+        "os": "64-bit Windows 7, 64-bit Windows 8 (8.1) or 64-bit Windows 10",
+        "processor": "3GHz Quad Core",
+        "memory": "8 GB RAM",
+        "graphics": "4GB AMD Radeon R9 380, 4GB NVIDIA GeForce GTX 960 or better",
+        "storage": "11 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:56.944Z"
+    },
+    "694280": {
+      "appId": "694280",
+      "name": "Zombie Army 4: Dead War",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/694280/header.jpg?t=1786965015",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Feb 18, 2021",
+      "developers": [
+        "Rebellion"
+      ],
+      "minimum": {
+        "os": "Windows 10 64-bit / Windows 7 64-bit*",
+        "processor": "Intel Core i3-6100 (or AMD equivalent)",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GT 1030 2GB (or AMD equivalent)",
+        "storage": "60 GB available space",
+        "notes": "*Windows 7 64-bit version 7601 supported only via the Vulkan launcher option."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:38.253Z"
+    },
+    "752590": {
+      "appId": "752590",
+      "name": "A Plague Tale: Innocence",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg?t=1784712345",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "May 14, 2019",
+      "developers": [
+        "Asobo Studio"
+      ],
+      "minimum": {
+        "os": "Windows 7/8/10 (64 bits)",
+        "processor": "Intel Core i3-2120 (3.3 GHz)/AMD FX-4100 X4 (3.6 GHz)",
+        "memory": "8 GB RAM",
+        "graphics": "2 GB, GeForce GTX 660/Radeon HD 7870",
+        "storage": "50 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10 (64 bits)",
+        "processor": "Intel Core i5-4690 (3.5 GHz)/AMD FX-8300 (3.3 GHz)",
+        "memory": "16 GB RAM",
+        "graphics": "4 GB, GeForce GTX 970/Radeon RX 480",
+        "storage": "50 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:52.980Z"
+    },
+    "809230": {
+      "appId": "809230",
+      "name": "Unity of Command II",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809230/header.jpg?t=1793164720",
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Nov 12, 2019",
+      "developers": [
+        "2x2 Games",
+        "Croteam"
+      ],
+      "minimum": {
+        "os": "Windows 10 or newer (64-bit)",
+        "processor": "Dual core processor",
+        "memory": "4 GB RAM",
+        "graphics": "OpenGL 3.3+ supporting GPU with 1GB VRAM",
+        "storage": "5 GB available space",
+        "notes": "Optimized for Low settings / 30FPS @ 720p. Legacy AMD Radeon graphics cards, older than and including the Radeon Rx 200 series, may work but are not officially supported."
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "6th Generation Intel Core i5 Processor or AMD equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970 or AMD equivalent",
+        "storage": "5 GB available space",
+        "notes": "Optimized for High settings / 60FPS @ 1080p"
+      },
+      "fetchedAt": "2026-12-01T16:59:55.008Z"
+    },
+    "858940": {
+      "appId": "858940",
+      "name": "Flowers -Le volume sur ete-",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858940/header.jpg?t=1759495880",
+      "genres": [
+        "Casual"
+      ],
+      "releaseDate": "Jul 26, 2018",
+      "developers": [
+        "Innocent Grey"
+      ],
+      "minimum": {
+        "os": "Windows Vista/7/8/10",
+        "processor": "1.6Ghz Single Core",
+        "memory": "1 GB RAM",
+        "graphics": "1280 x 720 or Greater Resolution",
+        "directx": "Version 9.0",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "memory": "2 GB RAM",
+        "directx": "Version 9.0",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:28.643Z"
+    },
+    "920210": {
+      "appId": "920210",
+      "name": "LEGO® Star Wars™: The Skywalker Saga",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Apr 5, 2022",
+      "developers": [
+        "TT Games"
+      ],
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-2400 or AMD Ryzen 3 1200",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 750 Ti or Radeon HD 7850",
+        "directx": "Version 11",
+        "storage": "40 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-6600 or AMD Ryzen 3 3100",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 780 or Radeon R9 290",
+        "directx": "Version 11",
+        "storage": "40 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:27.128Z"
+    },
+    "960910": {
+      "appId": "960910",
+      "name": "Heavy Rain",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960910/header.jpg?t=1675271942",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jun 18, 2020",
+      "developers": [
+        "Quantic Dream"
+      ],
+      "minimum": {
+        "os": "Windows 7 or later (64 bit)",
+        "processor": "Intel Core i5-4430 @ 3.0 GHz or AMD FX-6300 @ 3.5 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 660 with 2GB VRAM or AMD Radeon HD 7870 with 2GB VRAM",
+        "directx": "Version 11",
+        "storage": "35 GB available space",
+        "notes": "720p, 30 FPS"
+      },
+      "recommended": {
+        "os": "Windows 7 or later (64 bit)",
+        "processor": "Intel Core i5-6600K @ 3.5GHz or AMD Ryzen 3 1300X @ 3.4GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 970 with 4GB VRAM or AMD Radeon R9 390 with 4GB VRAM",
+        "directx": "Version 11",
+        "storage": "35 GB available space",
+        "notes": "1080p, 60 FPS"
+      },
+      "fetchedAt": "2026-12-01T16:59:45.659Z"
+    },
+    "960990": {
+      "appId": "960990",
+      "name": "Beyond: Two Souls",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960990/header.jpg?t=1667468566",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jun 18, 2020",
+      "developers": [
+        "Quantic Dream"
+      ],
+      "minimum": {
+        "os": "Windows 7 or later (64 bit)",
+        "processor": "Intel Core i5-4430 @ 3.0 GHz or AMD FX-6300 @ 3.5 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 660 with 2GB VRAM or AMD Radeon HD 7870 with 2GB VRAM",
+        "directx": "Version 11",
+        "storage": "49 GB available space",
+        "notes": "720p, 30 FPS"
+      },
+      "recommended": {
+        "os": "Windows 7 or later (64 bit)",
+        "processor": "Intel Core i5-6600K @ 3.5GHz or AMD Ryzen 3 1300X @ 3.4GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 970 with 4GB VRAM or AMD Radeon R9 390 with 4GB VRAM",
+        "directx": "Version 11",
+        "storage": "49 GB available space",
+        "notes": "1080p, 60 FPS"
+      },
+      "fetchedAt": "2026-12-01T16:59:21.648Z"
+    },
+    "976310": {
+      "appId": "976310",
+      "name": "Mortal Kombat 11",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976310/header.jpg?t=1780429525",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Apr 23, 2019",
+      "developers": [
+        "NetherRealm Studios",
+        "QLOC",
+        "Shiver"
+      ],
+      "minimum": {
+        "os": "64-bit Windows 7 / Windows 10",
+        "processor": "Intel Core i5-750, 2.66 GHz / AMD Phenom II X4 965, 3.4 GHz or AMD Ryzen 3 1200, 3.1 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 670 or NVIDIA GeForce GTX 1050 / AMD Radeon HD 7950 or AMD Radeon R9 270",
+        "directx": "Version 11"
+      },
+      "recommended": {
+        "os": "64-bit Windows 7 / Windows 10",
+        "processor": "Intel Core i5-2300, 2.8 GHz / AMD FX-6300, 3.5GHz or AMD Ryzen 5 1400, 3.2 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 780 or NVIDIA GeForce GTX 1060-6GB / AMD Radeon R9 290 or RX 570",
+        "directx": "Version 11"
+      },
+      "fetchedAt": "2026-12-01T16:58:47.241Z"
+    },
+    "990080": {
+      "appId": "990080",
+      "name": "Hogwarts Legacy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Feb 10, 2023",
+      "developers": [
+        "Avalanche Software"
+      ],
+      "minimum": {
+        "os": "64-bit Windows 10",
+        "processor": "Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz)",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB",
+        "directx": "Version 12",
+        "storage": "85 GB available space",
+        "notes": "SSD (Preferred), HDD (Supported), 720p/30 fps, Low Quality Settings"
+      },
+      "recommended": {
+        "os": "64-bit Windows 10",
+        "processor": "Intel Core i7-8700 (3.2Ghz) or AMD Ryzen 5 3600 (3.6 Ghz)",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce 1080 Ti or AMD Radeon RX 5700 XT or INTEL Arc A770",
+        "directx": "Version 12",
+        "storage": "85 GB available space",
+        "notes": "SSD, 1080p/60 fps, High Quality Settings"
+      },
+      "fetchedAt": "2026-12-01T16:58:37.722Z"
+    },
+    "990630": {
+      "appId": "990630",
+      "name": "The Last Campfire",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg?t=1725272727",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 7, 2021",
+      "developers": [
+        "Hello Games"
+      ],
+      "minimum": {
+        "os": "Windows 10 (64-bit)",
+        "processor": "Intel Core i5 1.8 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GTX 480/AMD Radeon 7870",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 (64-bit)",
+        "processor": "Intel Core i5 2.8 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 1660/AMD RX 5600 XT",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:41.454Z"
+    },
+    "1040200": {
+      "appId": "1040200",
+      "name": "Crime Scene Cleaner",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040200/a305a7831bee10a091625950d6cd3cdb97f72a22/header.jpg?t=1790922726",
+      "genres": [
+        "Action",
+        "Simulation"
+      ],
+      "releaseDate": "Aug 14, 2024",
+      "developers": [
+        "President Studio"
+      ],
+      "minimum": {
+        "os": "Windows 10/11",
+        "processor": "i5-7500 or similar",
+        "memory": "16 GB RAM",
+        "graphics": "GTX 1060 (Integrated Graphic Cards are not supported)",
+        "storage": "35 GB available space",
+        "notes": "Integrated Graphic Cards are not supported. Intel ARC series may not be supported yet."
+      },
+      "recommended": {
+        "os": "Windows 10/11",
+        "processor": "i5-10600 or similar",
+        "memory": "16 GB RAM",
+        "graphics": "RTX 2070 SUPER (Integrated Graphic Cards are not supported)",
+        "storage": "35 GB available space",
+        "notes": "Integrated Graphic Cards are not supported. Intel ARC series may not be supported yet."
+      },
+      "fetchedAt": "2026-12-01T17:00:45.384Z"
+    },
+    "1055540": {
+      "appId": "1055540",
+      "name": "A Short Hike",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg?t=1777758958",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 30, 2019",
+      "developers": [
+        "adamgryu"
+      ],
+      "minimum": {
+        "os": "Windows 7 SP1+ (or later)",
+        "processor": "Intel or AMD Dual Core at 2 GHz or better",
+        "memory": "2 GB RAM",
+        "graphics": "Intel Graphics 4400 or better",
+        "directx": "Version 11",
+        "storage": "400 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:15.543Z"
+    },
+    "1076200": {
+      "appId": "1076200",
+      "name": "Roguebook",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/header.jpg?t=1778174412",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Jun 17, 2021",
+      "developers": [
+        "Abrakam Entertainment SA"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i5-650 | AMD Phenom II X4 965",
+        "memory": "6 GB RAM",
+        "graphics": "Nvidia GeForce GTX 650, 1 GB | AMD Radeon HD HD 6950, 2 GB",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2300 | AMD FX-6300",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 660, 2 GB | AMD Radeon HD 7970, 3 GB",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:49.106Z"
+    },
+    "1082430": {
+      "appId": "1082430",
+      "name": "Before Your Eyes",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/header.jpg?t=1791145610",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Apr 8, 2021",
+      "developers": [
+        "GoodbyeWorld Games",
+        "Nice Dream"
+      ],
+      "minimum": {
+        "os": "Windows 7 64-bit and above",
+        "processor": "AMD Athlon X4 880K 4Ghz or Intel Pentium G4500 3.5Ghz",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD Graphics 520 or AMD Radeon Vega Integrated Graphics",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "AMD Ryzen 1500X 3.5Ghz or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "AMD RX 480, NVIDIA GTX 970, 4 GB of Video Memory and above",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:47.258Z"
+    },
+    "1089980": {
+      "appId": "1089980",
+      "name": "The Henry Stickmin Collection",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/header.jpg?t=1781289354",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Aug 7, 2020",
+      "developers": [
+        "PuffballsUnited"
+      ],
+      "minimum": {
+        "os": "Windows 7 SP1+",
+        "processor": "2.3 GHz Dual Core",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD 4000",
+        "storage": "1 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "2.3 GHz Dual Core",
+        "memory": "8 GB RAM",
+        "graphics": "Dedicated Graphics",
+        "storage": "1 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:43.485Z"
+    },
+    "1145360": {
+      "appId": "1145360",
+      "name": "Hades",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Sep 17, 2020",
+      "developers": [
+        "Supergiant Games"
+      ],
+      "minimum": {
+        "os": "Windows 7 SP1",
+        "processor": "Dual Core 2.4 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "1GB VRAM / DirectX 10+ support",
+        "storage": "15 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 SP1",
+        "processor": "Dual Core 3.0 GHz+",
+        "memory": "8 GB RAM",
+        "graphics": "2GB VRAM / DirectX 10+ support",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:34.224Z"
+    },
+    "1163060": {
+      "appId": "1163060",
+      "name": "The Making of Karateka",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1163060/header.jpg?t=1773073858",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Aug 29, 2023",
+      "developers": [
+        "Digital Eclipse"
+      ],
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel i3 @ 3.0GHz or AMD equivalent.",
+        "memory": "8 GB RAM",
+        "graphics": "ATI Radeon HD 4800 Series, Nvidia GeForce 8800GT or greater"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:30.782Z"
+    },
+    "1201270": {
+      "appId": "1201270",
+      "name": "A Space for the Unbound",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1201270/header.jpg?t=1783577808",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jan 19, 2023",
+      "developers": [
+        "Mojiken"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo E6320 (2*1866) or equivalent",
+        "memory": "2 GB RAM",
+        "graphics": "GeForce 7600 GS (512 MB) or equivalent",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-6100 Processor or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 1050 or equivalent",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:01:07.943Z"
+    },
+    "1267540": {
+      "appId": "1267540",
+      "name": "WRC 9 FIA World Rally Championship",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/header.jpg?t=1725354407",
+      "genres": [
+        "Racing",
+        "Simulation",
+        "Sports"
+      ],
+      "releaseDate": "Sep 16, 2021",
+      "developers": [
+        "KT Racing"
+      ],
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-2100 | AMD FX-4350",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 650, 1 Go | AMD Radeon HD 7770, 1 Go",
+        "directx": "Version 12",
+        "storage": "30 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-6600 | AMD Ryzen 5 1600",
+        "memory": "6 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1060, 6 Go | AMD Radeon RX 590, 8 Go",
+        "directx": "Version 12",
+        "storage": "30 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:50.976Z"
+    },
+    "1293910": {
+      "appId": "1293910",
+      "name": "Read Only Memories: NEURODIVER",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1293910/header.jpg?t=1736211713",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "May 15, 2024",
+      "developers": [
+        "MidBoss, LLC."
+      ],
+      "minimum": {
+        "os": "Windows 7 SP1+",
+        "processor": "1.1+ GHz Processor",
+        "memory": "2 GB RAM",
+        "graphics": "Graphics card with DX10 (shader model 4.0) capabilities.",
+        "directx": "Version 10",
+        "storage": "1000 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:15.985Z"
+    },
+    "1307580": {
+      "appId": "1307580",
+      "name": "TOEM: A Photo Adventure",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/header.jpg?t=1791210023",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Sep 17, 2021",
+      "developers": [
+        "Something We Made"
+      ],
+      "minimum": {
+        "os": "Windows 7 or later"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:19.363Z"
+    },
+    "1353230": {
+      "appId": "1353230",
+      "name": "Bomb Rush Cyberfunk",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/header.jpg?t=1785851738",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Aug 18, 2023",
+      "developers": [
+        "Team Reptile"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i3 2.5GHz or AMD Phenom 2.5GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 460 or ATI Radeon HD 5850",
+        "storage": "2 GB available space",
+        "notes": "Intel onboard video cards are not recommended"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:54.800Z"
+    },
+    "1371690": {
+      "appId": "1371690",
+      "name": "GRAVEN",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371690/header.jpg?t=1760108537",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Jan 23, 2024",
+      "developers": [
+        "Slipgate Ironworks™"
+      ],
+      "minimum": {
+        "os": "Windows 7 64-bit or later",
+        "processor": "Intel i5, 2.5 GHz or faster",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD 4400 or faster",
+        "directx": "Version 11",
+        "storage": "8 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "intel i5 3.5 GHz or faster",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 470 / AMD Radeon 6870 HD",
+        "directx": "Version 12",
+        "storage": "8 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:32.767Z"
+    },
+    "1388770": {
+      "appId": "1388770",
+      "name": "Cruelty Squad",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/header.jpg?t=1740330233",
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Jun 15, 2021",
+      "developers": [
+        "Consumer Softproducts"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i7-7700HQ 2.8GHz",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia Geforce GTX 1050",
+        "storage": "1000 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:58:39.568Z"
+    },
+    "1424330": {
+      "appId": "1424330",
+      "name": "Wobbledogs",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/header.jpg?t=1783596978",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Mar 15, 2022",
+      "developers": [
+        "Animal Uprising"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i5",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD Graphics 4600",
+        "directx": "Version 12",
+        "storage": "2 GB available space",
+        "notes": "Lower-spec computers may still be able to run the game with fewer active dogs."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:52.859Z"
+    },
+    "1466230": {
+      "appId": "1466230",
+      "name": "The Holy Gosh Darn",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466230/header.jpg?t=1747993448",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 26, 2024",
+      "developers": [
+        "Perfectly Paranormal"
+      ],
+      "minimum": {
+        "os": "Windows 10/11",
+        "processor": "4th Generation Intel or equivalent AMD",
+        "graphics": "Graphics card with DX10 (shader model 4.0) capabilities. 2GB VRAM.",
+        "directx": "Version 10",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:59:36.419Z"
+    },
+    "1533420": {
+      "appId": "1533420",
+      "name": "Neon White",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/header.jpg?t=1785424399",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jun 16, 2022",
+      "developers": [
+        "Angel Matrix"
+      ],
+      "minimum": {
+        "os": "Windows 10, 64-bit",
+        "processor": "Intel Core 2 Duo E6750, 2.66 GHz | AMD Phenom II X3 720, 2.8 GHz (w/ at least 3-threads)",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTS 450, 1 GB | AMD Radeon HD 5750, 1 GB",
+        "storage": "6 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10, 64-bit",
+        "processor": "Intel Core i3-2100, 3.1 GHz | AMD Phenom II X4 965, 4.3 GHz (w/ at least 3-threads)",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 750 Ti, 2 GB | AMD Radeon HD 7850, 2 GB",
+        "storage": "6 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:50.999Z"
+    },
+    "1536620": {
+      "appId": "1536620",
+      "name": "Galactic Glitch",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536620/f620ea6c794aa1abcb7127e79ccfe20d095eba3f/header.jpg?t=1781070669",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Jun 3, 2025",
+      "developers": [
+        "Crunchy Leaf Games"
+      ],
+      "minimum": {
+        "os": "Windows 10 / 11",
+        "processor": "Intel i5 or comparable",
+        "memory": "8 GB RAM",
+        "graphics": "GTX 1050 Ti or comparable",
+        "directx": "Version 11",
+        "storage": "900 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 / 11",
+        "processor": "Intel i5 or comparable",
+        "graphics": "GTX 1660 or comparable",
+        "directx": "Version 12",
+        "storage": "900 MB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:41.962Z"
+    },
+    "1582680": {
+      "appId": "1582680",
+      "name": "Trolley Problem, Inc.",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582680/header.jpg?t=1772556733",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Apr 21, 2022",
+      "developers": [
+        "ReadGraves"
+      ],
+      "minimum": {
+        "os": "Windows 7 or later",
+        "processor": "1.5 GHz Core2Duo",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD Graphics 4000 or better",
+        "storage": "400 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "2.5 GHz or faster",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD Graphics 4000 or better",
+        "storage": "400 MB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:02.444Z"
+    },
+    "1607680": {
+      "appId": "1607680",
+      "name": "Bread & Fred",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/header.jpg?t=1773071421",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "May 23, 2023",
+      "developers": [
+        "SandCastles Studio"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Dual Core 2.4 GhZ",
+        "memory": "2 GB RAM",
+        "storage": "1500 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "Dual Core 2.4 GhZ",
+        "memory": "2 GB RAM",
+        "storage": "1500 MB available space"
+      },
+      "fetchedAt": "2026-12-01T16:58:13.162Z"
+    },
+    "1634860": {
+      "appId": "1634860",
+      "name": "Minishoot' Adventures",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634860/header.jpg?t=1778570664",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "RPG"
+      ],
+      "releaseDate": "Apr 2, 2024",
+      "developers": [
+        "SoulGame Studio"
+      ],
+      "minimum": {
+        "os": "Requires a 64-bit processor and operating system",
+        "processor": "Quad Core 2.6 GHZ",
+        "memory": "8 GB RAM",
+        "graphics": "2GB VRAM min",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:01:09.854Z"
+    },
+    "1676910": {
+      "appId": "1676910",
+      "name": "Onde",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1676910/header.jpg?t=1777453459",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Mar 17, 2022",
+      "developers": [
+        "Lance",
+        "3-50"
+      ],
+      "minimum": {
+        "os": "Microsoft 64bit Windows 7 or newer",
+        "processor": "Dual-core 2Ghz CPU",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GTX 950m graphics card or better DirectX11 compatible graphics card",
+        "directx": "Version 11",
+        "storage": "10 GB available space"
+      },
+      "recommended": {
+        "os": "Microsoft 64bit Windows 7 or newer",
+        "processor": "Intel Core i5 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 1050 graphics card or better DirectX11 compatible graphics card",
+        "directx": "Version 11",
+        "storage": "10 GB available space"
+      },
+      "fetchedAt": "2026-12-01T16:59:00.570Z"
+    },
+    "1677770": {
+      "appId": "1677770",
+      "name": "The Case of the Golden Idol",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/71f6989b1a20b121d7ad64e1191fb65a9520c498/header.jpg?t=1793622874",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 13, 2022",
+      "developers": [
+        "Color Gray Games"
+      ],
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "1.7 GHz Dual Core",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD Graphics 3000",
+        "directx": "Version 12",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:01:00.396Z"
+    },
+    "1681430": {
+      "appId": "1681430",
+      "name": "RoboCop: Rogue City",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg?t=1778174302",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Nov 2, 2023",
+      "developers": [
+        "Teyon"
+      ],
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7-4790 or Ryzen 5 2600",
+        "memory": "16 GB RAM",
+        "graphics": "Intel Arc A380 or NVIDIA GeForce GTX 1650, 4 GB or AMD Radeon RX 480, 4 GB",
+        "storage": "51 GB available space",
+        "notes": "Requires a 64-bit processor and operating system"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7-10700K or AMD Ryzen 7 3800XT",
+        "memory": "16 GB RAM",
+        "graphics": "Intel Arc A770 or NVIDIA GeForce RTX 3070, 8 GB or AMD Radeon RX 6800, 16 GB",
+        "storage": "51 GB available space",
+        "notes": "Requires a 64-bit processor and operating system"
+      },
+      "fetchedAt": "2026-12-01T16:59:58.782Z"
+    },
+    "1701520": {
+      "appId": "1701520",
+      "name": "Afterimage",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/header.jpg?t=1787333685",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Apr 24, 2023",
+      "developers": [
+        "Aurogon Shanghai"
+      ],
+      "minimum": {
+        "os": "Windows 7 (64bit)",
+        "processor": "Intel Core 2 Duo E4500 | AMD Athlon 64 X2 5600+",
+        "memory": "4 GB RAM",
+        "graphics": "Intel UHD Graphics 630",
+        "directx": "Version 11"
+      },
+      "recommended": {
+        "os": "Windows 10 (64bit)",
+        "processor": "Intel Core i5 | AMD Ryzen 3",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 560 | Radeon HD 6870",
+        "directx": "Version 11"
+      },
+      "fetchedAt": "2026-12-01T16:59:23.490Z"
+    },
+    "1794680": {
+      "appId": "1794680",
+      "name": "Vampire Survivors",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Oct 20, 2022",
+      "developers": [
+        "poncle"
+      ],
+      "minimum": {
+        "os": "Windows 10 64bit",
+        "processor": "x64 architecture with SSE2 instruction set support",
+        "memory": "1 GB RAM",
+        "graphics": "DX11, DX12 capable",
+        "storage": "2500 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:36.083Z"
+    },
+    "1815570": {
+      "appId": "1815570",
+      "name": "Aces & Adventures",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815570/header.jpg?t=1731955791",
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Feb 23, 2023",
+      "developers": [
+        "Triple.B.Titles"
+      ],
+      "minimum": {
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GT 630 / Intel HD Graphics 5500",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T16:58:29.971Z"
+    },
+    "1931770": {
+      "appId": "1931770",
+      "name": "Chants of Sennaar",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1774006124",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 5, 2023",
+      "developers": [
+        "Rundisc"
+      ],
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "AMD FX-6300/Intel Core i3-6100",
+        "memory": "8 GB RAM",
+        "graphics": "1GB VRAM, Intel HD Graphics 530",
+        "storage": "601 MB available space",
+        "notes": "30 FPS average, 1920x1080 with High preset"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "AMD FX-6300/Intel Core i3-6100",
+        "memory": "8 GB RAM",
+        "graphics": "1GB VRAM, AMD Radeon HD 5850/Nvidia GeForce GTX 460",
+        "storage": "601 MB available space",
+        "notes": "60 FPS average, 1920x1080 with High preset"
+      },
+      "fetchedAt": "2026-12-01T17:00:49.152Z"
+    },
+    "2161620": {
+      "appId": "2161620",
+      "name": "Lysfanga: The Time Shift Warrior",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161620/header.jpg?t=1710436253",
+      "genres": [
+        "Action",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Feb 13, 2024",
+      "developers": [
+        "Sand Door Studio"
+      ],
+      "minimum": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core I5-2300 @ 2.80GHz / AMD Ryzen 3 3200G",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GX 780 [3GB] / Radeon RX 580"
+      },
+      "recommended": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core 10700k @ 3.80GHz / AMD Ryzen 5 3600",
+        "memory": "16 GB RAM",
+        "graphics": "GeForce RTX 2060 / Radeon RX 5700 XT"
+      },
+      "fetchedAt": "2026-12-01T17:00:00.621Z"
+    },
+    "2379780": {
+      "appId": "2379780",
+      "name": "Balatro",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1790693638",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Feb 20, 2024",
+      "developers": [
+        "LocalThunk"
+      ],
+      "minimum": {
+        "os": "Windows 7, 8, 10, 11 x64",
+        "processor": "Intel Core i3",
+        "memory": "1 GB RAM",
+        "graphics": "OpenGL 2.1 compatible graphics card, integrated graphics",
+        "storage": "150 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:37.912Z"
+    },
+    "2393760": {
+      "appId": "2393760",
+      "name": "Tall Trails",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393760/0a4b1e6a1289ec91d7791f1be463f6a7123003e6/header.jpg?t=1787765199",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Aug 4, 2025",
+      "developers": [
+        "Brady Soglin"
+      ],
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel or AMD Dual Core at 2.2 GHz or better",
+        "memory": "4 GB RAM",
+        "graphics": "Intel Graphics 5500 or better",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:32.370Z"
+    },
+    "2933200": {
+      "appId": "2933200",
+      "name": "Tukoni: Forest Keepers",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933200/1e43bf56149cb967bc1f33b61ca3410aa1a62fec/header.jpg?t=1794730043",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Aug 17, 2026",
+      "developers": [
+        "Dream Operator"
+      ],
+      "minimum": {
+        "os": "Windows 10 64‑bit",
+        "processor": "Intel Core i5‑7500 / AMD Ryzen 3 1200 (requires AVX2 instruction set support)",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GT 730 / AMD Radeon HD 7750 / Intel HD 4600 — 1 GB VRAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10/11 64‑bit",
+        "processor": "Intel Core i5‑9600K / AMD Ryzen 5 3600 (requires AVX2 instruction set support)",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630 — 2 GB VRAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:30.546Z"
+    },
+    "3084280": {
+      "appId": "3084280",
+      "name": "Threefold Recital",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3084280/header.jpg?t=1774870749",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jan 13, 2025",
+      "developers": [
+        "Everscape Games"
+      ],
+      "minimum": {
+        "os": "Windows 10 64 bit",
+        "processor": "Intel i5",
+        "memory": "4 GB RAM",
+        "graphics": "Intel iris Xe",
+        "directx": "Version 9.0",
+        "storage": "3 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:01:04.165Z"
+    },
+    "3097300": {
+      "appId": "3097300",
+      "name": "Creature Kitchen",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/6017a90ffb283f5ce167026d307420dc09b363ea/header.jpg?t=1795230365",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Feb 6, 2026",
+      "developers": [
+        "The Rat Zone"
+      ],
+      "minimum": {
+        "os": "Windows 10/11",
+        "processor": "Intel Core i7-4790",
+        "memory": "3 GB RAM",
+        "graphics": "Nvidia GTX 960",
+        "storage": "1 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10/11",
+        "processor": "Intel Core i7-7700",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 1060",
+        "storage": "1 GB available space"
+      },
+      "fetchedAt": "2026-12-01T17:00:17.467Z"
+    },
+    "3373660": {
+      "appId": "3373660",
+      "name": "Look Outside",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373660/7af754cc405af7db9396a0c1bedff8e7fd213198/header.jpg?t=1789016414",
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Mar 21, 2025",
+      "developers": [
+        "Francis Coulombe"
+      ],
+      "minimum": {
+        "os": "Windows 7 x64",
+        "processor": "Intel Core i5-2500 / AMD Phenom II X4 965",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 750 / Radeon RX 560X",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:56.658Z"
+    },
+    "3376990": {
+      "appId": "3376990",
+      "name": "Kabuto Park",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376990/header.jpg?t=1794907683",
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "May 28, 2025",
+      "developers": [
+        "Doot"
+      ],
+      "minimum": {
+        "os": "Windows 7 (SP1+), 10 or 11",
+        "processor": "x86, x64 architecture",
+        "memory": "2 GB RAM",
+        "graphics": "Integrated graphics should be enough",
+        "storage": "250 MB available space",
+        "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:21.242Z"
+    },
+    "3534790": {
+      "appId": "3534790",
+      "name": "Mesmalie",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3534790/555fe109b7ffc548bea016a60df6f9e642d78cd1/header.jpg?t=1790720260",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 9, 2026",
+      "developers": [
+        "Rain (orbitaldot)"
+      ],
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-6200U",
+        "memory": "2 GB RAM",
+        "graphics": "Intel HD Graphics",
+        "storage": "200 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:23.110Z"
+    },
+    "3618850": {
+      "appId": "3618850",
+      "name": "Pronoun Palace",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/4bb610e91592ca05b9c3365425b15271336cedf7/header_alt_assets_1.jpg?t=1795676861",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Jun 4, 2026",
+      "developers": [
+        "Cadence Petersen",
+        "Hazel Fackler"
+      ],
+      "minimum": {
+        "os": "Windows 10+",
+        "processor": "Intel i7-7700HQ or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 1050 or equivalent",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:24.937Z"
+    },
+    "3862670": {
+      "appId": "3862670",
+      "name": "Shelldiver",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3862670/e967f8f5201f55f7b098bf3b9a54c8c8f38012b3/header.jpg?t=1790864377",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Nov 16, 2025",
+      "developers": [
+        "Gagonfe"
+      ],
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core 2 Duo E8400 or AMD Phenom II X2 550",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce 8800 GT, 512 MB or AMD Radeon HD 7570, 1 GB",
+        "storage": "500 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:01:05.994Z"
+    },
+    "4019220": {
+      "appId": "4019220",
+      "name": "Dressmaker",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1794041965",
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "releaseDate": "Sep 21, 2026",
+      "developers": [
+        "Cozy Lives"
+      ],
+      "minimum": {
+        "os": "Windows 10 or later",
+        "processor": "Intel Core i5 or AMD Ryzen",
+        "memory": "8 GB RAM",
+        "graphics": "Intel UHD 630 or Better",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:13.615Z"
+    },
+    "4259360": {
+      "appId": "4259360",
+      "name": "Milki Delivery",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/505a9c5e2d1366f1dced34c661218a16e321c13f/header.jpg?t=1795642558",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Nov 17, 2026",
+      "developers": [
+        "Blibloop",
+        "Doot"
+      ],
+      "minimum": {
+        "os": "Windows 10 version 21H1 (build 19043) or newer",
+        "processor": "x86, x64 architecture",
+        "memory": "4 GB RAM",
+        "graphics": "Integrated graphics should be enough",
+        "storage": "300 MB available space",
+        "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:00:26.801Z"
+    },
+    "4576490": {
+      "appId": "4576490",
+      "name": "Casualties: Unknown",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/907888dce73f50c48410b5ab92971a0d95776b29/header.jpg?t=1794232782",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Simulation"
+      ],
+      "releaseDate": "Nov 9, 2026",
+      "developers": [
+        "Orsoniks"
+      ],
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-8130U 2.20 GHz",
+        "storage": "500 MB available space",
+        "notes": "16x9, 16x10, Ultrawide screens supported"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-01T17:01:02.292Z"
+    }
+  }
+}

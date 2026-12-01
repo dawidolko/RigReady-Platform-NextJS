@@ -1,0 +1,733 @@
+{
+  "source": "ZbudujKompa",
+  "sourceUrl": "https://zbudujkompa.dawidolko.pl",
+  "repository": "https://github.com/dawidolko/ZbudujKompa",
+  "license": "MIT",
+  "attribution": "Parts, performance scores and Polish price bands from ZbudujKompa by Dawid Olko.",
+  "commit": "11454d4175478116e7cff44c4053f2c57649b146",
+  "fetchedAt": "2026-12-01T16:55:45.490Z",
+  "currency": "PLN",
+  "cpus": [
+    {
+      "id": "ryzen-5-7600",
+      "name": "Ryzen 5 7600",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 6,
+      "threads": 12,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 72,
+      "price": {
+        "min": 720,
+        "max": 809,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-7-7800x3d",
+      "name": "Ryzen 7 7800X3D",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 8,
+      "threads": 16,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 96,
+      "price": {
+        "min": 1349,
+        "max": 1365,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-7-9700x",
+      "name": "Ryzen 7 9700X",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 8,
+      "threads": 16,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 85,
+      "price": {
+        "min": 1169,
+        "max": 1199,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-9-9950x",
+      "name": "Ryzen 9 9950X",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 16,
+      "threads": 32,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 90,
+      "price": {
+        "min": 2035,
+        "max": 2349,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "ryzen-7-8700g",
+      "name": "Ryzen 7 8700G",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 8,
+      "threads": 16,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 62,
+      "price": {
+        "min": 1105,
+        "max": 1192,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-5-5600",
+      "name": "Ryzen 5 5600",
+      "brand": "AMD",
+      "socket": "am4",
+      "cores": 6,
+      "threads": 12,
+      "memory": [
+        "ddr4"
+      ],
+      "gamingScore": 58,
+      "price": {
+        "min": 491,
+        "max": 499,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-7-5800x3d",
+      "name": "Ryzen 7 5800X3D",
+      "brand": "AMD",
+      "socket": "am4",
+      "cores": 8,
+      "threads": 16,
+      "memory": [
+        "ddr4"
+      ],
+      "gamingScore": 82,
+      "price": {
+        "min": 1795,
+        "max": 2119,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "core-ultra-5-245k",
+      "name": "Core Ultra 5 245K",
+      "brand": "Intel",
+      "socket": "lga1851",
+      "cores": 14,
+      "threads": 14,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 78,
+      "price": {
+        "min": 889,
+        "max": 942,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "core-ultra-7-265k",
+      "name": "Core Ultra 7 265K",
+      "brand": "Intel",
+      "socket": "lga1851",
+      "cores": 20,
+      "threads": 20,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 86,
+      "price": {
+        "min": 1459,
+        "max": 1459,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "core-i5-14400f",
+      "name": "Core i5-14400F",
+      "brand": "Intel",
+      "socket": "lga1700",
+      "cores": 10,
+      "threads": 16,
+      "memory": [
+        "ddr4",
+        "ddr5"
+      ],
+      "gamingScore": 68,
+      "price": {
+        "min": 617,
+        "max": 669,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "core-i5-14400",
+      "name": "Core i5-14400",
+      "brand": "Intel",
+      "socket": "lga1700",
+      "cores": 10,
+      "threads": 16,
+      "memory": [
+        "ddr4",
+        "ddr5"
+      ],
+      "gamingScore": 68,
+      "price": {
+        "min": 699,
+        "max": 789,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "core-i5-14600k",
+      "name": "Core i5-14600K",
+      "brand": "Intel",
+      "socket": "lga1700",
+      "cores": 14,
+      "threads": 20,
+      "memory": [
+        "ddr4",
+        "ddr5"
+      ],
+      "gamingScore": 80,
+      "price": {
+        "min": 1036,
+        "max": 1077,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-5-9600x",
+      "name": "Ryzen 5 9600X",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 6,
+      "threads": 12,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 79,
+      "price": {
+        "min": 739,
+        "max": 749,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-9-7900x3d",
+      "name": "Ryzen 9 7900X3D",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 12,
+      "threads": 24,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 93,
+      "price": {
+        "min": 2249,
+        "max": 2275,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "ryzen-9-9950x3d",
+      "name": "Ryzen 9 9950X3D",
+      "brand": "AMD",
+      "socket": "am5",
+      "cores": 16,
+      "threads": 32,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 98,
+      "price": {
+        "min": 2300,
+        "max": 2879,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-5-5500",
+      "name": "Ryzen 5 5500",
+      "brand": "AMD",
+      "socket": "am4",
+      "cores": 6,
+      "threads": 12,
+      "memory": [
+        "ddr4"
+      ],
+      "gamingScore": 48,
+      "price": {
+        "min": 359,
+        "max": 461,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "ryzen-7-5700x",
+      "name": "Ryzen 7 5700X",
+      "brand": "AMD",
+      "socket": "am4",
+      "cores": 8,
+      "threads": 16,
+      "memory": [
+        "ddr4"
+      ],
+      "gamingScore": 63,
+      "price": {
+        "min": 644,
+        "max": 673,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "core-ultra-9-285k",
+      "name": "Core Ultra 9 285K",
+      "brand": "Intel",
+      "socket": "lga1851",
+      "cores": 24,
+      "threads": 24,
+      "memory": [
+        "ddr5"
+      ],
+      "gamingScore": 88,
+      "price": {
+        "min": 2160,
+        "max": 2499,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "core-i7-14700k",
+      "name": "Core i7-14700K",
+      "brand": "Intel",
+      "socket": "lga1700",
+      "cores": 20,
+      "threads": 28,
+      "memory": [
+        "ddr4",
+        "ddr5"
+      ],
+      "gamingScore": 83,
+      "price": {
+        "min": 1337,
+        "max": 1592,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "core-i3-14100f",
+      "name": "Core i3-14100F",
+      "brand": "Intel",
+      "socket": "lga1700",
+      "cores": 4,
+      "threads": 8,
+      "memory": [
+        "ddr4",
+        "ddr5"
+      ],
+      "gamingScore": 52,
+      "price": {
+        "min": 399,
+        "max": 484,
+        "checkedAt": "2026-11-21"
+      }
+    }
+  ],
+  "gpus": [
+    {
+      "id": "rtx-5090",
+      "name": "GeForce RTX 5090",
+      "brand": "NVIDIA",
+      "vram": 32,
+      "performanceScore": 100,
+      "targetResolution": "4K",
+      "price": {
+        "min": 39472,
+        "max": 41997,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rtx-5080",
+      "name": "GeForce RTX 5080",
+      "brand": "NVIDIA",
+      "vram": 16,
+      "performanceScore": 82,
+      "targetResolution": "4K",
+      "price": {
+        "min": 8142,
+        "max": 9499,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rtx-5070-ti",
+      "name": "GeForce RTX 5070 Ti",
+      "brand": "NVIDIA",
+      "vram": 16,
+      "performanceScore": 70,
+      "targetResolution": "1440p",
+      "price": {
+        "min": 5482,
+        "max": 7249,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rtx-5070",
+      "name": "GeForce RTX 5070",
+      "brand": "NVIDIA",
+      "vram": 12,
+      "performanceScore": 58,
+      "targetResolution": "1440p",
+      "price": {
+        "min": 4099,
+        "max": 4399,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rx-9070-xt",
+      "name": "Radeon RX 9070 XT",
+      "brand": "AMD",
+      "vram": 16,
+      "performanceScore": 66,
+      "targetResolution": "1440p",
+      "price": {
+        "min": 3999,
+        "max": 4799,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rtx-5060-ti",
+      "name": "GeForce RTX 5060 Ti 16GB",
+      "brand": "NVIDIA",
+      "vram": 16,
+      "performanceScore": 44,
+      "targetResolution": "1440p",
+      "price": {
+        "min": 2975,
+        "max": 3788,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rx-9060-xt",
+      "name": "Radeon RX 9060 XT 16GB",
+      "brand": "AMD",
+      "vram": 16,
+      "performanceScore": 41,
+      "targetResolution": "1080p",
+      "price": {
+        "min": 2783,
+        "max": 3619,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rtx-5060",
+      "name": "GeForce RTX 5060",
+      "brand": "NVIDIA",
+      "vram": 8,
+      "performanceScore": 34,
+      "targetResolution": "1080p",
+      "price": {
+        "min": 1888,
+        "max": 2300,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rx-7600",
+      "name": "Radeon RX 7600",
+      "brand": "AMD",
+      "vram": 8,
+      "performanceScore": 28,
+      "targetResolution": "1080p",
+      "price": {
+        "min": 1698,
+        "max": 1899,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rx-9070",
+      "name": "Radeon RX 9070",
+      "brand": "AMD",
+      "vram": 16,
+      "performanceScore": 56,
+      "targetResolution": "1440p",
+      "price": {
+        "min": 3498,
+        "max": 4384,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "rtx-5050",
+      "name": "GeForce RTX 5050",
+      "brand": "NVIDIA",
+      "vram": 8,
+      "performanceScore": 26,
+      "targetResolution": "1080p",
+      "price": {
+        "min": 1768,
+        "max": 2189,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "arc-b580",
+      "name": "Arc B580",
+      "brand": "Intel",
+      "vram": 12,
+      "performanceScore": 32,
+      "targetResolution": "1080p",
+      "price": {
+        "min": 1798,
+        "max": 1799,
+        "checkedAt": "2026-11-06"
+      }
+    }
+  ],
+  "ram": [
+    {
+      "id": "flare-x5-32-6000",
+      "name": "Flare X5 32 GB (2×16) DDR5-6000 CL30",
+      "brand": "G.Skill",
+      "type": "ddr5",
+      "capacity": 32,
+      "speed": 6000,
+      "price": {
+        "min": 3029,
+        "max": 3457,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "fury-beast-32-6000",
+      "name": "Fury Beast 32 GB (2×16) DDR5-6000 CL36",
+      "brand": "Kingston",
+      "type": "ddr5",
+      "capacity": 32,
+      "speed": 6000,
+      "price": {
+        "min": 2480,
+        "max": 2928,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "vengeance-64-6000",
+      "name": "Vengeance 64 GB (2×32) DDR5-6000 CL30",
+      "brand": "Corsair",
+      "type": "ddr5",
+      "capacity": 64,
+      "speed": 6000,
+      "price": {
+        "min": 6531,
+        "max": 6636,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "fury-beast-16-5600",
+      "name": "Fury Beast 16 GB (2×8) DDR5-5600 CL36",
+      "brand": "Kingston",
+      "type": "ddr5",
+      "capacity": 16,
+      "speed": 5600,
+      "price": {
+        "min": 1379,
+        "max": 2223,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "lowprofile-32-6000",
+      "name": "Ripjaws S5 32 GB (2×16) DDR5-6000 CL30",
+      "brand": "G.Skill",
+      "type": "ddr5",
+      "capacity": 32,
+      "speed": 6000,
+      "price": null
+    },
+    {
+      "id": "fury-beast-16-3200",
+      "name": "Fury Beast 16 GB (2×8) DDR4-3200 CL16",
+      "brand": "Kingston",
+      "type": "ddr4",
+      "capacity": 16,
+      "speed": 3200,
+      "price": {
+        "min": 811,
+        "max": 909,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "vengeance-32-3600",
+      "name": "Vengeance LPX 32 GB (2×16) DDR4-3600 CL18",
+      "brand": "Corsair",
+      "type": "ddr4",
+      "capacity": 32,
+      "speed": 3600,
+      "price": null
+    },
+    {
+      "id": "trident-z5-32-6400",
+      "name": "Trident Z5 Neo 32 GB (2×16) DDR5-6400 CL32",
+      "brand": "G.Skill",
+      "type": "ddr5",
+      "capacity": 32,
+      "speed": 6400,
+      "price": {
+        "min": 3749,
+        "max": 3860,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "fury-renegade-64-6000",
+      "name": "Fury Renegade 64 GB (2×32) DDR5-6000 CL32",
+      "brand": "Kingston",
+      "type": "ddr5",
+      "capacity": 64,
+      "speed": 6000,
+      "price": null
+    },
+    {
+      "id": "crucial-32-5600",
+      "name": "Pro 32 GB (2×16) DDR5-5600 CL46",
+      "brand": "Crucial",
+      "type": "ddr5",
+      "capacity": 32,
+      "speed": 5600,
+      "price": {
+        "min": 3019,
+        "max": 3054,
+        "checkedAt": "2026-11-06"
+      }
+    }
+  ],
+  "storage": [
+    {
+      "id": "nv3-1tb",
+      "name": "NV3 1 TB",
+      "brand": "Kingston",
+      "kind": "nvme",
+      "capacity": 1000,
+      "price": {
+        "min": 635,
+        "max": 646,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "990-evo-plus-2tb",
+      "name": "990 EVO Plus 2 TB",
+      "brand": "Samsung",
+      "kind": "nvme",
+      "capacity": 2000,
+      "price": {
+        "min": 1485,
+        "max": 1693,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "990-pro-2tb",
+      "name": "990 PRO 2 TB",
+      "brand": "Samsung",
+      "kind": "nvme",
+      "capacity": 2000,
+      "price": {
+        "min": 2299,
+        "max": 2371,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "wd-blue-4tb-hdd",
+      "name": "Blue 4 TB HDD",
+      "brand": "Western Digital",
+      "kind": "hdd",
+      "capacity": 4000,
+      "price": {
+        "min": 944,
+        "max": 1017,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "t705-2tb",
+      "name": "T705 2 TB PCIe 5.0",
+      "brand": "Crucial",
+      "kind": "nvme",
+      "capacity": 2000,
+      "price": {
+        "min": 2403,
+        "max": 2403,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "nv3-2tb",
+      "name": "NV3 2 TB",
+      "brand": "Kingston",
+      "kind": "nvme",
+      "capacity": 2000,
+      "price": {
+        "min": 1189,
+        "max": 1217,
+        "checkedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "sn850x-4tb",
+      "name": "SN850X 4 TB",
+      "brand": "Western Digital",
+      "kind": "nvme",
+      "capacity": 4000,
+      "price": {
+        "min": 2929,
+        "max": 3277,
+        "checkedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "ironwolf-8tb",
+      "name": "IronWolf 8 TB NAS",
+      "brand": "Seagate",
+      "kind": "hdd",
+      "capacity": 8000,
+      "price": {
+        "min": 1115,
+        "max": 1649,
+        "checkedAt": "2026-11-21"
+      }
+    }
+  ]
+}
