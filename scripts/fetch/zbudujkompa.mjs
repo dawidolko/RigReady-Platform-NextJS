@@ -6,7 +6,8 @@
  * TypeScript modules. This job downloads those modules from the public GitHub
  * repository at the current main commit, loads them with Node's built-in type
  * stripping and writes the fields RigReady needs into data/zbudujkompa.json,
- * with the commit and the attribution. ZbudujKompa itself is never modified.
+ * with the commit and the attribution. When the commit has not moved, the
+ * snapshot is left as it is. ZbudujKompa itself is never modified.
  *
  *   node scripts/fetch/zbudujkompa.mjs
  */
@@ -15,7 +16,7 @@ import { mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { USER_AGENT, fetchJson, log, writeJson } from './lib.mjs';
+import { USER_AGENT, fetchJson, log, readJson, writeJson } from './lib.mjs';
 
 const JOB = 'zbudujkompa';
 const REPO = 'dawidolko/ZbudujKompa';
@@ -31,6 +32,11 @@ async function main() {
     headers: { Accept: 'application/vnd.github+json' },
   });
   const sha = commit.sha;
+  const previous = await readJson('zbudujkompa.json');
+  if (previous?.commit === sha) {
+    log(JOB, `catalogue unchanged at ${sha.slice(0, 7)}, snapshot kept.`);
+    return;
+  }
   const dir = await mkdtemp(join(tmpdir(), 'rigready-zk-'));
   try {
     for (const file of FILES) {

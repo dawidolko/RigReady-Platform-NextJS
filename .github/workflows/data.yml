@@ -1,0 +1,73 @@
+# Refreshes the data snapshots every six hours.
+#
+# Each job writes only into data/. The snapshot shape tests run before
+# anything is committed, so a source that changes its format fails here
+# instead of breaking the site. IsThereAnyDeal runs only when the
+# ITAD_API_KEY secret is set; without it the job records that the source is
+# not connected. After a commit the deploy workflow is started, because a
+# push made with GITHUB_TOKEN does not trigger other workflows.
+
+name: Refresh data
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh snapshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: ZbudujKompa catalogue
+        id: zk
+        continue-on-error: true
+        run: npm run fetch:zbudujkompa
+      - name: CheapShark deals
+        id: cheapshark
+        run: npm run fetch:cheapshark
+      - name: Steam requirements and regional prices
+        id: steam
+        run: npm run fetch:steam
+      - name: IsThereAnyDeal history lows
+        id: itad
+        continue-on-error: true
+        run: npm run fetch:itad
+        env:
+          ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
+      - name: Check the snapshot shape
+        run: node --test tests/unit/snapshot.test.mjs tests/unit/verdict.test.mjs
+      - name: Commit and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data; then
+            echo "No snapshot changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "chore(data): refresh deals, requirements and prices"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main
+      - name: Report a failed optional source
+        if: steps.zk.outcome == 'failure' || steps.itad.outcome == 'failure'
+        run: |
+          echo "::warning::An optional source failed (ZbudujKompa: ${{ steps.zk.outcome }}, IsThereAnyDeal: ${{ steps.itad.outcome }}). The previous snapshot was kept."

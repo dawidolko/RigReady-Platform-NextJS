@@ -1,0 +1,128 @@
+# Builds the static export and publishes it to GitHub Pages.
+#
+# Quality gates run first and the deploy depends on them, so a build that
+# fails the secret scan, typecheck, lint, formatting, unit tests or the axe
+# audit never reaches the site. The data workflow starts this one after it
+# commits a new snapshot.
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: '24'
+
+jobs:
+  verify:
+    name: Verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Scan for committed credentials
+        run: npm run check:secrets
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Lint
+        run: npm run lint
+      - name: Check formatting
+        run: npm run format:check
+      - name: Language files, unit and snapshot tests
+        run: npm test
+
+  browser:
+    name: Browser tests
+    runs-on: ubuntu-latest
+    needs: verify
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Resolve the Playwright version
+        id: pw
+        run: echo "version=$(node -p "require('playwright/package.json').version")" >> "$GITHUB_OUTPUT"
+      - name: Cache the browser
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.pw.outputs.version }}
+      - name: Install Chromium
+        if: steps.pw-cache.outputs.cache-hit != 'true'
+        run: npx playwright install chromium
+      - name: Build
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_URL: http://localhost:3000
+      - name: Serve the export
+        run: |
+          npx --yes serve@14.2.4 out -l 3000 &
+          npx --yes wait-on@8.0.1 http://localhost:3000/ --timeout 60000
+      - name: Theme and state tests
+        run: npm run test:theme
+        env:
+          TEST_BASE_URL: http://localhost:3000
+      - name: Accessibility audit
+        run: npm run test:a11y
+        env:
+          TEST_BASE_URL: http://localhost:3000
+
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    needs: browser
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Build
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_URL: https://rigready.dawidolko.pl
+      - name: Verify the export
+        run: |
+          test -f out/.nojekyll || { echo "::error::out/.nojekyll is missing"; exit 1; }
+          test -f out/CNAME || { echo "::error::out/CNAME is missing, the custom domain would be dropped"; exit 1; }
+          test -f out/index.html || { echo "::error::out/index.html is missing"; exit 1; }
+          test -f out/en/index.html || { echo "::error::out/en/index.html is missing"; exit 1; }
+          echo "Exported $(find out -name '*.html' | wc -l | tr -d ' ') HTML pages."
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
