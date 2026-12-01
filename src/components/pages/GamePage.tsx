@@ -120,7 +120,12 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
 
       <section aria-labelledby="stores-title" className="space-y-4">
         <h2 id="stores-title">{t('game.storesTitle')}</h2>
-        <div className="glass table-wrap">
+        <div
+          className="glass table-wrap"
+          role="region"
+          aria-label={t('game.storesCaption', { title: game.title })}
+          tabIndex={0}
+        >
           <table className="data-table">
             <caption className="visually-hidden">
               {t('game.storesCaption', { title: game.title })}
@@ -175,7 +180,12 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
 
       <section aria-labelledby="regional-title" className="space-y-4">
         <h2 id="regional-title">{t('game.regionalTitle')}</h2>
-        <div className="glass table-wrap">
+        <div
+          className="glass table-wrap"
+          role="region"
+          aria-label={t('game.regionalCaption', { title: game.title })}
+          tabIndex={0}
+        >
           <table className="data-table">
             <caption className="visually-hidden">
               {t('game.regionalCaption', { title: game.title })}

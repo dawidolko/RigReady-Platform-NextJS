@@ -22,7 +22,7 @@ export function LanguageSwitch() {
       className="icon-btn font-[family-name:var(--font-display)] font-semibold no-underline"
       title={t('language.switch')}
     >
-      <span aria-hidden="true">{target.toUpperCase()}</span>
+      <span>{target.toUpperCase()}</span>
       <span className="visually-hidden">{t('language.switch')}</span>
     </a>
   );

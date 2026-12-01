@@ -112,7 +112,12 @@ export function GameCheck({ game, parts }: { game: Game; parts: CataloguePart[] 
         <p className="muted text-sm prose-measure">{t('verdict.partialNote')}</p>
       ) : null}
 
-      <div className="glass table-wrap">
+      <div
+        className="glass table-wrap"
+        role="region"
+        aria-label={t('req.caption', { title: game.title })}
+        tabIndex={0}
+      >
         <table className="data-table">
           <caption className="visually-hidden">{t('req.caption', { title: game.title })}</caption>
           <thead>
