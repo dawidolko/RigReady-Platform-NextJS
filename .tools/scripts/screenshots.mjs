@@ -44,7 +44,10 @@ for (const theme of ['light', 'dark']) {
     await context.addInitScript((build) => localStorage.setItem('rigready:build', build), BUILD);
     const page = await context.newPage();
     await page.goto(`${BASE}/en/`, { waitUntil: 'networkidle' });
-    const gameHref = await page.locator('.deal-card.verdict-ok .card-link').first().getAttribute('href');
+    const gameHref = await page
+      .locator('.deal-card.verdict-ok .card-link')
+      .first()
+      .getAttribute('href');
     for (const shot of SHOTS) {
       if (shot.name === 'home-pl' && viewport.name === 'mobile') continue;
       await page.goto(BASE + (shot.path ?? gameHref), { waitUntil: 'networkidle' });
@@ -67,9 +70,19 @@ for (const theme of ['light', 'dark']) {
 const narrow = await browser.newContext({ viewport: { width: 360, height: 780 } });
 await narrow.addInitScript((build) => localStorage.setItem('rigready:build', build), BUILD);
 const page = await narrow.newPage();
-for (const path of ['/', '/en/', '/moj-komputer/', '/en/sources/', '/lista-zyczen/', '/wsparcie/', '/dostepnosc/']) {
+for (const path of [
+  '/',
+  '/en/',
+  '/moj-komputer/',
+  '/en/sources/',
+  '/lista-zyczen/',
+  '/wsparcie/',
+  '/dostepnosc/',
+]) {
   await page.goto(BASE + path, { waitUntil: 'networkidle' });
-  const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  const wide = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
   if (wide > 0) {
     overflow += 1;
     console.log(`${path} scrolls sideways by ${wide}px at 360 px`);
@@ -78,11 +91,17 @@ for (const path of ['/', '/en/', '/moj-komputer/', '/en/sources/', '/lista-zycze
 await page.goto(`${BASE}/en/`, { waitUntil: 'networkidle' });
 const href = await page.locator('.deal-card .card-link').first().getAttribute('href');
 await page.goto(BASE + href, { waitUntil: 'networkidle' });
-const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+const wide = await page.evaluate(
+  () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+);
 if (wide > 0) {
   overflow += 1;
   console.log(`${href} scrolls sideways by ${wide}px at 360 px`);
 }
 await browser.close();
-console.log(overflow ? `${overflow} page(s) overflow at 360 px.` : `Screenshots written to docs/readme; no page overflows at 360 px.`);
+console.log(
+  overflow
+    ? `${overflow} page(s) overflow at 360 px.`
+    : `Screenshots written to docs/readme; no page overflows at 360 px.`,
+);
 process.exit(overflow ? 1 : 0);
