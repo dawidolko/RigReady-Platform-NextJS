@@ -41,6 +41,7 @@ const browser = await chromium.launch();
   const before = await page.getAttribute('html', 'data-theme');
   await page.click('a[hreflang="en"]');
   await page.waitForURL('**/en/sources/');
+  await page.waitForSelector('html[lang="en"][data-theme]', { state: 'attached' });
   const after = await page.getAttribute('html', 'data-theme');
   check(
     'an explicit light choice survives the switch to English on the same page',
