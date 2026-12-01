@@ -16,12 +16,13 @@ import { toSummary } from '@/lib/summary';
 
 export function homeMetadata(locale: Locale) {
   const t = translator(locale);
-  return pageMetadata({
+  const metadata = pageMetadata({
     locale,
     title: t('meta.homeTitle'),
     description: t('meta.homeDescription'),
     paths: PAGES.home,
   });
+  return { ...metadata, title: { absolute: t('meta.homeTitle') } };
 }
 
 export function HomePage({ locale }: { locale: Locale }) {
