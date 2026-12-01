@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0-rc.2 (2026-12-01)
+
+- New home page: a hero with a photograph of a gaming desk, live numbers from the latest snapshot with their date, the deal of the moment and your rig; widgets with the biggest discounts, where the cheapest offers are, how deep discounts go and the state of every data source; how it works, who it is for, questions and a closing call to action.
+- Navigation: desktop menu, a mobile drawer that traps focus and closes with Escape, a sticky filter sidebar on the deal grid, a section sidebar with scroll-spy on every inner page, and a footer with back to top, language switch and support links.
+- Pagination for deals and the wishlist (10, 25 or 50 per page, linkable), a "what next" strip on every inner page, section reveals and count-up numbers that stop under reduced motion.
+- English URL slugs in both languages: `/games/`, `/my-rig/`, `/wishlist/`, `/sources/`, `/support/`, `/accessibility/` (English under `/en/`). The old Polish paths redirect.
+- A label when a snapshot is older than three refresh intervals.
+- Security: a strict Content Security Policy with script hashes, no inline script allowance, a referrer policy and safe external links.
+- Image credits on the Sources page. Lighthouse 96 to 100 on mobile and desktop.
+
 ## 1.0.0-rc.1 (2026-12-01)
 
 - Deals that fit: current PC game deals from CheapShark, each with a verdict for your build (runs well, runs, below minimum) and filters by verdict, store, price and title.

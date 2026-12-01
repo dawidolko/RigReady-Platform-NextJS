@@ -21,6 +21,8 @@ const SHOTS = [
   { name: 'home', path: '/en/' },
   { name: 'game', path: null },
   { name: 'rig', path: '/en/my-rig/' },
+  { name: 'sources', path: '/en/sources/' },
+  { name: 'support', path: '/en/support/' },
   { name: 'home-pl', path: '/' },
 ];
 
@@ -81,11 +83,11 @@ const page = await narrow.newPage();
 for (const path of [
   '/',
   '/en/',
-  '/moj-komputer/',
+  '/my-rig/',
   '/en/sources/',
-  '/lista-zyczen/',
-  '/wsparcie/',
-  '/dostepnosc/',
+  '/wishlist/',
+  '/support/',
+  '/accessibility/',
 ]) {
   await page.goto(BASE + path, { waitUntil: 'networkidle' });
   const wide = await page.evaluate(

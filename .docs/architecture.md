@@ -22,15 +22,15 @@ scripts/fetch/itad.mjs ────────┘                              
 
 ## Routes
 
-| Polish           | English              | Page                                 |
-| ---------------- | -------------------- | ------------------------------------ |
-| `/`              | `/en/`               | Deal grid with filters and fit meter |
-| `/moj-komputer/` | `/en/my-rig/`        | Build form, link import              |
-| `/gry/<slug>/`   | `/en/games/<slug>/`  | Game: prices, hint, check, upgrade   |
-| `/lista-zyczen/` | `/en/wishlist/`      | Wishlist with price alerts (noindex) |
-| `/zrodla/`       | `/en/sources/`       | Sources, update times, method        |
-| `/wsparcie/`     | `/en/support/`       | GitHub Sponsors (Patronite when set) |
-| `/dostepnosc/`   | `/en/accessibility/` | Accessibility statement              |
+| Polish            | English              | Page                                 |
+| ----------------- | -------------------- | ------------------------------------ |
+| `/`               | `/en/`               | Deal grid with filters and fit meter |
+| `/my-rig/`        | `/en/my-rig/`        | Build form, link import              |
+| `/games/<slug>/`  | `/en/games/<slug>/`  | Game: prices, hint, check, upgrade   |
+| `/wishlist/`      | `/en/wishlist/`      | Wishlist with price alerts (noindex) |
+| `/sources/`       | `/en/sources/`       | Sources, update times, method        |
+| `/support/`       | `/en/support/`       | GitHub Sponsors (Patronite when set) |
+| `/accessibility/` | `/en/accessibility/` | Accessibility statement              |
 
 Each language has its own root layout (`src/app/(pl)/layout.tsx`, `src/app/(en)/layout.tsx`) so the HTML carries the right `lang`.
 

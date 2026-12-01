@@ -32,7 +32,8 @@ There is no backend and no tracking. Scheduled jobs write JSON snapshots into `d
 - ❤️ **Wishlist alerts**: save games in the browser, set the price you would pay, and a game lights up when a snapshot finds it at or under that price
 - 💱 **Four regions**: Steam prices in PLN, EUR, GBP and USD, next to the cheapest store offer in dollars
 - 🔗 **ZbudujKompa link-in**: a build opens from a link such as `/en/my-rig/?cpu=ryzen-5-7600&gpu=rtx-5060&ram=32` with ZbudujKompa part ids
-- 🌐 **Bilingual**: Polish at `/`, English at `/en/`, with matching paths, `hreflang` and canonical addresses
+- 🌐 **Bilingual**: Polish at `/`, English at `/en/`, the same English slugs under both, `hreflang` and canonical addresses; the old Polish paths redirect
+- 🧭 **Easy to move around**: a hero with live numbers, a mobile drawer, a section sidebar with scroll-spy and pagination you can link to
 - ♿ **Accessible**: WCAG 2.2 AA in both themes, checked with axe with and without a build set
 
 ---
@@ -51,7 +52,11 @@ There is no backend and no tracking. Scheduled jobs write JSON snapshots into `d
 | ------------------------------------------------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------ |
 | ![Deals on a phone, dark theme](docs/readme/home-mobile-dark.webp) | ![Deals on a phone, light theme](docs/readme/home-mobile-light.webp) | ![A game page on a phone](docs/readme/game-mobile-dark.webp) |
 
-Screenshots are taken from the built site with `npm run screenshots`.
+| Sources, with the section sidebar                                            | Support                                                    |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| ![The sources page with its sidebar](docs/readme/sources-desktop-light.webp) | ![The support page](docs/readme/support-desktop-dark.webp) |
+
+Screenshots are taken from the built site with `npm run screenshots`. The hero photograph is "Dual monitor setup in a gaming room with keyboard and mouse in focus" by Shixart1985, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg).
 
 ---
 
@@ -60,7 +65,7 @@ Screenshots are taken from the built site with `npm run screenshots`.
 Liquid glass in a gaming key. The page sits behind tempered glass like the side panel of a PC case: two soft lights glow behind frosted cards. Every game card carries its verdict as a light strip along its left edge and a glow around it, green for runs well, amber for runs, red for below minimum, grey when there is not enough data. Each verdict also has its own shape (check, half circle, cross, question mark) and a word, so it never depends on colour.
 
 - **Cards** show the Steam cover and tilt slightly towards the cursor on devices with a mouse; the tilt is off under `prefers-reduced-motion`.
-- **Type**: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) for headings and prices, [Barlow](https://fonts.google.com/specimen/Barlow) for reading, both self-hosted by `next/font` with Polish glyphs.
+- **Type**: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) for headings and prices, the system font stack for reading, which keeps the first paint fast. Chakra Petch is self-hosted by `next/font` with Polish glyphs.
 - **Colour**: teal neon accent on slate glass in the dark theme, deep teal on frosted white in the light one, with no purple or blue gradients. Tokens live in [`src/app/globals.css`](src/app/globals.css).
 
 ---
@@ -154,7 +159,9 @@ Automated checks catch only part of the problems; the [accessibility statement](
 
 ```bash
 npm run verify        # secrets, typecheck, lint, formatting, language files, unit tests, build
-npm run test:browser  # theme and state, then axe (needs npm run build && npm run serve)
+npm run test:browser  # theme and state, axe, overflow at 320 to 1440 px, link crawl (needs npm run build && npm run serve)
+npm run lighthouse    # Lighthouse mobile and desktop on four pages (target 95)
+npm run audit         # npm audit, high and critical only
 ```
 
 | Suite                          | Covers                                                                                  |

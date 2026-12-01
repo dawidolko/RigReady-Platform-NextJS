@@ -7,9 +7,13 @@
 - WCAG 2.2 AA pass with axe in both themes, SEO (titles, descriptions, canonical, hreflang, Open Graph, JSON-LD, sitemap, robots, llms.txt).
 - GitHub Pages deploy behind quality gates.
 
+## Done in v1.0.0-rc.2 (2026-12-01)
+
+- Live at https://rigready.dawidolko.pl; DNS and HTTPS done.
+- Hero, widgets, menus, sidebars, pagination, English slugs, strict CSP; see the CHANGELOG.
+
 ## Before v1.0.0
 
-- DNS record for `rigready.dawidolko.pl` (CNAME to `dawidolko.github.io`), then HTTPS in the Pages settings.
 - `ITAD_API_KEY` as a repository secret to fill the regional history column.
 - The Patronite address in `PATRONITE_URL` and in `.github/FUNDING.yml`.
 
