@@ -15,12 +15,12 @@ test('every page maps to its partner and back', () => {
 });
 
 test('game pages keep their slug across languages', () => {
-  assert.equal(alternatePath('/gry/hades/', 'en'), '/en/games/hades/');
-  assert.equal(alternatePath('/en/games/hades', 'pl'), '/gry/hades/');
+  assert.equal(alternatePath('/games/hades/', 'en'), '/en/games/hades/');
+  assert.equal(alternatePath('/en/games/hades', 'pl'), '/games/hades/');
 });
 
 test('the locale is read from the path', () => {
   assert.equal(localeOf('/en/'), 'en');
-  assert.equal(localeOf('/zrodla/'), 'pl');
+  assert.equal(localeOf('/sources/'), 'pl');
   assert.equal(alternatePath('/unknown/', 'en'), '/en/');
 });

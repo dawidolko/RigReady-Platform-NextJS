@@ -1,8 +1,8 @@
 /*
  * Every route of the site in both languages.
  *
- * Polish lives at the root and English under /en/, each with its own words in
- * the path. `alternatePath` maps the current address to the other language,
+ * Polish lives at the root and English under /en/, with the same English
+ * slugs under both; only the page text is translated. `alternatePath` maps the current address to the other language,
  * which the language switch and the hreflang links both rely on.
  */
 
@@ -13,14 +13,14 @@ export type PageKey = 'home' | 'rig' | 'wishlist' | 'sources' | 'support' | 'acc
 
 export const PAGES: Record<PageKey, Record<Locale, string>> = {
   home: { pl: '/', en: '/en/' },
-  rig: { pl: '/moj-komputer/', en: '/en/my-rig/' },
-  wishlist: { pl: '/lista-zyczen/', en: '/en/wishlist/' },
-  sources: { pl: '/zrodla/', en: '/en/sources/' },
-  support: { pl: '/wsparcie/', en: '/en/support/' },
-  accessibility: { pl: '/dostepnosc/', en: '/en/accessibility/' },
+  rig: { pl: '/my-rig/', en: '/en/my-rig/' },
+  wishlist: { pl: '/wishlist/', en: '/en/wishlist/' },
+  sources: { pl: '/sources/', en: '/en/sources/' },
+  support: { pl: '/support/', en: '/en/support/' },
+  accessibility: { pl: '/accessibility/', en: '/en/accessibility/' },
 };
 
-export const GAME_BASE: Record<Locale, string> = { pl: '/gry/', en: '/en/games/' };
+export const GAME_BASE: Record<Locale, string> = { pl: '/games/', en: '/en/games/' };
 
 export function pagePath(page: PageKey, locale: Locale): string {
   return PAGES[page][locale];

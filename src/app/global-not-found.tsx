@@ -6,6 +6,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import './globals.css';
+import { DEV_CSP } from '@/lib/csp';
 import { translate } from '@/lib/i18n';
 
 export const metadata: Metadata = {
@@ -16,6 +17,10 @@ export const metadata: Metadata = {
 export default function GlobalNotFound() {
   return (
     <html lang="pl">
+      <head>
+        {DEV_CSP ? <meta httpEquiv="Content-Security-Policy" content={DEV_CSP} /> : null}
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
+      </head>
       <body>
         <main id="main" className="shell space-y-6 py-20">
           <h1>{translate('pl', 'notFound.title')}</h1>
