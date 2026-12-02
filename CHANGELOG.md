@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (2026-12-02)
+
+- The Polish pages are Polish: Steam's own Polish genre names and descriptions, release dates and numbers in pl-PL, Polish names for Steam review summaries and the generic hardware classes, and requirement text that exists only in English marked with an EN badge.
+- Inner pages open with a photo band; game pages get a hero with the cover, genre chips and fact tiles; the home page gets a best-deals slider for your build, section introductions and a balanced widget grid.
+- RigReady now uses only public sources (CheapShark, Steam, ZbudujKompa) and needs no API keys; the optional IsThereAnyDeal column and its waiting labels are gone.
+
 ## 1.0.0-rc.2 (2026-12-01)
 
 - New home page: a hero with a photograph of a gaming desk, live numbers from the latest snapshot with their date, the deal of the moment and your rig; widgets with the biggest discounts, where the cheapest offers are, how deep discounts go and the state of every data source; how it works, who it is for, questions and a closing call to action.

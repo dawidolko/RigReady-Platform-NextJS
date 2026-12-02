@@ -55,9 +55,3 @@ test('zbudujkompa.json carries attribution, a commit and scored parts', () => {
   assert.ok(zk.cpus.every((cpu) => cpu.gamingScore > 0));
   assert.ok(zk.gpus.every((gpu) => gpu.performanceScore > 0));
 });
-
-test('itad.json says whether the source is connected', () => {
-  const itad = read('itad.json');
-  assert.equal(typeof itad.connected, 'boolean');
-  if (!itad.connected) assert.deepEqual(itad.lows, {});
-});

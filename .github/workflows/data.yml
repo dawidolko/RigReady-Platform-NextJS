@@ -2,10 +2,9 @@
 #
 # Each job writes only into data/. The snapshot shape tests run before
 # anything is committed, so a source that changes its format fails here
-# instead of breaking the site. IsThereAnyDeal runs only when the
-# ITAD_API_KEY secret is set; without it the job records that the source is
-# not connected. After a commit the deploy workflow is started, because a
-# push made with GITHUB_TOKEN does not trigger other workflows.
+# instead of breaking the site. Every source is public and needs no key.
+# After a commit the deploy workflow is started, because a push made with
+# GITHUB_TOKEN does not trigger other workflows.
 
 name: Refresh data
 
@@ -44,12 +43,6 @@ jobs:
       - name: Steam requirements and regional prices
         id: steam
         run: npm run fetch:steam
-      - name: IsThereAnyDeal history lows
-        id: itad
-        continue-on-error: true
-        run: npm run fetch:itad
-        env:
-          ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
       - name: Check the snapshot shape
         run: node --test tests/unit/snapshot.test.mjs tests/unit/verdict.test.mjs
       - name: Commit and deploy
@@ -68,6 +61,6 @@ jobs:
           git push origin HEAD:main
           gh workflow run deploy.yml --ref main
       - name: Report a failed optional source
-        if: steps.zk.outcome == 'failure' || steps.itad.outcome == 'failure'
+        if: steps.zk.outcome == 'failure'
         run: |
-          echo "::warning::An optional source failed (ZbudujKompa: ${{ steps.zk.outcome }}, IsThereAnyDeal: ${{ steps.itad.outcome }}). The previous snapshot was kept."
+          echo "::warning::The optional ZbudujKompa source failed. The previous snapshot was kept."

@@ -3,10 +3,9 @@
  *
  *   node .tools/scripts/check-secrets.mjs
  *
- * The repository is public and the IsThereAnyDeal job reads ITAD_API_KEY from
- * the environment, so the failure this guards against is a key pasted into a
- * tracked file instead of a GitHub Actions secret. Only tracked files are
- * read; a finding prints the first eight characters, never the whole value.
+ * The repository is public, so the failure this guards against is a
+ * credential pasted into a tracked file. Only tracked files are read; a
+ * finding prints the first eight characters, never the whole value.
  */
 
 import { execFileSync } from 'node:child_process';
@@ -19,7 +18,6 @@ const patterns = [
   { name: 'GitHub token', regex: /\bgh[pousr]_[A-Za-z0-9]{30,}\b/ },
   { name: 'AWS access key', regex: /\bAKIA[0-9A-Z]{16}\b/ },
   { name: 'Google API key', regex: /\bAIza[0-9A-Za-z_-]{35}\b/ },
-  { name: 'Assigned ITAD key', regex: /ITAD_API_KEY\s*=\s*['"]?[0-9a-f]{32,}/i },
   { name: 'Private key block', regex: /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/ },
 ];
 

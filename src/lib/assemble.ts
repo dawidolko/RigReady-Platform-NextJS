@@ -10,7 +10,7 @@
 import { cpuTiers, gpuTiers } from './hardware/tiers.ts';
 import { matchTier, mentionsSsd, parseMemoryGb, parseStorageGb } from './hardware/match.ts';
 import type { Catalogue } from './hardware/catalogue.ts';
-import type { Currency, Game, HistoryLow, RegionalPrice, Spec } from './types.ts';
+import type { Currency, Game, RegionalPrice, Spec } from './types.ts';
 
 type RawRequirements = Partial<
   Record<'os' | 'processor' | 'graphics' | 'memory' | 'storage' | 'notes', string>
@@ -63,12 +63,6 @@ export type SteamPricesSnapshot = {
   regions: Partial<Record<Currency, Record<string, RegionalPrice>>>;
 };
 
-export type ItadSnapshot = {
-  connected: boolean;
-  fetchedAt: string | null;
-  lows: Record<string, Partial<Record<Currency, HistoryLow>>>;
-};
-
 export function slugify(title: string): string {
   return (
     title
@@ -116,7 +110,6 @@ export function assembleGames(
   deals: DealsSnapshot,
   steam: SteamSnapshot,
   prices: SteamPricesSnapshot,
-  itad: ItadSnapshot,
   catalogue: Catalogue,
 ): Game[] {
   const stores = new Map(deals.stores.map((store) => [store.id, store]));
@@ -164,7 +157,6 @@ export function assembleGames(
         })),
       allTimeLow: deal.allTimeLow,
       regional,
-      itadLows: itad.connected ? (itad.lows[deal.steamAppId] ?? null) : null,
       minimum: buildSpec(app?.minimum ?? null, catalogue),
       recommended: buildSpec(app?.recommended ?? null, catalogue),
     });

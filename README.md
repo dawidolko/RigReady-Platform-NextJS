@@ -109,18 +109,17 @@ npm run serve          # serve out/ at http://localhost:3000
 The snapshots in `data/` are committed, so the site builds without calling any API.
 
 ```bash
-npm run fetch:all      # ZbudujKompa, CheapShark, Steam, then IsThereAnyDeal
+npm run fetch:all      # ZbudujKompa, CheapShark, then Steam
 ```
 
 ### Configuration
 
-| Name                   | Where                 | Purpose                                                                  |
-| ---------------------- | --------------------- | ------------------------------------------------------------------------ |
-| `ITAD_API_KEY`         | GitHub Actions secret | Optional IsThereAnyDeal key; without it the job skips and the UI says so |
-| `NEXT_PUBLIC_SITE_URL` | build environment     | Absolute address for canonical links and the sitemap                     |
-| `PATRONITE_URL`        | `src/lib/site.ts`     | Patronite page; the link appears only when it is set                     |
+| Name                   | Where             | Purpose                                              |
+| ---------------------- | ----------------- | ---------------------------------------------------- |
+| `NEXT_PUBLIC_SITE_URL` | build environment | Absolute address for canonical links and the sitemap |
+| `PATRONITE_URL`        | `src/lib/site.ts` | Patronite page; the link appears only when it is set |
 
-Key names are listed in [`.env.example`](.env.example); no value is ever committed.
+RigReady needs no API keys: every source is public.
 
 ---
 
@@ -131,7 +130,6 @@ Key names are listed in [`.env.example`](.env.example); no value is ever committ
 | [CheapShark API](https://apidocs.cheapshark.com) | Deals, store prices, all-time lows (USD)                      | Public, no key, descriptive User-Agent | Store links go through CheapShark's redirect                |
 | [Steam store](https://store.steampowered.com)    | Requirements, genres, cover art, prices in PLN, EUR, GBP, USD | Public, unofficial endpoints           | Requirements cached for seven days, one request every 1.6 s |
 | [ZbudujKompa](https://zbudujkompa.dawidolko.pl)  | CPU, GPU and memory catalogue with scores and Polish prices   | Own project, MIT                       | Copied with attribution at a pinned commit                  |
-| [IsThereAnyDeal](https://isthereanydeal.com)     | Regional price history (optional)                             | Free key `ITAD_API_KEY`                | Not connected yet; labelled on the site                     |
 
 The [`data.yml`](.github/workflows/data.yml) workflow runs the jobs **every six hours**, checks the snapshot shape, commits `data/` and starts a deploy. Every screen names its sources and the time of the last update.
 
@@ -187,7 +185,7 @@ RigReady-Platform-NextJS/
 ├── docs/readme/            Banner and screenshots for this README
 ├── lang/                   pl.json and en.json, every visible string
 ├── public/                 Icons, og-default.png, llms.txt, CNAME, a11y panel
-├── scripts/fetch/          One job per source: cheapshark, steam, zbudujkompa, itad
+├── scripts/fetch/          One job per source: cheapshark, steam, zbudujkompa
 ├── src/
 │   ├── app/(pl)/           Polish routes at /
 │   ├── app/(en)/en/        English routes at /en/

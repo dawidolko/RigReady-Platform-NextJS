@@ -41,8 +41,6 @@ export type Offer = {
 
 export type RegionalPrice = { final: number; initial: number; discount: number };
 
-export type HistoryLow = { price: number; shop: string | null; date: string | null };
-
 export type Game = {
   slug: string;
   gameId: string;
@@ -62,7 +60,6 @@ export type Game = {
   offers: Offer[];
   allTimeLow: { price: number; date: string } | null;
   regional: Partial<Record<Currency, RegionalPrice>>;
-  itadLows: Partial<Record<Currency, HistoryLow>> | null;
   minimum: Spec | null;
   recommended: Spec | null;
 };
@@ -100,6 +97,5 @@ export const EMPTY_BUILD: Build = { cpu: null, gpu: null, ramGb: null, storageGb
 export type SourceStatus = {
   name: string;
   url: string;
-  updatedAt: string | null;
-  connected: boolean;
+  updatedAt: string;
 };

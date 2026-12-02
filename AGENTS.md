@@ -6,7 +6,7 @@ PC game deals and all-time lows, checked against your own build: will it run, an
 
 - `npm run verify`: secret scan, typecheck, lint, formatting, language and unit tests, build
 - `npm run build && npm run serve`, then `npm run test:browser`: theme, state and axe tests
-- `npm run fetch:all`: refresh `data/` (needs network; `ITAD_API_KEY` optional)
+- `npm run fetch:all`: refresh `data/` (needs network, no API keys)
 - `npm run screenshots`: README screenshots and the 360 px overflow check (needs a served build)
 
 ## Rules

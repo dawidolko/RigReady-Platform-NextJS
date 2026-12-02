@@ -14,12 +14,10 @@ export function SourceNote({ locale, items }: { locale: Locale; items: SourceSta
     <ul className="faint flex flex-col gap-1 text-sm" role="list">
       {items.map((source) => (
         <li key={source.name}>
-          {source.connected && source.updatedAt
-            ? t('source.line', {
-                name: source.name,
-                date: formatDateTime(INTL_LOCALE[locale], source.updatedAt),
-              })
-            : t('source.notConnected', { name: source.name })}{' '}
+          {t('source.line', {
+            name: source.name,
+            date: formatDateTime(INTL_LOCALE[locale], source.updatedAt),
+          })}{' '}
           <a href={source.url} rel="noopener noreferrer">
             {new URL(source.url).hostname}
           </a>

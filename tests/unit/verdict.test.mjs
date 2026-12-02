@@ -92,7 +92,6 @@ test('the real snapshot assembles into games with requirements and CheapShark re
     read('deals.json'),
     read('steam.json'),
     read('steam-prices.json'),
-    read('itad.json'),
     catalogue,
   );
   assert.ok(games.length > 20);

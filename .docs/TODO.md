@@ -4,14 +4,14 @@ Work list for any coding agent or person. Read `AGENTS.md`, the README, [archite
 
 ## State (2026-12-01)
 
-Version 1.0.0-rc.2, live at https://rigready.dawidolko.pl over HTTPS. Built and checked: PL and EN pages with English slugs (`/games/`, `/my-rig/`, `/wishlist/`, `/sources/`, `/support/`, `/accessibility/`; English under `/en/`), redirects from the old Polish paths, hero with a photograph and live numbers, widgets, mobile drawer, section sidebar with scroll-spy, pagination, strict CSP with script hashes, CheapShark, Steam and ZbudujKompa jobs on a six-hour workflow. `npm run verify`, `npm run test:browser` (theme and state, axe in both themes, overflow at 320 to 1440 px, crawl) and `npm run lighthouse` pass. Lighthouse on the built site: desktop 100/100/100/100, mobile 96 to 97 performance and 100 in the other three. IsThereAnyDeal waits for `ITAD_API_KEY`.
+Version 1.0.0-rc.2, live at https://rigready.dawidolko.pl over HTTPS. Built and checked: PL and EN pages with English slugs (`/games/`, `/my-rig/`, `/wishlist/`, `/sources/`, `/support/`, `/accessibility/`; English under `/en/`), redirects from the old Polish paths, hero with a photograph and live numbers, widgets, mobile drawer, section sidebar with scroll-spy, pagination, strict CSP with script hashes, CheapShark, Steam and ZbudujKompa jobs on a six-hour workflow. `npm run verify`, `npm run test:browser` (theme and state, axe in both themes, overflow at 320 to 1440 px, crawl) and `npm run lighthouse` pass. Lighthouse on the built site: desktop 100/100/100/100, mobile 96 to 97 performance and 100 in the other three.
 
 ## Rules
 
 - Code, docs and commit messages in English, Conventional Commits, no AI trailers.
 - One multi-line header comment at the top of each source file, no comments inside function bodies.
 - Every visible string in `lang/pl.json` and `lang/en.json`, same keys.
-- Only real data from the sources in [data sources](data-sources.md). A source without its key is skipped cleanly and labelled "not connected yet" in the UI. Never commit or print a key.
+- Only real data from the sources in [data sources](data-sources.md); every source is public and keyless.
 - No new paid service, no account creation. Stage files by name, never force push, never skip a hook or weaken a test.
 - Photographs only with a licence that allows self-hosting, listed in `public/credits.json` and on the Sources page.
 
@@ -22,7 +22,6 @@ Version 1.0.0-rc.2, live at https://rigready.dawidolko.pl over HTTPS. Built and 
 
 ## Tasks
 
-- [ ] **ITAD key.** Set `ITAD_API_KEY` as an Actions secret to fill the regional history column; then add price history charts.
 - [ ] **Patronite.** Set `PATRONITE_URL` in `src/lib/site.ts` and add the `custom:` entry to `.github/FUNDING.yml` once the owner gives the address.
 - [ ] **ZbudujKompa link-in.** A "Check in RigReady" link from the configurator using `?cpu=&gpu=&ram=`.
 - [ ] **Tier table.** More parts in `src/lib/hardware/tiers.ts` as unread requirement lines show up in the snapshots.

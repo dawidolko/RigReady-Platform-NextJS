@@ -131,15 +131,10 @@ export function HomeWidgets({ locale }: { locale: Locale }) {
           <ul className="status-list" role="list">
             {status.map((source) => (
               <li key={source.name}>
-                <span
-                  className={`status-dot ${source.connected ? 'verdict-great' : 'verdict-unknown'}`}
-                  aria-hidden="true"
-                />
+                <span className="status-dot verdict-great" aria-hidden="true" />
                 <span className="font-semibold">{source.name}</span>
                 <span className="muted text-sm">
-                  {source.connected && source.updatedAt
-                    ? t('widgets.statusOk', { date: formatDateTime(intl, source.updatedAt) })
-                    : t('widgets.statusOff')}
+                  {t('widgets.statusOk', { date: formatDateTime(intl, source.updatedAt) })}
                 </span>
               </li>
             ))}

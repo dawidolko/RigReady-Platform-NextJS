@@ -251,13 +251,11 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
                 <th scope="col">{t('game.steamNow')}</th>
                 <th scope="col">{t('game.retail')}</th>
                 <th scope="col">{t('game.saving')}</th>
-                <th scope="col">{t('game.historyLow')}</th>
               </tr>
             </thead>
             <tbody>
               {CURRENCIES.map((currency) => {
                 const price = game.regional[currency];
-                const low = game.itadLows?.[currency];
                 return (
                   <tr key={currency}>
                     <th scope="row" className="num">
@@ -272,26 +270,18 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
                     <td className="num">
                       {price ? (price.discount > 0 ? `-${price.discount}%` : '0%') : ''}
                     </td>
-                    <td className="num">
-                      {low ? (
-                        formatMoney(intl, currency, low.price)
-                      ) : (
-                        <span className="faint">{t('game.itadMissing')}</span>
-                      )}
-                    </td>
                   </tr>
                 );
               })}
             </tbody>
           </table>
         </div>
-        {!sources.itad.connected ? <p className="faint text-sm">{t('game.itadNote')}</p> : null}
       </section>
 
       <div id="sources" tabIndex={-1}>
         <SourceNote
           locale={locale}
-          items={[sources.cheapshark, sources.steam, sources.zbudujkompa, sources.itad]}
+          items={[sources.cheapshark, sources.steam, sources.zbudujkompa]}
         />
       </div>
     </PageLayout>

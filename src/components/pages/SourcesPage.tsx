@@ -29,14 +29,10 @@ const ENTRIES: { key: keyof typeof sources; what: MessageKey; terms: MessageKey 
   { key: 'cheapshark', what: 'sources.cheapsharkWhat', terms: 'sources.cheapsharkTerms' },
   { key: 'steam', what: 'sources.steamWhat', terms: 'sources.steamTerms' },
   { key: 'zbudujkompa', what: 'sources.zkWhat', terms: 'sources.zkTerms' },
-  { key: 'itad', what: 'sources.itadWhat', terms: 'sources.itadTerms' },
 ];
 
 function Updated({ locale, source }: { locale: Locale; source: SourceStatus }) {
   const t = translator(locale);
-  if (!source.connected || !source.updatedAt) {
-    return <p className="font-semibold text-[var(--ok)]">{t('sources.notConnected')}</p>;
-  }
   return (
     <p className="muted text-sm">
       {t('sources.updated', { date: formatDateTime(INTL_LOCALE[locale], source.updatedAt) })}
@@ -80,12 +76,10 @@ export function SourcesPage({ locale }: { locale: Locale }) {
               contentUrl: `${REPOSITORY_URL}/tree/main/data`,
             },
           ],
-          isBasedOn: ENTRIES.filter((entry) => sources[entry.key].connected).map(
-            (entry) => sources[entry.key].url,
-          ),
+          isBasedOn: ENTRIES.map((entry) => sources[entry.key].url),
         }}
       />
-      <ul id="data" tabIndex={-1} className="grid gap-5 md:grid-cols-2" role="list">
+      <ul id="data" tabIndex={-1} className="grid gap-5 md:grid-cols-2 xl:grid-cols-3" role="list">
         {ENTRIES.map((entry) => {
           const source = sources[entry.key];
           return (
