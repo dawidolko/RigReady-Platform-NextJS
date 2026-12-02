@@ -1426,10 +1426,8 @@ body::after {
 .eyebrow {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--accent);
 }
 
@@ -1766,5 +1764,66 @@ body::after {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem 1.5rem;
+  }
+}
+
+.carousel {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.carousel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.carousel-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.carousel-buttons .icon-btn {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.carousel-buttons .icon-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.carousel-track {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0.25rem;
+  scrollbar-width: thin;
+  border-radius: 1rem;
+}
+
+.carousel-track > ul {
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.25rem 0.25rem 1rem;
+  list-style: none;
+}
+
+.carousel-item {
+  flex: 0 0 min(78%, 17.5rem);
+  display: flex;
+  scroll-snap-align: start;
+}
+
+.carousel-item > * {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .carousel-track {
+    scroll-behavior: smooth;
   }
 }

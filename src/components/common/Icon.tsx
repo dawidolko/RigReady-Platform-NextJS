@@ -24,7 +24,9 @@ export type IconName =
   | 'clock'
   | 'tag'
   | 'menu'
-  | 'close';
+  | 'close'
+  | 'chevronLeft'
+  | 'chevronRight';
 
 const paths: Record<IconName, React.ReactNode> = {
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
@@ -37,6 +39,8 @@ const paths: Record<IconName, React.ReactNode> = {
     </>
   ),
   cross: <path d="M6.5 6.5l11 11M17.5 6.5l-11 11" />,
+  chevronLeft: <path d="M15 5l-7 7 7 7" />,
+  chevronRight: <path d="M9 5l7 7-7 7" />,
   question: (
     <>
       <path d="M9.2 9a3 3 0 015.6 1.4c0 2-2.8 2.4-2.8 4.1" />

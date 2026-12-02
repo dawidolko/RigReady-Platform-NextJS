@@ -3,7 +3,8 @@
  *
  * For each page, theme and width from 320 to 1440 px it checks that the page
  * has no horizontal scroll and that every absolutely or fixed positioned
- * element lies inside the viewport horizontally. It also opens the mobile
+ * element lies inside the viewport horizontally (items inside a slider track
+ * are clipped by the track, which itself must fit). It also opens the mobile
  * drawer and checks that Escape closes it and returns focus to its button.
  *
  *   npm run build && npm run serve
@@ -52,6 +53,7 @@ const measure = () => {
     const box = element.getBoundingClientRect();
     if (box.width <= 1 || box.height <= 1) continue;
     if (element.closest('.visually-hidden, .skip-link, [aria-hidden="true"]')) continue;
+    if (element.closest('.carousel-track')) continue;
     if (box.left < -1 || box.right > width + 1) {
       problems.push(
         `${element.tagName.toLowerCase()}.${String(element.className).slice(0, 40)} ${Math.round(box.left)}..${Math.round(box.right)}`,
@@ -129,7 +131,7 @@ for (const theme of ['light', 'dark']) {
   await page.goto(`${BASE}/en/`, { waitUntil: 'networkidle' });
   await page.getByRole('button', { name: 'Next page' }).click();
   const paged = page.url().includes('page=2');
-  const cards = await page.locator('.deal-card').count();
+  const cards = await page.locator('#deals .deal-card').count();
   report('pagination moves to page 2 and keeps it in the address', paged && cards === 12);
   await page.goto(`${BASE}/en/sources/`, { waitUntil: 'networkidle' });
   await page.locator('#credits').scrollIntoViewIfNeeded();

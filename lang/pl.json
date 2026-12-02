@@ -378,5 +378,11 @@
   "a11y.eyebrow": "WCAG 2.2 AA",
   "support.eyebrow": "Projekt otwarty i darmowy",
   "wishlist.eyebrow": "Zapisane gry",
-  "sources.eyebrow": "Skąd są dane"
+  "sources.eyebrow": "Skąd są dane",
+  "picks.eyebrow": "Wybrane dla Twojego komputera",
+  "picks.title": "Najlepsze okazje, które u Ciebie pójdą",
+  "picks.lead": "Najgłębsze przeceny wśród gier, które Twój zestaw uruchomi. Przewijaj strzałkami, palcem albo klawiszami.",
+  "picks.label": "Najlepsze okazje, przewijana lista",
+  "carousel.prev": "Poprzednie",
+  "carousel.next": "Następne"
 }

@@ -8,9 +8,11 @@ import { SourceNote } from '@/components/common/SourceNote';
 import { DealExplorer } from '@/components/deals/DealExplorer';
 import { Hero } from '@/components/hero/Hero';
 import { HomeSections } from '@/components/home/HomeSections';
+import { DealCarousel } from '@/components/home/DealCarousel';
 import { HomeWidgets } from '@/components/home/HomeWidgets';
 import { games, sources, stores } from '@/lib/data';
 import { translator } from '@/lib/i18n';
+import { bestOffer } from '@/lib/price';
 import { PAGES, type Locale } from '@/lib/routes';
 import { absolute, pageMetadata } from '@/lib/seo';
 import { AUTHOR, AUTHOR_URL, SITE_NAME } from '@/lib/site';
@@ -65,6 +67,12 @@ export function HomePage({ locale }: { locale: Locale }) {
           }}
         />
         <Hero locale={locale} />
+        <DealCarousel
+          games={[...games]
+            .sort((a, b) => (bestOffer(b)?.savings ?? 0) - (bestOffer(a)?.savings ?? 0))
+            .slice(0, 36)
+            .map(toSummary)}
+        />
         <HomeWidgets locale={locale} />
         <section id="deals" aria-labelledby="deals-title" className="space-y-6">
           <div className="section-head">

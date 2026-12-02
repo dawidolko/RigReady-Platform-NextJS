@@ -378,5 +378,11 @@
   "a11y.eyebrow": "WCAG 2.2 AA",
   "support.eyebrow": "Free and open project",
   "wishlist.eyebrow": "Saved games",
-  "sources.eyebrow": "Where the data comes from"
+  "sources.eyebrow": "Where the data comes from",
+  "picks.eyebrow": "Picked for your PC",
+  "picks.title": "The best deals your PC will run",
+  "picks.lead": "The deepest discounts among games your build can run. Scroll with the arrows, a swipe or the keyboard.",
+  "picks.label": "Best deals, scrollable list",
+  "carousel.prev": "Previous",
+  "carousel.next": "Next"
 }
