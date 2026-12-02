@@ -25,6 +25,7 @@ export function SupportPage({ locale }: { locale: Locale }) {
     <PageLayout
       locale={locale}
       title={t('support.pageTitle')}
+      eyebrow={t('support.eyebrow')}
       lead={t('support.lead')}
       next={['home', 'sources', 'accessibility']}
       sections={[

@@ -32,7 +32,10 @@ export function HomeSections({ locale }: { locale: Locale }) {
       <div className="band">
         <div className="shell space-y-10 py-12">
           <section aria-labelledby="steps-title" className="space-y-6">
-            <h2 id="steps-title">{t('steps.title')}</h2>
+            <div className="section-head">
+              <p className="eyebrow">{t('steps.eyebrow')}</p>
+              <h2 id="steps-title">{t('steps.title')}</h2>
+            </div>
             <ol className="steps" role="list">
               {STEPS.map((step, index) => (
                 <li key={step.title} className="glass p-5">
@@ -47,7 +50,10 @@ export function HomeSections({ locale }: { locale: Locale }) {
             </ol>
           </section>
           <section aria-labelledby="who-title" className="space-y-4">
-            <h2 id="who-title">{t('who.title')}</h2>
+            <div className="section-head">
+              <p className="eyebrow">{t('who.eyebrow')}</p>
+              <h2 id="who-title">{t('who.title')}</h2>
+            </div>
             <ul className="who" role="list">
               {WHO.map((key) => (
                 <li key={key}>
@@ -60,8 +66,11 @@ export function HomeSections({ locale }: { locale: Locale }) {
         </div>
       </div>
 
-      <section aria-labelledby="faq-title" className="shell space-y-4">
-        <h2 id="faq-title">{t('faq.title')}</h2>
+      <section aria-labelledby="faq-title" className="shell space-y-6 py-4">
+        <div className="section-head">
+          <p className="eyebrow">{t('faq.eyebrow')}</p>
+          <h2 id="faq-title">{t('faq.title')}</h2>
+        </div>
         <div className="faq">
           {FAQ.map((item) => (
             <details key={item.q} className="glass">

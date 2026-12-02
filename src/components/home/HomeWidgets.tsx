@@ -53,8 +53,12 @@ export function HomeWidgets({ locale }: { locale: Locale }) {
   const status = Object.values(sources);
 
   return (
-    <section aria-labelledby="widgets-title" className="space-y-4">
-      <h2 id="widgets-title">{t('widgets.title')}</h2>
+    <section aria-labelledby="widgets-title" className="space-y-6">
+      <div className="section-head">
+        <p className="eyebrow">{t('widgets.eyebrow')}</p>
+        <h2 id="widgets-title">{t('widgets.title')}</h2>
+        <p className="muted prose-measure">{t('widgets.lead')}</p>
+      </div>
       <div className="widget-grid">
         <article className="glass widget" aria-labelledby="w-top">
           <h3 id="w-top">{t('widgets.top')}</h3>

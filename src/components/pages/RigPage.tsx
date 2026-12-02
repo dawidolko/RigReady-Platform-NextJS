@@ -32,6 +32,7 @@ export function RigPage({ locale }: { locale: Locale }) {
     <PageLayout
       locale={locale}
       title={t('rig.title')}
+      eyebrow={t('rig.eyebrow')}
       lead={t('rig.lead')}
       updated={sources.zbudujkompa.updatedAt}
       next={['home', 'wishlist', 'sources']}

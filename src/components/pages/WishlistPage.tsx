@@ -28,6 +28,7 @@ export function WishlistPage({ locale }: { locale: Locale }) {
     <PageLayout
       locale={locale}
       title={t('wishlist.title')}
+      eyebrow={t('wishlist.eyebrow')}
       lead={t('wishlist.lead')}
       updated={sources.cheapshark.updatedAt}
       next={['home', 'rig', 'sources']}

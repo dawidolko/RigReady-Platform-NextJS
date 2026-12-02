@@ -23,6 +23,7 @@ const NEXT_KEY: Record<PageKey, { label: MessageKey; text: MessageKey }> = {
 export function PageLayout({
   locale,
   title,
+  eyebrow,
   lead,
   updated,
   sections,
@@ -32,6 +33,7 @@ export function PageLayout({
 }: {
   locale: Locale;
   title?: string;
+  eyebrow?: string;
   lead?: string;
   updated?: string | null;
   sections: SectionLink[];
@@ -44,18 +46,22 @@ export function PageLayout({
     <div className="shell space-y-8 pt-6 sm:pt-10">
       {before}
       {title ? (
-        <header className="page-header space-y-3">
-          <h1 id="page-title">{title}</h1>
-          {lead ? <p className="muted prose-measure text-lg">{lead}</p> : null}
-          {updated ? (
-            <p className="faint text-sm">
-              {t('page.updated', { date: formatDateTime(INTL_LOCALE[locale], updated) })}
-            </p>
-          ) : null}
+        <header className="page-hero">
+          <div className="page-hero-copy">
+            <p className="eyebrow">{eyebrow ?? t('page.eyebrow')}</p>
+            <h1 id="page-title">{title}</h1>
+            {lead ? <p className="page-hero-lead prose-measure">{lead}</p> : null}
+            {updated ? (
+              <p className="page-hero-meta">
+                <span className="live-dot" aria-hidden="true" />
+                {t('page.updated', { date: formatDateTime(INTL_LOCALE[locale], updated) })}
+              </p>
+            ) : null}
+          </div>
         </header>
       ) : null}
-      <div className="page-grid">
-        <SectionNav items={sections} />
+      <div className={sections.length > 2 ? 'page-grid' : 'page-grid page-grid-single'}>
+        {sections.length > 2 ? <SectionNav items={sections} /> : null}
         <div className="page-content min-w-0 space-y-10">{children}</div>
       </div>
       <section aria-labelledby="next-title" className="next-steps space-y-4">
