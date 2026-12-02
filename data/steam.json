@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-02T15:12:54.792Z",
+  "updatedAt": "2026-12-02T17:14:20.399Z",
   "apps": {
     "3170": {
       "appId": "3170",
@@ -13,9 +13,18 @@
         "Strategy"
       ],
       "releaseDate": "Nov 19, 2009",
+      "releaseIso": "2009-11-19",
       "developers": [
         "Katauri Interactive"
       ],
+      "shortDescription": "King’s Bounty: Armored Princess builds on the foundation of The Legend, expanding the classic formula with deeper turn-based tactics, a huge hand-crafted world, and new mechanics that change how you approach battles and progression.",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "King’s Bounty: Armored Princess rozwija fundamenty The Legend, poszerzając klasyczną formułę o głębszą taktykę turową, ogromny ręcznie zaprojektowany świat oraz nowe mechaniki, które zmieniają podejście do bitew i rozwoju."
+      },
       "minimum": {
         "os": "Windows XP/Vista",
         "processor": "2.6GHz",
@@ -30,7 +39,7 @@
         "graphics": "nVidia GeForce 7950GT with 512 MB or equivalent ATI",
         "storage": "5.5 GB of free space"
       },
-      "fetchedAt": "2026-12-02T15:12:16.461Z"
+      "fetchedAt": "2026-12-02T17:12:56.591Z"
     },
     "3900": {
       "appId": "3900",
@@ -40,12 +49,20 @@
         "Strategy"
       ],
       "releaseDate": "Oct 25, 2006",
+      "releaseIso": "2006-10-25",
       "developers": [
         "Firaxis Games"
       ],
+      "shortDescription": "With over 6 million units sold and unprecedented critical acclaim from fans and press around the world, Sid Meier's Civilization is recognized as one of the greatest PC game franchises of all-time. Now, Sid Meier and Firaxis Games will take this incredibly fun and addictive game to new heights by adding new ways to play and win, new...",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "6 milionów egzemplarzy sprzedanych na całym świecie i niezwykle wysokie oceny prasy — Sid Meier's Civilization to jedna z najsłynniejszych serii gier na PC wszech czasów. Teraz Sid Meier i Firaxis Games rozszerzą tę niesamowicie wciągającą grę, dodając nowe sposoby gry i warunki zwycięstwa, nowe narzędzia do zarządzania i rozwoju Twojej..."
+      },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:58:18.696Z"
+      "fetchedAt": "2026-12-02T17:00:22.571Z"
     },
     "6850": {
       "appId": "6850",
@@ -55,12 +72,20 @@
         "Action"
       ],
       "releaseDate": "Mar 15, 2007",
+      "releaseIso": "2007-03-15",
       "developers": [
         "Io-Interactive A/S"
       ],
+      "shortDescription": "Enter the realm of a retired assassin, forced back into action by treason. You may be a hired killer but you still have a sense of loyalty and justice. Visit the dark recesses of a world corrupted by crime, greed, degradation and dishonor. And a past that catches up with you.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": null
+      },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:47.545Z"
+      "fetchedAt": "2026-12-02T17:03:13.465Z"
     },
     "8870": {
       "appId": "8870",
@@ -70,10 +95,18 @@
         "Action"
       ],
       "releaseDate": "Mar 25, 2013",
+      "releaseIso": "2013-03-25",
       "developers": [
         "Irrational Games",
         "Virtual Programming (Linux)"
       ],
+      "shortDescription": "Indebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows Vista Service Pack 2 32-bit",
         "processor": "Intel Core 2 DUO 2.4 GHz / AMD Athlon X2 2.7 GHz",
@@ -88,7 +121,7 @@
         "storage": "30 GB free",
         "graphics": "DirectX11 Compatible, AMD Radeon HD 6950 / NVIDIA GeForce GTX 560"
       },
-      "fetchedAt": "2026-12-01T16:59:17.918Z"
+      "fetchedAt": "2026-12-02T17:02:14.527Z"
     },
     "8930": {
       "appId": "8930",
@@ -98,11 +131,19 @@
         "Strategy"
       ],
       "releaseDate": "Sep 21, 2010",
+      "releaseIso": "2010-09-21",
       "developers": [
         "Firaxis Games",
         "Aspyr (Mac)",
         "Aspyr (Linux)"
       ],
+      "shortDescription": "Create, discover, and download new player-created maps, scenarios, interfaces, and more!",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows Vista SP2/ Windows 7",
         "processor": "Intel Core 2 Duo 1.8 GHz or AMD Athlon X2 64 2.0 GHz",
@@ -119,7 +160,7 @@
         "directx": "DirectX version 11",
         "storage": "8 GB Free"
       },
-      "fetchedAt": "2026-12-01T16:58:33.817Z"
+      "fetchedAt": "2026-12-02T17:00:48.602Z"
     },
     "11200": {
       "appId": "11200",
@@ -129,9 +170,17 @@
         "Action"
       ],
       "releaseDate": "Nov 14, 2007",
+      "releaseIso": "2007-11-14",
       "developers": [
         "Frozenbyte"
       ],
+      "shortDescription": "Surviving is only half the game. The award-winning atmosphere and gameplay mechanics of the original Shadowgrounds make a triumphant return in this spin off/sequel armed with a slick new feature set! Shadowgrounds Survivor tells the story of the last remaining humans on Jupiter's moon Ganymede, where the alien onslaught is in full force.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Przetrwanie to tylko połowa gry.Pierwsza część Shadowgrounds została doceniona za atmosferę i mechanikę rozgrywki. Oto wielki powrót tej gry w ramach kontynuacji uzbrojonej w zmyślny zestaw nowych funkcji!Shadowgrounds Survivor opowiada historię ostatnich ludzi na księżycu Jowisza Ganimedzie, gdzie Obcy przeprowadzają rzeź na pełną skalę."
+      },
       "minimum": {
         "processor": "1.5 GHz Processor (2.0 GHz+ recommended)",
         "memory": "512 MB RAM (1024 MB RAM recommended)",
@@ -140,7 +189,7 @@
         "storage": "1 GB Hard Drive space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T15:12:48.208Z"
+      "fetchedAt": "2026-12-02T17:14:07.691Z"
     },
     "15320": {
       "appId": "15320",
@@ -150,9 +199,17 @@
         "Simulation"
       ],
       "releaseDate": "Jun 13, 2008",
+      "releaseIso": "2008-06-13",
       "developers": [
         "1C: Maddox Games"
       ],
+      "shortDescription": "Il-2 1946 includes all of the original IL-2 series content: IL-2 Sturmovik: Forgotten Battles, Ace Expansion Pack, Pacific Fighters and alternate histry campaigns of year 1946. What was years ago began as a one-aircraft study sim is now an astonishing anthology, with a whopping 229 flyable aircraft and over 300 aircraft total!",
+      "pl": {
+        "genres": [
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP/2000 (only)",
         "processor": "Pentium III or AMD Athlon 1 GHz (Pentium 4 2.4 GHz recommended)",
@@ -162,7 +219,7 @@
         "storage": "1.1+ GB"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T15:12:53.191Z"
+      "fetchedAt": "2026-12-02T17:14:18.798Z"
     },
     "20920": {
       "appId": "20920",
@@ -172,9 +229,17 @@
         "RPG"
       ],
       "releaseDate": "Apr 16, 2012",
+      "releaseIso": "2012-04-16",
       "developers": [
         "CD PROJEKT RED"
       ],
+      "shortDescription": "A time of untold chaos has come. Mighty forces clash behind the scenes in a struggle for power and influence. The Northern Kingdoms mobilize for war. But armies on the march are not enough to stop a bloody conspiracy...",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": "Nadeszły czasy niewyobrażalnego chaosu. Potężne siły toczą zakulisową walkę o władzę i wpływy. Królestwa Północy szykują się do wojny, jednak zbrojne armie to za mało, by udaremnić krwawy spisek."
+      },
       "minimum": {
         "os": "Windows XP/Vista/7",
         "processor": "Intel 2.2 GHz Dual-Core or AMD 2.5 GHz Dual-Core",
@@ -191,7 +256,7 @@
         "directx": "DirectX 9.29 has to be installed.",
         "storage": "25GB"
       },
-      "fetchedAt": "2026-12-02T15:12:31.532Z"
+      "fetchedAt": "2026-12-02T17:13:30.369Z"
     },
     "42140": {
       "appId": "42140",
@@ -203,9 +268,19 @@
         "Indie"
       ],
       "releaseDate": "May 31, 2011",
+      "releaseIso": "2011-05-31",
       "developers": [
         "Fatshark"
       ],
+      "shortDescription": "All new DLC, Retro Fever, Now Available!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Całkowicie nowe DLC, Retro Fever, już dostępne!"
+      },
       "minimum": {
         "os": "Windows Vista / Windows 7",
         "processor": "Dual Core 2.4GHz processor",
@@ -215,7 +290,7 @@
         "directx": "Direct3D 11"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T15:12:38.199Z"
+      "fetchedAt": "2026-12-02T17:13:45.311Z"
     },
     "46510": {
       "appId": "46510",
@@ -225,9 +300,17 @@
         "Adventure"
       ],
       "releaseDate": "May 19, 2011",
+      "releaseIso": "2011-05-19",
       "developers": [
         "Microids"
       ],
+      "shortDescription": "Having searched Eastern and Western Europe for a missing heir, Kate Walker finally completed her long and arduous journey, obtaining the signature of Hans Voralberg and closing the automaton factory buyout.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP/Vista/7/10",
         "processor": "1.5GHz CPU",
@@ -237,7 +320,7 @@
         "directx": "9.0c"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:04.363Z"
+      "fetchedAt": "2026-12-02T17:01:48.592Z"
     },
     "49520": {
       "appId": "49520",
@@ -248,11 +331,20 @@
         "RPG"
       ],
       "releaseDate": "Sep 17, 2012",
+      "releaseIso": "2012-09-17",
       "developers": [
         "Gearbox Software",
         "Aspyr (Mac)",
         "Aspyr (Linux)"
       ],
+      "shortDescription": "The Ultimate Vault Hunter’s Upgrade lets you get the most out of the Borderlands 2 experience.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP SP3",
         "processor": "2.4 GHz Dual Core Processor",
@@ -269,7 +361,7 @@
         "graphics": "512MB",
         "notes": "Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include Steam Client, DirectX 9, Microsoft .NET 4 Framework, Visual C++ Redistributable 2005, Visual C++ Redistributable 2008, Visual C++ Redistributable 2010, and AMD CPU Drivers (XP Only/AMD Only)"
       },
-      "fetchedAt": "2026-12-01T16:59:06.299Z"
+      "fetchedAt": "2026-12-02T17:01:52.325Z"
     },
     "64000": {
       "appId": "64000",
@@ -279,9 +371,17 @@
         "Strategy"
       ],
       "releaseDate": "Feb 24, 2011",
+      "releaseIso": "2011-02-24",
       "developers": [
         "Digitalmindsoft"
       ],
+      "shortDescription": "Men of War: Assault Squad delivers a deeply tactical WWII experience, blending large-scale strategy with intense, hands-on combat. Fight across multiple fronts – from European countryside to Pacific jungles and command every unit and every bullet on the battlefield.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "Men of War: Assault Squad zapewnia taktyczne doświadczenie II wojny światowej, łącząc strategię na dużą skalę z intensywną walką. Walcz na wielu frontach – od Europy po Pacyfik – i kontroluj każdą jednostkę i każdy pocisk."
+      },
       "minimum": {
         "os": "Windows XP/Vista/7",
         "processor": "2.6GHz Processor or higher",
@@ -291,7 +391,7 @@
         "storage": "4GB"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:43.838Z"
+      "fetchedAt": "2026-12-02T17:03:06.134Z"
     },
     "200510": {
       "appId": "200510",
@@ -301,10 +401,18 @@
         "Strategy"
       ],
       "releaseDate": "Oct 8, 2012",
+      "releaseIso": "2012-10-08",
       "developers": [
         "Firaxis Games",
         "Feral Interactive (Linux)"
       ],
+      "shortDescription": "The XCOM: Enemy Unknown - Slingshot Pack is Now Available!",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows Vista",
         "processor": "2 GHz Dual Core",
@@ -323,7 +431,7 @@
         "storage": "20 GB HD space",
         "notes": "Broadband Internet connection"
       },
-      "fetchedAt": "2026-12-01T16:59:11.929Z"
+      "fetchedAt": "2026-12-02T17:02:03.438Z"
     },
     "204120": {
       "appId": "204120",
@@ -333,9 +441,17 @@
         "Adventure"
       ],
       "releaseDate": "Jan 5, 2012",
+      "releaseIso": "2012-01-05",
       "developers": [
         "Traveller's Tales"
       ],
+      "shortDescription": "LEGO Harry Potter: Years 5-7 takes players through Harry Potter's heroic adventures in the Muggle and wizarding worlds.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": "LEGO Harry Potter: Years 5-7 zabiera graczy do światów mugoli i czarodziejów, gdzie odbywają się heroiczne przygody Harry'ego Pottera."
+      },
       "minimum": {
         "os": "Windows XP SP3 Vista or Windows 7",
         "processor": "Dual Core CPU @ 2GHz (Pentium D or better)",
@@ -344,7 +460,7 @@
         "graphics": "Shader Model 3 graphics card (NVIDIA GeForce 6800, 7800, 8xxx or better; ATI X1950 or better)"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:49.413Z"
+      "fetchedAt": "2026-12-02T17:03:17.208Z"
     },
     "209190": {
       "appId": "209190",
@@ -355,9 +471,18 @@
         "Indie"
       ],
       "releaseDate": "Nov 28, 2012",
+      "releaseIso": "2012-11-28",
       "developers": [
         "Curve Studios"
       ],
+      "shortDescription": "Armed with only your wits and a pair of Stealthing Goggles, it’s your job to sneak your way through a deadly facility that’s determined to extinguish your fragile little life.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP SP2 or better, Vista, Win7",
         "processor": "Dual Core 2.5Ghz",
@@ -369,7 +494,7 @@
       "recommended": {
         "notes": "Broadband Internet connection"
       },
-      "fetchedAt": "2026-12-01T16:59:02.477Z"
+      "fetchedAt": "2026-12-02T17:01:44.941Z"
     },
     "218680": {
       "appId": "218680",
@@ -381,9 +506,19 @@
         "Strategy"
       ],
       "releaseDate": "Nov 19, 2012",
+      "releaseIso": "2012-11-19",
       "developers": [
         "5th Cell Media"
       ],
+      "shortDescription": "The best-selling, award-winning franchise is back – on your home PC in gorgeous HD for the first time.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Strategie"
+        ],
+        "shortDescription": "Najlepiej sprzedająca się, nagradzana seria powraca – po raz pierwszy na Twoim domowym komputerze w zachwycającej jakości HD."
+      },
       "minimum": {
         "os": "Windows XP or higher",
         "processor": "AMD Atholon 64 X2 Dual-Core 4000+ or better / Intel Core 2 Duo Processor 2.0GHz or better",
@@ -394,7 +529,7 @@
         "notes": "Broadband Internet connection"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T15:12:39.868Z"
+      "fetchedAt": "2026-12-02T17:13:48.973Z"
     },
     "219910": {
       "appId": "219910",
@@ -405,9 +540,18 @@
         "Indie"
       ],
       "releaseDate": "Oct 16, 2012",
+      "releaseIso": "2012-10-16",
       "developers": [
         "Daedalic Entertainment"
       ],
+      "shortDescription": "From the creators of the award winning games “The Whispered World” and “Deponia” comes this extraordinary game Edna & Harvey: Harvey's New Eyes.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows Vista/7",
         "processor": "2GHz (Single Core) or 1,8GHz (Dual Core)",
@@ -422,7 +566,7 @@
         "graphics": "ATI Radeon HD 4500 Series, Geforce 9400 GT or higher",
         "storage": "1100 MB HD space"
       },
-      "fetchedAt": "2026-12-02T15:12:19.818Z"
+      "fetchedAt": "2026-12-02T17:13:04.161Z"
     },
     "222880": {
       "appId": "222880",
@@ -434,9 +578,19 @@
         "Strategy"
       ],
       "releaseDate": "Jan 22, 2014",
+      "releaseIso": "2014-01-22",
       "developers": [
         "New World Interactive"
       ],
+      "shortDescription": "Take to the streets for intense close quarters combat, where a team's survival depends upon securing crucial strongholds and destroying enemy supply in this multiplayer and cooperative Source Engine based experience.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core 2 Duo E6600 or AMD Phenom X3 8750 processor or better",
@@ -450,7 +604,7 @@
         "graphics": "Video card 2048 MB or more",
         "storage": "10 GB HD space on a SSD"
       },
-      "fetchedAt": "2026-12-01T16:59:51.254Z"
+      "fetchedAt": "2026-12-02T17:03:20.967Z"
     },
     "234270": {
       "appId": "234270",
@@ -462,9 +616,19 @@
         "Indie"
       ],
       "releaseDate": "Aug 15, 2017",
+      "releaseIso": "2017-08-15",
       "developers": [
         "Daedalic Entertainment"
       ],
+      "shortDescription": "12th century, England: In a time of poverty and war, a small town begins the construction of a cathedral to claim wealth and safety for its people. In their struggle to survive, lives and destinies intertwine. Based on Ken Follett's world-bestseller ‘The Pillars of the Earth’.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Anglia, XII wiek: w czasach wojen i wszechobecnego ubóstwa małe miasteczko rozpoczyna budowę katedry, mającej zapewnić mieszkańcom dobrobyt i bezpieczeństwo. Gra, oparta na światowym bestsellerze Kena Folletta \"Filary Ziemi\", podzielona została na trzy części."
+      },
       "minimum": {
         "os": "Win 7, 8, 10, 32/64-bit",
         "processor": "2.8 Ghz Dual Core CPU",
@@ -481,7 +645,7 @@
         "directx": "Version 9.0",
         "storage": "13500 MB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:14.777Z"
+      "fetchedAt": "2026-12-02T17:12:51.802Z"
     },
     "235540": {
       "appId": "235540",
@@ -492,9 +656,18 @@
         "Indie"
       ],
       "releaseDate": "Oct 23, 2015",
+      "releaseIso": "2015-10-23",
       "developers": [
         "Fatshark"
       ],
+      "shortDescription": "Vermintide is an epic co-operative action combat adventure set in the End Times of the iconic Warhammer Fantasy world.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 64-bit, Windows 8/8.1 64-bit, Windows 10 64-bit*",
         "processor": "Intel Core2 Quad Q9500 @ 2.83GHz or AMD Phenom II X4 940",
@@ -513,7 +686,7 @@
         "storage": "30 GB available space",
         "notes": "*WARNING: 32-bit OS is NOT officially supported at this time"
       },
-      "fetchedAt": "2026-12-02T15:12:33.201Z"
+      "fetchedAt": "2026-12-02T17:13:34.054Z"
     },
     "238010": {
       "appId": "238010",
@@ -524,9 +697,18 @@
         "RPG"
       ],
       "releaseDate": "Oct 25, 2013",
+      "releaseIso": "2013-10-25",
       "developers": [
         "Eidos Montreal"
       ],
+      "shortDescription": "You play Adam Jensen, an ex-SWAT specialist who's been handpicked to oversee the defensive needs of one of America's most experimental biotechnology firms. When a black ops team breaks in and kills the very scientists you were hired to protect, everything you thought you knew about your job changes.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP, Windows Vista, Windows 7 or Windows 8",
         "processor": "2 GHz dual core",
@@ -543,7 +725,7 @@
         "directx": "Version 9.0c",
         "storage": "17 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:28.015Z"
+      "fetchedAt": "2026-12-02T17:00:37.262Z"
     },
     "241600": {
       "appId": "241600",
@@ -556,9 +738,20 @@
         "RPG"
       ],
       "releaseDate": "Jun 27, 2013",
+      "releaseIso": "2013-06-27",
       "developers": [
         "Cellar Door Games"
       ],
+      "shortDescription": "Rogue Legacy is a genealogical rogue-\"LITE\" where anyone can be a hero. Each time you die, your child will succeed you. Every child is unique. One child might be colorblind, another might be a dwarf with vertigo. But that's OK, because no one is perfect, and you don't have to be to succeed.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Rogue Legacy to genealogiczna gra „rogue-LITE”, w której każdy może być bohaterem. Kiedy giniesz w grze, zastępuje cię dziecko-spadkobierca. Każde dziecko jest wyjątkowe. Jedno może być daltonistą, inne mieć zawroty głowy, a jeszcze inne może nawet być karłem."
+      },
       "minimum": {
         "os": "Windows XP/Vista/7",
         "processor": "1.6 Ghz",
@@ -577,7 +770,7 @@
         "storage": "400 MB HD space",
         "notes": "Only available in desktop mode for Windows 8."
       },
-      "fetchedAt": "2026-12-01T16:58:56.764Z"
+      "fetchedAt": "2026-12-02T17:01:33.811Z"
     },
     "242110": {
       "appId": "242110",
@@ -590,9 +783,20 @@
         "Racing"
       ],
       "releaseDate": "Jun 24, 2013",
+      "releaseIso": "2013-06-24",
       "developers": [
         "Hello Games"
       ],
+      "shortDescription": "Joe Danger, the world’s most determined stuntman, returns to embark on a death-defying thrill-ride across the set of the greatest blockbuster movie ever made. Across 100 crazy levels he’ll chase crooks by police bike, destroy laser-firing robots with a stolen jetpack, escape giant boulders in a minecart, time-travel to punch dinosaurs...",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne",
+          "Wyścigowe"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 (32/64-bit)/Vista/XP",
         "processor": "2.0Ghz Dual core processor",
@@ -608,7 +812,7 @@
         "storage": "2 GB HD space",
         "notes": "Microsoft Xbox 360 Controller or Direct Input compatible controller"
       },
-      "fetchedAt": "2026-12-01T16:58:35.743Z"
+      "fetchedAt": "2026-12-02T17:00:52.387Z"
     },
     "244160": {
       "appId": "244160",
@@ -619,10 +823,19 @@
         "Strategy"
       ],
       "releaseDate": "Feb 25, 2015",
+      "releaseIso": "2015-02-25",
       "developers": [
         "Gearbox Software",
         "Aspyr (Mac)"
       ],
+      "shortDescription": "Experience the epic space strategy games that redefined the RTS genre. Control your fleet and build an armada across more than 30 single-player missions. Choose unit types, fleet formations and flight tactics for each strategic situation.",
+      "pl": {
+        "genres": [
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows Vista",
         "processor": "2.2GHz Dual Core Processor",
@@ -639,7 +852,7 @@
         "storage": "20 GB available space",
         "notes": "* Game engine uses OpenGL3.3 It is important that you get the latest drivers for your video card to ensure compatibility with this product."
       },
-      "fetchedAt": "2026-12-01T16:59:25.337Z"
+      "fetchedAt": "2026-12-02T17:02:29.268Z"
     },
     "252410": {
       "appId": "252410",
@@ -651,9 +864,19 @@
         "Indie"
       ],
       "releaseDate": "Dec 5, 2013",
+      "releaseIso": "2013-12-05",
       "developers": [
         "Image & Form Games"
       ],
+      "shortDescription": "SteamWorld Dig is an action-adventure puzzler with strong Metroidvanian influences set in the SteamWorld Universe. You’ll need to dig deep into the earth, gather resources to upgrade your tools and abilities, take on enemies, solve challenging puzzles and uncover the secrets to save a dying town.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP (or newer)",
         "processor": "2 GHz",
@@ -663,7 +886,7 @@
         "notes": "You may need to update your graphics drivers for OpenGL 2.1 support."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T15:12:51.532Z"
+      "fetchedAt": "2026-12-02T17:14:15.065Z"
     },
     "269670": {
       "appId": "269670",
@@ -675,9 +898,19 @@
         "Indie"
       ],
       "releaseDate": "May 26, 2015",
+      "releaseIso": "2015-05-26",
       "developers": [
         "Frogmind"
       ],
+      "shortDescription": "With BADLAND: Game of the Year Edition, experience the multi-award-winning action adventure like never before - redesigned for Steam.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Wzbijaj się w powietrze i przeżywaj przygody w świecie gry roku BADLAND i odkrywaj po drodze zdumiewającą ilość pomysłowych pułapek, zagadek i przeszkód."
+      },
       "minimum": {
         "os": "Windows 7 or above",
         "processor": "2.0 GHz CPU (Dual Core recommended)",
@@ -686,7 +919,7 @@
         "storage": "300 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T15:12:41.530Z"
+      "fetchedAt": "2026-12-02T17:13:52.670Z"
     },
     "274520": {
       "appId": "274520",
@@ -699,9 +932,20 @@
         "Strategy"
       ],
       "releaseDate": "Aug 17, 2017",
+      "releaseIso": "2017-08-17",
       "developers": [
         "Acid Wizard Studio"
       ],
+      "shortDescription": "Darkwood - a new perspective on survival horror. Scavenge and explore a rich, ever-changing free-roam world by day, then hunker down in your hideout and pray for the morning light.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "Darkwood oferuje nowe spojrzenie na survival horror. Przeszukuj i odkrywaj bogaty, stale zmieniający się, otwarty świat za dnia, a potem zabarykaduj się w swojej kryjówce i módl o nadejście poranka."
+      },
       "minimum": {
         "os": "Windows 10 (64-bit)",
         "processor": "Intel Core i3-2100 (dual-core) / AMD Phenom II X2 565 (dual-core)",
@@ -716,7 +960,7 @@
         "graphics": "NVIDIA GeForce GT 660 (2 GB) / AMD Radeon HD 7870 (2 GB)",
         "storage": "10 GB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:23.166Z"
+      "fetchedAt": "2026-12-02T17:13:11.664Z"
     },
     "276810": {
       "appId": "276810",
@@ -727,9 +971,18 @@
         "Strategy"
       ],
       "releaseDate": "Nov 19, 2015",
+      "releaseIso": "2015-11-19",
       "developers": [
         "Rogue Factor"
       ],
+      "shortDescription": "Mordheim: City of the Damned is the first video game adaptation of Games Workshop's cult classic tabletop game Mordheim. Set in the Warhammer World's decimated Empire city, Mordheim: City of the Damned is a turn-based tactical game where you lead warbands into bloody and lethal skirmishes.",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "Mordheim: Miasto Przeklętych jest to pierwsza komputerowa adaptacja klasycznej już i kultowej gry bitewnej Mordheim, wydanej przez Games Workshop. Fabułę osadzono w scenerii dotkniętego katastrofą miasta Mordheim na terenie Imperium ze świata Warhammera..."
+      },
       "minimum": {
         "os": "Windows Vista 64bit, Window 7 64bit, Windows 8 64bit, Windows 10 64bit (32bit OS not supported)",
         "processor": "AMD/INTEL Dual-Core 2.4 GHz",
@@ -748,7 +1001,7 @@
         "storage": "8 GB available space",
         "notes": "Internet connection required for online gaming and game activation"
       },
-      "fetchedAt": "2026-12-02T15:12:44.854Z"
+      "fetchedAt": "2026-12-02T17:14:00.223Z"
     },
     "279440": {
       "appId": "279440",
@@ -760,9 +1013,19 @@
         "RPG"
       ],
       "releaseDate": "Nov 27, 2014",
+      "releaseIso": "2014-11-27",
       "developers": [
         "Reply Game Studios"
       ],
+      "shortDescription": "For Sommerlund and the Kai! Lone Wolf is back with an exclusive storyline, stunning graphics and a deep combat system. Make meaningful choices and carve your own path.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP SP3",
         "processor": "Dual core 2.0 GHz",
@@ -779,7 +1042,7 @@
         "directx": "Version 9.0c",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:28.952Z"
+      "fetchedAt": "2026-12-02T17:02:36.628Z"
     },
     "281610": {
       "appId": "281610",
@@ -789,9 +1052,17 @@
         "Strategy"
       ],
       "releaseDate": "Jan 20, 2016",
+      "releaseIso": "2016-01-20",
       "developers": [
         "Blackbird Interactive"
       ],
+      "shortDescription": "A ground-based RTS prequel to the classic Homeworld games. Assemble your fleet and lead them to victory on the shifting sands of Kharak in this compelling strategy game for PC from Blackbird Interactive.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7/8/10",
         "processor": "Intel Core i3-2100 (3.1 GHz) / AMD A10 5800k (3.8 GHz)",
@@ -806,7 +1077,7 @@
         "graphics": "GeForce GTX 770 (2048 MB) / Radeon HD 7770 (1024 MB)",
         "storage": "12 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:04.268Z"
+      "fetchedAt": "2026-12-02T17:03:46.900Z"
     },
     "282070": {
       "appId": "282070",
@@ -818,9 +1089,19 @@
         "Simulation"
       ],
       "releaseDate": "Nov 14, 2014",
+      "releaseIso": "2014-11-14",
       "developers": [
         "11 bit studios"
       ],
+      "shortDescription": "In This War Of Mine you do not play as an elite soldier, rather a group of civilians trying to survive in a besieged city; struggling with lack of food, medicine and constant danger from snipers and hostile scavengers. The game provides an experience of war seen from an entirely new angle.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "W grze „This War of Mine” nie wcielasz się w elitarnego żołnierza. Stajesz na czele grupki cywilów, starających się przeżyć w oblężonym mieście, zmagając się z brakiem żywności, lekarstw i ciągłym zagrożeniem ze strony snajperów i szabrowników."
+      },
       "minimum": {
         "os": "Windows 7/8/10",
         "processor": "2.4 GHz Dual Core",
@@ -834,7 +1115,7 @@
         "graphics": "NVIDIA GTX 660 or better, Radeon HD 7950 or better, Shader Model 3.0",
         "directx": "Version 9.0c"
       },
-      "fetchedAt": "2026-12-01T17:00:09.928Z"
+      "fetchedAt": "2026-12-02T17:03:58.170Z"
     },
     "286690": {
       "appId": "286690",
@@ -844,9 +1125,17 @@
         "Action"
       ],
       "releaseDate": "Aug 25, 2014",
+      "releaseIso": "2014-08-25",
       "developers": [
         "4A Games"
       ],
+      "shortDescription": "In 2013 the world was devastated by an apocalyptic event, annihilating almost all mankind and turning the Earth's surface into a poisonous wasteland. A handful of survivors took refuge in the depths of the Moscow underground, and human civilization entered a new Dark Age. The year is 2033.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "W 2013 roku świat, który znamy, spotkała zagłada. Atomowa apokalipsa zmiotła niemal całą ludzkość, zamieniając powierzchnię planety w toksyczne pustkowie. Garstka ocalałych znalazła schronienie głęboko w podziemiach Moskwy, rozpoczynając nową erę w dziejach ludzkiej cywilizacji, Erę Ciemności. I tak nastał rok 2033."
+      },
       "minimum": {
         "os": "Windows 10 or Windows 11 (64-bit)",
         "processor": "Intel Core i5-4690, AMD Ryzen 3 1200, or better",
@@ -863,7 +1152,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:26.492Z"
+      "fetchedAt": "2026-12-02T17:13:19.212Z"
     },
     "289070": {
       "appId": "289070",
@@ -873,11 +1162,19 @@
         "Strategy"
       ],
       "releaseDate": "Oct 20, 2016",
+      "releaseIso": "2016-10-20",
       "developers": [
         "Firaxis Games",
         "Aspyr (Mac)",
         "Aspyr (Linux)"
       ],
+      "shortDescription": "Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "Civilization VI zapewnia całkiem nowe możliwości interakcji ze światem, poszerzania granic swojego imperium, rozwoju kultury i konkurowania z największymi przywódcami historii w walce o stworzenie cywilizacji, która wytrzyma próbę czasu."
+      },
       "minimum": {
         "os": "Windows 7x64 / Windows 8.1x64 / Windows 10x64",
         "processor": "Intel Core i3 2.5 Ghz or AMD Phenom II 2.6 Ghz or greater",
@@ -895,7 +1192,7 @@
         "directx": "Version 11",
         "storage": "23 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:20.584Z"
+      "fetchedAt": "2026-12-02T17:00:26.224Z"
     },
     "292030": {
       "appId": "292030",
@@ -905,9 +1202,17 @@
         "RPG"
       ],
       "releaseDate": "May 18, 2015",
+      "releaseIso": "2015-05-18",
       "developers": [
         "CD PROJEKT RED"
       ],
+      "shortDescription": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in an epic quest to find your adopted daughter Ciri.",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": "Wiedźmin 3: Dziki Gon – Remaster to odświeżenie wielokrotnie nagradzanej gry role-playing, która wprowadza szereg usprawnień i nowych funkcji. Wciel się w legendarnego pogromcę potworów Geralta z Rivii i przemierzaj otwarty mroczny świat fantasy, aby odnaleźć jego przybraną córkę Ciri."
+      },
       "minimum": {
         "os": "64-bit Windows 11",
         "processor": "Core i5-8400 / Ryzen 5 2600",
@@ -924,7 +1229,7 @@
         "storage": "60 SSD GB available space",
         "notes": "VRAM 8 GB"
       },
-      "fetchedAt": "2026-12-01T16:59:34.578Z"
+      "fetchedAt": "2026-12-02T17:02:47.733Z"
     },
     "315210": {
       "appId": "315210",
@@ -934,9 +1239,17 @@
         "Action"
       ],
       "releaseDate": "Feb 2, 2024",
+      "releaseIso": "2024-02-02",
       "developers": [
         "Rocksteady Studios"
       ],
+      "shortDescription": "From the creators of Batman: Arkham, Suicide Squad: Kill the Justice League is a genre-defying third-person action shooter where the ultimate band of misfits must do the impossible: Kill the Justice League.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Oto gra Legion Samobójców: Śmierć Lidze Sprawiedliwości - wyznaczająca trendy dla całego gatunku trzecioosobowa strzelanka tworzona przez zespół stojący za serią Batman: Arkham, w której banda złoczyńców musi dokonać niemożliwego: zabić Ligę Sprawiedliwości."
+      },
       "minimum": {
         "os": "Win 10 (64 bit)",
         "processor": "Intel i5-8400 or AMD Ryzen 5 1600 3.20 GHz",
@@ -953,7 +1266,7 @@
         "storage": "65 GB available space",
         "notes": "RAM: 16 GB (2x8); SSD Recommended"
       },
-      "fetchedAt": "2026-12-01T16:58:11.221Z"
+      "fetchedAt": "2026-12-02T17:00:11.558Z"
     },
     "322190": {
       "appId": "322190",
@@ -964,9 +1277,18 @@
         "Strategy"
       ],
       "releaseDate": "Jun 7, 2016",
+      "releaseIso": "2016-06-07",
       "developers": [
         "Image & Form Games"
       ],
+      "shortDescription": "Command a steam-driven pirate crew in a series of epic tactical shootouts in SteamWorld Heist. This is turn-based strategy with a twist: You manually aim the guns of your robots, allowing for insane skill shots and bullet-bouncing action!",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "W SteamWorld Heist dowodzisz oddziałem robotów i bierzesz udział w taktycznych strzelaninach. To innowacyjna strategia turowa: ręcznie celujesz z broni, dzięki czemu możesz wykonywać niesamowite strzały!"
+      },
       "minimum": {
         "os": "Windows Vista 32 bit",
         "processor": "2 GHz, SSE2 support",
@@ -979,7 +1301,7 @@
         "processor": "2 GHz dual-core",
         "graphics": "Geforce GTX 660 / Radeon 7870 or better."
       },
-      "fetchedAt": "2026-12-01T16:58:54.872Z"
+      "fetchedAt": "2026-12-02T17:01:30.128Z"
     },
     "323190": {
       "appId": "323190",
@@ -990,9 +1312,18 @@
         "Strategy"
       ],
       "releaseDate": "Apr 24, 2018",
+      "releaseIso": "2018-04-24",
       "developers": [
         "11 bit studios"
       ],
+      "shortDescription": "Frostpunk is the first society survival game. As the ruler of the last city on Earth, it is your duty to manage both its citizens and infrastructure. What decisions will you make to ensure your society's survival? What will you do when pushed to breaking point? Who will you become in the process?",
+      "pl": {
+        "genres": [
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Frostpunk to pierwsza gra z gatunku society survival – połączenia gry survivalowej i symulacji społeczeństwa. Jako zarządca ostatniego miasta na Ziemi musisz zadbać zarówno o mieszkańców, jak i całą miejską infrastrukturę."
+      },
       "minimum": {
         "os": "Windows 7/8/10 64-bit",
         "processor": "3.2 GHz Dual Core Processor",
@@ -1011,7 +1342,7 @@
         "storage": "8 GB available space",
         "notes": "Please make sure that you have the latest VC package installed, and - if you're using Windows 7 or 8 - that you have the KB4019990 update applied."
       },
-      "fetchedAt": "2026-12-01T17:00:07.949Z"
+      "fetchedAt": "2026-12-02T17:03:54.404Z"
     },
     "327220": {
       "appId": "327220",
@@ -1022,9 +1353,18 @@
         "Indie"
       ],
       "releaseDate": "Jul 2, 2015",
+      "releaseIso": "2015-07-02",
       "developers": [
         "Daedalic Entertainment"
       ],
+      "shortDescription": "With her telekinesis, unorthodox use of torture instruments, a knack for improvisation and the help of a shady fox she makes her way from the peaks of Glass Mountain to the deepest dungeon.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Dzięki umiejętnościom telekinezy, niekonwencjonalnemu używaniu narzędzi tortur, odrobinie improwizacji i pomocy podstępnego lisa, Anna dociera ze szczytu Szklanej Góry do najgłębszego lochu."
+      },
       "minimum": {
         "os": "Windows Vista SP2, Windows 7 SP1, Windows 8 (32/64 bit versions)",
         "processor": "2 GHz Dual Core CPU",
@@ -1042,7 +1382,7 @@
         "directx": "Version 9.0c",
         "storage": "1400 MB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:21.492Z"
+      "fetchedAt": "2026-12-02T17:13:07.938Z"
     },
     "329380": {
       "appId": "329380",
@@ -1054,9 +1394,19 @@
         "Indie"
       ],
       "releaseDate": "Apr 30, 2015",
+      "releaseIso": "2015-04-30",
       "developers": [
         "Carbon"
       ],
+      "shortDescription": "In Stealth Inc 2, you play the role of a clone escaping a sinister and high-tech testing facility. Stealth Inc 2 tests both your brain and your reflexes over 60 varied levels linked together in a sprawling overworld.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 and above",
         "processor": "Intel Core 2 Quad @ 2.40Ghz",
@@ -1066,7 +1416,7 @@
         "storage": "410 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:53.164Z"
+      "fetchedAt": "2026-12-02T17:03:24.692Z"
     },
     "330020": {
       "appId": "330020",
@@ -1079,9 +1429,20 @@
         "RPG"
       ],
       "releaseDate": "Sep 3, 2019",
+      "releaseIso": "2019-09-03",
       "developers": [
         "Dead Mage"
       ],
+      "shortDescription": "Children of Morta is a story-driven action RPG game about an extraordinary family of heroes. Lead the Bergsons, with all their flaws and virtues, against the forthcoming Corruption. Will you be able to sacrifice everything to save the ones you care for?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Children of Morta to RPG akcji o niezwykłej rodzinie bohaterów, stających do walki z Zepsuciem zagrażającym krainie Rea. Jak dużo będziesz w stanie poświęcić, aby ocalić tych, na których ci zależy? Dołącz do Bergsonów i zmierz się ze swoim przeznaczeniem."
+      },
       "minimum": {
         "os": "64-bit Windows 7",
         "processor": "2.8 GHz Dual Core CPU",
@@ -1098,7 +1459,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:43.198Z"
+      "fetchedAt": "2026-12-02T17:13:56.457Z"
     },
     "330820": {
       "appId": "330820",
@@ -1109,9 +1470,18 @@
         "Indie"
       ],
       "releaseDate": "Oct 6, 2015",
+      "releaseIso": "2015-10-06",
       "developers": [
         "MidBoss, LLC."
       ],
+      "shortDescription": "2064: Read Only Memories is a cyberpunk point-and-click adventure set in Neo-San Francisco. Team up with Turing, the world's first sapient machine, to unravel a conspiracy that threatens to shake an entire society",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP",
         "processor": "2.0 GHz with SSE2 instruction support",
@@ -1123,7 +1493,7 @@
       "recommended": {
         "os": "Windows 7"
       },
-      "fetchedAt": "2026-12-01T16:58:43.456Z"
+      "fetchedAt": "2026-12-02T17:01:07.380Z"
     },
     "332310": {
       "appId": "332310",
@@ -1133,10 +1503,18 @@
         "Adventure"
       ],
       "releaseDate": "Mar 7, 2017",
+      "releaseIso": "2017-03-07",
       "developers": [
         "TT Games",
         "Traveller's Tales"
       ],
+      "shortDescription": "Experience a galaxy of Worlds made entirely from LEGO bricks. EXPLORE gigantic landscapes, DISCOVER countless surprises, and CREATE anything you can imagine by building with LEGO bricks.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": "Odkryj galaktykę światów zbudowanych w całości z klocków LEGO. EKSPLORUJ gigantyczne światy, ODKRYJ niezliczone niespodzianki i TWÓRZ wszystko, co możesz sobie wyobrazisz, budując z klocków LEGO."
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Dual Core 2GHz",
@@ -1153,7 +1531,7 @@
         "directx": "Version 11",
         "storage": "10 GB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:46.539Z"
+      "fetchedAt": "2026-12-02T17:14:03.997Z"
     },
     "337000": {
       "appId": "337000",
@@ -1164,10 +1542,19 @@
         "RPG"
       ],
       "releaseDate": "Aug 23, 2016",
+      "releaseIso": "2016-08-23",
       "developers": [
         "Eidos Montreal",
         "Feral Interactive (Linux/Mac)"
       ],
+      "shortDescription": "You play as Adam Jensen, an experienced covert operative operating in a world that despises his kind: augmented humans. Choose from an arsenal of state-of-the-art weapons and augmentations to build your playstyle, and decide who you'll trust, to unravel a vast worldwide conspiracy.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": "Adam Jensen jest już doświadczonym tajnym agentem, który musi funkcjonować w świecie nienawidzącym takich jak on. Wyposażony w najnowocześniejsze uzbrojenie i ulepszenia Adam musi wybrać właściwe podejście i właściwych sojuszników, żeby rozwikłać zagadkę potężnego wszechświatowego spisku."
+      },
       "minimum": {
         "os": "Windows 7.1SP1 or above (64-bit Operating System Required)",
         "processor": "Intel Core i3-2100 or AMD equivalent",
@@ -1183,7 +1570,7 @@
         "storage": "55 GB available space",
         "notes": "55GB HD space includes DLC"
       },
-      "fetchedAt": "2026-12-01T16:58:45.357Z"
+      "fetchedAt": "2026-12-02T17:01:11.332Z"
     },
     "397540": {
       "appId": "397540",
@@ -1194,9 +1581,18 @@
         "RPG"
       ],
       "releaseDate": "Mar 13, 2020",
+      "releaseIso": "2020-03-13",
       "developers": [
         "Gearbox Software"
       ],
+      "shortDescription": "The original shooter-looter returns, packing bazillions of guns and a mayhem-fueled adventure! Blast through new worlds and enemies as one of four new Vault Hunters.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": "Oryginalna strzelanka z łupami powraca i zawiera bazyliony giwer oraz zupełnie nową przygodę, napędzaną chaosem! Przebij się przez nowe planety i wrogów jako jeden z czworga całkowicie nowych Vault Hunterów."
+      },
       "minimum": {
         "os": "Windows 7/10 (latest service pack)",
         "processor": "AMD FX-8350 or Intel i5-3570",
@@ -1213,7 +1609,7 @@
         "directx": "Version 12",
         "storage": "75 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:08.144Z"
+      "fetchedAt": "2026-12-02T17:01:56.018Z"
     },
     "416600": {
       "appId": "416600",
@@ -1226,9 +1622,20 @@
         "RPG"
       ],
       "releaseDate": "Jan 17, 2018",
+      "releaseIso": "2018-01-17",
       "developers": [
         "Cellar Door Games"
       ],
+      "shortDescription": "From the creators of Rogue Legacy comes a \"true-cooperative\" action RPG. FULL METAL FURIES puts an emphasis on team play with a unique combat system where everyone is important. Play on the couch, alone or with friends, or make it an online party for up to four players!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "2.0 Ghz",
@@ -1245,7 +1652,7 @@
         "directx": "Version 9.0",
         "storage": "900 MB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:58.717Z"
+      "fetchedAt": "2026-12-02T17:01:37.538Z"
     },
     "418240": {
       "appId": "418240",
@@ -1256,9 +1663,18 @@
         "Strategy"
       ],
       "releaseDate": "Dec 6, 2016",
+      "releaseIso": "2016-12-06",
       "developers": [
         "Mimimi Games"
       ],
+      "shortDescription": "Shadow Tactics is a hardcore tactical stealth game set in Japan around the Edo period. A new Shogun seizes power over Japan and enforces nationwide peace. In his battle against conspiracy and rebellion, he recruits five specialists with extraordinary skills for assassination, sabotage and espionage.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Japonia, rok 1615. Nowy szogun przejmuje władzę w państwie i wprowadza ogólnokrajowy pokój. By stawić czoła spiskom i buntom, zatrudnia pięciu specjalistów dysponujących niezwykłymi umiejętnościami w dziedzinie zabijania, sabotażu i szpiegostwa. Jednak ile jego nowi najemnicy będą w stanie poświęcić w imię pokoju?"
+      },
       "minimum": {
         "os": "Windows Vista 64-bit",
         "processor": "Intel i3 2nd-Generation 2.5GHz, AMD Quad-Core 2.5GHz",
@@ -1276,7 +1692,7 @@
         "storage": "13 GB available space",
         "notes": "Installing the game on an SSD improves loading times."
       },
-      "fetchedAt": "2026-12-02T15:12:09.749Z"
+      "fetchedAt": "2026-12-02T17:12:44.508Z"
     },
     "421050": {
       "appId": "421050",
@@ -1287,9 +1703,18 @@
         "Indie"
       ],
       "releaseDate": "Mar 1, 2016",
+      "releaseIso": "2016-03-01",
       "developers": [
         "Daedalic Entertainment"
       ],
+      "shortDescription": "Can you change Deponia's fate? Do you have what it takes to change Rufus' past, present and future without accidently destroying the whole planet? Fight time itself in this action-packed, platypus-tastic and insanely hilarious story.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Czy zdołasz odmienić losy Deponii? Czy wystarczy Ci odwagi, by odmienić przeszłość i teraźniejszość Rufusa, nie niszcząc przy okazji całej planety? Zmierz się z nieubłaganym czasem w pełnej akcji i rewelacyjnego humoru, dziobakostycznej opowieści."
+      },
       "minimum": {
         "os": "Windows Vista SP1",
         "processor": "2 GHz Dual Core CPU",
@@ -1306,7 +1731,7 @@
         "directx": "Version 9.0c",
         "storage": "3500 MB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:18.136Z"
+      "fetchedAt": "2026-12-02T17:13:00.345Z"
     },
     "433340": {
       "appId": "433340",
@@ -1319,9 +1744,20 @@
         "Simulation"
       ],
       "releaseDate": "Aug 1, 2017",
+      "releaseIso": "2017-08-01",
       "developers": [
         "Monomi Park"
       ],
+      "shortDescription": "Slime Rancher is the tale of Beatrix LeBeau, a plucky, young rancher who sets out for a life a thousand light years away from Earth on the ‘Far, Far Range’ where she tries her hand at making a living wrangling slimes.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7+",
         "processor": "2.2GHz Dual Core",
@@ -1331,7 +1767,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:41.644Z"
+      "fetchedAt": "2026-12-02T17:05:01.262Z"
     },
     "447820": {
       "appId": "447820",
@@ -1343,9 +1779,19 @@
         "Strategy"
       ],
       "releaseDate": "Mar 23, 2017",
+      "releaseIso": "2017-03-23",
       "developers": [
         "New World Interactive"
       ],
+      "shortDescription": "Experience close-quarters battles in iconic WWII settings. Defend the line, storm the beach, torch the enemy, or use a radio to call in fire support. Day of Infamy is a teamwork-oriented shooter that will keep you on your toes and coming back for more with its diverse game modes and authentic arsenal.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core 2 Duo E6600, AMD Phenom X3 8750 processor or better",
@@ -1362,7 +1808,7 @@
         "graphics": "2048MB VRAM or more",
         "storage": "15 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:14.100Z"
+      "fetchedAt": "2026-12-02T17:02:07.134Z"
     },
     "465200": {
       "appId": "465200",
@@ -1375,9 +1821,20 @@
         "RPG"
       ],
       "releaseDate": "May 8, 2020",
+      "releaseIso": "2020-05-08",
       "developers": [
         "Awesome Games Studio"
       ],
+      "shortDescription": "Shoot your way through the pages of an ever-changing comic book in this fast-paced roguelike. Play solo, in local or online co-op, expand your weaponry, and upgrade your hero with each run. All that to find out why has your creator lost his faith in you and to prove him wrong.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Utoruj sobie drogę przez strony ciągle zmieniającego się komiksu w tym dynamicznym roguelike'u. Graj w pojedynkę, w lokalnym lub sieciowym trybie współpracy, poszerzaj swoje uzbrojenie i ulepszaj swojego bohatera z każdym podejściem."
+      },
       "minimum": {
         "os": "Windows 7/8/10",
         "processor": "Dual Core 2Ghz",
@@ -1386,7 +1843,7 @@
         "storage": "1600 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:19.786Z"
+      "fetchedAt": "2026-12-02T17:02:18.214Z"
     },
     "508440": {
       "appId": "508440",
@@ -1398,9 +1855,19 @@
         "Strategy"
       ],
       "releaseDate": "Apr 1, 2021",
+      "releaseIso": "2021-04-01",
       "developers": [
         "Landfall"
       ],
+      "shortDescription": "Be the leader of wobblers from ancient lands, spooky places, and fantasy worlds. Watch them fight in simulations made with the wobbliest physics system ever created, make your own wobblers in the unit creator and send your army off to fight your friends in multiplayer.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core i5-2400 @ 3.1 GHz or AMD FX-6300 @ 3.5 GHz or equivalent",
@@ -1419,7 +1886,7 @@
         "storage": "6 GB available space",
         "notes": "Only runs on 64 bit systems"
       },
-      "fetchedAt": "2026-12-01T17:00:39.803Z"
+      "fetchedAt": "2026-12-02T17:04:57.493Z"
     },
     "571310": {
       "appId": "571310",
@@ -1431,9 +1898,19 @@
         "Indie"
       ],
       "releaseDate": "Sep 22, 2017",
+      "releaseIso": "2017-09-22",
       "developers": [
         "Image & Form Games"
       ],
+      "shortDescription": "SteamWorld Dig is back! Dig deep, gain riches and unearth the terrors of the underworld in this platform mining adventure influenced by classic Metroidvania style games.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "SteamWorld Dig powraca! Kop coraz głębiej, odnajduj skarby i odkryj jakie okropności skrywają się w podziemiach dzięki nowej platformowej przygodzie inspirowanej Metroidvanią."
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "2 GHz, SSE2 support",
@@ -1446,7 +1923,7 @@
         "processor": "2 GHz dual-core",
         "graphics": "Geforce GTX 660 / Radeon 7870 or better."
       },
-      "fetchedAt": "2026-12-01T16:58:31.887Z"
+      "fetchedAt": "2026-12-02T17:00:44.817Z"
     },
     "578330": {
       "appId": "578330",
@@ -1456,9 +1933,17 @@
         "Action"
       ],
       "releaseDate": "Apr 4, 2017",
+      "releaseIso": "2017-04-04",
       "developers": [
         "Traveller's Tales"
       ],
+      "shortDescription": "Join the Chase! In LEGO CITY Undercover, play as Chase McCain, a police officer who's been tasked with going undercover to hunt down the notorious – and recently escaped – criminal Rex Fury and putting an end to his city-wide crime wave.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Dołącz do pościgu! W LEGO CITY Undercover grasz jako Chase McCain – policjant, który schodzi do podziemia, aby wytropić niesławnego przestępcę Rexa Fury. Bandzior uciekł niedawno z więzienia i sprawił, że przez miasto przetoczyła się fala przestępstw. Czas z tym skończyć!"
+      },
       "minimum": {
         "os": "Windows 7/8/8.1/10 x64",
         "processor": "Intel Core i5-760 (4 * 2800) or equivalent, AMD Athlon X4 740 (2 * 3200) or equivalent",
@@ -1475,7 +1960,7 @@
         "directx": "Version 11",
         "storage": "18 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:06.116Z"
+      "fetchedAt": "2026-12-02T17:03:50.670Z"
     },
     "585450": {
       "appId": "585450",
@@ -1486,9 +1971,18 @@
         "RPG"
       ],
       "releaseDate": "Aug 31, 2018",
+      "releaseIso": "2018-08-31",
       "developers": [
         "Games Farm"
       ],
+      "shortDescription": "Shadows: Awakening is a unique, isometric single-player RPG with real-time tactical combat. You embark on an epic adventure with challenging gameplay, a gripping storyline and enchanting graphics.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7/8/10 64Bit Versions",
         "processor": "Intel Compatible 2.1 GHz Dual Core",
@@ -1504,7 +1998,7 @@
         "directx": "Version 11",
         "storage": "13 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:11.777Z"
+      "fetchedAt": "2026-12-02T17:04:01.865Z"
     },
     "597220": {
       "appId": "597220",
@@ -1516,9 +2010,19 @@
         "RPG"
       ],
       "releaseDate": "Aug 10, 2017",
+      "releaseIso": "2017-08-10",
       "developers": [
         "Asymmetric"
       ],
+      "shortDescription": "West of Loathing — a slapstick comedy stick-figure wild west adventure role-playing game.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows XP SP2+",
         "processor": "2.8 GHz Intel Core2 Duo or better",
@@ -1533,7 +2037,7 @@
         "graphics": "1 GB",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:58.533Z"
+      "fetchedAt": "2026-12-02T17:05:35.163Z"
     },
     "610370": {
       "appId": "610370",
@@ -1543,9 +2047,17 @@
         "Strategy"
       ],
       "releaseDate": "Jun 16, 2020",
+      "releaseIso": "2020-06-16",
       "developers": [
         "Mimimi Games"
       ],
+      "shortDescription": "Desperados III is a story-driven, hardcore tactical stealth game, set in a ruthless Wild West scenario. Play smart if you want to succeed. A good plan can make the difference between survival and finding yourself at the business end of a pistol.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "Desperados III to wymagająca, fabularna, taktyczna skradanka osadzona w surowych realiach Dzikiego Zachodu. Aby wygrać, musisz wykazać się sprytem. Od dobrego planu działania będzie zależeć, czy przetrwasz, czy wylądujesz na czyjejś muszce."
+      },
       "minimum": {
         "os": "Windows 7 64-bit or higher",
         "processor": "3.0 GHz Dual Core (Intel i3-530 / AMD Athlon II X3 460)",
@@ -1563,7 +2075,7 @@
         "storage": "20 GB available space",
         "notes": "It is recommended to install the game on an SSD to improve loading times"
       },
-      "fetchedAt": "2026-12-01T16:59:40.098Z"
+      "fetchedAt": "2026-12-02T17:02:58.751Z"
     },
     "632470": {
       "appId": "632470",
@@ -1573,9 +2085,17 @@
         "RPG"
       ],
       "releaseDate": "Oct 15, 2019",
+      "releaseIso": "2019-10-15",
       "developers": [
         "ZA/UM"
       ],
+      "shortDescription": "Disco Elysium - The Final Cut is a groundbreaking role playing game. You’re a detective with a unique skill system at your disposal and a whole city to carve your path across. Interrogate unforgettable characters, crack murders or take bribes. Become a hero or an absolute disaster of a human being.",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": "Disco Elysium - The Final Cut to przełomowe RPG z otwartym światem. Jesteś detektywem mającym do dyspozycji wyjątkowy system umiejętności i dzielnicę miasta do przemierzenia. Przesłuchuj niezapomniane postacie, rozwiązuj sprawy morderstw, bierz łapówki. Stań się bohaterem albo chodzącą katastrofą."
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core 2 Duo",
@@ -1592,7 +2112,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:26.110Z"
+      "fetchedAt": "2026-12-02T17:00:33.547Z"
     },
     "638000": {
       "appId": "638000",
@@ -1605,9 +2125,20 @@
         "Sports"
       ],
       "releaseDate": "Jan 23, 2019",
+      "releaseIso": "2019-01-23",
       "developers": [
         "Hugecalf Studios"
       ],
+      "shortDescription": "Ride into a hilarious construction puzzler; packed with over 100 creative physics-based challenges, sports and bloody disasters! Build contraptions to help every passenger reach their destination. Enjoy the sports by controlling your riders away from (or towards if you feel like it) peril!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje",
+          "Sportowe"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 64bit",
         "processor": "2 GHz",
@@ -1617,7 +2148,7 @@
         "notes": "Requires a 64-bit processor and operating system"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:10.092Z"
+      "fetchedAt": "2026-12-02T17:01:59.743Z"
     },
     "673880": {
       "appId": "673880",
@@ -1627,9 +2158,17 @@
         "Strategy"
       ],
       "releaseDate": "Nov 15, 2018",
+      "releaseIso": "2018-11-15",
       "developers": [
         "Bulwark Studios"
       ],
+      "shortDescription": "MECHANICUS II ANNOUNCED! Take control of one of the most technologically advanced factions in the Imperium: the Adeptus Mechanicus. In this turn-based tactical game, your every decision will weigh heavily on the outcome of the conflict. Will you be blessed by the Omnissiah?",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "64-bit Windows 7, 64-bit Windows 8 (8.1) or 64-bit Windows 10",
         "processor": "Intel Core i3 with minimum 3.30 GHz (if the GHz is lower than 3.30 12 GB RAM is required)",
@@ -1644,7 +2183,7 @@
         "graphics": "4GB AMD Radeon R9 380, 4GB NVIDIA GeForce GTX 960 or better",
         "storage": "11 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:56.944Z"
+      "fetchedAt": "2026-12-02T17:03:32.097Z"
     },
     "690640": {
       "appId": "690640",
@@ -1657,9 +2196,20 @@
         "RPG"
       ],
       "releaseDate": "Oct 8, 2019",
+      "releaseIso": "2019-10-08",
       "developers": [
         "Frozenbyte"
       ],
+      "shortDescription": "The best-selling Trine series returns to the magic of 2.5D! Join three iconic heroes as they set off on a quest through fantastical fairytale landscapes to save the world from the Nightmare Prince's shadows.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7/8/10",
         "processor": "Intel quad-core 2.0 GHz or dual-core 2.6 GHz",
@@ -1677,7 +2227,7 @@
         "directx": "Version 11",
         "storage": "16 GB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:36.536Z"
+      "fetchedAt": "2026-12-02T17:13:41.622Z"
     },
     "694280": {
       "appId": "694280",
@@ -1687,9 +2237,17 @@
         "Action"
       ],
       "releaseDate": "Feb 18, 2021",
+      "releaseIso": "2021-02-18",
       "developers": [
         "Rebellion"
       ],
+      "shortDescription": "Hitler’s hordes are back for more in this spine-chilling shooter from the makers of Sniper Elite 4! Abominable occult enemies, epic weapons and a harrowing new campaign for 1-4 players await in 1940s Europe, as you fight to save humankind from undead Armageddon!",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10 64-bit / Windows 7 64-bit*",
         "processor": "Intel Core i3-6100 (or AMD equivalent)",
@@ -1699,7 +2257,7 @@
         "notes": "*Windows 7 64-bit version 7601 supported only via the Vulkan launcher option."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:38.253Z"
+      "fetchedAt": "2026-12-02T17:02:55.046Z"
     },
     "752590": {
       "appId": "752590",
@@ -1710,9 +2268,18 @@
         "Adventure"
       ],
       "releaseDate": "May 14, 2019",
+      "releaseIso": "2019-05-14",
       "developers": [
         "Asobo Studio"
       ],
+      "shortDescription": "Follow the grim tale of young Amicia and her little brother Hugo, in a heartrending journey through the darkest hours of history.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Poznaj ponurą historię Amicii oraz jej młodszego brata Hugo podczas rozdzierającej serce podróży w najczarniejszej godzinie ludzkości."
+      },
       "minimum": {
         "os": "Windows 7/8/10 (64 bits)",
         "processor": "Intel Core i3-2120 (3.3 GHz)/AMD FX-4100 X4 (3.6 GHz)",
@@ -1727,7 +2294,7 @@
         "graphics": "4 GB, GeForce GTX 970/Radeon RX 480",
         "storage": "50 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:52.980Z"
+      "fetchedAt": "2026-12-02T17:01:26.430Z"
     },
     "809230": {
       "appId": "809230",
@@ -1739,10 +2306,20 @@
         "Strategy"
       ],
       "releaseDate": "Nov 12, 2019",
+      "releaseIso": "2019-11-12",
       "developers": [
         "2x2 Games",
         "Croteam"
       ],
+      "shortDescription": "Unity of Command II is the sequel to one of the most critically acclaimed strategy games of all time; a game critics called 'the perfect gateway' into computer war games.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10 or newer (64-bit)",
         "processor": "Dual core processor",
@@ -1759,7 +2336,7 @@
         "storage": "5 GB available space",
         "notes": "Optimized for High settings / 60FPS @ 1080p"
       },
-      "fetchedAt": "2026-12-01T16:59:55.008Z"
+      "fetchedAt": "2026-12-02T17:03:28.405Z"
     },
     "858940": {
       "appId": "858940",
@@ -1769,9 +2346,17 @@
         "Casual"
       ],
       "releaseDate": "Jul 26, 2018",
+      "releaseIso": "2018-07-26",
       "developers": [
         "Innocent Grey"
       ],
+      "shortDescription": "Summer has arrived early to Saint Angraecum Academy, and with it comes change. Follow the story of Erika in the second game in the Flowers series.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows Vista/7/8/10",
         "processor": "1.6Ghz Single Core",
@@ -1785,7 +2370,7 @@
         "directx": "Version 9.0",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:28.643Z"
+      "fetchedAt": "2026-12-02T17:04:35.172Z"
     },
     "920210": {
       "appId": "920210",
@@ -1796,9 +2381,18 @@
         "Adventure"
       ],
       "releaseDate": "Apr 5, 2022",
+      "releaseIso": "2022-04-05",
       "developers": [
         "TT Games"
       ],
+      "shortDescription": "Play through all nine Skywalker saga films in a game unlike any other. With over 300 playable characters, over 100 vehicles, and 23 planets to explore, a galaxy far, far away has never been more fun! *Includes classic Obi-Wan Kenobi playable character",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Przeżyj przygody ze wszystkich dziewięciu filmów z sagi w nowej, innej niż wszystkie grze wideo. Ponad 300 grywalnych postaci, 100 pojazdów i 23 planety do odkrycia sprawiają, że odległa galaktyka nigdy dotąd nie zapewniała tyle zabawy! *W zestawie grywalna postać klasycznego Obi-Wana Kenobiego."
+      },
       "minimum": {
         "os": "Windows 10 64-bit",
         "processor": "Intel Core i5-2400 or AMD Ryzen 3 1200",
@@ -1815,7 +2409,7 @@
         "directx": "Version 11",
         "storage": "40 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:27.128Z"
+      "fetchedAt": "2026-12-02T17:02:32.964Z"
     },
     "924970": {
       "appId": "924970",
@@ -1825,9 +2419,17 @@
         "Action"
       ],
       "releaseDate": "Oct 12, 2021",
+      "releaseIso": "2021-10-12",
       "developers": [
         "Turtle Rock Studios"
       ],
+      "shortDescription": "Back 4 Blood is a thrilling cooperative first-person shooter from the creators of the critically acclaimed Left 4 Dead franchise. Experience the intense 4 player co-op narrative campaign, competitive multiplayer as human or Ridden, and frenetic gameplay that keeps you in the action.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "„Back 4 Blood” to emocjonująca, pierwszoosobowa strzelanka stworzona przez członków zespołu twórców i programistów „Left 4 Dead”."
+      },
       "minimum": {
         "os": "64-bit Windows 10",
         "processor": "Intel Core i5-6600 (3.3 GHz) OR AMD Ryzen 5 2600 (3.4 GHz)",
@@ -1846,7 +2448,7 @@
         "storage": "40 GB available space",
         "notes": "1080p / 60fps / High Quality Settings"
       },
-      "fetchedAt": "2026-12-02T15:12:29.854Z"
+      "fetchedAt": "2026-12-02T17:13:26.678Z"
     },
     "960910": {
       "appId": "960910",
@@ -1857,9 +2459,18 @@
         "Adventure"
       ],
       "releaseDate": "Jun 18, 2020",
+      "releaseIso": "2020-06-18",
       "developers": [
         "Quantic Dream"
       ],
+      "shortDescription": "Experience a gripping psychological thriller filled with innumerable twists and turns. The hunt is on for a murderer known only as the Origami Killer. Four characters, each following their own leads, must take part in a desperate attempt to prevent the killer from claiming a new victim.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Zanurz się w porywającym thrillerze psychologicznym z niezliczonymi zwrotami akcji. Pościg za mordercą zwanym \"Origami Killer\". Czterech bohaterów, przy czym każdy z nich podążający swoją własną ścieżką, musi wziąć udział w desperackiej próbie powstrzymania mordercy przed zabiciem kolejnej ofiary."
+      },
       "minimum": {
         "os": "Windows 7 or later (64 bit)",
         "processor": "Intel Core i5-4430 @ 3.0 GHz or AMD FX-6300 @ 3.5 GHz",
@@ -1878,7 +2489,7 @@
         "storage": "35 GB available space",
         "notes": "1080p, 60 FPS"
       },
-      "fetchedAt": "2026-12-01T16:59:45.659Z"
+      "fetchedAt": "2026-12-02T17:03:09.810Z"
     },
     "960990": {
       "appId": "960990",
@@ -1889,9 +2500,18 @@
         "Adventure"
       ],
       "releaseDate": "Jun 18, 2020",
+      "releaseIso": "2020-06-18",
       "developers": [
         "Quantic Dream"
       ],
+      "shortDescription": "A unique psychological action thriller delivered by A-list Hollywood performances by Elliot Page and Willem Dafoe, Beyond: Two Souls takes you on a thrilling journey across the globe as you play out the remarkable life of Jodie Holmes.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Beyond - unikatowy, psychologiczny thriller akcji z udziałem aktorów klasy A z Hollywood: Elliot Page i Willem Dafoe: Two Souls przenosi Ciebie w ekscytującą podróż po całym świecie, podczas gdy odtwarzasz niesamowite życie Jodie Holmes."
+      },
       "minimum": {
         "os": "Windows 7 or later (64 bit)",
         "processor": "Intel Core i5-4430 @ 3.0 GHz or AMD FX-6300 @ 3.5 GHz",
@@ -1910,7 +2530,7 @@
         "storage": "49 GB available space",
         "notes": "1080p, 60 FPS"
       },
-      "fetchedAt": "2026-12-01T16:59:21.648Z"
+      "fetchedAt": "2026-12-02T17:02:21.886Z"
     },
     "976310": {
       "appId": "976310",
@@ -1920,11 +2540,19 @@
         "Action"
       ],
       "releaseDate": "Apr 23, 2019",
+      "releaseIso": "2019-04-23",
       "developers": [
         "NetherRealm Studios",
         "QLOC",
         "Shiver"
       ],
+      "shortDescription": "Mortal Kombat is back and better than ever in the next evolution of the iconic franchise.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Kultowa seria Mortal Kombat powraca w najnowszej odsłonie lepsza niż kiedykolwiek."
+      },
       "minimum": {
         "os": "64-bit Windows 7 / Windows 10",
         "processor": "Intel Core i5-750, 2.66 GHz / AMD Phenom II X4 965, 3.4 GHz or AMD Ryzen 3 1200, 3.1 GHz",
@@ -1939,7 +2567,7 @@
         "graphics": "NVIDIA GeForce GTX 780 or NVIDIA GeForce GTX 1060-6GB / AMD Radeon R9 290 or RX 570",
         "directx": "Version 11"
       },
-      "fetchedAt": "2026-12-01T16:58:47.241Z"
+      "fetchedAt": "2026-12-02T17:01:15.160Z"
     },
     "990080": {
       "appId": "990080",
@@ -1951,9 +2579,19 @@
         "RPG"
       ],
       "releaseDate": "Feb 10, 2023",
+      "releaseIso": "2023-02-10",
       "developers": [
         "Avalanche Software"
       ],
+      "shortDescription": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "„Dziedzictwo Hogwartu” to wciągająca fabularna gra akcji z otwartym światem. Przejmij kontrolę i bądź w samym centrum swojej przygody w świecie magii."
+      },
       "minimum": {
         "os": "64-bit Windows 10",
         "processor": "Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz)",
@@ -1972,7 +2610,7 @@
         "storage": "85 GB available space",
         "notes": "SSD, 1080p/60 fps, High Quality Settings"
       },
-      "fetchedAt": "2026-12-01T16:58:37.722Z"
+      "fetchedAt": "2026-12-02T17:00:56.173Z"
     },
     "990630": {
       "appId": "990630",
@@ -1983,9 +2621,18 @@
         "Indie"
       ],
       "releaseDate": "Oct 7, 2021",
+      "releaseIso": "2021-10-07",
       "developers": [
         "Hello Games"
       ],
+      "shortDescription": "The Last Campfire is an adventure, a story of a lost ember trapped in a puzzling place, searching for meaning and a way home.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10 (64-bit)",
         "processor": "Intel Core i5 1.8 GHz",
@@ -2000,7 +2647,7 @@
         "graphics": "NVIDIA GTX 1660/AMD RX 5600 XT",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:41.454Z"
+      "fetchedAt": "2026-12-02T17:01:03.560Z"
     },
     "1040200": {
       "appId": "1040200",
@@ -2011,9 +2658,18 @@
         "Simulation"
       ],
       "releaseDate": "Aug 14, 2024",
+      "releaseIso": "2024-08-14",
       "developers": [
         "President Studio"
       ],
+      "shortDescription": "Once you get tangled with the mob, you will forever be a part of the mob. At least they pay a decent salary and all you have to do is clean up after their dirty work, but you know what you’re doing. So clean crime scenes, earn as much money as you can, and get ready for the next mission.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Symulacje"
+        ],
+        "shortDescription": "Gdy zadasz się z mafią, na zawsze pozostaniesz jej częścią. Przynajmniej płacą całkiem nieźle, a jedyne co musisz zrobić to posprzątać po ich brudnej robocie, a w tym jesteś ekspertem. Sprzątaj miejsca zbrodni, przechytrzaj policję i przygotuj się na kolejną misję."
+      },
       "minimum": {
         "os": "Windows 10/11",
         "processor": "i5-7500 or similar",
@@ -2030,7 +2686,7 @@
         "storage": "35 GB available space",
         "notes": "Integrated Graphic Cards are not supported. Intel ARC series may not be supported yet."
       },
-      "fetchedAt": "2026-12-01T17:00:45.384Z"
+      "fetchedAt": "2026-12-02T17:05:08.699Z"
     },
     "1055540": {
       "appId": "1055540",
@@ -2041,9 +2697,18 @@
         "Indie"
       ],
       "releaseDate": "Jul 30, 2019",
+      "releaseIso": "2019-07-30",
       "developers": [
         "adamgryu"
       ],
+      "shortDescription": "Hike, climb, and soar through the peaceful mountainside landscapes of Hawk Peak Provincial Park as you make your way to the summit.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 SP1+ (or later)",
         "processor": "Intel or AMD Dual Core at 2 GHz or better",
@@ -2053,7 +2718,7 @@
         "storage": "400 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:15.543Z"
+      "fetchedAt": "2026-12-02T17:04:09.176Z"
     },
     "1076200": {
       "appId": "1076200",
@@ -2066,9 +2731,20 @@
         "Strategy"
       ],
       "releaseDate": "Jun 17, 2021",
+      "releaseIso": "2021-06-17",
       "developers": [
         "Abrakam Entertainment SA"
       ],
+      "shortDescription": "Embrace the challenge of a roguelike deckbuilder with unique mechanics from the developers of Faeria and Richard Garfield, creator of Magic: The Gathering. Build a team of two heroes, unleash powerful combos and defeat the legends of the Roguebook!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "Podejmij wyzwanie i dołącz do zabawy w wyposażonym w unikalną mechanikę „deckbuilderze roguelike”, będącym owocem współpracy projektantów gry Faeria oraz Richarda Garfielda, autora Magic: The Gathering. Stwórz tandem bohaterów, korzystaj z potężnych kombinacji i pokonaj legendy Księgi Roguebook!"
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core i5-650 | AMD Phenom II X4 965",
@@ -2085,7 +2761,7 @@
         "directx": "Version 11",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:49.106Z"
+      "fetchedAt": "2026-12-02T17:01:18.977Z"
     },
     "1082430": {
       "appId": "1082430",
@@ -2096,10 +2772,19 @@
         "Indie"
       ],
       "releaseDate": "Apr 8, 2021",
+      "releaseIso": "2021-04-08",
       "developers": [
         "GoodbyeWorld Games",
         "Nice Dream"
       ],
+      "shortDescription": "Embark on an emotional first-person narrative adventure where you control the story—and affect its outcomes—with your real-life blinks. With this innovative technique you will fully immerse yourself in a world of memories, both joyous and heartbreaking, as your whole life flashes before your eyes.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 64-bit and above",
         "processor": "AMD Athlon X4 880K 4Ghz or Intel Pentium G4500 3.5Ghz",
@@ -2114,7 +2799,7 @@
         "graphics": "AMD RX 480, NVIDIA GTX 970, 4 GB of Video Memory and above",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:47.258Z"
+      "fetchedAt": "2026-12-02T17:05:12.431Z"
     },
     "1089980": {
       "appId": "1089980",
@@ -2126,9 +2811,19 @@
         "Indie"
       ],
       "releaseDate": "Aug 7, 2020",
+      "releaseIso": "2020-08-07",
       "developers": [
         "PuffballsUnited"
       ],
+      "shortDescription": "A choose-your-own-path where failing is more fun than succeeding.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 SP1+",
         "processor": "2.3 GHz Dual Core",
@@ -2143,7 +2838,7 @@
         "graphics": "Dedicated Graphics",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:43.485Z"
+      "fetchedAt": "2026-12-02T17:05:04.927Z"
     },
     "1145360": {
       "appId": "1145360",
@@ -2155,9 +2850,19 @@
         "RPG"
       ],
       "releaseDate": "Sep 17, 2020",
+      "releaseIso": "2020-09-17",
       "developers": [
         "Supergiant Games"
       ],
+      "shortDescription": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 SP1",
         "processor": "Dual Core 2.4 GHz",
@@ -2172,7 +2877,7 @@
         "graphics": "2GB VRAM / DirectX 10+ support",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:34.224Z"
+      "fetchedAt": "2026-12-02T17:04:46.360Z"
     },
     "1163060": {
       "appId": "1163060",
@@ -2182,9 +2887,17 @@
         "Action"
       ],
       "releaseDate": "Aug 29, 2023",
+      "releaseIso": "2023-08-29",
       "developers": [
         "Digital Eclipse"
       ],
+      "shortDescription": "Play the history. Go behind the scenes of Jordan Mechner's landmark game Karateka in this interactive documentary from Digital Eclipse, with archival materials, video features, and more. Experience pixel-perfect versions of this legendary game, with all-new features.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Poznaj historię. Zajrzyj za kulisy przełomowej gry Jordana Mechnera, Karateka, w interaktywnym dokumencie studia Digital Eclipse, zawierającym materiały archiwalne, klipy wideo i wiele więcej. Poznaj doskonałe wersje tej legendarnej gry, z zupełnie nowymi funkcjami."
+      },
       "minimum": {
         "os": "Windows 10",
         "processor": "Intel i3 @ 3.0GHz or AMD equivalent.",
@@ -2192,7 +2905,7 @@
         "graphics": "ATI Radeon HD 4800 Series, Nvidia GeForce 8800GT or greater"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:30.782Z"
+      "fetchedAt": "2026-12-02T17:02:40.288Z"
     },
     "1174180": {
       "appId": "1174180",
@@ -2203,9 +2916,18 @@
         "Adventure"
       ],
       "releaseDate": "Dec 5, 2019",
+      "releaseIso": "2019-12-05",
       "developers": [
         "Rockstar Games"
       ],
+      "shortDescription": "Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Arthur Morgan i gang van der Lindego są zmuszeni uciekać. Na plecach czują oddechy agentów federalnych i najlepszych łowców nagród, więc muszą napadać, kraść i walczyć z całych sił, aby przetrwać w surowym świecie w sercu Ameryki."
+      },
       "minimum": {
         "os": "Windows 10 - 64-bit",
         "processor": "Intel Core i5-2500K / AMD FX-6300",
@@ -2220,7 +2942,7 @@
         "graphics": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB",
         "storage": "150 GB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:24.828Z"
+      "fetchedAt": "2026-12-02T17:13:15.349Z"
     },
     "1201270": {
       "appId": "1201270",
@@ -2231,9 +2953,18 @@
         "Indie"
       ],
       "releaseDate": "Jan 19, 2023",
+      "releaseIso": "2023-01-19",
       "developers": [
         "Mojiken"
       ],
+      "shortDescription": "A magical adventure about two high school sweethearts set at the end of their school days - and the end of the world. Explore a crumbling town and help friends face their inner demons, which could be the key to stopping reality itself disintegrating. And don’t forget to pet the cats.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Przygodowa gra ukazująca prawdę o życiu utrzymana w klimacie pięknej, pikselowej, wiejskiej Indonezji z późnych lat 90. Opowiada historię o pokonaniu lęków, depresji oraz relacji między chłopakiem a dziewczyną z nadprzyrodzonymi umiejętnościami."
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core 2 Duo E6320 (2*1866) or equivalent",
@@ -2248,7 +2979,7 @@
         "graphics": "GeForce GTX 1050 or equivalent",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:01:07.943Z"
+      "fetchedAt": "2026-12-02T17:05:54.106Z"
     },
     "1252830": {
       "appId": "1252830",
@@ -2260,9 +2991,19 @@
         "Indie"
       ],
       "releaseDate": "Sep 29, 2021",
+      "releaseIso": "2021-09-29",
       "developers": [
         "kaleidoscube"
       ],
+      "shortDescription": "Lead Abby the string puppet through a bruised, but beautiful fairy tale world in this cinematic adventure. Solve riddles, evade traps and shake off pursuers on the way to find freedom. Can Abby take control of her fate with all the strings attached?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7+ (64-bit OS required)",
         "processor": "Intel Core 2 Quad Q6600",
@@ -2279,7 +3020,7 @@
         "directx": "Version 11",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-02T15:12:49.873Z"
+      "fetchedAt": "2026-12-02T17:14:11.396Z"
     },
     "1267540": {
       "appId": "1267540",
@@ -2291,9 +3032,19 @@
         "Sports"
       ],
       "releaseDate": "Sep 16, 2021",
+      "releaseIso": "2021-09-16",
       "developers": [
         "KT Racing"
       ],
+      "shortDescription": "WRC is the leading off-road simulation franchise. It returns with even more realistic gameplay and more content than ever: 3 new rallies, 35 new special stages, creation of your own custom championships and completely redesigned engine sounds.",
+      "pl": {
+        "genres": [
+          "Wyścigowe",
+          "Symulacje",
+          "Sportowe"
+        ],
+        "shortDescription": "WRC to wiodący symulator rajdów, który powraca z jeszcze bardziej realistyczną rozgrywką i wyjątkowo obszerną zawartością, oferując m.in. 3 nowe rajdy, 35 nowych odcinków specjalnych, tworzenie własnych serii mistrzowskich oraz całkowicie przeprojektowane dźwięki silnika."
+      },
       "minimum": {
         "os": "Windows 10",
         "processor": "Intel Core i3-2100 | AMD FX-4350",
@@ -2310,7 +3061,7 @@
         "directx": "Version 12",
         "storage": "30 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:50.976Z"
+      "fetchedAt": "2026-12-02T17:01:22.667Z"
     },
     "1293910": {
       "appId": "1293910",
@@ -2322,9 +3073,19 @@
         "Indie"
       ],
       "releaseDate": "May 15, 2024",
+      "releaseIso": "2024-05-15",
       "developers": [
         "MidBoss, LLC."
       ],
+      "shortDescription": "Read Only Memories: NEURODIVER is a story-rich adventure and the sequel to 2064: Read Only Memories. Explore the rich world with an intuitive point-and-click interface as you take on the role of a young psychic agent tasked with tracking down a mysterious antagonist hiding in people's memories.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 SP1+",
         "processor": "1.1+ GHz Processor",
@@ -2334,7 +3095,7 @@
         "storage": "1000 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:15.985Z"
+      "fetchedAt": "2026-12-02T17:02:10.805Z"
     },
     "1307580": {
       "appId": "1307580",
@@ -2346,14 +3107,24 @@
         "Indie"
       ],
       "releaseDate": "Sep 17, 2021",
+      "releaseIso": "2021-09-17",
       "developers": [
         "Something We Made"
       ],
+      "shortDescription": "Set off on a delightful expedition and use your photographic eye to uncover the mysteries of the magical TOEM in this hand-drawn adventure game. Chat with quirky characters, solve their problems by snapping neat photos, and make your way through a relaxing landscape!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Udaj się na zachwycającą wyprawę i skorzystaj ze swojego fotograficznego talentu, aby odkryć tajemnice magicznego TOEM w tej ręcznie rysowanej przygodówce. Rozmawiaj z nietypowymi postaciami, rozwiązuj ich problemy, robiąc im ładne zdjęcia i przemierzaj rozmaite urokliwe zakątki!"
+      },
       "minimum": {
         "os": "Windows 7 or later"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:19.363Z"
+      "fetchedAt": "2026-12-02T17:04:16.528Z"
     },
     "1353230": {
       "appId": "1353230",
@@ -2365,9 +3136,19 @@
         "Indie"
       ],
       "releaseDate": "Aug 18, 2023",
+      "releaseIso": "2023-08-18",
       "developers": [
         "Team Reptile"
       ],
+      "shortDescription": "Bomb Rush Cyberfunk is 1 second per second of advanced funkstyle. Battle rival crews and dispatch militarized police to conquer the five boroughs of New Amsterdam. Become All City.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core i3 2.5GHz or AMD Phenom 2.5GHz",
@@ -2377,7 +3158,7 @@
         "notes": "Intel onboard video cards are not recommended"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:54.800Z"
+      "fetchedAt": "2026-12-02T17:05:27.528Z"
     },
     "1364100": {
       "appId": "1364100",
@@ -2388,9 +3169,18 @@
         "Indie"
       ],
       "releaseDate": "May 20, 2021",
+      "releaseIso": "2021-05-20",
       "developers": [
         "DigiTales Interactive"
       ],
+      "shortDescription": "A murder. A hack. A bombing. All it takes to plunge the solar system into war – unless you do something about it. Help CDI agent Neil Conrad make a string of increasingly difficult decisions in this modern dialog-driven adventure set in a gorgeous 2D sci-fi noir universe.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10 64-Bit",
         "processor": "Multi-core 2.5GHz",
@@ -2402,7 +3192,7 @@
       "recommended": {
         "os": "TBD"
       },
-      "fetchedAt": "2026-12-02T15:12:34.869Z"
+      "fetchedAt": "2026-12-02T17:13:37.871Z"
     },
     "1371690": {
       "appId": "1371690",
@@ -2414,9 +3204,19 @@
         "RPG"
       ],
       "releaseDate": "Jan 23, 2024",
+      "releaseIso": "2024-01-23",
       "developers": [
         "Slipgate Ironworks™"
       ],
+      "shortDescription": "Action, mystery, and a chance for redemption await you in the gritty first-person action-adventure GRAVEN. Explore a dark fantasy world as a wrongly convicted man of faith. Battle the horrors of humanity, the wilds, and beyond using armaments, magic, and the environment.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "Akcja, tajemnica i szansa na odkupienie czekają w brutalnej pierwszoosobowej grze akcji i przygody, GRAVEN. Odkrywaj mroczny świat fantasy jako niesłusznie skazany kapłan. Walcz z okropieństwami ludzkości, dziczą i nie tylko, używając uzbrojenia, magii i otoczenia."
+      },
       "minimum": {
         "os": "Windows 7 64-bit or later",
         "processor": "Intel i5, 2.5 GHz or faster",
@@ -2433,7 +3233,7 @@
         "directx": "Version 12",
         "storage": "8 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:32.767Z"
+      "fetchedAt": "2026-12-02T17:02:44.097Z"
     },
     "1376760": {
       "appId": "1376760",
@@ -2445,9 +3245,19 @@
         "Indie"
       ],
       "releaseDate": "Mar 13, 2023",
+      "releaseIso": "2023-03-13",
       "developers": [
         "Airo Games"
       ],
+      "shortDescription": "Embark on a journey through a vast post-apocalyptic environment, full of interesting characters and engaging puzzle games in this sci-fi point-and-click adventure game.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Gra przygodowa science fiction typu point-and-click, w której wyruszysz w podróż po rozległym postapokaliptycznym świecie pełnym interesujących postaci i zajmujących łamigłówek."
+      },
       "minimum": {
         "os": "Microsoft Windows 10",
         "processor": "Intel Core i5-6500",
@@ -2466,7 +3276,7 @@
         "storage": "6 GB available space",
         "notes": "Requires a 64-bit processor and operating system"
       },
-      "fetchedAt": "2026-12-02T15:12:28.175Z"
+      "fetchedAt": "2026-12-02T17:13:22.872Z"
     },
     "1388770": {
       "appId": "1388770",
@@ -2478,9 +3288,19 @@
         "Simulation"
       ],
       "releaseDate": "Jun 15, 2021",
+      "releaseIso": "2021-06-15",
       "developers": [
         "Consumer Softproducts"
       ],
+      "shortDescription": "An immersive power fantasy simulator with tactical stealth elements set in a sewage infused garbage world",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core i7-7700HQ 2.8GHz",
@@ -2489,7 +3309,7 @@
         "storage": "1000 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:58:39.568Z"
+      "fetchedAt": "2026-12-02T17:00:59.856Z"
     },
     "1424330": {
       "appId": "1424330",
@@ -2501,9 +3321,19 @@
         "Simulation"
       ],
       "releaseDate": "Mar 15, 2022",
+      "releaseIso": "2022-03-15",
       "developers": [
         "Animal Uprising"
       ],
+      "shortDescription": "A 3D pet simulation where you raise your own personal hive of mutating dogs, physically simulated all the way down to their guts! Wobbledogs is a casual and chill sandbox for players of all ages who want to care for their very own virtual pets in a surprising, unique, and stress-free environment.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "Symulacja zwierzaka 3D oparta na hodowaniu własnej sfory mutujących psów, którym kontrolujesz nawet zawartość trzewi! Wobbledogs to niewymagająca gra z otwartym światem dla graczy w każdym wieku, którzy chcą opiekować się wirtualnymi zwierzakami w zaskakującym, wyjątkowym i bezstresowym środowisku."
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Intel Core i5",
@@ -2514,7 +3344,7 @@
         "notes": "Lower-spec computers may still be able to run the game with fewer active dogs."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:52.859Z"
+      "fetchedAt": "2026-12-02T17:05:23.808Z"
     },
     "1466230": {
       "appId": "1466230",
@@ -2525,9 +3355,18 @@
         "Indie"
       ],
       "releaseDate": "Sep 26, 2024",
+      "releaseIso": "2024-09-26",
       "developers": [
         "Perfectly Paranormal"
       ],
+      "shortDescription": "Play as Cassiel, a foul-mouthed angel trapped in a time loop with a mission to save Heaven. Use the magical clock bestowed upon you from Death (yes, that Death, from Manual Samuel, stop asking) to jump between timelines across Heaven, Hell, Earth and Helheim to stop Heaven from going boom. Again.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "The Holy Gosh Darn to fabularna gra przygodowa z motywem podróży w czasie. Skacz między przeszłością a teraźniejszością, piekłem, niebem oraz Helheim. Odkrywaj informacje w jednej osi czasu, aby wpłynąć na bieg wydarzeń w innej i ocalić wszechświat przed kataklizmem. Raz jeszcze."
+      },
       "minimum": {
         "os": "Windows 10/11",
         "processor": "4th Generation Intel or equivalent AMD",
@@ -2536,7 +3375,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:59:36.419Z"
+      "fetchedAt": "2026-12-02T17:02:51.384Z"
     },
     "1533420": {
       "appId": "1533420",
@@ -2548,9 +3387,19 @@
         "Indie"
       ],
       "releaseDate": "Jun 16, 2022",
+      "releaseIso": "2022-06-16",
       "developers": [
         "Angel Matrix"
       ],
+      "shortDescription": "Neon White is a single-player speedrunning FPS where you can sacrifice your guns for godlike parkour moves.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Neon White to ukazywana z perspektywy pierwszej osoby gra platformowa, której akcja toczy się u bram Niebios."
+      },
       "minimum": {
         "os": "Windows 10, 64-bit",
         "processor": "Intel Core 2 Duo E6750, 2.66 GHz | AMD Phenom II X3 720, 2.8 GHz (w/ at least 3-threads)",
@@ -2565,7 +3414,7 @@
         "graphics": "NVIDIA GeForce GTX 750 Ti, 2 GB | AMD Radeon HD 7850, 2 GB",
         "storage": "6 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:50.999Z"
+      "fetchedAt": "2026-12-02T17:05:19.897Z"
     },
     "1536620": {
       "appId": "1536620",
@@ -2579,9 +3428,21 @@
         "Simulation"
       ],
       "releaseDate": "Jun 3, 2025",
+      "releaseIso": "2025-06-03",
       "developers": [
         "Crunchy Leaf Games"
       ],
+      "shortDescription": "A physics-powered action roguelike. Grab asteroids, catch missiles, and hurl them back at swarming enemies. Build wild loadouts, defeat colossal bosses, and push deeper into a collapsing galaxy.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10 / 11",
         "processor": "Intel i5 or comparable",
@@ -2597,7 +3458,7 @@
         "directx": "Version 12",
         "storage": "900 MB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:41.962Z"
+      "fetchedAt": "2026-12-02T17:03:02.443Z"
     },
     "1582680": {
       "appId": "1582680",
@@ -2609,9 +3470,19 @@
         "Simulation"
       ],
       "releaseDate": "Apr 21, 2022",
+      "releaseIso": "2022-04-21",
       "developers": [
         "ReadGraves"
       ],
+      "shortDescription": "Trolley Problem, Inc. is a darkly comedic narrative game based on real-world philosophical papers, in which you are asked to make a series of impossible choices from two awful answers. Wrestle with your moral compass, decide the fate of millions – and compare your choices with the rest of the world.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "Korporacja Dylematu Wagonika to wspaniała, wymagająca, nieprzyjemna i zabawna gra od Samuela Read-Gravesa, producenta wykonawczego Gang Beasts."
+      },
       "minimum": {
         "os": "Windows 7 or later",
         "processor": "1.5 GHz Core2Duo",
@@ -2626,7 +3497,7 @@
         "graphics": "Intel HD Graphics 4000 or better",
         "storage": "400 MB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:02.444Z"
+      "fetchedAt": "2026-12-02T17:03:43.192Z"
     },
     "1607680": {
       "appId": "1607680",
@@ -2639,9 +3510,20 @@
         "Indie"
       ],
       "releaseDate": "May 23, 2023",
+      "releaseIso": "2023-05-23",
       "developers": [
         "SandCastles Studio"
       ],
+      "shortDescription": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "Dual Core 2.4 GhZ",
@@ -2654,7 +3536,7 @@
         "memory": "2 GB RAM",
         "storage": "1500 MB available space"
       },
-      "fetchedAt": "2026-12-01T16:58:13.162Z"
+      "fetchedAt": "2026-12-02T17:00:15.211Z"
     },
     "1634860": {
       "appId": "1634860",
@@ -2667,9 +3549,20 @@
         "RPG"
       ],
       "releaseDate": "Apr 2, 2024",
+      "releaseIso": "2024-04-02",
       "developers": [
         "SoulGame Studio"
       ],
+      "shortDescription": "Fly into a charming handcrafted world and go on an adventure that mixes up open exploration with crispy twin-stick shooter action. Fight your way from the shiny overworld to the deepest caves, improve your ship and overcome the dungeons' bosses to rescue your friends!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "RPG"
+        ],
+        "shortDescription": "Leć do uroczego, misternie wykreowanego świata i przeżyj przygodę łączącą otwartą eksplorację z wyrazistą strzelanką na dwa drążki. Przedzieraj się przez różnorodne tereny, od urzekających krain po najgłębsze jaskinie, ulepszaj swój statek i pokonuj bossów w lochach, aby ocalić swoich przyjaciół!"
+      },
       "minimum": {
         "os": "Requires a 64-bit processor and operating system",
         "processor": "Quad Core 2.6 GHZ",
@@ -2678,7 +3571,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:01:09.854Z"
+      "fetchedAt": "2026-12-02T17:05:57.816Z"
     },
     "1676910": {
       "appId": "1676910",
@@ -2690,10 +3583,20 @@
         "Indie"
       ],
       "releaseDate": "Mar 17, 2022",
+      "releaseIso": "2022-03-17",
       "developers": [
         "Lance",
         "3-50"
       ],
+      "shortDescription": "Catch a wave in this smooth sound-surfing platformer: Let ethereal tunes carry you fluidly through serene abstract landscapes, tune into soothing sound spheres and revel in a meditative journey of life.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Microsoft 64bit Windows 7 or newer",
         "processor": "Dual-core 2Ghz CPU",
@@ -2710,7 +3613,7 @@
         "directx": "Version 11",
         "storage": "10 GB available space"
       },
-      "fetchedAt": "2026-12-01T16:59:00.570Z"
+      "fetchedAt": "2026-12-02T17:01:41.232Z"
     },
     "1677770": {
       "appId": "1677770",
@@ -2721,9 +3624,18 @@
         "Indie"
       ],
       "releaseDate": "Oct 13, 2022",
+      "releaseIso": "2022-10-13",
       "developers": [
         "Color Gray Games"
       ],
+      "shortDescription": "A new kind of detective game that allows you to think and investigate freely. Discover clues surrounding 12 strange and gruesome deaths and build your own theory. Pick your suspect, deduce the motive, unmask the awful truth.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7",
         "processor": "1.7 GHz Dual Core",
@@ -2733,7 +3645,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:01:00.396Z"
+      "fetchedAt": "2026-12-02T17:05:38.870Z"
     },
     "1681430": {
       "appId": "1681430",
@@ -2744,9 +3656,18 @@
         "Adventure"
       ],
       "releaseDate": "Nov 2, 2023",
+      "releaseIso": "2023-11-02",
       "developers": [
         "Teyon"
       ],
+      "shortDescription": "Become the legendary part man, part machine, all cop hero and deliver justice in Old Detroit.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Zostań legendarnym policjantem będącym pół-człowiekiem, pół-maszyną i walcz o zaprowadzenie porządku w Starym Detroit."
+      },
       "minimum": {
         "os": "Windows 10",
         "processor": "Intel Core i7-4790 or Ryzen 5 2600",
@@ -2763,7 +3684,7 @@
         "storage": "51 GB available space",
         "notes": "Requires a 64-bit processor and operating system"
       },
-      "fetchedAt": "2026-12-01T16:59:58.782Z"
+      "fetchedAt": "2026-12-02T17:03:35.845Z"
     },
     "1701520": {
       "appId": "1701520",
@@ -2775,9 +3696,19 @@
         "Indie"
       ],
       "releaseDate": "Apr 24, 2023",
+      "releaseIso": "2023-04-24",
       "developers": [
         "Aurogon Shanghai"
       ],
+      "shortDescription": "Afterimage is a hand-drawn 2D action adventure that emphasizes fast-paced combat with diversified character builds, non-linear levels, and a gripping story set in the ruins of a fantasy world.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Afterimage to ręcznie rysowana przygodowa gra akcji 2D z wciągającą historią w ruinach fantastycznego świata, w której gracze mają pokonać różnorodne postaci i przeprawić się przez nieliniowe poziomy."
+      },
       "minimum": {
         "os": "Windows 7 (64bit)",
         "processor": "Intel Core 2 Duo E4500 | AMD Athlon 64 X2 5600+",
@@ -2792,7 +3723,7 @@
         "graphics": "GeForce GTX 560 | Radeon HD 6870",
         "directx": "Version 11"
       },
-      "fetchedAt": "2026-12-01T16:59:23.490Z"
+      "fetchedAt": "2026-12-02T17:02:25.606Z"
     },
     "1794680": {
       "appId": "1794680",
@@ -2805,9 +3736,20 @@
         "RPG"
       ],
       "releaseDate": "Oct 20, 2022",
+      "releaseIso": "2022-10-20",
       "developers": [
         "poncle"
       ],
+      "shortDescription": "Mow down thousands of night creatures and survive until dawn! Vampire Survivors is a gothic horror casual game with rogue-lite elements, where your choices can allow you to quickly snowball against the hundreds of monsters that get thrown at you. Be the bullet hell!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Wyrżnij w pień tysiące stworzeń nocy i przetrwaj do świtu! Vampire Survivors to casualowy gotycki horror z elementami roguelite, w którym podejmowane przez Ciebie decyzje pozwolą Ci szybko nabrać rozpędu przeciwko pędzącym na Ciebie setkom potworów."
+      },
       "minimum": {
         "os": "Windows 10 64bit",
         "processor": "x64 architecture with SSE2 instruction set support",
@@ -2816,7 +3758,7 @@
         "storage": "2500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:36.083Z"
+      "fetchedAt": "2026-12-02T17:04:50.049Z"
     },
     "1815570": {
       "appId": "1815570",
@@ -2828,9 +3770,19 @@
         "Strategy"
       ],
       "releaseDate": "Feb 23, 2023",
+      "releaseIso": "2023-02-23",
       "developers": [
         "Triple.B.Titles"
       ],
+      "shortDescription": "Aces & Adventures is a deckbuilding RPG with poker-powered combat. Craft your deck, combining poker hands with powerful ability cards. Journey through 13 fully-voiced campaigns to save the Life Tree, or tackle procedurally-generated runs in this strategic deckbuilder unlike any other.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "memory": "4 GB RAM",
         "graphics": "NVIDIA GeForce GT 630 / Intel HD Graphics 5500",
@@ -2838,7 +3790,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T16:58:29.971Z"
+      "fetchedAt": "2026-12-02T17:00:40.991Z"
     },
     "1931770": {
       "appId": "1931770",
@@ -2849,9 +3801,18 @@
         "Indie"
       ],
       "releaseDate": "Sep 5, 2023",
+      "releaseIso": "2023-09-05",
       "developers": [
         "Rundisc"
       ],
+      "shortDescription": "In this award-winning puzzle adventure game, play as the Traveler on a quest to reunite the Peoples of the Tower. Observe, listen, and decipher ancient languages in a fascinating universe inspired by the Myth of Babel.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Wyróżniana i nagradzana przygodówka logiczna, w której wcielasz się w pewnego podróżnika, by zjednoczyć mieszkańców Wieży. Obserwuj, słuchaj i odszyfrowuj starożytne języki w fascynującym świecie na motywach legendy o wieży Babel."
+      },
       "minimum": {
         "os": "Windows 10 64-bit",
         "processor": "AMD FX-6300/Intel Core i3-6100",
@@ -2868,7 +3829,7 @@
         "storage": "601 MB available space",
         "notes": "60 FPS average, 1920x1080 with High preset"
       },
-      "fetchedAt": "2026-12-01T17:00:49.152Z"
+      "fetchedAt": "2026-12-02T17:05:16.168Z"
     },
     "2161620": {
       "appId": "2161620",
@@ -2880,9 +3841,19 @@
         "Strategy"
       ],
       "releaseDate": "Feb 13, 2024",
+      "releaseIso": "2024-02-13",
       "developers": [
         "Sand Door Studio"
       ],
+      "shortDescription": "Your Kingdom’s fate relies on you… you… and you. Rewind time to create clones of your past-selves, and fight with an army of your own. Become legion and triumph over hordes of monsters to rescue Antala in this tactical action game.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Los Królestwa zależy od ciebie... ciebie... i ciebie. Cofnij czas, by stworzyć kopie twoich «ja» z przeszłości, i walcz wraz z armią własnych siebie. Stań się legionem i triumfuj nad hordami potworów, by uratować Antalę w tej taktycznej grze hack’n’slash."
+      },
       "minimum": {
         "os": "Windows 10 64bit",
         "processor": "Intel Core I5-2300 @ 2.80GHz / AMD Ryzen 3 3200G",
@@ -2895,7 +3866,7 @@
         "memory": "16 GB RAM",
         "graphics": "GeForce RTX 2060 / Radeon RX 5700 XT"
       },
-      "fetchedAt": "2026-12-01T17:00:00.621Z"
+      "fetchedAt": "2026-12-02T17:03:39.546Z"
     },
     "2379780": {
       "appId": "2379780",
@@ -2907,9 +3878,19 @@
         "Strategy"
       ],
       "releaseDate": "Feb 20, 2024",
+      "releaseIso": "2024-02-20",
       "developers": [
         "LocalThunk"
       ],
+      "shortDescription": "The poker roguelike. Balatro is a hypnotically satisfying deckbuilder where you play illegal poker hands, discover game-changing jokers, and trigger adrenaline-pumping, outrageous combos.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Pokerowy roguelike. Balatro to hipnotyzująco wciągająca gra z mechaniką budowania talii, w której zagrywasz niedozwolone pokerowe ręce, odkrywasz jokery odmieniające bieg gry i budujesz ekscytujące, miażdżące kombinacje."
+      },
       "minimum": {
         "os": "Windows 7, 8, 10, 11 x64",
         "processor": "Intel Core i3",
@@ -2918,7 +3899,7 @@
         "storage": "150 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:37.912Z"
+      "fetchedAt": "2026-12-02T17:04:53.756Z"
     },
     "2393760": {
       "appId": "2393760",
@@ -2931,9 +3912,20 @@
         "Indie"
       ],
       "releaseDate": "Aug 4, 2025",
+      "releaseIso": "2025-08-04",
       "developers": [
         "Brady Soglin"
       ],
+      "shortDescription": "A chill exploration game where EVERYTHING goes in the boot! You're Alp, a lil' golem on a quest to find his purpose. Run, climb, and use items as fuel in your Rocket Boot to blast yourself into the air!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10",
         "processor": "Intel or AMD Dual Core at 2.2 GHz or better",
@@ -2943,7 +3935,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:32.370Z"
+      "fetchedAt": "2026-12-02T17:04:42.648Z"
     },
     "2933200": {
       "appId": "2933200",
@@ -2955,9 +3947,19 @@
         "Indie"
       ],
       "releaseDate": "Aug 17, 2026",
+      "releaseIso": "2026-08-17",
       "developers": [
         "Dream Operator"
       ],
+      "shortDescription": "Tukoni: Forest Keepers is a cute & cozy puzzle adventure. Play as Traveller, a forest spirit on a special journey, as you explore magical hand-drawn locations, meet charming characters, solve handcrafted puzzles, collect herbs and tea recipes, and help the forest prepare for the coming winter.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Tukoni: Opiekunowie Lasu to urocza i przytulna gra logiczno-przygodowa. Wciel się w Wędrowniczka, leśnego duszka Tukoniego, odkrywaj czarujące lokacje, poznawaj urocze postaci, rozwiązuj wciągające łamigłówki, zbieraj zioła i przepisy na herbatę oraz pomóż przygotować las na zimę."
+      },
       "minimum": {
         "os": "Windows 10 64‑bit",
         "processor": "Intel Core i5‑7500 / AMD Ryzen 3 1200 (requires AVX2 instruction set support)",
@@ -2974,7 +3976,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:30.546Z"
+      "fetchedAt": "2026-12-02T17:04:38.888Z"
     },
     "3084280": {
       "appId": "3084280",
@@ -2985,9 +3987,18 @@
         "Indie"
       ],
       "releaseDate": "Jan 13, 2025",
+      "releaseIso": "2025-01-13",
       "developers": [
         "Everscape Games"
       ],
+      "shortDescription": "Threefold Recital is set in an oriental fantasy world where the metropolis of Bluescales faces turmoil after a long golden age. The mix of magic, modern, and ancient technologies challenges governance, while tensions between humans, beastlings, and dragons grow. In the shadows, a crisis looms...",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10 64 bit",
         "processor": "Intel i5",
@@ -2997,7 +4008,7 @@
         "storage": "3 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:01:04.165Z"
+      "fetchedAt": "2026-12-02T17:05:46.602Z"
     },
     "3097300": {
       "appId": "3097300",
@@ -3009,9 +4020,19 @@
         "Simulation"
       ],
       "releaseDate": "Feb 6, 2026",
+      "releaseIso": "2026-02-06",
       "developers": [
         "The Rat Zone"
       ],
+      "shortDescription": "A creepy-cozy cooking simulator where you befriend local wildlife and feed them their favorite snacks! With a strange house to search and forest to explore, the witching hour has only begun.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "Straszno-uroczy symulator gotowania, w którym zaprzyjaźnisz się z okolicznymi zwierzakami i nakarmisz je ich ulubionymi przysmakami. Masz do przeszukania dziwaczny dom i las, a godzina duchów dopiero się zaczęła..."
+      },
       "minimum": {
         "os": "Windows 10/11",
         "processor": "Intel Core i7-4790",
@@ -3026,7 +4047,7 @@
         "graphics": "Nvidia GTX 1060",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-01T17:00:17.467Z"
+      "fetchedAt": "2026-12-02T17:04:12.869Z"
     },
     "3373660": {
       "appId": "3373660",
@@ -3037,9 +4058,18 @@
         "RPG"
       ],
       "releaseDate": "Mar 21, 2025",
+      "releaseIso": "2025-03-21",
       "developers": [
         "Francis Coulombe"
       ],
+      "shortDescription": "Look Outside is a survival horror RPG set in a single apartment building. A mysterious event turns anyone who looks out the window into grotesque monsters, leaving the world in absolute chaos. Scavenge the building to seek food, supplies, and weapons while encountering strange characters.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "Look Outside to surwiwalowe RPG grozy z akcją rozgrywającą się w apartamentowcu. Tajemnicze zdarzenie zamienia każdego, kto wyjrzy przez okno, w groteskowego potwora, pogrążając świat w chaosie. Przemierzaj budynek w poszukiwaniu żywności, zapasów i broni, spotykając przy tym dziwne postacie."
+      },
       "minimum": {
         "os": "Windows 7 x64",
         "processor": "Intel Core i5-2500 / AMD Phenom II X4 965",
@@ -3048,7 +4078,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:56.658Z"
+      "fetchedAt": "2026-12-02T17:05:31.356Z"
     },
     "3376990": {
       "appId": "3376990",
@@ -3062,9 +4092,21 @@
         "Strategy"
       ],
       "releaseDate": "May 28, 2025",
+      "releaseIso": "2025-05-28",
       "developers": [
         "Doot"
       ],
+      "shortDescription": "Enjoy summer in Kabuto Park! Catch the cutest bugs, train them and win the Summer Beetle Battles Championship in this tiny bug collection game! Upgrade your equipment to find rarer, stronger and shinier little friends.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "RPG",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 7 (SP1+), 10 or 11",
         "processor": "x86, x64 architecture",
@@ -3074,7 +4116,7 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:21.242Z"
+      "fetchedAt": "2026-12-02T17:04:20.209Z"
     },
     "3534790": {
       "appId": "3534790",
@@ -3085,9 +4127,18 @@
         "Indie"
       ],
       "releaseDate": "Jul 9, 2026",
+      "releaseIso": "2026-07-09",
       "developers": [
         "Rain (orbitaldot)"
       ],
+      "shortDescription": "MESMALIE is an occult adventure game. A magickal incident in your personal life brings you to a small witches' coven in the middle of nowhere. Here, you'll learn to tame your ability... though, not without some bumps along the way.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10",
         "processor": "Intel Core i5-6200U",
@@ -3096,7 +4147,7 @@
         "storage": "200 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:23.110Z"
+      "fetchedAt": "2026-12-02T17:04:24.121Z"
     },
     "3618850": {
       "appId": "3618850",
@@ -3107,10 +4158,19 @@
         "Indie"
       ],
       "releaseDate": "Jun 4, 2026",
+      "releaseIso": "2026-06-04",
       "developers": [
         "Cadence Petersen",
         "Hazel Fackler"
       ],
+      "shortDescription": "Pronoun Palace is a word-spelling roguelike set in a dystopian future where the government has taken your pronouns. Use spells to manipulate letter tiles, catch fish, and abuse amphetamines to defeat the Party and get your pronouns back!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
       "minimum": {
         "os": "Windows 10+",
         "processor": "Intel i7-7700HQ or equivalent",
@@ -3119,7 +4179,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:24.937Z"
+      "fetchedAt": "2026-12-02T17:04:27.809Z"
     },
     "3862670": {
       "appId": "3862670",
@@ -3130,9 +4190,18 @@
         "Adventure"
       ],
       "releaseDate": "Nov 16, 2025",
+      "releaseIso": "2025-11-16",
       "developers": [
         "Gagonfe"
       ],
+      "shortDescription": "Take a deep breath and dive right into this cozy incremental game about a senior turtle trying to start a business selling jellyfish. Upgrade your equipment, explore biomes, and help your turtly village!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Weź głęboki oddech i zanurz się w tej przytulnej grze inkrementalnej o starszej żółwi, który próbuje założyć biznes sprzedający meduzy. Ulepszaj swoje wyposażenie, eksploruj biomy i pomóż swojej żółwiej wiosce!"
+      },
       "minimum": {
         "os": "Windows 10",
         "processor": "Intel Core 2 Duo E8400 or AMD Phenom II X2 550",
@@ -3141,7 +4210,7 @@
         "storage": "500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:01:05.994Z"
+      "fetchedAt": "2026-12-02T17:05:50.387Z"
     },
     "4019220": {
       "appId": "4019220",
@@ -3152,9 +4221,18 @@
         "Simulation"
       ],
       "releaseDate": "Sep 21, 2026",
+      "releaseIso": "2026-09-21",
       "developers": [
         "Cozy Lives"
       ],
+      "shortDescription": "Become a dressmaker! Choose fabric, cut out pattern pieces and sew them all together to make the dresses of your dreams - in this cozy crafting game, inspired by real dressmaking.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Symulacje"
+        ],
+        "shortDescription": "Wejdź do świata krawiectwa! Dobieraj tkaniny, wycinaj elementy wykroju i zszywaj je, by tworzyć wymarzone sukienki w tej przytulnej grze o tworzeniu przedmiotów, zainspirowanej prawdziwym krawiectwem."
+      },
       "minimum": {
         "os": "Windows 10 or later",
         "processor": "Intel Core i5 or AMD Ryzen",
@@ -3164,7 +4242,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:13.615Z"
+      "fetchedAt": "2026-12-02T17:04:05.551Z"
     },
     "4259360": {
       "appId": "4259360",
@@ -3177,10 +4255,21 @@
         "Simulation"
       ],
       "releaseDate": "Nov 17, 2026",
+      "releaseIso": "2026-11-17",
       "developers": [
         "Blibloop",
         "Doot"
       ],
+      "shortDescription": "Rebuild a community one bottle at a time in this tiny delivery adventure with your pet cow Milki. Gather resources and upgrade your barn, then bike along dirt paths, breezy meadows, and seaside docks to bring fresh milk back to the sleepy countryside.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "Wraz ze swoją krówką, Milki, odbuduj społeczność, butelka po butelce, w tej niewielkiej przygodzie dostawczej. Zbieraj zasoby i ulepszaj swoją stodołę, a następnie jedź rowerem po polnych ścieżkach, wietrznych polanach i nadmorskich terenach, by dostarczać świeże mleko sennej wsi."
+      },
       "minimum": {
         "os": "Windows 10 version 21H1 (build 19043) or newer",
         "processor": "x86, x64 architecture",
@@ -3190,7 +4279,7 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:00:26.801Z"
+      "fetchedAt": "2026-12-02T17:04:31.485Z"
     },
     "4576490": {
       "appId": "4576490",
@@ -3202,9 +4291,19 @@
         "Simulation"
       ],
       "releaseDate": "Nov 9, 2026",
+      "releaseIso": "2026-11-09",
       "developers": [
         "Orsoniks"
       ],
+      "shortDescription": "Casualties: Unknown is an unforgiving cave-exploration survival simulator. Your captors have tasked you with retrieving lost cargo on a foreign planet, explore its 11 layers and do your best to survive diverse hostile environments. You are just one of the thousands of test subjects sent to die.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Symulacje"
+        ],
+        "shortDescription": "Casualties: Unknown to bezlitosny survivalowy symulator eksploracji jaskini. Porywacze zmusili cię do odnalezienia zaginionego ładunku na obcej planecie. Eksploruj jej 11 warstw i przeżyj we wrogim, zróżnicowanym środowisku. Jesteś zaledwie jednym z tysięcy obiektów badawczych wysłanych na śmierć."
+      },
       "minimum": {
         "os": "Windows 10",
         "processor": "Intel Core i3-8130U 2.20 GHz",
@@ -3212,7 +4311,7 @@
         "notes": "16x9, 16x10, Ultrawide screens supported"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-01T17:01:02.292Z"
+      "fetchedAt": "2026-12-02T17:05:42.823Z"
     }
   }
 }
