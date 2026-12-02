@@ -11,6 +11,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '@/components/state/AppState';
+import { hardwareLabel } from '@/lib/labels';
 import { pagePath } from '@/lib/routes';
 import { SITE_URL } from '@/lib/site';
 import { EMPTY_BUILD, type Build, type HardwareOption } from '@/lib/types';
@@ -91,7 +92,7 @@ export function RigForm({ ramKits }: { ramKits: { id: string; capacity: number }
           >
             <option value="">{t('rig.choose')}</option>
             {cpuGroups.map(([group, options]) => (
-              <optgroup key={group} label={group}>
+              <optgroup key={group} label={hardwareLabel(group, t)}>
                 {options.map((option) => (
                   <option key={option.id} value={option.id}>
                     {option.label}
@@ -114,7 +115,7 @@ export function RigForm({ ramKits }: { ramKits: { id: string; capacity: number }
           >
             <option value="">{t('rig.choose')}</option>
             {gpuGroups.map(([group, options]) => (
-              <optgroup key={group} label={group}>
+              <optgroup key={group} label={hardwareLabel(group, t)}>
                 {options.map((option) => (
                   <option key={option.id} value={option.id}>
                     {option.label}

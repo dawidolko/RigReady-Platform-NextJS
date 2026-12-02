@@ -14,6 +14,7 @@ import Link from 'next/link';
 import { VerdictBadge } from '@/components/common/VerdictBadge';
 import { useApp } from '@/components/state/AppState';
 import { INTL_LOCALE, type MessageKey } from '@/lib/i18n';
+import { hardwareLabel } from '@/lib/labels';
 import { formatDate, formatMoney } from '@/lib/price';
 import { pagePath } from '@/lib/routes';
 import { BUILT_AT, PRICE_STALE_DAYS, ZBUDUJKOMPA_URL } from '@/lib/site';
@@ -42,40 +43,58 @@ const STATUS_CLASS: Record<PartStatus, string> = {
   unknown: 'verdict-unknown',
 };
 
+function SourceText({ text, className }: { text: string; className?: string }) {
+  return (
+    <span lang="en" translate="no" className={className}>
+      {text}
+    </span>
+  );
+}
+
 function PartText({ part }: { part: RequirementPart | null }) {
   const { t } = useApp();
   if (!part) return <span className="faint">{t('req.notListed')}</span>;
   return (
     <>
-      <span>{part.text}</span>
+      <SourceText text={part.text} />
       <span className="faint mt-1 block text-sm">
         {part.score === null
           ? t('req.notRead')
-          : t(part.generic ? 'req.readGeneric' : 'req.readAs', { parts: part.matched.join(', ') })}
+          : t(part.generic ? 'req.readGeneric' : 'req.readAs', {
+              parts: part.matched.map((label) => hardwareLabel(label, t)).join(', '),
+            })}
       </span>
     </>
   );
 }
 
 function Cell({ spec, part }: { spec: Spec | null; part: PartKey }) {
-  const { t } = useApp();
+  const { t, locale } = useApp();
+  const gb = (value: number) =>
+    t('rig.gb', {
+      value: new Intl.NumberFormat(INTL_LOCALE[locale], { maximumFractionDigits: 2 }).format(value),
+    });
   if (!spec) return <span className="faint">{t('req.notListed')}</span>;
   if (part === 'cpu') return <PartText part={spec.cpu} />;
   if (part === 'gpu') return <PartText part={spec.gpu} />;
   if (part === 'ram') {
     return spec.ramGb ? (
-      <span className="num">{t('rig.gb', { value: spec.ramGb })}</span>
+      <span className="num">{gb(spec.ramGb)}</span>
+    ) : spec.memoryText ? (
+      <SourceText text={spec.memoryText} className="faint" />
     ) : (
-      <span className="faint">{spec.memoryText ?? t('req.notListed')}</span>
+      <span className="faint">{t('req.notListed')}</span>
     );
   }
   return spec.storageGb ? (
     <span>
-      <span className="num">{t('rig.gb', { value: spec.storageGb })}</span>
+      <span className="num">{gb(spec.storageGb)}</span>
       {spec.ssd ? <span className="muted"> {t('req.ssd')}</span> : null}
     </span>
+  ) : spec.storageText ? (
+    <SourceText text={spec.storageText} className="faint" />
   ) : (
-    <span className="faint">{spec.storageText ?? t('req.notListed')}</span>
+    <span className="faint">{t('req.notListed')}</span>
   );
 }
 
@@ -110,6 +129,15 @@ export function GameCheck({ game, parts }: { game: Game; parts: CataloguePart[] 
       </div>
       {ready && result.partial && result.verdict !== 'nobuild' ? (
         <p className="muted text-sm prose-measure">{t('verdict.partialNote')}</p>
+      ) : null}
+
+      {locale === 'pl' ? (
+        <p className="faint flex items-start gap-2 text-sm">
+          <span className="lang-badge" lang="en">
+            {t('game.enBadge')}
+          </span>
+          <span>{t('game.reqEnglish')}</span>
+        </p>
       ) : null}
 
       <div
@@ -154,9 +182,19 @@ export function GameCheck({ game, parts }: { game: Game; parts: CataloguePart[] 
             {game.minimum?.os || game.recommended?.os ? (
               <tr>
                 <th scope="row">{t('req.os')}</th>
-                <td>{game.minimum?.os ?? <span className="faint">{t('req.notListed')}</span>}</td>
                 <td>
-                  {game.recommended?.os ?? <span className="faint">{t('req.notListed')}</span>}
+                  {game.minimum?.os ? (
+                    <SourceText text={game.minimum.os} />
+                  ) : (
+                    <span className="faint">{t('req.notListed')}</span>
+                  )}
+                </td>
+                <td>
+                  {game.recommended?.os ? (
+                    <SourceText text={game.recommended.os} />
+                  ) : (
+                    <span className="faint">{t('req.notListed')}</span>
+                  )}
                 </td>
                 <td className="faint">{t('req.osYours')}</td>
               </tr>

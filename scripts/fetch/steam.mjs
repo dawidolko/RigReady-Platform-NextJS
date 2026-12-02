@@ -7,7 +7,10 @@
  * data/steam.json that keeps each game's requirements for seven days before
  * asking again. Requirements are stored as the labelled lines Steam shows
  * (processor, graphics, memory, storage); the site maps them onto hardware
- * tiers at build time. Regional prices for PLN, EUR, GBP and USD come from the
+ * tiers at build time. A second request with l=polish keeps the store's own
+ * Polish genre names and short description for the Polish pages; Steam sends
+ * the English text back when a game has no Polish one, so a description equal
+ * to the English one is stored as missing. Regional prices for PLN, EUR, GBP and USD come from the
  * same endpoint with the price_overview filter, which answers many games in
  * one request. Output: data/steam.json and data/steam-prices.json.
  *
@@ -68,19 +71,50 @@ export function parseRequirementBlock(html) {
   return Object.keys(result).length > 0 ? result : null;
 }
 
+export function isoDate(text) {
+  if (typeof text !== 'string' || !/\d{4}/.test(text)) return null;
+  const time = Date.parse(`${text} UTC`);
+  if (Number.isNaN(time)) return null;
+  return new Date(time).toISOString().slice(0, 10);
+}
+
+async function fetchPolish(appId) {
+  const body = await fetchJson(`${API}?appids=${appId}&l=polish&cc=pl`);
+  const data = body?.[appId]?.success ? body[appId].data : null;
+  if (!data) return null;
+  return {
+    genres: (data.genres ?? []).map((genre) => genre.description),
+    shortDescription: data.short_description ? stripHtml(data.short_description) : null,
+  };
+}
+
 async function fetchDetails(appId) {
   const body = await fetchJson(`${API}?appids=${appId}&l=english&cc=us`);
   const entry = body?.[appId];
   if (!entry?.success || !entry.data) return null;
   const data = entry.data;
   const requirements = Array.isArray(data.pc_requirements) ? {} : (data.pc_requirements ?? {});
+  const shortDescription = data.short_description ? stripHtml(data.short_description) : null;
+  await sleep(PAUSE_MS);
+  const polish = await fetchPolish(appId).catch(() => null);
   return {
     appId,
     name: data.name,
     headerImage: data.header_image ?? null,
     genres: (data.genres ?? []).map((genre) => genre.description),
     releaseDate: data.release_date?.date ?? null,
+    releaseIso: isoDate(data.release_date?.date),
     developers: data.developers ?? [],
+    shortDescription,
+    pl: polish
+      ? {
+          genres: polish.genres,
+          shortDescription:
+            polish.shortDescription && polish.shortDescription !== shortDescription
+              ? polish.shortDescription
+              : null,
+        }
+      : null,
     minimum: parseRequirementBlock(requirements.minimum),
     recommended: parseRequirementBlock(requirements.recommended),
   };
@@ -97,7 +131,7 @@ async function main() {
   let failed = 0;
   for (const appId of wanted) {
     const cached = cache[appId];
-    if (cached && now - Date.parse(cached.fetchedAt) < FRESH_DAYS * DAY_MS) continue;
+    if (cached?.pl && now - Date.parse(cached.fetchedAt) < FRESH_DAYS * DAY_MS) continue;
     try {
       const details = await fetchDetails(appId);
       if (details) {

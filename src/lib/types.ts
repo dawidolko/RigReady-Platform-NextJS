@@ -50,7 +50,11 @@ export type Game = {
   title: string;
   image: string;
   genres: string[];
+  genresPl: string[];
   released: string | null;
+  releasedIso: string | null;
+  description: string | null;
+  descriptionPl: string | null;
   developers: string[];
   metacritic: number | null;
   steamRating: { text: string; percent: number; count: number } | null;

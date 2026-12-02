@@ -50,6 +50,7 @@ export function SourcesPage({ locale }: { locale: Locale }) {
     <PageLayout
       locale={locale}
       title={t('sources.title')}
+      eyebrow={t('sources.eyebrow')}
       lead={t('sources.lead')}
       updated={sources.cheapshark.updatedAt}
       next={['home', 'rig', 'support']}
@@ -132,10 +133,18 @@ export function SourcesPage({ locale }: { locale: Locale }) {
           {credits.images.map((image) => (
             <li key={image.file} className="prose-measure">
               {t('credits.line', {
-                title: image.title,
+                title: locale === 'pl' ? image.titlePl : image.title,
                 author: image.author,
                 license: image.license,
               })}{' '}
+              {locale === 'pl' ? (
+                <span className="faint text-sm">
+                  {t('credits.enTitle')}: <span lang="en">{image.title}</span>{' '}
+                  <span className="lang-badge" lang="en">
+                    {t('game.enBadge')}
+                  </span>{' '}
+                </span>
+              ) : null}
               <a href={image.source} rel="noopener noreferrer">
                 {t('credits.source')}
               </a>

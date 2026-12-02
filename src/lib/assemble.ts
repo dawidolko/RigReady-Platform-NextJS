@@ -47,6 +47,9 @@ export type SteamSnapshot = {
       headerImage: string | null;
       genres: string[];
       releaseDate: string | null;
+      releaseIso?: string | null;
+      shortDescription?: string | null;
+      pl?: { genres: string[]; shortDescription: string | null } | null;
       developers: string[];
       minimum: RawRequirements | null;
       recommended: RawRequirements | null;
@@ -139,7 +142,11 @@ export function assembleGames(
       title: deal.title,
       image: app?.headerImage ?? deal.thumb,
       genres: app?.genres ?? [],
+      genresPl: app?.pl?.genres ?? [],
       released: app?.releaseDate ?? null,
+      releasedIso: app?.releaseIso ?? null,
+      description: app?.shortDescription ?? null,
+      descriptionPl: app?.pl?.shortDescription ?? null,
       developers: app?.developers ?? [],
       metacritic: deal.metacritic,
       steamRating: deal.steamRating,
