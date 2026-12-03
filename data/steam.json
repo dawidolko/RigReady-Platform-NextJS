@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-03T13:07:35.230Z",
+  "updatedAt": "2026-12-03T19:42:34.875Z",
   "apps": {
     "3170": {
       "appId": "3170",
@@ -1250,6 +1250,39 @@
       },
       "fetchedAt": "2026-12-02T17:02:29.268Z"
     },
+    "247080": {
+      "appId": "247080",
+      "name": "Crypt of the NecroDancer",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1791916929",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Apr 23, 2015",
+      "releaseIso": "2015-04-23",
+      "developers": [
+        "Brace Yourself Games"
+      ],
+      "shortDescription": "Crypt of the NecroDancer is an award winning hardcore roguelike rhythm game. Move to the music and deliver beatdowns to the beat! Groove to the epic Danny Baranowsky soundtrack, or select songs from your own MP3 collection!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP, service pack 3",
+        "processor": "2GHz",
+        "memory": "1000 MB RAM",
+        "graphics": "512MB VRAM",
+        "storage": "1600 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T19:42:03.680Z"
+    },
     "251430": {
       "appId": "251430",
       "name": "The Inner World",
@@ -1318,6 +1351,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:14:15.065Z"
+    },
+    "262060": {
+      "appId": "262060",
+      "name": "Darkest Dungeon®",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/58cc9af814f8767242167a3f8ad013c1ac471074/header.jpg?t=1789168187",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Jan 19, 2016",
+      "releaseIso": "2016-01-19",
+      "developers": [
+        "Red Hook Studios"
+      ],
+      "shortDescription": "Darkest Dungeon is a challenging gothic roguelike turn-based RPG about the psychological stresses of adventuring. Recruit, train, and lead a team of flawed heroes against unimaginable horrors, stress, disease, and the ever-encroaching dark. Can you keep your heroes together when all hope is lost?",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "Najmroczniejszy Loch to wymagająca turowa gra RPG w gotyckiej oprawie traktująca o stresie, z którym zmagać się muszą poszukiwacze przygód. Zwerbuj, wyszkol i poprowadź drużynę niedoskonałych bohaterów przez spaczone lasy, zapomniane norowiska, obrócone w ruinę krypty i inne przeklęte miejsca."
+      },
+      "minimum": {
+        "os": "Windows XP",
+        "memory": "2 GB RAM",
+        "graphics": "Open GL 3.2+ Compliant",
+        "storage": "2 GB available space",
+        "notes": "1080p, 16:9 recommended"
+      },
+      "recommended": {
+        "os": "Windows 7+",
+        "memory": "4 GB RAM",
+        "graphics": "Open GL 3.2+ Compliant",
+        "storage": "2 GB available space",
+        "notes": "1080p, 16:9 recommended"
+      },
+      "fetchedAt": "2026-12-03T19:42:12.338Z"
     },
     "269650": {
       "appId": "269650",
@@ -2091,6 +2163,36 @@
         "notes": "55GB HD space includes DLC"
       },
       "fetchedAt": "2026-12-02T17:01:11.332Z"
+    },
+    "369070": {
+      "appId": "369070",
+      "name": "Slain: Back from Hell",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/369070/header.jpg?t=1738686763",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Mar 24, 2016",
+      "releaseIso": "2016-03-24",
+      "developers": [
+        "Steel Mantis"
+      ],
+      "shortDescription": "Slain: Back from Hell. A heavy metal inspired arcade combat with puzzle elements and gore galore. Stunning visuals and true old school gameplay accompanied by the most metal soundtrack you've ever heard.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP, Vista, 7 or 8",
+        "processor": "1.5 Ghz or faster",
+        "memory": "1 GB RAM",
+        "storage": "500 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T19:42:22.809Z"
     },
     "397540": {
       "appId": "397540",
@@ -2919,6 +3021,51 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:02:55.046Z"
     },
+    "699670": {
+      "appId": "699670",
+      "name": "Feudal Alloy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699670/header.jpg?t=1725181140",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jan 17, 2019",
+      "releaseIso": "2019-01-17",
+      "developers": [
+        "Attu Games"
+      ],
+      "shortDescription": "Feudal Alloy is an epic action adventure with fish-controlled medieval robots! Explore an unusual medieval world with a fish-controlled robot, Attu. Improve your combat techniques and skills by smashing many kinds of mechanical creatures in a beautiful hand-drawn world.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "RPG akcji bazujące na metroidvanii z robotami sterowanymi przez rybki! Przemierzaj ogromny świat „mrocznych wieków”, ulepszaj zdolności, niszcząc mechaniczne kreatury."
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo E5200",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce 9800GTX+ (1GB)",
+        "directx": "Version 10",
+        "storage": "500 MB available space",
+        "notes": "16:9 recommended"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 560",
+        "directx": "Version 11",
+        "storage": "500 MB available space",
+        "notes": "16:9 recommended"
+      },
+      "fetchedAt": "2026-12-03T19:42:19.416Z"
+    },
     "752590": {
       "appId": "752590",
       "name": "A Plague Tale: Innocence",
@@ -3080,6 +3227,43 @@
       },
       "fetchedAt": "2026-12-02T17:03:28.405Z"
     },
+    "814360": {
+      "appId": "814360",
+      "name": "Mythic Ocean",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814360/header.jpg?t=1770919181",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jan 9, 2020",
+      "releaseIso": "2020-01-09",
+      "developers": [
+        "Paralune LLC"
+      ],
+      "shortDescription": "Teach the gods to create a better universe - or mess it all up in Mythic Ocean, a narrative exploration game where your choices shape the fate of the cosmos.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or above",
+        "processor": "Intel(R) Core(TM) M-5Y10c CPU 0.80 GHz equivalent or better",
+        "memory": "8 GB RAM",
+        "graphics": "Intel(R) HD Graphics 5300 equivalent or better",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel(R) Core(TM) i7 CPU 960 3.20 GHz equivalent or better",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GTX 960 w/2 GB equivalent or better",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-03T19:42:33.274Z"
+    },
     "814680": {
       "appId": "814680",
       "name": "Unbound: Worlds Apart",
@@ -3191,6 +3375,118 @@
         "storage": "5 GB available space"
       },
       "fetchedAt": "2026-12-03T13:06:12.549Z"
+    },
+    "893680": {
+      "appId": "893680",
+      "name": "Project Warlock",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893680/c6a10126f1fd86e35bfb1beadaf02590b7c1ff8d/header.jpg?t=1796320937",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Dec 6, 2018",
+      "releaseIso": "2018-12-06",
+      "developers": [
+        "Buckshot Software"
+      ],
+      "shortDescription": "Project Warlock is a first-person shooter that fans of Doom, Hexen, and Wolfenstein cannot miss. It serves you an exploding cocktail of bullets, spells, and monsters. Battle through 60 levels of non-stop action, packed with bloodthirsty enemies and challenging bosses.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Project Warlock to fps, którego nie powinien przegapić żaden fan klasycznego Dooma, Hexena i Wolfensteina. Serwuje na upstrzonej pikselowymi flakami tacy koktajl rozrywających pocisków, schładzających czarów i rozszalałych potworów."
+      },
+      "minimum": {
+        "os": "Windows 7 / 8 / 10",
+        "processor": "Intel Core i3 3220 or AMD X8 FX-8120",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 560 (1GB) or AMD Radeon HD 6950",
+        "directx": "Version 10",
+        "storage": "3 GB available space",
+        "notes": "Controls: Keyboard and Mouse"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5 2400 or AMD X8 FX-8350",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1050 (2GB) or AMD Radeon RX 480",
+        "directx": "Version 11",
+        "storage": "3 GB available space",
+        "notes": "Controls: Keyboard and Mouse"
+      },
+      "fetchedAt": "2026-12-03T19:42:08.850Z"
+    },
+    "900270": {
+      "appId": "900270",
+      "name": "Reventure",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900270/header.jpg?t=1726659631",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jun 4, 2019",
+      "releaseIso": "2019-06-04",
+      "developers": [
+        "Pixelatto"
+      ],
+      "shortDescription": "The one and only non-linear adventure with 100 different endings. Don't just wishlist me. I'm not that expensive... also, look at those reviews!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Jedna i jedyna gra posiadająca 100 różnych zakończeń! Nie dodawaj nas do listy życzeń, cena jest bardzo niska! I spójrz tylko na te pozytywne recenzje!"
+      },
+      "minimum": {
+        "os": "Windows 7 SP1+",
+        "processor": "SSE2 compatible instruction set",
+        "memory": "512 MB RAM",
+        "graphics": "DX10 (shader model 4.0) compatible",
+        "directx": "Version 10",
+        "storage": "200 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T19:42:15.970Z"
+    },
+    "919410": {
+      "appId": "919410",
+      "name": "Felix The Reaper",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/919410/header.jpg?t=1789476538",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 17, 2019",
+      "releaseIso": "2019-10-17",
+      "developers": [
+        "Kong Orange"
+      ],
+      "shortDescription": "Felix The Reaper is a challenging and strict 3D puzzle game about bringing humans into deadly situations. You are Felix, the ever-dancing bringer of death, who just so happens to be dangerously in love with Life.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Felix The Reaper to komedia romantyczna o życiu śmierci. To przygodowa gra 3D traktującą o tańcu, umieraniu ludzi i niebezpiecznej miłości, cechująca się zagadkami i manipulowaniem cieniem."
+      },
+      "minimum": {
+        "os": "Windows 7 SP1, Windows 8, Windows 10",
+        "processor": "Intel Core2 Duo E8400, 3.0GHz or AMD Athlon 64 X2 6000+, 3.0GHz or higher",
+        "memory": "4 GB RAM",
+        "graphics": "nVidia GeForce 8600 / GT, ATI Radeon HD 2600 XT",
+        "directx": "Version 9.0c",
+        "storage": "4600 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 SP1, Windows 8, Windows 10",
+        "processor": "2.4 GHz Quad Core CPU",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 275, ATI Radeon 4770 Series or higher",
+        "directx": "Version 11",
+        "storage": "4600 MB available space"
+      },
+      "fetchedAt": "2026-12-03T19:42:26.346Z"
     },
     "920210": {
       "appId": "920210",
@@ -5113,6 +5409,45 @@
       },
       "fetchedAt": "2026-12-02T17:05:16.168Z"
     },
+    "1949030": {
+      "appId": "1949030",
+      "name": "Sherlock Holmes The Awakened",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949030/header.jpg?t=1787840980",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Apr 11, 2023",
+      "releaseIso": "2023-04-11",
+      "developers": [
+        "Frogwares"
+      ],
+      "shortDescription": "Experience a nerve-racking Lovecraftian adventure, rebuilt from the ground up with modern graphics and gameplay. Become Sherlock Holmes, and find yourself at the heart of the terrifying Cthulhu Mythos as you investigate a series of mysterious disappearances in Europe and the US.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": "Rzuć się w wir obłędnej przygody w duchu opowieści Lovecrafta, odtworzonej w duchu nowoczesnych rozwiązań graficznych oraz elementów rozgrywki."
+      },
+      "minimum": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core i5-3470 or AMD Ryzen 3 1200",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 770, 4 GB or AMD Radeon R9 380, 4 GB",
+        "directx": "Version 11",
+        "storage": "30 GB available space",
+        "notes": "SSD recommended"
+      },
+      "recommended": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core i7-6700 or AMD Ryzen 5 2600",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060, 6 GB or AMD Radeon RX 590, 8 GB",
+        "directx": "Version 11",
+        "storage": "30 GB available space",
+        "notes": "SSD recommended"
+      },
+      "fetchedAt": "2026-12-03T19:42:29.838Z"
+    },
     "1975440": {
       "appId": "1975440",
       "name": "Under The Waves",
@@ -5378,6 +5713,48 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-03T13:06:39.462Z"
+    },
+    "2885870": {
+      "appId": "2885870",
+      "name": "Strange Antiquities",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header.jpg?t=1794848784",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Sep 17, 2025",
+      "releaseIso": "2025-09-17",
+      "developers": [
+        "Bad Viking"
+      ],
+      "shortDescription": "Become the custodian of a store dealing in occult antiquities. Explore the quaint and gloomy town of Undermere, where strange goings-on and dark mysteries abound. Find and identify arcane artefacts, use your collection to aid the townsfolk with their unusual problems — and remember to pet your cat!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "Zostań opiekunem sklepu z okultystycznymi antykami. Eksploruj miasteczko Undermere, gdzie dziwne wydarzenia i mroczne tajemnice to codzienność. Znajduj i identyfikuj artefakty, używaj ich, aby pomagać mieszkańcom z ich niezwykłymi problemami – i pamiętaj, by głaskać kota!"
+      },
+      "minimum": {
+        "os": "Windows 10 or above",
+        "processor": "Quad core processor",
+        "memory": "4 GB RAM",
+        "graphics": "DX11 compatible",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 or above",
+        "processor": "i3 10100",
+        "memory": "16 GB RAM",
+        "graphics": "GTX 1060",
+        "directx": "Version 11"
+      },
+      "fetchedAt": "2026-12-03T19:41:56.679Z"
     },
     "2933200": {
       "appId": "2933200",
