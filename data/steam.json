@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-02T17:14:20.399Z",
+  "updatedAt": "2026-12-03T13:07:35.230Z",
   "apps": {
     "3170": {
       "appId": "3170",
@@ -87,6 +87,91 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:03:13.465Z"
     },
+    "7000": {
+      "appId": "7000",
+      "name": "Tomb Raider: Legend",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Mar 29, 2007",
+      "releaseIso": "2007-03-29",
+      "developers": [
+        "Crystal Dynamics"
+      ],
+      "shortDescription": "Follow Lara Croft down a path of discovery as she travels the globe to remote, exotic locales in search of one of history's greatest artifacts, that unleashes unwelcome figures from Lara's mysterious past.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:38.869Z"
+    },
+    "8000": {
+      "appId": "8000",
+      "name": "Tomb Raider: Anniversary",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jun 5, 2007",
+      "releaseIso": "2007-06-05",
+      "developers": [
+        "Crystal Dynamics"
+      ],
+      "shortDescription": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game engine, the graphics, technology and physics bring Lara's adventure and pursuit of a mystical artifact known only as the...",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:23.760Z"
+    },
+    "8140": {
+      "appId": "8140",
+      "name": "Tomb Raider: Underworld",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8140/header.jpg?t=1729009496",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Nov 21, 2008",
+      "releaseIso": "2008-11-21",
+      "developers": [
+        "Crystal Dynamics"
+      ],
+      "shortDescription": "Tomb Raider: Underworld represents a new advancement in exploration-based gameplay. As fearless adventurer Lara Croft explore exotic locations around the world, each designed with an incredible attention to detail resulting in breathtaking high-definition visual fidelity that creates a truly believable world and delivers a new level of...",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "processor": "Intel Pentium 4 3+GHz or AMD Athlon 2.5+GHz",
+        "memory": "1GB (Windows XP) / 2GB (Windows Vista) system memory",
+        "graphics": "NVIDIA GeForce 6 series 6800GT (or better) / ATI 1800XT (or better)",
+        "storage": "8 GB Free Space"
+      },
+      "recommended": {
+        "processor": "Intel Core 2 Duo 2.2 GHz or Athlon 64 X2 4400+",
+        "memory": "2 GB system memory",
+        "graphics": "NVIDIA GeForce 9800 GTX or ATI HD4800",
+        "storage": "8 GB Free Space"
+      },
+      "fetchedAt": "2026-12-03T13:05:35.540Z"
+    },
     "8870": {
       "appId": "8870",
       "name": "BioShock Infinite",
@@ -161,6 +246,80 @@
         "storage": "8 GB Free"
       },
       "fetchedAt": "2026-12-02T17:00:48.602Z"
+    },
+    "11040": {
+      "appId": "11040",
+      "name": "Sherlock Holmes - Nemesis",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11040/header.jpg?t=1667212865",
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Aug 7, 2008",
+      "releaseIso": "2008-08-07",
+      "developers": [
+        "Frogwares"
+      ],
+      "shortDescription": "This new Sherlock Holmes game sends us to 19th Century London where Arséne Lupin, a young French burglar with an impressive track record, has just challenged Scotland Yard and the most famous of detectives - Sherlock Holmes.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "processor": "PENTIUM3/ATHLON 1.3 GHz",
+        "memory": "512 MB RAM",
+        "graphics": "64 MB DIRECTX 9 COMPATIBLE GRAPHICS CARD",
+        "directx": "DirectX 9.0 or Higher",
+        "storage": "3 GB HARD DISK SPACE"
+      },
+      "recommended": {
+        "processor": "PENTIUM4 2.0GHZ/ATHLONXP 2000+",
+        "memory": "1 GB OF RAM",
+        "graphics": "256 MB DIRECTX 9 COMPATIBLE GRAPHICS CARD",
+        "directx": "DirectX 9.0 or Higher",
+        "storage": "3 GB HARD DISK SPACE"
+      },
+      "fetchedAt": "2026-12-03T13:06:36.094Z"
+    },
+    "11050": {
+      "appId": "11050",
+      "name": "Dracula: Origin",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11050/header.jpg?t=1660124866",
+      "genres": [
+        "Adventure",
+        "Casual"
+      ],
+      "releaseDate": "Aug 7, 2008",
+      "releaseIso": "2008-08-07",
+      "developers": [
+        "Frogwares"
+      ],
+      "shortDescription": "Dracula: Origin reveals the dark origins of the Dracula curse. Step into the shoes of the famous Professor Van Helsing and experience a thrilling journey that will take you from London to Egypt, Austria and through Carpathian Europe right into the terrifying lair of the Dark Prince.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "processor": "PENTIUM 4 1.5 GHZ/ATHLON XP 1500+",
+        "memory": "512 MB RAM",
+        "graphics": "64 MB DIRECTX 9 COMPATIBLE GRAPHICS CARD",
+        "directx": "DirectX 9.0c or Higher",
+        "storage": "3 GB HARD DISK SPACE"
+      },
+      "recommended": {
+        "processor": "PENTIUM 4 3.0 GHZ/ATHLON XP 3000+",
+        "memory": "1 GB OF RAM",
+        "graphics": "256 MB DIRECTX 9 COMPATIBLE GRAPHICS CARD",
+        "directx": "DirectX 9.0c or Higher",
+        "storage": "3 GB HARD DISK SPACE"
+      },
+      "fetchedAt": "2026-12-03T13:06:56.343Z"
     },
     "11200": {
       "appId": "11200",
@@ -257,6 +416,36 @@
         "storage": "25GB"
       },
       "fetchedAt": "2026-12-02T17:13:30.369Z"
+    },
+    "41500": {
+      "appId": "41500",
+      "name": "Torchlight",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41500/header.jpg?t=1791961309",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "Oct 27, 2009",
+      "releaseIso": "2009-10-27",
+      "developers": [
+        "Runic Games"
+      ],
+      "shortDescription": "Adventure awaits in the award-winning Action RPG debut from Runic Games! Explore the randomized depths of this boom town, collect loot, and level up to save Torchlight - and possibly the world.",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": "Przygoda już czeka w nagradzanej grze akcji RPG, którą zadebiutował zespół Runic Games! Badaj generowane losowo podziemia rozwijającego się miasta, zdobywaj łupy i kolejne poziomy, by uratować Torchlight — a może nawet świat."
+      },
+      "minimum": {
+        "os": "Windows XP or later",
+        "processor": "x86-compatible 800MHz processor",
+        "memory": "512MB",
+        "graphics": "DirectX-compatible 3D graphics with at least 64MB of addressable memory (such as an ATI Radeon 7200, NVIDIA GeForce 2, or Intel GMA 950)",
+        "directx": "9.0c",
+        "storage": "400MB"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:07:30.194Z"
     },
     "42140": {
       "appId": "42140",
@@ -393,6 +582,40 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:03:06.134Z"
     },
+    "115800": {
+      "appId": "115800",
+      "name": "Owlboy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115800/57dd50ebbcd0fe17b99a0c82b65961db0de14f01/header.jpg?t=1793528438",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Nov 1, 2016",
+      "releaseIso": "2016-11-01",
+      "developers": [
+        "D-Pad Studio"
+      ],
+      "shortDescription": "Owlboy is a story-driven platform adventure game, where you can fly and explore a brand new world in the clouds! Pick up your friends, and bring them with you as you explore the open skies, in one of the most detailed adventures of this era.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7/8/10/Vista",
+        "processor": "Dual Core",
+        "memory": "1 GB RAM",
+        "graphics": "Pixelshader 3.0 enabled graphics card(DirectX 10 capable graphics card)",
+        "directx": "Version 9.0c",
+        "storage": "600 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:59.127Z"
+    },
     "200510": {
       "appId": "200510",
       "name": "XCOM: Enemy Unknown",
@@ -433,6 +656,42 @@
       },
       "fetchedAt": "2026-12-02T17:02:03.438Z"
     },
+    "200710": {
+      "appId": "200710",
+      "name": "Torchlight II",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200710/header.jpg?t=1792118316",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Sep 20, 2012",
+      "releaseIso": "2012-09-20",
+      "developers": [
+        "Runic Games"
+      ],
+      "shortDescription": "The adventure continues in Torchlight II! An Action RPG filled with epic battles, bountiful treasure, and a fully randomized world. Bring your friends along for the journey with online and LAN multiplayer.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Kontynuacja przygody w grze Torchlight II! Gra akcji RPG z mnóstwem widowiskowych walk, wspaniałych skarbów i światem w całości generowanym losowo. Wyrusz na wyprawę wraz ze znajomymi, dzięki rozgrywce wieloosobowej w trybie online i w sieci LAN."
+      },
+      "minimum": {
+        "os": "Windows XP SP3/Vista/Windows 7",
+        "processor": "x86-compatible 1.4GHz or faster processor",
+        "memory": "1GB System RAM",
+        "storage": "1.7GB free space (subject to change)",
+        "graphics": "DirectX compatible 3D graphics card with at least 256MB of addressable memory.",
+        "directx": "9.0c"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:55.764Z"
+    },
     "204120": {
       "appId": "204120",
       "name": "LEGO® Harry Potter: Years 5-7",
@@ -461,6 +720,36 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:03:17.208Z"
+    },
+    "205650": {
+      "appId": "205650",
+      "name": "The Testament of Sherlock Holmes",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205650/header.jpg?t=1689178759",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Sep 25, 2012",
+      "releaseIso": "2012-09-25",
+      "developers": [
+        "Frogwares"
+      ],
+      "shortDescription": "Become the greatest detective of all time in The Testament of Sherlock Holmes, a twisting, turning investigation game set in a faithfully-reproduced London of 1898. As Sherlock Holmes, you must find clues, interrogate suspects and unveil a mystery in a story full of twists!",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "WINDOWS XP SP3/WINDOWS VISTA SP2/WINDOWS 7",
+        "processor": "AMD/INTEL DUAL-CORE 2 GHZ",
+        "memory": "2048 MB RAM",
+        "graphics": "256 MB 100% DIRECTX 9 AND SHADERS 3.0 COMPATIBLE ATI RADEON HD 2600 XT/NVIDIA GEFORCE 8600 GT OR HIGHER",
+        "directx": "9.0c",
+        "storage": "14 GB HD space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:07:09.864Z"
     },
     "209190": {
       "appId": "209190",
@@ -495,6 +784,40 @@
         "notes": "Broadband Internet connection"
       },
       "fetchedAt": "2026-12-02T17:01:44.941Z"
+    },
+    "209630": {
+      "appId": "209630",
+      "name": "Magrunner: Dark Pulse",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209630/header.jpg?t=1787840921",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jun 20, 2013",
+      "releaseIso": "2013-06-20",
+      "developers": [
+        "Frogwares"
+      ],
+      "shortDescription": "Magrunner: Dark Pulse is an action-puzzle game in which technology confronts the Cthulhu Mythos, penned by H.P. Lovecraft. Equipped with your Magtech glove, you must harness the ability to magnetically polarize and manipulate objects in the environment to survive and surpass challenging puzzles.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "WINDOWS XP SP3/WINDOWS VISTA SP2/WINDOWS 7/WINDOWS 8",
+        "processor": "AMD/INTEL DUAL-CORE 2.4 GHZ",
+        "memory": "2048 MB RAM",
+        "graphics": "256 MB 100% DIRECTX 9 AND SHADERS 3.0 COMPATIBLE NVIDIA GEFORCE 8800/ATI RADEON HD 4800",
+        "directx": "9.0c",
+        "storage": "4 GB HD space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:07:06.453Z"
     },
     "218680": {
       "appId": "218680",
@@ -688,6 +1011,48 @@
       },
       "fetchedAt": "2026-12-02T17:13:34.054Z"
     },
+    "236850": {
+      "appId": "236850",
+      "name": "Europa Universalis IV",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1790873960",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Aug 13, 2013",
+      "releaseIso": "2013-08-13",
+      "developers": [
+        "Paradox Development Studio",
+        "Paradox Tinto"
+      ],
+      "shortDescription": "Rule your land and dominate the world with unparalleled freedom, depth and historical accuracy. Write a new history of the world and build an empire for the ages.",
+      "pl": {
+        "genres": [
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Sprawuj rządy nad swoją ziemią i zawładnij światem, korzystając z niezrównanej swobody, głębi rozgrywki i realizmu historycznego. Napisz historię świata na nowo i zbuduj imperium, które przetrwa wieki."
+      },
+      "minimum": {
+        "os": "Windows 10 Home 64 bit",
+        "processor": "Intel Core i3-2105 / AMD FX 4300",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 460 / AMD Radeon HD 5850",
+        "directx": "9.0c",
+        "storage": "6 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "recommended": {
+        "os": "Windows 10 Home 64 bit",
+        "processor": "Intel Core i3 3240 / AMD FX 8120",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 560 Ti",
+        "directx": "9.0c",
+        "storage": "6 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "fetchedAt": "2026-12-03T13:07:26.840Z"
+    },
     "238010": {
       "appId": "238010",
       "name": "Deus Ex: Human Revolution - Director's Cut",
@@ -726,6 +1091,37 @@
         "storage": "17 GB available space"
       },
       "fetchedAt": "2026-12-02T17:00:37.262Z"
+    },
+    "241260": {
+      "appId": "241260",
+      "name": "Sherlock Holmes: Crimes and Punishments",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241260/header.jpg?t=1758523035",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Sep 29, 2014",
+      "releaseIso": "2014-09-29",
+      "developers": [
+        "Frogwares"
+      ],
+      "shortDescription": "Become the most celebrated detective of all time: Sherlock Holmes! Use your impressive talents as a detective to solve six thrilling and varied cases: murders, missing persons, spectacular thefts and numerous investigations that sometimes lead you into the realms of the fantastic.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "WINDOWS VISTA SP2/WINDOWS 7/WINDOWS 8",
+        "processor": "AMD/INTEL DUAL-CORE 2.4 GHZ",
+        "memory": "2048 MB RAM",
+        "graphics": "256 MB 100% DIRECTX 9 COMPATIBLE AMD RADEON HD 3850/NVIDIA GEFORCE 8600 GTS OR HIGHER",
+        "directx": "Version 9.0c",
+        "storage": "14 GB available space",
+        "notes": "INTERNET CONNECTION REQUIRED FOR THE GAME ACTIVATION"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:06:22.681Z"
     },
     "241600": {
       "appId": "241600",
@@ -854,6 +1250,41 @@
       },
       "fetchedAt": "2026-12-02T17:02:29.268Z"
     },
+    "251430": {
+      "appId": "251430",
+      "name": "The Inner World",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251430/header.jpg?t=1717679220",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 27, 2013",
+      "releaseIso": "2013-09-27",
+      "developers": [
+        "Studio Fizbin"
+      ],
+      "shortDescription": "The Inner World – A 2D-Point’n’Click Adventure Together with the help of the mysterious thief Laura, his best intentions and no clue whatsoever, Robert sets off on his adventure to discover the secret of the wind's disappearance. Will the young adventurer be able to save his world?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Microsoft Windows XP, Windows Server 2008, Windows Vista Home Premium, Business, Ultimate, or Enterprise (including 64 bit editions) with Service Pack 2, Windows 7, or Windows 8 Classic",
+        "processor": "2.33GHz or faster x86-compatible processor, or Intel Atom 1.6GHz or faster processor for netbook class devices",
+        "memory": "2 GB RAM",
+        "storage": "1400 MB available space"
+      },
+      "recommended": {
+        "os": "Microsoft Windows XP, Windows Server 2008, Windows Vista Home Premium, Business, Ultimate, or Enterprise (including 64 bit editions) with Service Pack 2, Windows 7, or Windows 8 Classic",
+        "processor": "2.33GHz or faster x86-compatible processor, or Intel Atom 1.6GHz or faster processor for netbook class devices",
+        "memory": "4 GB RAM",
+        "storage": "1400 MB available space"
+      },
+      "fetchedAt": "2026-12-03T13:07:16.623Z"
+    },
     "252410": {
       "appId": "252410",
       "name": "SteamWorld Dig",
@@ -887,6 +1318,51 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:14:15.065Z"
+    },
+    "269650": {
+      "appId": "269650",
+      "name": "Dex",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269650/header.jpg?t=1637152112",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "May 7, 2015",
+      "releaseIso": "2015-05-07",
+      "developers": [
+        "Dreadlocks Ltd."
+      ],
+      "shortDescription": "Dex is a 2D, side-scrolling, open-world cyberpunk RPG with a focus on exploration and non-linear gameplay.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Dex to dwuwymiarowy, cyberpunkowy RPG z widokiem z boku oraz otwartym światem. W grze położono nacisk na eksplorację i nieliniową rozgrywkę."
+      },
+      "minimum": {
+        "os": "Microsoft Windows XP (SP2 or newer) / Vista / 7 / 8 / 10",
+        "processor": "Intel Pentium/AMD, 2.0 GHz or faster",
+        "memory": "1536 MB RAM",
+        "graphics": "NVIDIA GeForce 8800 / ATI Radeon 2600 or better",
+        "directx": "Version 9.0c",
+        "storage": "8 GB available space",
+        "notes": "Keyboard and mouse or Windows compatible gamepad"
+      },
+      "recommended": {
+        "os": "Microsoft Windows 8.1 or newer",
+        "processor": "Intel i5, 2.4 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GT 650M / AMD Radeon HD 5770 or better",
+        "directx": "Version 9.0c",
+        "storage": "8 GB available space",
+        "notes": "Keyboard and mouse or Windows compatible gamepad"
+      },
+      "fetchedAt": "2026-12-03T13:06:46.230Z"
     },
     "269670": {
       "appId": "269670",
@@ -1193,6 +1669,50 @@
         "storage": "23 GB available space"
       },
       "fetchedAt": "2026-12-02T17:00:26.224Z"
+    },
+    "290300": {
+      "appId": "290300",
+      "name": "Rebel Galaxy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/290300/header.jpg?t=1778077786",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Oct 20, 2015",
+      "releaseIso": "2015-10-20",
+      "developers": [
+        "Double Damage Games"
+      ],
+      "shortDescription": "Rebel Galaxy is a swashbuckling space adventure, with action-packed combat, exploration, discovery, trade, and “negotiation” with the outlandish denizens at the edge of the known universe.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP,Windows Vista,Windows 7,Windows 8, Windows 10",
+        "processor": "Intel Core 2 Duo 2.4 GHz, AMD Athlon X2 2.8 GHz, or higher",
+        "memory": "2 GB RAM",
+        "graphics": "Shader Model 3.0, 512MB VRam",
+        "directx": "Version 9.0b",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7,Windows 8, Windows 10",
+        "memory": "4 GB RAM",
+        "graphics": "Shader Model 3.0, 2GB VRam",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:42.839Z"
     },
     "292030": {
       "appId": "292030",
@@ -1810,6 +2330,43 @@
       },
       "fetchedAt": "2026-12-02T17:02:07.134Z"
     },
+    "464060": {
+      "appId": "464060",
+      "name": "RUINER",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/464060/header.jpg?t=1789052609",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Sep 26, 2017",
+      "releaseIso": "2017-09-26",
+      "developers": [
+        "Reikon Games"
+      ],
+      "shortDescription": "RUINER is a brutal action shooter set in the year 2091 in the cyber metropolis Rengkok. A wired psychopath lashes out against a corrupt system to uncover the truth and retrieve his kidnapped brother under the guidance of a secretive hacker friend.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "RUINER to brutalny shooter, którego akcja toczy się w 2091 roku w cybermetropolii Rengkok. Główny bohater jest socjopatą, który z pomocą tajemniczej hakerki walczy ze skorumpowanym systemem, aby odkryć prawdę i uratować porwanego brata."
+      },
+      "minimum": {
+        "os": "Windows 7/8.1/10 x64",
+        "processor": "Intel Core i5-760 (4 * 2800) or equivalent / AMD Athlon II X4 645 AM3 (4 * 3100) or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 460 (1024 MB) / Radeon HD 6850 (1024 MB)",
+        "storage": "10 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8.1/10 x64",
+        "processor": "Intel Core i5-4670K (4 * 3400) or equivalent / AMD FX-6350 (6 * 3900) or equivalent",
+        "memory": "6 GB RAM",
+        "graphics": "GeForce GTX 660 (2048 MB) / Radeon HD 7970 (3072 MB)",
+        "storage": "10 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:09.180Z"
+    },
     "465200": {
       "appId": "465200",
       "name": "Fury Unleashed",
@@ -2039,6 +2596,78 @@
       },
       "fetchedAt": "2026-12-02T17:05:35.163Z"
     },
+    "600130": {
+      "appId": "600130",
+      "name": "Valfaris",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/header.jpg?t=1738686818",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Oct 10, 2019",
+      "releaseIso": "2019-10-10",
+      "developers": [
+        "Steel Mantis"
+      ],
+      "shortDescription": "Set in a far corner of space, Valfaris is a heavy metal infused 2D action-platformer and the next game from the team behind Unity Awards finalist, Slain: Back From Hell. Brutal combat. Deadly enemies. Stunning pixel art. Savage soundtrack. Get ready to rip the galaxy a new wormhole.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Utrzymana w ciężkim, metalowym klimacie Valfaris to platformowa gra akcji 2D rozgrywająca się w dalekich zakątkach kosmosu. Jest to kolejna produkcja zespołu stojącego za sukcesem nominowanej do finału Unity Awards gry Slain: Back From Hell. Brutalna walka, zabójczy wrogowie, niesamowita grafika pikselowa i mroczna ścieżka dźwiękowa."
+      },
+      "minimum": {
+        "os": "Windows XP, Vista, 7 or 8",
+        "processor": "1.5 Ghz or faster",
+        "memory": "1 GB RAM",
+        "storage": "700 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:20.416Z"
+    },
+    "609320": {
+      "appId": "609320",
+      "name": "FAR: Lone Sails",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609320/header.jpg?t=1769095038",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "May 17, 2018",
+      "releaseIso": "2018-05-17",
+      "developers": [
+        "Okomotive"
+      ],
+      "shortDescription": "Traverse a dried-out seabed littered with the remains of a decaying civilization. Keep your unique vessel going, overcome numerous obstacles and withstand the hazardous weather conditions. How far can you make it? What will you find?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Przemierzaj suche dno morskie pełne pozostałości rozpadającej się cywilizacji. Jedź naprzód swoim wyjątkowym pojazdem, pokonuj liczne przeszkody i stawiaj czoła niebezpiecznym warunkom pogodowym. Jak daleko uda ci się dotrzeć? Co znajdziesz?"
+      },
+      "minimum": {
+        "os": "Windows 7+ (64-bit OS required)",
+        "processor": "Intel Core 2 Quad Q6600 @ 2.4 GHz, AMD FX 8120 @ 3.1 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GTX 460 / 650m, AMD Radeon HD6570",
+        "directx": "Version 11",
+        "storage": "3 GB available space",
+        "notes": "Not recommended for Intel HD Graphics cards."
+      },
+      "recommended": {
+        "os": "Windows 7+ (64-bit OS required)",
+        "processor": "Intel i7 920 @ 2.7 GHz, AMD Phenom II 945 @ 3.0 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 680, AMD Radeon R9-280X",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:29.419Z"
+    },
     "610370": {
       "appId": "610370",
       "name": "Desperados III",
@@ -2076,6 +2705,37 @@
         "notes": "It is recommended to install the game on an SSD to improve loading times"
       },
       "fetchedAt": "2026-12-02T17:02:58.751Z"
+    },
+    "613470": {
+      "appId": "613470",
+      "name": "The Inner World - The Last Wind Monk",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613470/header.jpg?t=1717679611",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 20, 2017",
+      "releaseIso": "2017-10-20",
+      "developers": [
+        "Studio Fizbin"
+      ],
+      "shortDescription": "The flute nose dynasty has been watching over Asposia for centuries on end. In secret, they fill the roly-poly world with light and life. Emil, a trader for odds and ends, has led all the Asposians astray, making them believe that the dynasty is in cahoots with dark forces.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or Windows 8 Classic",
+        "processor": "2.33GHz or faster x86-compatible processor, or Intel Atom 1.6GHz or faster processor for netbook class devices",
+        "memory": "4 GB RAM",
+        "graphics": "DirectX 9.0c-compatible graphics card with 256 MB VRAM and PixelShader 3.0 support",
+        "storage": "4 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:49.026Z"
     },
     "632470": {
       "appId": "632470",
@@ -2296,6 +2956,88 @@
       },
       "fetchedAt": "2026-12-02T17:01:26.430Z"
     },
+    "774361": {
+      "appId": "774361",
+      "name": "Blasphemous",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg?t=1780479368",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 10, 2019",
+      "releaseIso": "2019-09-10",
+      "developers": [
+        "The Game Kitchen"
+      ],
+      "shortDescription": "Blasphemous is a brutal action-platformer with skilled hack’n slash combat set in the nightmare world of Cvstodia. Explore, upgrade your abilities, and perform savage executions on the hordes of enemies that stand between you and your quest to break eternal damnation.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Blasphemous to brutalna platformowa gra akcji obfitująca w walkę w stylu hack'n'slash, osadzona w pełnym koszmarów świecie Cvstodia. Przemierzaj świat, szlifuj umiejętności i szlachtuj bez litości hordy wrogów próbujących przeszkodzić Ci w misji polegającej na zdjęciu klątwy wiecznego potępienia."
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Core2 Duo E8400 or AMD Phenom II x2 550",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 260 or Radeon HD 4850",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-750 or AMD Phenom II x4 945",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 650 or Radeon HD 5770",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:05:45.638Z"
+    },
+    "792300": {
+      "appId": "792300",
+      "name": "The Beast Inside",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/header.jpg?t=1669227434",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 17, 2019",
+      "releaseIso": "2019-10-17",
+      "developers": [
+        "Illusion Ray"
+      ],
+      "shortDescription": "The Beast Inside is a unique, gripping twist on thriller and survival horror. Immerse in the story of long-buried secrets, personal tragedies, and madness. Play as two protagonists bounded by dark heritage. Combat the enemies, solve riddles and experience real terror in the 3D-scanned environment.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "The Beast Inside to wyjątkowe połączenie thrillera, gry przygodowej i survival horroru. Zanurz się w historii pogrzebanych tajemnic, osobistych tragedii i szaleństwa. Wciel się w dwóch bohaterów opętanych przez mroczne dziedzictwo. Walcz z wrogami, rozwiązuj zagadki i doświadcz prawdziwego terroru."
+      },
+      "minimum": {
+        "os": "Windows 64-bit Windows 7 / 64-bit Windows 8 / 64-bit Windows 10",
+        "processor": "Intel Core i3-4160 or AMD Phenom II X4 955",
+        "memory": "8 GB RAM",
+        "graphics": "2GB / Radeon R9 200 Series or Nvidia GeForce GTX660",
+        "directx": "Version 11",
+        "storage": "40 GB available space",
+        "notes": "Game should run in at least 30 FPS on LOW video settings"
+      },
+      "recommended": {
+        "os": "Windows 64-bit Windows 7 / 64-bit Windows 8 / 64-bit Windows 10",
+        "processor": "Intel Core i7-4770k or AMD Ryzen 5 equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GeForce GTX1060 6GB or AMD Radeon RX 480 8GB",
+        "directx": "Version 11",
+        "storage": "40 GB available space",
+        "notes": "Game should run in at least 30 FPS on HIGH video settings"
+      },
+      "fetchedAt": "2026-12-03T13:07:03.078Z"
+    },
     "809230": {
       "appId": "809230",
       "name": "Unity of Command II",
@@ -2338,6 +3080,45 @@
       },
       "fetchedAt": "2026-12-02T17:03:28.405Z"
     },
+    "814680": {
+      "appId": "814680",
+      "name": "Unbound: Worlds Apart",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814680/header.jpg?t=1627773644",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 28, 2021",
+      "releaseIso": "2021-07-28",
+      "developers": [
+        "Alien Pixel Studios"
+      ],
+      "shortDescription": "Summon portals to overcome vicious beasts, devious puzzles and fiendish platforming challenges. Master the unique powers of each portal to stop the collapse of reality, while exploring lush, hand-drawn worlds and unraveling a deep narrative full of mysteries.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Twórz portale, aby przezwyciężyć niebezpieczne bestie, przebiegłe zagadki i okrutne platformowe wyzwania. Okiełznaj niezwykłe moce każdego z portali, by zatrzymać upadek rzeczywistości, równocześnie zwiedzając bujne, ręcznie rysowane światy i rozwikłując zagadki w głębokiej opowieści."
+      },
+      "minimum": {
+        "os": "Windows 7 and above",
+        "processor": "Multi-core 1.8GHz or faster",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 750 or equivalent",
+        "directx": "Version 11",
+        "storage": "8 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Multi-core 2.5GHz or faster",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 950 or equivalent",
+        "directx": "Version 11",
+        "storage": "8 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:07:20.008Z"
+    },
     "858940": {
       "appId": "858940",
       "name": "Flowers -Le volume sur ete-",
@@ -2371,6 +3152,45 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-02T17:04:35.172Z"
+    },
+    "889910": {
+      "appId": "889910",
+      "name": "Hell Pie",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/header.jpg?t=1764867573",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jul 21, 2022",
+      "releaseIso": "2022-07-21",
+      "developers": [
+        "Sluggerfly"
+      ],
+      "shortDescription": "Hell Pie is an obscene 3D platformer that takes bad taste to the next level! Hell Pie sees you grab the horns of Nate, the ‘Demon of Bad Taste’. He is given the honorable task of gathering the disgusting ingredients for Satan’s infamous birthday pie!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 / Windows 8.1 / Windows 10 64-bit (latest Service Pack)",
+        "processor": "Intel Core i3-3225",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 660",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 / Windows 8.1 / Windows 10 64-bit (latest Service Pack)",
+        "processor": "Intel Core i7-7700K",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1060 / Nvidia GeForce RTX 2070 (incl. RayTracing)",
+        "directx": "Version 12",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:12.549Z"
     },
     "920210": {
       "appId": "920210",
@@ -2449,6 +3269,86 @@
         "notes": "1080p / 60fps / High Quality Settings"
       },
       "fetchedAt": "2026-12-02T17:13:26.678Z"
+    },
+    "940680": {
+      "appId": "940680",
+      "name": "The Textorcist: The Story of Ray Bibbia",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940680/header.jpg?t=1754643092",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Feb 14, 2019",
+      "releaseIso": "2019-02-14",
+      "developers": [
+        "Morbidware"
+      ],
+      "shortDescription": "Dodge bullets while typing exorcisms at the very same time: Get ready for an electrifying mix between bullet hell and typing game! Turn on both sides of your brain and jump into the adventure of private exorcist Ray Bibbia!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "1.4 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "512 MB",
+        "directx": "Version 9.0c",
+        "storage": "250 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "2 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "1 GB",
+        "directx": "Version 9.0c",
+        "storage": "250 MB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:02.464Z"
+    },
+    "954650": {
+      "appId": "954650",
+      "name": "Druidstone: The Secret of the Menhir Forest",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/954650/header.jpg?t=1566377738",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "May 15, 2019",
+      "releaseIso": "2019-05-15",
+      "developers": [
+        "Ctrl Alt Ninja Ltd."
+      ],
+      "shortDescription": "A tactical, turn-based RPG from the makers of Legend of Grimrock games. Every action, every turn counts as you control your party of heroes through challenging, handcrafted missions in the ancient, mist-clad Menhir Forest.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Quad Core 2.66 Ghz Intel or 3.2 GHz AMD",
+        "memory": "4 GB RAM",
+        "graphics": "Geforce GTX 660 Ti or AMD Radeon 6850 or better",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Quad Core 2.66 Ghz Intel or 3.2 GHz AMD",
+        "memory": "4 GB RAM",
+        "graphics": "Geforce GTX 1050 or AMD Radeon RX 570",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:07:13.236Z"
     },
     "960910": {
       "appId": "960910",
@@ -2688,6 +3588,49 @@
       },
       "fetchedAt": "2026-12-02T17:05:08.699Z"
     },
+    "1045720": {
+      "appId": "1045720",
+      "name": "The Coma 2: Vicious Sisters",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/header.jpg?t=1783989609",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jan 28, 2020",
+      "releaseIso": "2020-01-28",
+      "developers": [
+        "Dvora Studio Co., Ltd."
+      ],
+      "shortDescription": "The Coma 2: Vicious Sisters is a Korean survival horror-adventure. Venture from your deserted school to survive the horrors of the night. Explore the surrounding Sehwa district and uncover the shadow realm's dark secrets. Use everything at your disposal to avoid a demoness hellbent on killing you!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP (64Bit)",
+        "processor": "Core2Duo",
+        "memory": "3 GB RAM",
+        "graphics": "Any with hardware 3D acceleration",
+        "directx": "Version 7.0",
+        "storage": "2 GB available space",
+        "notes": "Earphones! x64, .Net 3.5"
+      },
+      "recommended": {
+        "os": "Windows10 (64Bit)",
+        "processor": "i5 or above",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia 7900 / equivalent",
+        "directx": "Version 9.0",
+        "storage": "3 GB available space",
+        "notes": "Earphones! x64, .Net 3.5"
+      },
+      "fetchedAt": "2026-12-03T13:06:15.995Z"
+    },
     "1055540": {
       "appId": "1055540",
       "name": "A Short Hike",
@@ -2840,6 +3783,128 @@
       },
       "fetchedAt": "2026-12-02T17:05:04.927Z"
     },
+    "1110050": {
+      "appId": "1110050",
+      "name": "Evan's Remains",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/header.jpg?t=1750953380",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Jun 11, 2020",
+      "releaseIso": "2020-06-11",
+      "developers": [
+        "maitan69"
+      ],
+      "shortDescription": "Years after a boy genius named Evan disappears, a bizarre letter arrives. Evan wants a girl named Dysis to come find him. As Dysis, you’ll need to solve an intricate series of puzzles to unravel the entire mystery—and bring Evan home.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows Vista/7/8/8.1/10 x86 or x64",
+        "processor": "Intel Core2 Quad Q8200 (4 * 2330) / AMD Athlon II X4 645 AM3 (4 * 3100)",
+        "memory": "4 GB RAM GB RAM",
+        "graphics": "DirectX10-compliant card with minimum 512 MB RAM",
+        "directx": "Version 10",
+        "storage": "500 MB available space"
+      },
+      "recommended": {
+        "os": "Windows Vista/7/8/8.1/10 x86 or x64",
+        "processor": "Intel Core2 Quad Q9400 (4 * 2666) / AMD Phenom II X4 965 (4 * 3400)",
+        "memory": "4 GB RAM MB RAM",
+        "graphics": "GeForce GTS 450 (1024 MB) / Radeon HD",
+        "directx": "Version 10",
+        "storage": "500 MB available space"
+      },
+      "fetchedAt": "2026-12-03T13:07:33.628Z"
+    },
+    "1137300": {
+      "appId": "1137300",
+      "name": "Sherlock Holmes Chapter One",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137300/header.jpg?t=1758522920",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Nov 15, 2021",
+      "releaseIso": "2021-11-15",
+      "developers": [
+        "Frogwares"
+      ],
+      "shortDescription": "In this story-driven detective thriller, a young Sherlock Holmes struggles to prove himself as he navigates an exotic, dangerous island in the Mediterranean to investigate the mystery of his mother’s death.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "W tym fabularnym thrillerze detektywistycznym młody Sherlock Holmes, podróżując po egzotycznej i niebezpiecznej wyspie położonej na Morzu Śródziemnym, wespnie się na wyżyny swoich umiejętności, by zbadać tajemnicę śmierci własnej matki."
+      },
+      "minimum": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core i5-6600 or AMD Ryzen 5 2600",
+        "memory": "12 GB RAM",
+        "graphics": "Nvidia GeForce GTX 960, 4 GB or AMD Radeon R9 380, 4 GB",
+        "directx": "Version 11",
+        "storage": "28 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core i5-8400 or AMD Ryzen 5 3600",
+        "memory": "12 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1070, 8 GB or AMD Radeon RX 5600 XT",
+        "directx": "Version 11",
+        "storage": "28 GB available space",
+        "notes": "SSD"
+      },
+      "fetchedAt": "2026-12-03T13:06:52.990Z"
+    },
+    "1141120": {
+      "appId": "1141120",
+      "name": "Scarlet Hood and the Wicked Wood",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141120/header.jpg?t=1717680129",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Apr 8, 2021",
+      "releaseIso": "2021-04-08",
+      "developers": [
+        "Devespresso Games"
+      ],
+      "shortDescription": "Scarlet Hood must lead a hapless Munchkin troupe through the Wicked Wood. Too bad the Black Witch, LeFaba, doesn't take too kindly to strangers gallivanting in her domain. Our fledgling witch soon realizes she's reliving the same day. Can she overcome the disaster that awaits at every turn?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP (64Bit)",
+        "processor": "Core2Duo",
+        "memory": "5 GB RAM",
+        "graphics": "Any with hardware 3D acceleration",
+        "directx": "Version 7.0",
+        "storage": "5 GB available space",
+        "notes": "x64, .Net 3.5"
+      },
+      "recommended": {
+        "os": "Windows10 (64Bit)",
+        "processor": "i5 or above",
+        "memory": "6 GB RAM",
+        "graphics": "Nvidia 7900 / equivalent",
+        "directx": "Version 9.0",
+        "storage": "6 GB available space",
+        "notes": "x64, .Net 3.5"
+      },
+      "fetchedAt": "2026-12-03T13:06:49.593Z"
+    },
     "1145360": {
       "appId": "1145360",
       "name": "Hades",
@@ -2944,6 +4009,47 @@
       },
       "fetchedAt": "2026-12-02T17:13:15.349Z"
     },
+    "1186640": {
+      "appId": "1186640",
+      "name": "Pumpkin Jack",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/header.jpg?t=1792509363",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 23, 2020",
+      "releaseIso": "2020-10-23",
+      "developers": [
+        "Evil Raptor"
+      ],
+      "shortDescription": "Pumpkin Jack is a Spooky Scary 3D platformer in which you embody Jack, the Mythical Pumpkin Lord! Dive into an Epic Adventure through otherworldly landscapes and help the Evil annihilate the Good!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i5-3330 3.0 GHz, AMD FX-8300 3.3 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 760, Radeon R9 270",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-4690 3.5 GHz, AMD Ryzen 3 1300X 3.5 GHz",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050Ti, Radeon RX 560",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:26.027Z"
+    },
     "1201270": {
       "appId": "1201270",
       "name": "A Space for the Unbound",
@@ -2980,6 +4086,41 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-02T17:05:54.106Z"
+    },
+    "1227690": {
+      "appId": "1227690",
+      "name": "Severed Steel",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227690/header.jpg?t=1723920018",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Sep 17, 2021",
+      "releaseIso": "2021-09-17",
+      "developers": [
+        "Greylock Studio"
+      ],
+      "shortDescription": "An intense single-player FPS featuring a stylish movement system, completely destructible levels, and an acclaimed OST.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Stylowa, pełnokrwista gra FPS dla pojedynczego gracza charakteryzująca się płynnym systemem wyczynów kaskaderskich, podatnym na zniszczenia środowiskiem, efektami bullet-time i mroczną ścieżką dźwiękową. Gracz wciela się w postać wyjątkowej, jednorękiej bohaterki."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Dual Core",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA 750 or equivalent"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Dual Core",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA 1050 or equivalent"
+      },
+      "fetchedAt": "2026-12-03T13:06:32.770Z"
     },
     "1252830": {
       "appId": "1252830",
@@ -3062,6 +4203,35 @@
         "storage": "30 GB available space"
       },
       "fetchedAt": "2026-12-02T17:01:22.667Z"
+    },
+    "1293170": {
+      "appId": "1293170",
+      "name": "BZZZT",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1293170/header.jpg?t=1750557220",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Nov 13, 2023",
+      "releaseIso": "2023-11-13",
+      "developers": [
+        "KO.DLL"
+      ],
+      "shortDescription": "Become a tiny ZX8000 robot and begin your journey through a beautiful, pixel-art world inspired by games iconic to the platformer genre. Follow a cute story, upgrade your skills, beat challenging levels, and compete with other players for the fastest speedrun!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Powstrzymaj złego naukowca Badberta przed przejęciem władzy nad światem w pikselowej platformówce z lat 80-tych! Wciel się w ZX8000, malutkiego przebiegłego robota i doskonal swoje umiejętności w ciągle zmieniającym się świecie pełnym śmiercionośnych pułapek i wrogich robotów."
+      },
+      "minimum": {
+        "os": "Windows 7 (SP1+) or Windows 10",
+        "graphics": "DX10, DX11, DX12 capable.",
+        "storage": "300 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:27.171Z"
     },
     "1293910": {
       "appId": "1293910",
@@ -3159,6 +4329,44 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:05:27.528Z"
+    },
+    "1355090": {
+      "appId": "1355090",
+      "name": "RAILGRADE",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1355090/419be064f6918b504d5925f4c4811a0e9bd404a8/header_alt_assets_2.jpg?t=1795481253",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 13, 2023",
+      "releaseIso": "2023-10-13",
+      "developers": [
+        "Minakata Dynamics"
+      ],
+      "shortDescription": "RAILGRADE is the train RTS game! Construct dense vertical railroads, build cities, construct vast factory chains with train automation! Restore an off world colony's economy all in the intense story driven campaign or relaxing sandbox mode!",
+      "pl": {
+        "genres": [
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "RAILGRADE to symulator zarządzania, w którym transportuje się zasoby i napędza przemysł na pozaziemskiej kolonii. Jako administrator planety musisz przywrócić produkcję przemysłową po katastrofalnym upadku infrastruktury."
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Core i5 2.8 Ghz or better",
+        "memory": "4 GB RAM",
+        "graphics": "GPU 4GB VRAM",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Core i5 2.8 Ghz or better",
+        "graphics": "GPU 8GB VRAM",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:05.824Z"
     },
     "1364100": {
       "appId": "1364100",
@@ -3376,6 +4584,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:02:51.384Z"
+    },
+    "1506440": {
+      "appId": "1506440",
+      "name": "Batora: Lost Haven",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1506440/header.jpg?t=1778534731",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Oct 20, 2022",
+      "releaseIso": "2022-10-20",
+      "developers": [
+        "Stormind Games"
+      ],
+      "shortDescription": "Batora: Lost Haven is a choice-driven isometric action adventure with RPG elements and a unique duality system affecting combat, story, dialogues, puzzles, and endings, that will make you question the meaning of sacrifice.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": "Batora: Lost Haven to izometryczna przygodowa gra akcji z fabułą kształtowaną przez decyzje, elementami RPG i wyjątkowym systemem dualizmu, który wpływa na walkę, fabułę, dialogi, zagadki i zakończenia, które sprawią, że zakwestionujesz znaczenie poświęcenia."
+      },
+      "minimum": {
+        "os": "Windows 10 (64 bit)",
+        "processor": "Intel Core i5-4690 @ 3.5 GHz or AMD FX-8320 X8 @ 3.5 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1650 or AMD Radeon RX 580 with 4 GB VRAM minimum",
+        "directx": "Version 11",
+        "storage": "18 GB available space",
+        "notes": "Though not required, SSD for storage is recommended"
+      },
+      "recommended": {
+        "os": "Windows 10 (64 bit)",
+        "processor": "Intel Core i7-8700k or AMD Ryzen 5 3600X",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1070 8 GB or AMD RADEON RX VEGA 56 8 GB",
+        "directx": "Version 11",
+        "storage": "18 GB available space",
+        "notes": "Though not required, SSD for storage is recommended"
+      },
+      "fetchedAt": "2026-12-03T13:07:23.438Z"
     },
     "1533420": {
       "appId": "1533420",
@@ -3792,6 +5041,39 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:00:40.991Z"
     },
+    "1919470": {
+      "appId": "1919470",
+      "name": "Atari 50: The Anniversary Celebration",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1919470/4e2c25546ffd700beedb7d88a0b7c08c86bc935f/header.jpg?t=1781273808",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "releaseDate": "Nov 11, 2022",
+      "releaseIso": "2022-11-11",
+      "developers": [
+        "Digital Eclipse"
+      ],
+      "shortDescription": "Atari 50: The Anniversary Celebration takes players on an interactive journey through 50 years of video games via interviews with designers, developers and industry leaders, documentary footage, product design documents, high-res original artwork, and a curated list of more than 90 playable games.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 (64-bit Required)",
+        "processor": "Intel i3 @ 3.0GHz or AMD equivalent.",
+        "memory": "8 GB RAM",
+        "graphics": "ATI Radeon HD 4800 Series, Nvidia GeForce 8800GT or greater",
+        "storage": "12 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:05:30.512Z"
+    },
     "1931770": {
       "appId": "1931770",
       "name": "Chants of Sennaar",
@@ -3831,6 +5113,45 @@
       },
       "fetchedAt": "2026-12-02T17:05:16.168Z"
     },
+    "1975440": {
+      "appId": "1975440",
+      "name": "Under The Waves",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1975440/header.jpg?t=1725963350",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Aug 28, 2023",
+      "releaseIso": "2023-08-28",
+      "developers": [
+        "Parallel Studio"
+      ],
+      "shortDescription": "Stan, a professional diver in the North Sea, is struggling to overcome a life-changing loss during an extended mission underwater. Stuck in his self-imposed solitude, he starts to experience strange events and will have to make the most significant choice of his life...",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Stan, zawodowy nurek mierzy się ze stratą, która zmieniła jego życie podczas misji podwodnej w Morzu Północnym. Zawieszony w samotności, którą sam wybrał, zaczyna doświadczać dziwnych wydarzeń i będzie musiał dokonać najważniejszego wyboru w swoim życiu..."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5 4th Gen/ AMD Ryzen 3 4100 4 cores 3.8 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050 Ti 4GB/ AMD R9 290 HD 4GB",
+        "directx": "Version 12",
+        "storage": "10 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 or higher",
+        "processor": "Intel Core i7 7thGen / AMD Ryzen 5 3600 6-Core 3.6GHz",
+        "memory": "16 MB RAM",
+        "graphics": "NVIDIA GeForce GTX 1660 6GB/ AMD Radeon RX Vega56 8GB",
+        "directx": "Version 12",
+        "storage": "10 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:59.721Z"
+    },
     "2161620": {
       "appId": "2161620",
       "name": "Lysfanga: The Time Shift Warrior",
@@ -3867,6 +5188,94 @@
         "graphics": "GeForce RTX 2060 / Radeon RX 5700 XT"
       },
       "fetchedAt": "2026-12-02T17:03:39.546Z"
+    },
+    "2228030": {
+      "appId": "2228030",
+      "name": "Dr. Fetus' Mean Meat Machine",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2228030/header.jpg?t=1717679134",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Jun 22, 2023",
+      "releaseIso": "2023-06-22",
+      "developers": [
+        "Headup"
+      ],
+      "shortDescription": "Help Dr. Fetus create the perfect Meat Boy clone in a unique new twist on the tile-matching puzzle genre. In classic Meat Boy fashion, an endless cavalcade of devious and deadly traps stand between you and victory in this hardcore puzzle game that will push your skills to the limit.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 or higher",
+        "processor": "Intel Core i3-6100 /AMD FX-4350 or better",
+        "memory": "4 GB RAM",
+        "graphics": "Radeon HD 7750 (1 GB) or equivalent / GeForce GTS 750 (1 GB) or equivalent. Min. 1280x720 resolution.",
+        "directx": "Version 11",
+        "storage": "512 MB available space",
+        "notes": "Requires a 64-bit processor and operating system"
+      },
+      "recommended": {
+        "os": "Windows 10 or higher",
+        "processor": "Intel Core i5-2300 /AMD FX-8350 or better",
+        "memory": "8 GB RAM",
+        "graphics": "Radeon HD 7770 (1 GB) or equivalent / GeForce GTS 750Ti (2 GB) or equivalent. Full HD or 4K resolution.",
+        "directx": "Version 11",
+        "storage": "1 GB available space",
+        "notes": "Requires a 64-bit processor and operating system"
+      },
+      "fetchedAt": "2026-12-03T13:05:42.234Z"
+    },
+    "2290180": {
+      "appId": "2290180",
+      "name": "Riders Republic",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/c384df0cbfeba26c167fab3d30961f3850b17b3d/header.jpg?t=1796292937",
+      "genres": [
+        "Massively Multiplayer",
+        "Sports"
+      ],
+      "releaseDate": "Jun 8, 2023",
+      "releaseIso": "2023-06-08",
+      "developers": [
+        "Ubisoft Annecy",
+        "Ubisoft Belgrade",
+        "Ubisoft Kyiv",
+        "Ubisoft Pune",
+        "Ubisoft Odesa"
+      ],
+      "shortDescription": "Jump into a massive multiplayer playground! Bike, ski, snowboard, or wingsuit across an open world sports paradise where the rules are yours to make or break.",
+      "pl": {
+        "genres": [
+          "MMO",
+          "Sportowe"
+        ],
+        "shortDescription": "Ruszaj do ogromnego wieloosobowego świata! Bierz rower, narty, snowboard albo wingsuit i eksploruj otwarty świat sportowego raju, gdzie możesz ustalać własne reguły — albo je łamać."
+      },
+      "minimum": {
+        "os": "Windows 10 (64 bit only)",
+        "processor": "Intel i5-4460 / AMD Ryzen 5 1400",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 970 (4GB) / AMD RX 470 (4 GB)",
+        "directx": "Version 12",
+        "storage": "20 GB available space",
+        "notes": "Windows Compatible Mouse & Keyboard. Online conneciton required. Controller highly recommended"
+      },
+      "recommended": {
+        "os": "Windows 10 (64 bit only)",
+        "processor": "Intel i7-4790 / AMD Ryzen 5 1600",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1060 (6 GB) / AMD Radeon RX 570 (8 GB)",
+        "directx": "Version 12",
+        "storage": "20 GB available space",
+        "notes": "Windows Compatible Mouse & Keyboard. Onmline Connection required. Controller highly recommended"
+      },
+      "fetchedAt": "2026-12-03T13:05:52.403Z"
     },
     "2379780": {
       "appId": "2379780",
@@ -3936,6 +5345,39 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:04:42.648Z"
+    },
+    "2478970": {
+      "appId": "2478970",
+      "name": "Tomb Raider I-III Remastered Starring Lara Croft",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/a94ccfdb7582dc5564cdf736b0f239531b66bf1d/header.jpg?t=1788752575",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Feb 13, 2024",
+      "releaseIso": "2024-02-13",
+      "developers": [
+        "Aspyr",
+        "Crystal Dynamics"
+      ],
+      "shortDescription": "Discover Lara Croft’s Original Adventures, Lovingly Restored – Now with New Challenge Mode",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Odkryj wiernie odtworzone klasyczne przygody Lary Croft – od teraz z trybem wyzwań"
+      },
+      "minimum": {
+        "os": "Windows 7 or later",
+        "processor": "Intel i3 3240 or AMD FX 4100",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDA GT730 or AMD R7 240",
+        "directx": "Version 12",
+        "storage": "5 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-03T13:06:39.462Z"
     },
     "2933200": {
       "appId": "2933200",
@@ -4211,6 +5653,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:05:50.387Z"
+    },
+    "4015730": {
+      "appId": "4015730",
+      "name": "Bunny Hopper",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4015730/f33718d2ec2ccc0624838ebb14f275c0adc9b3a9/header.jpg?t=1793969939",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Oct 20, 2026",
+      "releaseIso": "2026-10-20",
+      "developers": [
+        "Whale Rock Games"
+      ],
+      "shortDescription": "Bunny Hopper is a fast-paced 3D platformer where every move counts! Master wall-running, dashes, and jumps, dodge deadly traps, and shoot targets without slowing down. Control a combat robot, conquer challenging courses, and put your reflexes to the test!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Bunny Hopper to dynamiczna platformówka 3D, w której liczy się każdy ruch! Biegaj po ścianach, wykonuj doskoki i skoki, omijaj śmiertelne pułapki i trafiaj w cele bez zwalniania. Steruj robotem bojowym i sprawdź swój refleks!"
+      },
+      "minimum": {
+        "os": "Windows 10 (64 bit)",
+        "processor": "Intel core i5-9xxx",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10/11 (64 bit)",
+        "processor": "Intel core i5-10xxx",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1660 SUPER / AMD Radeon RX 5600 XT",
+        "directx": "Version 12",
+        "storage": "6 GB available space"
+      },
+      "fetchedAt": "2026-12-03T13:06:19.344Z"
     },
     "4019220": {
       "appId": "4019220",
