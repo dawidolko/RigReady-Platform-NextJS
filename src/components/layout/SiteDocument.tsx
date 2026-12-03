@@ -8,7 +8,7 @@
  * nothing else is loaded from another origin.
  */
 
-import { Chakra_Petch } from 'next/font/google';
+import { Barlow, Chakra_Petch } from 'next/font/google';
 import { AppStateProvider } from '@/components/state/AppState';
 import { catalogue } from '@/lib/data';
 import { DEV_CSP } from '@/lib/csp';
@@ -27,10 +27,17 @@ const display = Chakra_Petch({
   variable: '--font-chakra',
 });
 
+const text = Barlow({
+  subsets: ['latin', 'latin-ext'],
+  weight: ['400', '500', '600'],
+  display: 'swap',
+  variable: '--font-barlow',
+});
+
 export function SiteDocument({ locale, children }: { locale: Locale; children: React.ReactNode }) {
   const t = translator(locale);
   return (
-    <html lang={locale} className={`${display.variable}`} suppressHydrationWarning>
+    <html lang={locale} className={`${display.variable} ${text.variable}`} suppressHydrationWarning>
       <head>
         {DEV_CSP ? <meta httpEquiv="Content-Security-Policy" content={DEV_CSP} /> : null}
         <meta name="referrer" content="strict-origin-when-cross-origin" />

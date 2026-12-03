@@ -19,7 +19,7 @@ export function LanguageSwitch() {
       href={alternatePath(pathname, target)}
       hrefLang={target}
       lang={target}
-      className="icon-btn font-[family-name:var(--font-display)] font-semibold no-underline"
+      className="tool num no-underline"
       title={t('language.switch')}
     >
       <span>{target.toUpperCase()}</span>

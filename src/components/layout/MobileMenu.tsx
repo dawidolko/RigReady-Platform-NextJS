@@ -16,10 +16,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Icon } from '@/components/common/Icon';
 import { useApp } from '@/components/state/AppState';
 import { pagePath, type Locale } from '@/lib/routes';
-import { LanguageSwitch } from './LanguageSwitch';
 import { NavLinks } from './NavLinks';
-import { RegionSelect } from './RegionSelect';
-import { ThemeToggle } from './ThemeToggle';
+import { Toolbar } from './Toolbar';
 
 export function MobileMenu({ locale }: { locale: Locale }) {
   const { t } = useApp();
@@ -90,11 +88,7 @@ export function MobileMenu({ locale }: { locale: Locale }) {
             </ul>
             <div>
               <p className="field-label">{t('menu.settings')}</p>
-              <div className="flex items-center gap-2">
-                <RegionSelect />
-                <LanguageSwitch />
-                <ThemeToggle />
-              </div>
+              <Toolbar label={t('menu.settings')} />
             </div>
           </div>
         ) : null}

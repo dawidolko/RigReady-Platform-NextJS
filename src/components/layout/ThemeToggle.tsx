@@ -43,7 +43,7 @@ export function ThemeToggle() {
   return (
     <button
       type="button"
-      className="icon-btn"
+      className="tool"
       aria-pressed={dark}
       onClick={toggle}
       title={t('theme.dark')}

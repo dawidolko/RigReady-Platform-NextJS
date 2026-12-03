@@ -1,15 +1,13 @@
 'use client';
 
 /*
- * One deal on a glass card: the Steam cover, the verdict light along the
- * left edge, the price in the chosen region, the cheapest store and the
- * "buy now or wait" hint. The whole card is one link to the game page; the
- * wishlist button sits above it. On devices with a fine pointer the card tilts
- * towards the cursor, unless the visitor prefers reduced motion.
+ * One deal on a card: the Steam cover with its cut price tag, the verdict
+ * light along the left edge, the price in the chosen region, the cheapest
+ * store and the "buy now or wait" hint. The whole card is one link to the
+ * game page; the wishlist button sits above it.
  */
 
 import Link from 'next/link';
-import { useRef } from 'react';
 import { VerdictBadge } from '@/components/common/VerdictBadge';
 import { WishButton } from '@/components/common/WishButton';
 import { useApp } from '@/components/state/AppState';
@@ -27,35 +25,13 @@ const HINT_SHORT = {
 
 export function DealCard({ game, check }: { game: GameSummary; check: CheckResult }) {
   const { locale, t, region } = useApp();
-  const ref = useRef<HTMLElement>(null);
   const intl = INTL_LOCALE[locale];
   const price = shownPrice(game, region);
   const offer = bestOffer(game);
   const hint = buyHint(game);
 
-  function onMove(event: React.PointerEvent<HTMLElement>) {
-    const card = ref.current;
-    if (!card || event.pointerType !== 'mouse') return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const box = card.getBoundingClientRect();
-    const x = (event.clientX - box.left) / box.width - 0.5;
-    const y = (event.clientY - box.top) / box.height - 0.5;
-    card.style.setProperty('--ry', `${(x * 7).toFixed(2)}deg`);
-    card.style.setProperty('--rx', `${(-y * 7).toFixed(2)}deg`);
-  }
-
-  function onLeave() {
-    ref.current?.style.setProperty('--rx', '0deg');
-    ref.current?.style.setProperty('--ry', '0deg');
-  }
-
   return (
-    <article
-      ref={ref}
-      className={`glass deal-card verdict-${check.verdict}`}
-      onPointerMove={onMove}
-      onPointerLeave={onLeave}
-    >
+    <article className={`glass deal-card verdict-${check.verdict}`}>
       <div className="deal-cover">
         <img src={game.image} alt="" loading="lazy" decoding="async" width={460} height={215} />
         {price && price.discount > 0 ? (

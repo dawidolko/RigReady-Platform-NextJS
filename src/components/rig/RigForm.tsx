@@ -171,7 +171,7 @@ export function RigForm({ ramKits }: { ramKits: { id: string; capacity: number }
       <p id="rig-scale-note" className="muted text-sm prose-measure">
         {t('rig.scaleNote')}
       </p>
-      <div className="flex flex-wrap gap-3">
+      <div className="flex flex-wrap items-center gap-3">
         <button type="button" className="btn btn-ghost" onClick={copyLink}>
           {t('rig.copyLink')}
         </button>
@@ -185,14 +185,14 @@ export function RigForm({ ramKits }: { ramKits: { id: string; capacity: number }
         >
           {t('rig.clear')}
         </button>
+        <p
+          role="status"
+          aria-live="polite"
+          className="min-w-0 font-medium text-[var(--accent)] break-words"
+        >
+          {status}
+        </p>
       </div>
-      <p
-        role="status"
-        aria-live="polite"
-        className="min-h-6 font-medium text-[var(--accent)] break-words"
-      >
-        {status}
-      </p>
     </form>
   );
 }

@@ -1,23 +1,28 @@
 'use client';
 
 /*
- * Price region: the currency the site shows Steam prices in. The choice is
- * kept on this device.
+ * Price region: the currency the site shows Steam prices in, kept on this
+ * device. A toolbar cell: the code and a chevron are drawn, and the native
+ * select lies transparent over the whole cell, so the list, the keyboard and
+ * screen readers all work as with any select.
  */
 
+import { Icon } from '@/components/common/Icon';
 import { useApp } from '@/components/state/AppState';
 import { CURRENCIES, type Currency } from '@/lib/types';
 
 export function RegionSelect() {
   const { region, setRegion, t } = useApp();
   return (
-    <label className="inline-flex items-center gap-2">
-      <span className="visually-hidden">{t('region.label')}</span>
+    <div className="tool tool-select" title={t('region.label')}>
+      <span className="num" aria-hidden="true">
+        {region}
+      </span>
+      <Icon name="chevronDown" size={16} className="tool-chevron" />
       <select
-        className="control num"
+        aria-label={t('region.label')}
         value={region}
         onChange={(event) => setRegion(event.target.value as Currency)}
-        title={t('region.label')}
       >
         {CURRENCIES.map((currency) => (
           <option key={currency} value={currency}>
@@ -25,6 +30,6 @@ export function RegionSelect() {
           </option>
         ))}
       </select>
-    </label>
+    </div>
   );
 }
