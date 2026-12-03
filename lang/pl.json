@@ -236,7 +236,7 @@
   "hero.statStores": "porównanych sklepów",
   "hero.statBest": "największa zniżka",
   "hero.featured": "Oferta chwili",
-  "hero.featuredAt": "{store}, zniżka {percent}",
+  "hero.featuredAt": "Najtaniej: {store}, {price} (zniżka {percent})",
   "hero.featuredLow": "Najniższa cena w historii: {price}",
   "hero.view": "Sprawdź tę grę",
   "fresh.fresh": "Dane są świeże",

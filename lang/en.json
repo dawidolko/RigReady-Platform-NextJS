@@ -236,7 +236,7 @@
   "hero.statStores": "stores compared",
   "hero.statBest": "biggest discount",
   "hero.featured": "Deal of the moment",
-  "hero.featuredAt": "{store}, {percent} off",
+  "hero.featuredAt": "Cheapest: {store}, {price} ({percent} off)",
   "hero.featuredLow": "Lowest price on record: {price}",
   "hero.view": "Check this game",
   "fresh.fresh": "Data is fresh",

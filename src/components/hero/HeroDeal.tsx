@@ -52,9 +52,14 @@ export function HeroDeal({ game }: { game: GameSummary }) {
             {formatMoney(intl, price.currency, price.amount)}
           </p>
         ) : null}
-        {offer && price ? (
+        {price?.source === 'steam' ? <p className="muted text-sm">{t('deal.onSteam')}</p> : null}
+        {offer ? (
           <p className="muted text-sm">
-            {t('hero.featuredAt', { store: offer.storeName, percent: `${price.discount}%` })}
+            {t('hero.featuredAt', {
+              store: offer.storeName,
+              price: formatMoney(intl, 'USD', offer.price),
+              percent: `${offer.savings}%`,
+            })}
           </p>
         ) : null}
         {low ? (

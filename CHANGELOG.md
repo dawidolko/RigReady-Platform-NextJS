@@ -5,6 +5,7 @@
 - The header settings (price currency, language, theme) form one even toolbar of 44 px cells; the currency select draws its own chevron, and the theme button no longer borrows the wishlist's red border.
 - A look of its own: solid case-steel panels instead of frosted glass, neon teal as the one accent, Chakra Petch for headings and prices with Barlow for reading text, deal tags cut at one corner like store stickers, 4/8/12 px corners, and the verdict colours used only for verdicts.
 - Selects across the site get room for their chevron; the hero's stale-data note stays readable in the light theme; the copy-link message sits beside its buttons; the card tilt is gone.
+- The hero's deal of the moment names the cheapest store with that store's own price and discount, and labels a Steam price as such, instead of pairing a store with Steam's discount.
 
 - The Polish pages are Polish: Steam's own Polish genre names and descriptions, release dates and numbers in pl-PL, Polish names for Steam review summaries and the generic hardware classes, and requirement text that exists only in English marked with an EN badge.
 - Inner pages open with a photo band; game pages get a hero with the cover, genre chips and fact tiles; the home page gets a best-deals slider for your build, section introductions and a balanced widget grid.
