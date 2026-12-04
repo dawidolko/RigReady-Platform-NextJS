@@ -171,7 +171,7 @@ export function RigForm({ ramKits }: { ramKits: { id: string; capacity: number }
       <p id="rig-scale-note" className="muted text-sm prose-measure">
         {t('rig.scaleNote')}
       </p>
-      <div className="flex flex-wrap items-center gap-3">
+      <div className="form-actions">
         <button type="button" className="btn btn-ghost" onClick={copyLink}>
           {t('rig.copyLink')}
         </button>
