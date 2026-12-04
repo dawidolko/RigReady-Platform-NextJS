@@ -256,7 +256,7 @@ export function DealExplorer({
           <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3" role="list">
             {visible.slice((page - 1) * size, page * size).map(({ game, check }) => (
               <li key={game.gameId} className="flex">
-                <div className="w-full">
+                <div className="flex w-full">
                   <DealCard game={game} check={check} />
                 </div>
               </li>
