@@ -76,7 +76,6 @@ export function HomePage({ locale }: { locale: Locale }) {
         <HomeWidgets locale={locale} />
         <section id="deals" aria-labelledby="deals-title" className="space-y-6">
           <div className="section-head">
-            <p className="eyebrow">{t('home.dealsEyebrow')}</p>
             <h2 id="deals-title">{t('home.dealsTitle')}</h2>
             <p className="muted prose-measure">{t('home.dealsLead')}</p>
           </div>

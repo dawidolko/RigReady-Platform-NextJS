@@ -33,7 +33,6 @@ export function HomeSections({ locale }: { locale: Locale }) {
         <div className="shell space-y-10 py-12">
           <section aria-labelledby="steps-title" className="space-y-6">
             <div className="section-head">
-              <p className="eyebrow">{t('steps.eyebrow')}</p>
               <h2 id="steps-title">{t('steps.title')}</h2>
             </div>
             <ol className="steps" role="list">
@@ -51,7 +50,6 @@ export function HomeSections({ locale }: { locale: Locale }) {
           </section>
           <section aria-labelledby="who-title" className="space-y-4">
             <div className="section-head">
-              <p className="eyebrow">{t('who.eyebrow')}</p>
               <h2 id="who-title">{t('who.title')}</h2>
             </div>
             <ul className="who" role="list">
@@ -68,7 +66,6 @@ export function HomeSections({ locale }: { locale: Locale }) {
 
       <section aria-labelledby="faq-title" className="shell space-y-6 py-4">
         <div className="section-head">
-          <p className="eyebrow">{t('faq.eyebrow')}</p>
           <h2 id="faq-title">{t('faq.title')}</h2>
         </div>
         <div className="faq">
