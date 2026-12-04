@@ -28,7 +28,7 @@ export function HomeWidgets({ locale }: { locale: Locale }) {
   const top = offers
     .filter((item) => item.offer.price > 0)
     .sort((a, b) => b.offer.savings - a.offer.savings)
-    .slice(0, 5);
+    .slice(0, 8);
 
   const byStore = stores
     .map((store) => ({

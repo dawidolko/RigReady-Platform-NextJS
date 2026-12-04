@@ -6,6 +6,11 @@
 - A look of its own: solid case-steel panels instead of frosted glass, neon teal as the one accent, Chakra Petch for headings and prices with Barlow for reading text, deal tags cut at one corner like store stickers, 4/8/12 px corners, and the verdict colours used only for verdicts.
 - Selects across the site get room for their chevron; the hero's stale-data note stays readable in the light theme; the copy-link message sits beside its buttons; the card tilt is gone.
 - The hero's deal of the moment names the cheapest store with that store's own price and discount, and labels a Steam price as such, instead of pairing a store with Steam's discount.
+- Deal cards fill their grid cell, so every row has one height and the prices line up at the bottom. The biggest-discounts widget lists eight games and fills its tall card.
+- The stray teal bars on the hero, page heroes, footer, widgets and next-step cards are gone; teal stays for actions, focus and deal tags.
+- The "Jump to a section" and filter toggles show a chevron that turns when open. The footer language key is a full 44 px control aligned with "Back to top".
+- On phones the copy-link and clear buttons share one row at the same height.
+- Home sections lose the eyebrow labels that repeated their headings.
 
 - The Polish pages are Polish: Steam's own Polish genre names and descriptions, release dates and numbers in pl-PL, Polish names for Steam review summaries and the generic hardware classes, and requirement text that exists only in English marked with an EN badge.
 - Inner pages open with a photo band; game pages get a hero with the cover, genre chips and fact tiles; the home page gets a best-deals slider for your build, section introductions and a balanced widget grid.

@@ -250,14 +250,6 @@ body {
   box-shadow: 0 0 0 1px #3ee8d8;
 }
 
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: 2px;
-  background: linear-gradient(90deg, #3ee8d8 0 96px, rgba(62, 232, 214, 0.25) 96px);
-}
-
 @media (min-width: 640px) {
   .hero {
     padding: 2rem;
@@ -461,15 +453,7 @@ body {
   background: color-mix(in srgb, var(--bg-deep) 70%, transparent);
 }
 
-.site-footer::before {
-  content: '';
-  position: absolute;
-  inset: -1px 0 auto 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--accent) 0 96px, transparent 96px);
-}
-
-.site-footer a:not(.btn):not(.icon-btn) {
+.site-footer a:not(.btn):not(.icon-btn):not(.tool) {
   display: inline-block;
   padding-block: 0.2rem;
 }
@@ -988,9 +972,10 @@ select.control {
 }
 
 .widget {
+  display: flex;
+  flex-direction: column;
   padding: 1.25rem;
   min-width: 0;
-  border-top: 3px solid var(--accent);
 }
 
 .widget h3 {
@@ -1416,7 +1401,6 @@ select.control {
   height: 100%;
   padding: 1rem 1.1rem;
   border: 1px solid var(--glass-edge);
-  border-left: 3px solid var(--accent);
   border-radius: var(--r-card);
   background: var(--glass);
   color: var(--text);
@@ -1559,15 +1543,6 @@ select.control {
         url('/img/hero-640.webp') type('image/webp')
       )
       70% 45% / cover no-repeat;
-}
-
-.page-hero::after,
-.game-hero::after {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: 3px;
-  background: linear-gradient(90deg, #3ee8d8 0 96px, rgba(62, 232, 214, 0.25) 96px);
 }
 
 @media (min-width: 640px) {
@@ -1894,5 +1869,78 @@ select.control {
 @media (prefers-reduced-motion: no-preference) {
   .carousel-track {
     scroll-behavior: smooth;
+  }
+}
+
+/*
+ * Craft pass, 2026-12-04: cards fill their grid cell, the top-discounts list
+ * fills its tall widget, toggles show a chevron, the footer language key is a
+ * full control, and paired form actions share a row on phones.
+ */
+
+.deal-card {
+  height: 100%;
+}
+
+.widget > .top-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.widget > .top-list li:last-child {
+  border-bottom: 0;
+}
+
+.section-nav-toggle,
+.explorer-toggle {
+  justify-content: space-between;
+}
+
+.section-nav-toggle::after,
+.explorer-toggle::after {
+  content: '';
+  flex: none;
+  width: 16px;
+  height: 16px;
+  background: var(--chevron) center / 16px 16px no-repeat;
+}
+
+.section-nav-toggle[aria-expanded='true']::after,
+.explorer-toggle[aria-expanded='true']::after {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .section-nav-toggle::after,
+  .explorer-toggle::after {
+    transition: transform 150ms ease-out;
+  }
+}
+
+.footer-bar .tool {
+  min-width: var(--control-h);
+  height: var(--control-h);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-control);
+  background: var(--glass-strong);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.form-actions > [role='status'] {
+  flex-basis: 100%;
+}
+
+@media (max-width: 479px) {
+  .form-actions > .btn {
+    flex: 1 1 0;
+    padding-inline: 0.75rem;
   }
 }
