@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-03T19:42:34.875Z",
+  "updatedAt": "2026-12-04T13:30:11.634Z",
   "apps": {
     "3170": {
       "appId": "3170",
@@ -417,6 +417,36 @@
       },
       "fetchedAt": "2026-12-02T17:13:30.369Z"
     },
+    "40800": {
+      "appId": "40800",
+      "name": "Super Meat Boy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40800/header.jpg?t=1700669950",
+      "genres": [
+        "Indie"
+      ],
+      "releaseDate": "Nov 30, 2010",
+      "releaseIso": "2010-11-30",
+      "developers": [
+        "Team Meat"
+      ],
+      "shortDescription": "The infamous, tough-as-nails platformer comes to Steam with a playable Head Crab character (Steam-exclusive)!",
+      "pl": {
+        "genres": [
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Microsoft Windows XP / Vista / 7 (Windows 8 is not officially supported)",
+        "processor": "1.4GHz or faster",
+        "memory": "1 GB RAM",
+        "graphics": "Graphics Card made within the last 4 years (Pixel Shader 3.0, Vertex Shader 3.0)",
+        "directx": "DirectX 9.0c",
+        "storage": "300 MB"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-04T13:29:11.963Z"
+    },
     "41500": {
       "appId": "41500",
       "name": "Torchlight",
@@ -581,6 +611,82 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:03:06.134Z"
+    },
+    "67370": {
+      "appId": "67370",
+      "name": "The Darkness II",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/67370/header.jpg?t=1728674715",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Feb 9, 2012",
+      "releaseIso": "2012-02-09",
+      "developers": [
+        "Digital Extremes"
+      ],
+      "shortDescription": "An intense first person shooter that delivers a twisted and gripping narrative of tragedy, modern crime drama, and supernatural horror.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Intensywna gra z gatunku FPS, która dostarcza zakręconą i fascynującą narrację tragedii, nowoczesnego dramatu kryminalnego oraz horroru z udziałem sił nadprzyrodzonych."
+      },
+      "minimum": {
+        "os": "Windows XP/Vista/7",
+        "processor": "Intel Core 2 @ 2GHz / AMD Athlon 64 X2 4200+",
+        "memory": "1.5GB RAM",
+        "storage": "10GB",
+        "graphics": "256MB NVIDIA GeForce 8600 / ATI Radeon HD 2600",
+        "notes": "Requires installation of Visual C++ 2008 Redistributable, DirectX and nVidia PhysX version 9.11.1107 (included with download)"
+      },
+      "recommended": {
+        "os": "Windows XP/Vista/7",
+        "processor": "2.4 GHz Quad Core processor",
+        "memory": "2GB RAM",
+        "storage": "10GB",
+        "graphics": "512+ MB NVIDIA GeForce 9800 GTX",
+        "notes": "Requires installation of Visual C++ 2008 Redistributable, DirectX and nVidia PhysX version 9.11.1107 (included with download)"
+      },
+      "fetchedAt": "2026-12-04T13:29:33.554Z"
+    },
+    "108710": {
+      "appId": "108710",
+      "name": "Alan Wake",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Feb 16, 2012",
+      "releaseIso": "2012-02-16",
+      "developers": [
+        "Remedy Entertainment"
+      ],
+      "shortDescription": "A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the brink of sanity in his fight to unravel the mystery and save his love.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Poruszając się nocą po Bright Falls, utraciwszy niemal zdrowy rozsądek, Alan Wake musi podjąć walkę, aby rozwiązać zagadkę i uratować swoją ukochaną."
+      },
+      "minimum": {
+        "os": "Windows XP SP2",
+        "processor": "Dual Core 2GHz Intel or 2.8GHz AMD",
+        "memory": "2 GB RAM",
+        "graphics": "DirectX 10 compatible with 512MB RAM",
+        "directx": "9.0c",
+        "storage": "8 GB HD space"
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "Quad Core 2.66GHz Intel or 3.2GHz AMD",
+        "memory": "4 GB RAM",
+        "graphics": "DirectX 10 compatible or later with 1GB RAM",
+        "directx": "10",
+        "storage": "8 GB HD space"
+      },
+      "fetchedAt": "2026-12-04T13:29:30.233Z"
     },
     "115800": {
       "appId": "115800",
@@ -890,6 +996,39 @@
         "storage": "1100 MB HD space"
       },
       "fetchedAt": "2026-12-02T17:13:04.161Z"
+    },
+    "221260": {
+      "appId": "221260",
+      "name": "Little Inferno",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/header.jpg?t=1668741117",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Nov 19, 2012",
+      "releaseIso": "2012-11-19",
+      "developers": [
+        "Tomorrow Corporation"
+      ],
+      "shortDescription": "Throw your toys into your fire, and play with them as they burn. An adventure that takes place almost entirely in front of a fireplace - about looking up up up out of the chimney, and the cold world just on the other side of the wall. From the creators of World of Goo and Human Resource Machine.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Win 7, Vista and XP",
+        "processor": "1.5 Ghz",
+        "memory": "1GB",
+        "storage": "200 MB",
+        "graphics": "You will need a graphics card that supports Shader Model 2.0 or greater and DirectX 9.0c."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-04T13:29:53.431Z"
     },
     "222880": {
       "appId": "222880",
@@ -1936,6 +2075,40 @@
       },
       "fetchedAt": "2026-12-02T17:03:54.404Z"
     },
+    "323580": {
+      "appId": "323580",
+      "name": "Jotun: Valhalla Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323580/header.jpg?t=1752500989",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 29, 2015",
+      "releaseIso": "2015-09-29",
+      "developers": [
+        "Thunder Lotus"
+      ],
+      "shortDescription": "Jotun is a hand-drawn action-exploration game set in Norse mythology. In Jotun, you play Thora, a Viking warrior who died an inglorious death and must prove herself to the Gods to enter Valhalla. Impress the Gods!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Jotun to oferująca akcję i eksplorację gra z ręcznie rysowaną grafiką, osadzona w świecie skandynawskiej mitologii. Wcielasz się w Thorę, wojowniczkę wikingów, która zmarła niechlubną śmiercią i musi zaimponować bogom, aby się dostać do Walhalli. Zaimponuj bogom!"
+      },
+      "minimum": {
+        "os": "Microsoft Windows 7",
+        "processor": "1.8 GHz Processor",
+        "memory": "4 GB RAM",
+        "graphics": "DirectX 10-compatible graphics card with at least 256MB of video memory",
+        "directx": "Version 10",
+        "storage": "8 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-04T13:29:43.489Z"
+    },
     "327220": {
       "appId": "327220",
       "name": "Anna's Quest",
@@ -2164,6 +2337,49 @@
       },
       "fetchedAt": "2026-12-02T17:01:11.332Z"
     },
+    "367500": {
+      "appId": "367500",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg?t=1768870344",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Jan 15, 2016",
+      "releaseIso": "2016-01-15",
+      "developers": [
+        "Capcom"
+      ],
+      "shortDescription": "Set in a huge open world, Dragon’s Dogma: Dark Arisen presents a rewarding action combat experience.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "Gra Dragon’s Dogma: Dark Arisen to wciągająca, pełna akcji i walki rozgrywka w ogromnym, otwartym świecie."
+      },
+      "minimum": {
+        "os": "Windows Vista or newer (32 or 64 bit)",
+        "processor": "Intel Core i5 660 CPU or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "Radeon HD 5870 or equivalent",
+        "directx": "Version 9.0c",
+        "storage": "20 GB available space",
+        "notes": "1) Supports Keyboard+Mouse and XInput/DirectInput devices including Xbox 360, Xbox One, DualShock4 and Steam Controller. 2) Some high end integrated graphics chips and modern gaming laptops with a discrete GPU may work but have not been tested, nor are they officially supported by Capcom."
+      },
+      "recommended": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i7-4770K or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 760 or equivalent",
+        "directx": "Version 9.0c",
+        "storage": "20 GB available space",
+        "notes": "1) Supports Keyboard+Mouse and XInput/DirectInput devices including Xbox 360, Xbox One, DualShock4 and Steam Controller. 2) Some high end integrated graphics chips and modern gaming laptops with a discrete GPU may work but have not been tested, nor are they officially supported by Capcom."
+      },
+      "fetchedAt": "2026-12-04T13:29:46.806Z"
+    },
     "369070": {
       "appId": "369070",
       "name": "Slain: Back from Hell",
@@ -2193,6 +2409,42 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-03T19:42:22.809Z"
+    },
+    "391540": {
+      "appId": "391540",
+      "name": "Undertale",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Sep 15, 2015",
+      "releaseIso": "2015-09-15",
+      "developers": [
+        "tobyfox"
+      ],
+      "shortDescription": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP, Vista, 7, 8, or 10",
+        "memory": "2 GB RAM",
+        "graphics": "128MB",
+        "storage": "200 MB available space"
+      },
+      "recommended": {
+        "os": "Windows XP, Vista, 7, or 10",
+        "processor": "2GHz+",
+        "memory": "3 GB RAM",
+        "graphics": "512MB",
+        "storage": "200 MB available space"
+      },
+      "fetchedAt": "2026-12-04T13:29:15.247Z"
     },
     "397540": {
       "appId": "397540",
@@ -2547,6 +2799,36 @@
       },
       "fetchedAt": "2026-12-02T17:04:57.493Z"
     },
+    "546560": {
+      "appId": "546560",
+      "name": "Half-Life: Alyx",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Mar 23, 2020",
+      "releaseIso": "2020-03-23",
+      "developers": [
+        "Valve"
+      ],
+      "shortDescription": "Half-Life: Alyx is Valve’s VR return to the Half-Life series. It’s the story of an impossible fight against a vicious alien race known as the Combine, set between the events of Half-Life and Half-Life 2. Playing as Alyx Vance, you are humanity’s only chance for survival.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Half-Life: Alyx to powrót Valve do serii Half-Life dzięki technologii VR. To historia umiejscowiona między wydarzeniami z Half-Life a Half-Life 2 i opowiada ona o niemożliwej walce z okrutną rasą obcych znaną jako Kombinat. Grając jako Alyx Vance, jesteś jedyną szansą ludzkości na przetrwanie."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Core i5-7500 / Ryzen 5 1600",
+        "memory": "12 GB RAM",
+        "graphics": "GTX 1060 / RX 580 - 6GB VRAM"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-04T13:29:50.128Z"
+    },
     "571310": {
       "appId": "571310",
       "name": "SteamWorld Dig 2",
@@ -2839,6 +3121,48 @@
       "recommended": null,
       "fetchedAt": "2026-12-03T13:05:49.026Z"
     },
+    "617480": {
+      "appId": "617480",
+      "name": "Tower of Time",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617480/e9a8e666f80424c31d74280712c5c9ad1f3e590e/header.jpg?t=1792690422",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 12, 2018",
+      "releaseIso": "2018-04-12",
+      "developers": [
+        "Event Horizon"
+      ],
+      "shortDescription": "A new kind of RPG awaits you. A story-rich dungeon crawler with innovative real-time combat that lets you pause or slow time. Tactical thinking is essential to succeed. Now with RPGlite and Permadeath for fast-paced game.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "RPG jakiego jeszcze nigdy nie było. Połączenie barwnej fabuły, rozgrywki typu dungeon crawler i znakomitej walki w czasie rzeczywistym. Taktyczne myślenie jest kluczem do zwycięstwa. Wejdź do Wieży Czasu i doświadcz nowego wymiaru przygody."
+      },
+      "minimum": {
+        "os": "Windows 7/8/8.1/10 (64 bit)",
+        "processor": "Intel Core i3 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 660 or equivalent",
+        "directx": "Version 11",
+        "storage": "12 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/8.1/10 (64 bit)",
+        "processor": "Intel i5 series or AMD equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 770 or equivalent",
+        "directx": "Version 11",
+        "storage": "12 GB available space",
+        "notes": "8GB+ RAM decreases loading times to almost zero"
+      },
+      "fetchedAt": "2026-12-04T13:29:18.595Z"
+    },
     "632470": {
       "appId": "632470",
       "name": "Disco Elysium - The Final Cut",
@@ -2911,6 +3235,37 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:01:59.743Z"
+    },
+    "646570": {
+      "appId": "646570",
+      "name": "Slay the Spire",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376",
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Jan 23, 2019",
+      "releaseIso": "2019-01-23",
+      "developers": [
+        "Mega Crit"
+      ],
+      "shortDescription": "We fused card games and roguelikes together to make the best single player deckbuilder we could. Craft a unique deck, encounter bizarre creatures, discover relics of immense power, and Slay the Spire!",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Połączyliśmy razem grę karcianą i roguelike, aby stworzyć jak najlepszą karciankę dla pojedynczego gracza. Stwórz wyjątkową talię, napotkaj dziwaczne stworzenia, odkryj artefakty o ogromnej mocy i zdobądź Iglicę!"
+      },
+      "minimum": {
+        "os": "Windows XP, Vista, 7, 8/8.1, 10",
+        "processor": "2.0 Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-04T13:30:10.034Z"
     },
     "673880": {
       "appId": "673880",
@@ -3021,6 +3376,49 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:02:55.046Z"
     },
+    "698670": {
+      "appId": "698670",
+      "name": "Scorn",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/header.jpg?t=1706178006",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 14, 2022",
+      "releaseIso": "2022-10-14",
+      "developers": [
+        "Ebb Software"
+      ],
+      "shortDescription": "Scorn is an atmospheric first-person horror adventure game set in a nightmarish universe of odd forms and somber tapestry.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Scorn to nastrojowy, pierwszoosobowy, przygodowy horror, którego akcja toczy się w koszmarnym uniwersum dziwnych form i ponurych dekoracji."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "QuadCore AMD Ryzen 3 3300X / Intel Core i5-8400",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060 (3 GB)",
+        "directx": "Version 12",
+        "storage": "50 GB available space",
+        "notes": "SSD (Solid State Drive)"
+      },
+      "recommended": {
+        "os": "Windows 10/11",
+        "processor": "AMD Ryzen 5 3600／Intel Core i7-8700",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce RTX 2070 (8 GB)",
+        "directx": "Version 12",
+        "storage": "50 GB available space",
+        "notes": "SSD (Solid State Drive)"
+      },
+      "fetchedAt": "2026-12-04T13:30:03.383Z"
+    },
     "699670": {
       "appId": "699670",
       "name": "Feudal Alloy",
@@ -3065,6 +3463,43 @@
         "notes": "16:9 recommended"
       },
       "fetchedAt": "2026-12-03T19:42:19.416Z"
+    },
+    "742300": {
+      "appId": "742300",
+      "name": "Mega Man 11",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg?t=1787717265",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Oct 2, 2018",
+      "releaseIso": "2018-10-02",
+      "developers": [
+        "CAPCOM CO., LTD."
+      ],
+      "shortDescription": "Mega Man is back! The newest entry in this iconic series blends classic, challenging 2D platforming action with a fresh new visual style. The new Double Gear system boosts Mega Man's speed and power for a new twist to the satisfying gameplay the series is known for.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Mega Man wraca do akcji! Najnowsza część światowego bestsellera to połączenie klasycznej, pełnej akcji platformówki 2D z oprawą graficzną w zupełnie nowym stylu. Nowy, podwójny system ekwipunku dodatkowo urozmaica wciągającą rozgrywkę, z której słynie ta seria."
+      },
+      "minimum": {
+        "os": "Windows 10 (64-bit)",
+        "processor": "Intel Core i5-3470 or AMD equivalent or better",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 650",
+        "directx": "Version 11",
+        "notes": "・DirectX9.0c is also required ・Hardware specification target Resolution: 1080P/60FPS Display Mode: Windows Mode Anti-aliasing: OFF"
+      },
+      "recommended": {
+        "os": "Windows 10 (64-bit) / Windows 11",
+        "processor": "Intel Core i5-4460 or AMD equivalent or better",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 760 / AMD Radeon RX 570",
+        "directx": "Version 12",
+        "notes": "・DirectX9.0c is also required ・Hardware specification target Resolution: 1080P/60FPS Display Mode: Windows Mode Anti-aliasing: ON ※ If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
+      },
+      "fetchedAt": "2026-12-04T13:29:56.768Z"
     },
     "752590": {
       "appId": "752590",
@@ -3336,6 +3771,86 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-02T17:04:35.172Z"
+    },
+    "870780": {
+      "appId": "870780",
+      "name": "CONTROL Ultimate Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Aug 27, 2020",
+      "releaseIso": "2020-08-27",
+      "developers": [
+        "Remedy Entertainment"
+      ],
+      "shortDescription": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "CONTROL to wyjątkowo wciągająca i oszałamiająca wizualnie trzecioosobowa gra przygodowa akcji, która zdobyła ponad 80 nagród."
+      },
+      "minimum": {
+        "os": "Windows 7, 64-bit",
+        "processor": "Intel Core i5-4690 / AMD FX 4350",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 780 / AMD Radeon R9 280X",
+        "directx": "Version 11",
+        "storage": "42 GB available space",
+        "notes": "Additional Features: Widescreen support 21:9 / Remappable controls / Uncapped frame-rate / G-Sync / Freesync support"
+      },
+      "recommended": {
+        "os": "Windows 10, 64-bit",
+        "processor": "Intel Core i5-7600K / AMD Ryzen 5 1600X",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1660/1060 / AMD Radeon RX 580 AMD | For Ray Tracing: GeForce RTX 2060",
+        "directx": "Version 12",
+        "storage": "42 GB available space",
+        "notes": "Additional Features: Widescreen support 21:9 / Remappable controls / Uncapped frame-rate / G-Sync / Freesync support"
+      },
+      "fetchedAt": "2026-12-04T13:29:36.865Z"
+    },
+    "883710": {
+      "appId": "883710",
+      "name": "Resident Evil 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Jan 24, 2019",
+      "releaseIso": "2019-01-24",
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "shortDescription": "A deadly virus engulfs the residents of Raccoon City in September of 1998, plunging the city into chaos as flesh eating zombies roam the streets for survivors. An unparalleled adrenaline rush, gripping storyline, and unimaginable horrors await you. Witness the return of Resident Evil 2.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Wydana w 1998 r. gra Resident Evil 2, jeden z najbardziej kultowych tytułów wszechczasów, wraca w pełni odświeżonej wersji na konsole nowej generacji."
+      },
+      "minimum": {
+        "os": "WINDOWS 10 (64-BIT Required)",
+        "processor": "Intel Core i5-4460 or AMD FX-6300 or better",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 960 or AMD Radeon RX 460",
+        "directx": "Version 12",
+        "storage": "26 GB available space",
+        "notes": "This game is expected to run at 1080p/30 FPS. If you have don't have enough graphics memory to run the game at your selected texture quality, you must go to Options &gt; Graphics and lower the texture quality or shadow quality, or decrease the resolution. An internet connection is required for product activation. (Network connectivity uses Steam developed by Valve Corporation.)"
+      },
+      "recommended": {
+        "os": "WINDOWS 10 (64-BIT Required)",
+        "processor": "Intel Core i7-3770 or AMD FX-9590 or better",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060 or AMD Radeon RX 480 with 3GB VRAM",
+        "directx": "Version 12",
+        "storage": "26 GB available space",
+        "notes": "This game is expected to run at 1080p/60 FPS. An internet connection is required for product activation. (Network connectivity uses Steam developed by Valve Corporation.)"
+      },
+      "fetchedAt": "2026-12-04T13:29:40.165Z"
     },
     "889910": {
       "appId": "889910",
@@ -3764,6 +4279,41 @@
         "directx": "Version 11"
       },
       "fetchedAt": "2026-12-02T17:01:15.160Z"
+    },
+    "979110": {
+      "appId": "979110",
+      "name": "Space Haven",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/73529f7afc14ec281cad99fe0284cbed06c552f0/header.jpg?t=1793876862",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "May 13, 2026",
+      "releaseIso": "2026-05-13",
+      "developers": [
+        "Bugbyte Ltd."
+      ],
+      "shortDescription": "Embark on a space voyage with your ragtag crew of civilians in search of a new home. Build spaceships tile by tile, create optimal gas conditions, manage the needs and moods of their crew, encounter other space-faring groups, and explore the universe in this spaceship colony simulation.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Wyrusz w kosmiczną podróż razem z niepokorną załogą cywilów w poszukiwaniu nowego domu. Buduj złożone z pól statki kosmiczne, twórz optymalne mieszaniny powietrza, reaguj na potrzeby i nastroje astronautów oraz eksploruj wszechświat w tym symulatorze międzygwiezdnej kolonizacji."
+      },
+      "minimum": {
+        "os": "Windows 10/7",
+        "processor": "1.8 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "128MB 3D OpenGL 2.0 Compatible",
+        "storage": "250 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-04T13:29:23.558Z"
     },
     "990080": {
       "appId": "990080",
@@ -4782,6 +5332,35 @@
       },
       "fetchedAt": "2026-12-02T17:13:22.872Z"
     },
+    "1386870": {
+      "appId": "1386870",
+      "name": "Wraith: The Oblivion - Afterlife",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386870/header.jpg?t=1733840140",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "May 25, 2021",
+      "releaseIso": "2021-05-25",
+      "developers": [
+        "Fast Travel Games"
+      ],
+      "shortDescription": "You died in a mysterious seance and have become a Wraith, one of the restless undead. In this VR horror game, use your supernatural abilities to solve the mystery behind your death. But beware of the sinister Spectres lurking in the shadows...",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 SP1 or newer",
+        "processor": "Intel Core i5 4590 or greater",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 970 or AMD Radeon R9 290 or better",
+        "storage": "3 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-04T13:29:26.919Z"
+    },
     "1388770": {
       "appId": "1388770",
       "name": "Cruelty Squad",
@@ -4849,6 +5428,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:05:23.808Z"
+    },
+    "1446780": {
+      "appId": "1446780",
+      "name": "MONSTER HUNTER RISE",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1792548454",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Jan 12, 2022",
+      "releaseIso": "2022-01-12",
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "shortDescription": "Rise to the challenge and join the hunt! In Monster Hunter Rise, the latest installment in the award-winning and top-selling Monster Hunter series, you’ll become a hunter, explore brand new maps and use a variety of weapons to take down fearsome monsters as part of an all-new storyline.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "W Monster Hunter Rise, najnowszej odsłonie wielokrotnie nagradzanej, bestsellerowej serii gier Monster Hunter, przedstawiamy zupełnie nowy wątek fabularny, który da Ci możliwość wcielenia się w postać myśliwego, poznania nowych map i walki z budzącymi strach potworami przy wykorzystaniu arsenału niezwykle zróżnicowanych broni."
+      },
+      "minimum": {
+        "os": "Windows 10 (64-bit)",
+        "processor": "Intel Core i3-4130 / Intel Core i5-3470 / AMD FX-6100",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GT 1030 (DDR4) / AMD Radeon RX 550",
+        "directx": "Version 12",
+        "storage": "36 GB available space",
+        "notes": "1080p/30fps when graphics settings are set to \"Low\"."
+      },
+      "recommended": {
+        "os": "Windows 10 (64-bit) / Windows 11",
+        "processor": "Intel Core i5-4460 / AMD FX-8300",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060 (VRAM 3GB) / AMD Radeon RX 570 (VRAM 4GB)",
+        "directx": "Version 12",
+        "storage": "36 GB available space",
+        "notes": "1080p/30fps when graphics settings are set to \"Average\". If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
+      },
+      "fetchedAt": "2026-12-04T13:30:06.702Z"
     },
     "1466230": {
       "appId": "1466230",
@@ -5487,6 +6105,45 @@
       },
       "fetchedAt": "2026-12-03T13:06:59.721Z"
     },
+    "2050650": {
+      "appId": "2050650",
+      "name": "Resident Evil 4",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Mar 23, 2023",
+      "releaseIso": "2023-03-23",
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "shortDescription": "Survival is just the beginning. Six years have passed since the biological disaster in Raccoon City. Leon S. Kennedy, one of the survivors, tracks the president's kidnapped daughter to a secluded European village, where there is something terribly wrong with the locals.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Przetrwanie to dopiero początek. Dzięki zmodernizowanej rozgrywce, wyobrażonej na nowo fabule i żywej, szczegółowej grafice Resident Evil 4 stanowi odrodzenie jednej z najbardziej znanych serii gier w branży."
+      },
+      "minimum": {
+        "os": "Windows 10 (64 bit)",
+        "processor": "AMD Ryzen 3 1200 / Intel Core i5-7500",
+        "memory": "8 GB RAM",
+        "graphics": "AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+        "directx": "Version 12",
+        "notes": "Estimated performance (when set to Prioritize Performance): 1080p/45fps. ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2060 required to support ray tracing."
+      },
+      "recommended": {
+        "os": "Windows 10 (64 bit)/Windows 11 (64 bit)",
+        "processor": "AMD Ryzen 5 3600 / Intel Core i7 8700",
+        "memory": "16 GB RAM",
+        "graphics": "AMD Radeon RX 5700 / NVIDIA GeForce GTX 1070",
+        "directx": "Version 12",
+        "notes": "Estimated performance: 1080p/60fps ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2070 required to support ray tracing."
+      },
+      "fetchedAt": "2026-12-04T13:30:00.076Z"
+    },
     "2161620": {
       "appId": "2161620",
       "name": "Lysfanga: The Time Shift Warrior",
@@ -5713,6 +6370,90 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-03T13:06:39.462Z"
+    },
+    "2479810": {
+      "appId": "2479810",
+      "name": "Gray Zone Warfare",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/cce8bf6b32325d29562a6c1dc24c8e705204ff6a/header_alt_assets_7.jpg?t=1796314315",
+      "genres": [
+        "Action",
+        "Massively Multiplayer",
+        "Simulation",
+        "Early Access"
+      ],
+      "releaseDate": "Apr 30, 2024",
+      "releaseIso": "2024-04-30",
+      "developers": [
+        "MADFINGER Games, a.s."
+      ],
+      "shortDescription": "Enter a high-stakes PvE-first open-world tactical shooter set on a quarantined Southeast Asian island torn apart by faction warfare. Deploy as an elite operator, fight solo or with your squad to carry out missions, earn reputation, and explore the truth behind the Event igniting the conflict.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "MMO",
+          "Symulacje",
+          "Wczesny dostęp"
+        ],
+        "shortDescription": "Zagraj w taktyczną strzelankę nastawioną na PvE z otwartym światem osadzoną na poddanej kwarantannie wyspie w Azji Południowo-Wschodniej. Wciel się w elitarnego operatora, walcz solo lub z oddziałem, wykonuj misje, zdobywaj reputację i odkryj, co stoi za Zdarzeniem, które wywołało konflikt."
+      },
+      "minimum": {
+        "os": "Windows 10 64 Bit (latest update)",
+        "processor": "Intel Core i5-8600 / AMD Ryzen 5 2600 (AVX2 support required)",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1080 8GB / 2060 SUPER 8GB / RTX 3060 8GB / RTX 4060 8GB / AMD Radeon RX 5700 8GB / RX 6600 8GB / Intel Arc A770 8GB",
+        "directx": "Version 12",
+        "storage": "40 GB available space",
+        "notes": "SSD required"
+      },
+      "recommended": {
+        "os": "Windows 10 64 Bit (latest update) / Windows 11 64 Bit (latest update)",
+        "processor": "Intel Core i7-9700K / AMD Ryzen 5 3600X",
+        "memory": "32 GB RAM",
+        "graphics": "NVIDIA GeForce RTX 2080 Ti 11GB / RTX 3080 10GB / RTX 4070 12GB / RTX 5070 12GB / AMD Radeon RX 6800 XT 16GB / RX 7800 XT 16GB",
+        "directx": "Version 12",
+        "storage": "40 GB available space",
+        "notes": "SSD required"
+      },
+      "fetchedAt": "2026-12-04T13:29:01.960Z"
+    },
+    "2686570": {
+      "appId": "2686570",
+      "name": "Waltz and Jam",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/b64566030dcd0842a3f0c8eb4ed21681b828ed85/header.jpg?t=1796378218",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "releaseDate": "Dec 2, 2026",
+      "releaseIso": "2026-12-02",
+      "developers": [
+        "Flyway Games, Inc."
+      ],
+      "shortDescription": "Waltz and Jam is a single-player action-adventure platformer following the adventures of Waltz, a pure soul, and Jam, his lovable dog companion. It is set in an afterlife born from a unique reimagination of the Seven Deadly Sins.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne"
+        ],
+        "shortDescription": "Waltz and Jam to przygodowa gra platformowa z akcją dla jednego gracza, śledząca przygody Waltza, czystej duszy, i Jama, jego uroczego psa. Rozgrywa się w zaświatach zrodzonych z niepowtarzalnego odczytania siedmiu grzechów głównych."
+      },
+      "minimum": {
+        "os": "Windows 10/11",
+        "processor": "Intel Core i5-6500, Ryzen 3 1200",
+        "memory": "8 GB RAM",
+        "graphics": "GTX 1050, RX 560",
+        "storage": "7 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10/11",
+        "processor": "Intel Core i7-6700, Ryzen 5 1500X",
+        "memory": "8 GB RAM",
+        "graphics": "RTX 2070, RX 6600",
+        "storage": "7 GB available space"
+      },
+      "fetchedAt": "2026-12-04T13:29:05.347Z"
     },
     "2885870": {
       "appId": "2885870",
