@@ -7,3 +7,5 @@ public/a11y
 *.min.*
 .github/FUNDING.yml
 docs/readme
+# Search Console verification file: Google checks its exact content.
+google*.html
