@@ -119,6 +119,10 @@ jobs:
           test -f out/index.html || { echo "::error::out/index.html is missing"; exit 1; }
           test -f out/en/index.html || { echo "::error::out/en/index.html is missing"; exit 1; }
           echo "Exported $(find out -name '*.html' | wc -l | tr -d ' ') HTML pages."
+      - name: SEO checks on the export
+        run: npm run test:seo
+        env:
+          NEXT_PUBLIC_SITE_URL: https://rigready.dawidolko.pl
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
