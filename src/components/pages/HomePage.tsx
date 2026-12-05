@@ -7,7 +7,7 @@ import { JsonLd } from '@/components/common/JsonLd';
 import { SourceNote } from '@/components/common/SourceNote';
 import { DealExplorer } from '@/components/deals/DealExplorer';
 import { Hero } from '@/components/hero/Hero';
-import { HomeSections } from '@/components/home/HomeSections';
+import { FAQ, HomeSections } from '@/components/home/HomeSections';
 import { DealCarousel } from '@/components/home/DealCarousel';
 import { HomeWidgets } from '@/components/home/HomeWidgets';
 import { games, sources, stores } from '@/lib/data';
@@ -15,7 +15,7 @@ import { translator } from '@/lib/i18n';
 import { bestOffer } from '@/lib/price';
 import { PAGES, type Locale } from '@/lib/routes';
 import { absolute, pageMetadata } from '@/lib/seo';
-import { AUTHOR, AUTHOR_URL, SITE_NAME } from '@/lib/site';
+import { AUTHOR, AUTHOR_URL, REPOSITORY_URL, SITE_NAME } from '@/lib/site';
 import { toSummary } from '@/lib/summary';
 
 export function homeMetadata(locale: Locale) {
@@ -47,6 +47,15 @@ export function HomePage({ locale }: { locale: Locale }) {
                 url: absolute(PAGES.home[locale]),
                 inLanguage: locale,
                 description: t('meta.homeDescription'),
+                publisher: { '@id': `${AUTHOR_URL}/#person` },
+              },
+              {
+                '@type': 'Person',
+                '@id': `${AUTHOR_URL}/#person`,
+                name: AUTHOR,
+                url: AUTHOR_URL,
+                jobTitle: 'Fullstack / AI Developer',
+                sameAs: ['https://github.com/dawidolko'],
               },
               {
                 '@type': 'WebApplication',
@@ -61,7 +70,17 @@ export function HomePage({ locale }: { locale: Locale }) {
                   price: '0',
                   priceCurrency: locale === 'pl' ? 'PLN' : 'USD',
                 },
-                author: { '@type': 'Person', name: AUTHOR, url: AUTHOR_URL },
+                author: { '@id': `${AUTHOR_URL}/#person` },
+                codeRepository: REPOSITORY_URL,
+              },
+              {
+                '@type': 'FAQPage',
+                inLanguage: locale,
+                mainEntity: FAQ.map((item) => ({
+                  '@type': 'Question',
+                  name: t(item.q),
+                  acceptedAnswer: { '@type': 'Answer', text: t(item.a) },
+                })),
               },
             ],
           }}

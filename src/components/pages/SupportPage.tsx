@@ -24,6 +24,7 @@ export function SupportPage({ locale }: { locale: Locale }) {
   return (
     <PageLayout
       locale={locale}
+      page="support"
       title={t('support.pageTitle')}
       eyebrow={t('support.eyebrow')}
       lead={t('support.lead')}

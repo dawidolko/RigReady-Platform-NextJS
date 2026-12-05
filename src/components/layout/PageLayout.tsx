@@ -1,14 +1,17 @@
 /*
- * The frame of every inner page: a clear header (title, purpose, data date),
+ * The frame of every inner page: the breadcrumb with its BreadcrumbList, a
+ * clear header (title, purpose, data date),
  * the section sidebar beside the content on wide screens, and a "what next"
  * strip of related pages before the footer. Sections inside the content need
  * an id and tabIndex={-1} to be reachable from the sidebar.
  */
 
 import Link from 'next/link';
+import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { INTL_LOCALE, translator, type MessageKey } from '@/lib/i18n';
 import { formatDateTime } from '@/lib/price';
 import { pagePath, type Locale, type PageKey } from '@/lib/routes';
+import type { Crumb } from '@/lib/seo';
 import { SectionNav, type SectionLink } from './SectionNav';
 
 const NEXT_KEY: Record<PageKey, { label: MessageKey; text: MessageKey }> = {
@@ -22,6 +25,8 @@ const NEXT_KEY: Record<PageKey, { label: MessageKey; text: MessageKey }> = {
 
 export function PageLayout({
   locale,
+  page,
+  crumb,
   title,
   eyebrow,
   lead,
@@ -32,6 +37,8 @@ export function PageLayout({
   children,
 }: {
   locale: Locale;
+  page?: PageKey;
+  crumb?: Crumb;
   title?: string;
   eyebrow?: string;
   lead?: string;
@@ -42,8 +49,11 @@ export function PageLayout({
   children: React.ReactNode;
 }) {
   const t = translator(locale);
+  const current =
+    crumb ?? (page ? { name: t(NEXT_KEY[page].label), path: pagePath(page, locale) } : null);
   return (
     <div className="shell space-y-8 pt-6 sm:pt-10">
+      {current ? <Breadcrumbs locale={locale} current={current} /> : null}
       {before}
       {title ? (
         <header className="page-hero">

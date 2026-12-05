@@ -4,29 +4,57 @@
  * the requirement check with the upgrade path.
  */
 
-import Link from 'next/link';
 import { JsonLd } from '@/components/common/JsonLd';
 import { PageLayout } from '@/components/layout/PageLayout';
 import { SourceNote } from '@/components/common/SourceNote';
 import { GameCheck } from '@/components/game/GameCheck';
 import { GamePriceBox } from '@/components/game/GamePriceBox';
 import { catalogue, sources } from '@/lib/data';
-import { INTL_LOCALE, translator } from '@/lib/i18n';
+import { INTL_LOCALE, translator, type MessageKey } from '@/lib/i18n';
 import { ratingLabel } from '@/lib/labels';
 import { formatDate, formatMoney } from '@/lib/price';
-import { gamePath, pagePath, type Locale } from '@/lib/routes';
-import { absolute, pageMetadata } from '@/lib/seo';
+import { gamePath, type Locale } from '@/lib/routes';
+import {
+  absolute,
+  DESCRIPTION_MAX,
+  fitText,
+  pageMetadata,
+  TITLE_MAX,
+  TITLE_SUFFIX,
+} from '@/lib/seo';
 import { CURRENCIES, type Game } from '@/lib/types';
+
+const TITLE_KEYS: MessageKey[] = [
+  'meta.gameTitle',
+  'meta.gameTitle2',
+  'meta.gameTitle3',
+  'meta.gameTitle4',
+  'meta.gameTitle5',
+  'meta.gameTitle6',
+];
+const DESCRIPTION_KEYS: MessageKey[] = [
+  'meta.gameDescription',
+  'meta.gameDescription2',
+  'meta.gameDescription3',
+  'meta.gameDescription4',
+];
 
 export function gameMetadata(locale: Locale, game: Game) {
   const t = translator(locale);
-  return pageMetadata({
+  const fill = (key: MessageKey) => t(key, { title: game.title });
+  const options = TITLE_KEYS.map(fill);
+  const fits = (text: string, reserved: number) => text.length + reserved <= TITLE_MAX;
+  const branded = options.find((text) => fits(text, TITLE_SUFFIX.length));
+  const bare = fill('meta.gameTitle7');
+  const title = branded ?? options.find((text) => fits(text, 0)) ?? bare;
+  const metadata = pageMetadata({
     locale,
-    title: t('meta.gameTitle', { title: game.title }),
-    description: t('meta.gameDescription', { title: game.title }),
+    title,
+    description: fitText(DESCRIPTION_KEYS.map(fill), DESCRIPTION_MAX),
     paths: { pl: gamePath(game.slug, 'pl'), en: gamePath(game.slug, 'en') },
     image: game.image,
   });
+  return branded ? metadata : { ...metadata, title: { absolute: title } };
 }
 
 export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
@@ -40,6 +68,7 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
   return (
     <PageLayout
       locale={locale}
+      crumb={{ name: game.title, path: gamePath(game.slug, locale) }}
       updated={sources.cheapshark.updatedAt}
       next={['home', 'rig', 'wishlist']}
       sections={[
@@ -73,22 +102,9 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
               })),
             }}
           />
-          <nav aria-label={t('breadcrumb.label')} className="text-sm">
-            <ol className="flex flex-wrap gap-2" role="list">
-              <li>
-                <Link href={pagePath('home', locale)}>{t('nav.deals')}</Link>
-                <span aria-hidden="true" className="faint ml-2">
-                  /
-                </span>
-              </li>
-              <li aria-current="page" className="muted">
-                {game.title}
-              </li>
-            </ol>
-          </nav>
           <section id="overview" tabIndex={-1} className="game-hero" aria-labelledby="page-title">
             <div className="game-hero-backdrop" aria-hidden="true">
-              <img src={game.image} alt="" width={460} height={215} decoding="async" />
+              <img src={game.image} alt="" width={460} height={215} fetchPriority="high" />
             </div>
             <div className="game-hero-main">
               <div className="game-cover">

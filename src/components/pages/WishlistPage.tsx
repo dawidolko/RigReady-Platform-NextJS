@@ -27,6 +27,7 @@ export function WishlistPage({ locale }: { locale: Locale }) {
   return (
     <PageLayout
       locale={locale}
+      page="wishlist"
       title={t('wishlist.title')}
       eyebrow={t('wishlist.eyebrow')}
       lead={t('wishlist.lead')}

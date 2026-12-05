@@ -31,6 +31,7 @@ export function RigPage({ locale }: { locale: Locale }) {
   return (
     <PageLayout
       locale={locale}
+      page="rig"
       title={t('rig.title')}
       eyebrow={t('rig.eyebrow')}
       lead={t('rig.lead')}
