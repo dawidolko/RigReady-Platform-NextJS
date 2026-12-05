@@ -15,6 +15,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { contentSecurityPolicy } from '../../src/lib/csp.ts';
+import { insertAfter } from './lib/inject.mjs';
 
 const root = process.argv[2] ?? join(import.meta.dirname, '..', '..', 'out');
 const SCRIPT = /<script(?<attrs>[^>]*)>(?<body>[\s\S]*?)<\/script>/g;
@@ -40,7 +41,7 @@ for (const file of htmlFiles(root)) {
   }
   const policy = contentSecurityPolicy([...hashes].join(' '));
   const tag = `<meta http-equiv="Content-Security-Policy" content="${policy}"/>`;
-  writeFileSync(file, html.replace('<head>', `<head>${tag}`));
+  writeFileSync(file, insertAfter(html, '<head>', tag));
   patched += 1;
 }
 
