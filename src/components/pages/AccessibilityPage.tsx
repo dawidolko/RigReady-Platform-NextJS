@@ -32,6 +32,7 @@ export function AccessibilityPage({ locale }: { locale: Locale }) {
   return (
     <PageLayout
       locale={locale}
+      page="accessibility"
       title={t('a11y.title')}
       eyebrow={t('a11y.eyebrow')}
       lead={t('a11y.lead')}

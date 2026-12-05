@@ -18,7 +18,7 @@ const STEPS: { icon: IconName; title: MessageKey; text: MessageKey }[] = [
 
 const WHO: MessageKey[] = ['who.1', 'who.2', 'who.3'];
 
-const FAQ: { q: MessageKey; a: MessageKey }[] = [
+export const FAQ: { q: MessageKey; a: MessageKey }[] = [
   { q: 'faq.1.q', a: 'faq.1.a' },
   { q: 'faq.2.q', a: 'faq.2.a' },
   { q: 'faq.3.q', a: 'faq.3.a' },

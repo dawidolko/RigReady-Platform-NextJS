@@ -45,6 +45,7 @@ export function SourcesPage({ locale }: { locale: Locale }) {
   return (
     <PageLayout
       locale={locale}
+      page="sources"
       title={t('sources.title')}
       eyebrow={t('sources.eyebrow')}
       lead={t('sources.lead')}

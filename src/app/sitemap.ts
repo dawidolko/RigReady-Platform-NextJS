@@ -28,7 +28,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: modified,
       changeFrequency: 'daily' as const,
       priority: page.priority,
-      alternates: { languages: { 'pl-PL': absolute(page.pl), 'en-GB': absolute(page.en) } },
+      alternates: {
+        languages: {
+          'pl-PL': absolute(page.pl),
+          'en-GB': absolute(page.en),
+          'x-default': absolute(page.pl),
+        },
+      },
     })),
   );
 }
