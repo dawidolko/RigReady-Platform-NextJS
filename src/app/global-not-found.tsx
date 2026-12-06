@@ -1,6 +1,8 @@
 /*
  * The 404 page for any address the export does not have, in both languages.
  * A game drops out when its deal ends, so the page points back to the deals.
+ * It links the Polish web app manifest and loads public/pwa.js like every
+ * other page, so the service worker is registered from here too.
  */
 
 import type { Metadata } from 'next';
@@ -12,6 +14,7 @@ import { translate } from '@/lib/i18n';
 export const metadata: Metadata = {
   title: `${translate('pl', 'notFound.title')} / ${translate('en', 'notFound.title')} | RigReady`,
   robots: { index: false },
+  manifest: '/manifest.webmanifest',
 };
 
 export default function GlobalNotFound() {
@@ -20,6 +23,7 @@ export default function GlobalNotFound() {
       <head>
         {DEV_CSP ? <meta httpEquiv="Content-Security-Policy" content={DEV_CSP} /> : null}
         <meta name="referrer" content="strict-origin-when-cross-origin" />
+        <script src="/pwa.js" defer></script>
       </head>
       <body>
         <main id="main" className="shell space-y-6 py-20">

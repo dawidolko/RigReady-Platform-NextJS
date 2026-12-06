@@ -381,5 +381,15 @@
   "picks.lead": "Najgłębsze przeceny wśród gier, które Twój zestaw uruchomi. Przewijaj strzałkami, palcem albo klawiszami.",
   "picks.label": "Najlepsze okazje, przewijana lista",
   "carousel.prev": "Poprzednie",
-  "carousel.next": "Następne"
+  "carousel.next": "Następne",
+  "support.blockTitle": "Wesprzyj projekt",
+  "support.pitch": "Podoba Ci się? Wesprzyj rozwój RigReady.",
+  "support.coffee": "Wesprzyj przez Buy Coffee",
+  "support.coffeeText": "Jednorazowe wsparcie w złotówkach, BLIK-iem lub kartą.",
+  "navSupport.label": "Wesprzyj",
+  "navSupport.title": "Wesprzyj RigReady",
+  "navSupport.pitch": "Podoba Ci się? Wesprzyj rozwój",
+  "navSupport.sponsorsNote": "co miesiąc lub jednorazowo",
+  "navSupport.coffeeNote": "jednorazowo, BLIK lub kartą",
+  "footer.install": "Zainstaluj aplikację"
 }

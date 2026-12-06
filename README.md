@@ -210,7 +210,7 @@ Pushing to `main` runs [`deploy.yml`](.github/workflows/deploy.yml): verify (sec
 
 ## 💖 Support
 
-RigReady is free, without ads, without tracking and without affiliate links. If it helped you, you can support further work through [GitHub Sponsors](https://github.com/sponsors/dawidolko). The same link is in the footer of every page and on the [support page](https://rigready.dawidolko.pl/en/support/).
+RigReady is free, without ads, without tracking and without affiliate links. If it helped you, you can support further work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) (monthly or one-time) or [Buy Coffee](https://buycoffee.to/dawidolko) (one-time, BLIK or card). Both links are in the footer and the header of every page and on the [support page](https://rigready.dawidolko.pl/en/support/).
 
 ## 📄 License
 

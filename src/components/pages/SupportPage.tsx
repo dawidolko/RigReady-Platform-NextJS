@@ -1,13 +1,14 @@
 /*
  * Support: how to help keep RigReady free, without ads and without tracking.
- * The Patronite option appears only once PATRONITE_URL is set.
+ * GitHub Sponsors and Buy Coffee sit side by side; the Patronite option
+ * appears only once PATRONITE_URL is set.
  */
 
 import { PageLayout } from '@/components/layout/PageLayout';
 import { translator } from '@/lib/i18n';
 import { PAGES, type Locale } from '@/lib/routes';
 import { pageMetadata } from '@/lib/seo';
-import { PATRONITE_URL, REPOSITORY_URL, SPONSORS_URL } from '@/lib/site';
+import { COFFEE_URL, PATRONITE_URL, REPOSITORY_URL, SPONSORS_URL } from '@/lib/site';
 
 export function supportMetadata(locale: Locale) {
   const t = translator(locale);
@@ -31,6 +32,7 @@ export function SupportPage({ locale }: { locale: Locale }) {
       next={['home', 'sources', 'accessibility']}
       sections={[
         { id: 'sponsors', label: 'GitHub Sponsors' },
+        { id: 'coffee', label: 'Buy Coffee' },
         ...(PATRONITE_URL ? [{ id: 'patronite', label: 'Patronite' }] : []),
         { id: 'other', label: t('support.otherTitle') },
       ]}
@@ -48,6 +50,20 @@ export function SupportPage({ locale }: { locale: Locale }) {
           <p>{t('support.sponsorsText')}</p>
           <a href={SPONSORS_URL} rel="noopener noreferrer" className="btn btn-primary">
             {t('support.sponsors')}
+          </a>
+        </section>
+        <section
+          id="coffee"
+          tabIndex={-1}
+          className="glass space-y-3 p-5"
+          aria-labelledby="coffee-title"
+        >
+          <h2 id="coffee-title" className="text-xl">
+            Buy Coffee
+          </h2>
+          <p>{t('support.coffeeText')}</p>
+          <a href={COFFEE_URL} rel="noopener noreferrer" className="btn btn-primary">
+            {t('support.coffee')}
           </a>
         </section>
         {PATRONITE_URL ? (

@@ -22,7 +22,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node .tools/scripts/harden-csp.mjs && node .tools/scripts/write-redirects.mjs",
+    "build": "next build && node .tools/scripts/harden-csp.mjs && node .tools/scripts/write-redirects.mjs && node .tools/scripts/stamp-sw.mjs out",
     "serve": "npx --yes serve@14.2.4 out -l 3000",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",

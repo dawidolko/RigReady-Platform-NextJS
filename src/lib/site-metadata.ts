@@ -23,7 +23,7 @@ export function siteMetadata(locale: Locale): Metadata {
       ],
       apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
     },
-    manifest: '/site.webmanifest',
+    manifest: locale === 'pl' ? '/manifest.webmanifest' : '/manifest-en.webmanifest',
     formatDetection: { telephone: false },
     referrer: 'strict-origin-when-cross-origin',
   };

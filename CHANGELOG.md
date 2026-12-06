@@ -2,6 +2,10 @@
 
 ## Unreleased (2026-12-03)
 
+- Support: the footer has a support block with GitHub Sponsors and Buy Coffee as two equal buttons, the header a heart pill that opens a small panel with both (the menu drawer ends with the same two options), the support page offers Buy Coffee next to GitHub Sponsors, and the shared floating support button sits above the accessibility button. `.github/FUNDING.yml` lists both.
+- Installable app: per-language web app manifests (`manifest.webmanifest` replaces `site.webmanifest`, plus `manifest-en.webmanifest`) with a maskable icon, a hand-written service worker (`public/sw.js`: content-hashed `/_next/static/` files cache-first, pages and data network-first, offline fallback to the start pages) stamped with the build version after the build, a notice when a new version is ready, and an install button in the footer that appears only when the browser offers installation.
+- Header: the navigation folds into the menu drawer below 900 px instead of 768 px; before, the Polish bar wrapped onto two lines between 768 and about 800 px. From 900 to 1099 px the support pill shows only its heart.
+- The footer ends with room for the floating buttons up to 1320 px. The section sidebar's scroll-spy marks the last section scrolled past when a jump to the end of the page leaves no section in its reading band.
 - The header settings (price currency, language, theme) form one even toolbar of 44 px cells; the currency select draws its own chevron, and the theme button no longer borrows the wishlist's red border.
 - A look of its own: solid case-steel panels instead of frosted glass, neon teal as the one accent, Chakra Petch for headings and prices with Barlow for reading text, deal tags cut at one corner like store stickers, 4/8/12 px corners, and the verdict colours used only for verdicts.
 - Selects across the site get room for their chevron; the hero's stale-data note stays readable in the light theme; the copy-link message sits beside its buttons; the card tilt is gone.

@@ -7,7 +7,8 @@
  * focus inside it, closes it on Escape and returns focus to the button. It
  * also closes when the route changes, when a link inside it is chosen, and
  * when the backdrop is pressed. Its content is rendered only while it is open,
- * so the controls are never duplicated in the page.
+ * so the controls are never duplicated in the page. The drawer ends with the
+ * support section: GitHub Sponsors and Buy Coffee as full-width buttons.
  */
 
 import Link from 'next/link';
@@ -17,6 +18,7 @@ import { Icon } from '@/components/common/Icon';
 import { useApp } from '@/components/state/AppState';
 import { pagePath, type Locale } from '@/lib/routes';
 import { NavLinks } from './NavLinks';
+import { MenuSupport } from './NavSupport';
 import { Toolbar } from './Toolbar';
 
 export function MobileMenu({ locale }: { locale: Locale }) {
@@ -90,6 +92,7 @@ export function MobileMenu({ locale }: { locale: Locale }) {
               <p className="field-label">{t('menu.settings')}</p>
               <Toolbar label={t('menu.settings')} />
             </div>
+            <MenuSupport />
           </div>
         ) : null}
       </dialog>

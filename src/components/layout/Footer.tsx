@@ -1,7 +1,12 @@
 /*
  * Site footer: what RigReady is, where its data comes from and when it was
- * last refreshed, the support links (GitHub Sponsors, and Patronite once its
- * address is set in PATRONITE_URL) and the author.
+ * last refreshed, the pages, the support block (GitHub Sponsors and Buy
+ * Coffee, and Patronite once its address is set in PATRONITE_URL) and the
+ * author. The bottom bar holds the language switch, the install button and
+ * back to top. The install button stays hidden until public/pwa.js marks the
+ * page installable in <html data-pwa>. Up to 1320 px the footer ends with
+ * room for the floating support and accessibility buttons, so they never
+ * cover its last row.
  */
 
 import Link from 'next/link';
@@ -11,21 +16,16 @@ import { formatDateTime } from '@/lib/price';
 import { pagePath, type Locale } from '@/lib/routes';
 import { BackToTop } from './BackToTop';
 import { LanguageSwitch } from './LanguageSwitch';
-import {
-  AUTHOR,
-  AUTHOR_URL,
-  PATRONITE_URL,
-  REPOSITORY_URL,
-  SPONSORS_URL,
-  ZBUDUJKOMPA_URL,
-} from '@/lib/site';
+import { SupportIcon } from '@/components/common/SupportIcon';
+import { AUTHOR, AUTHOR_URL, REPOSITORY_URL, ZBUDUJKOMPA_URL } from '@/lib/site';
+import { SupportLinks } from './SupportLinks';
 
 export function Footer({ locale }: { locale: Locale }) {
   const t = translator(locale);
   const updated = sources.cheapshark.updatedAt;
   return (
     <footer className="site-footer mt-20">
-      <div className="shell grid gap-10 py-10 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div className="shell grid gap-10 py-10 md:grid-cols-[1.4fr_1fr_1fr] lg:grid-cols-[1.2fr_0.8fr_1.4fr]">
         <div className="space-y-3">
           <p className="font-[family-name:var(--font-display)] text-lg font-semibold">RigReady</p>
           <p className="muted prose-measure">{t('footer.about')}</p>
@@ -64,22 +64,7 @@ export function Footer({ locale }: { locale: Locale }) {
           </ul>
         </nav>
         <div>
-          <h2 className="mb-3 text-base">{t('support.title')}</h2>
-          <p className="muted mb-3 text-sm">{t('support.short')}</p>
-          <ul className="space-y-2" role="list">
-            <li>
-              <a href={SPONSORS_URL} rel="noopener noreferrer">
-                {t('support.sponsors')}
-              </a>
-            </li>
-            {PATRONITE_URL ? (
-              <li>
-                <a href={PATRONITE_URL} rel="noopener noreferrer">
-                  {t('support.patronite')}
-                </a>
-              </li>
-            ) : null}
-          </ul>
+          <SupportLinks locale={locale} />
           <p className="muted mt-6 text-sm">
             {t('footer.author')}{' '}
             <a href={AUTHOR_URL} rel="noopener noreferrer">
@@ -95,6 +80,10 @@ export function Footer({ locale }: { locale: Locale }) {
         <div className="flex flex-wrap items-center gap-2">
           <span className="muted text-sm">{t('footer.language')}</span>
           <LanguageSwitch />
+          <button type="button" className="btn btn-ghost footer-install" data-pwa-install>
+            <SupportIcon name="download" />
+            {t('footer.install')}
+          </button>
           <BackToTop />
         </div>
       </div>

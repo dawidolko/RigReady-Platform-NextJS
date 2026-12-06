@@ -3,8 +3,10 @@
 /*
  * "On this page": a sticky list of section links on wide screens and a
  * collapsible bar on narrow ones. A scroll-spy marks the section being read
- * with aria-current="location"; choosing a link scrolls smoothly (instantly
- * under reduced motion) and puts the section in the address.
+ * with aria-current="location"; when no section crosses the reading band (a
+ * jump to the end of the page, above a tall footer) it marks the last section
+ * already scrolled past, checked once per frame while scrolling. Choosing a link scrolls smoothly (instantly under reduced
+ * motion) and puts the section in the address.
  */
 
 import { useEffect, useId, useState } from 'react';
@@ -20,14 +22,22 @@ export function SectionNav({ items }: { items: SectionLink[] }) {
 
   useEffect(() => {
     const visible = new Map<string, number>();
+    let frame = 0;
+    const settle = () => {
+      const first =
+        items.find((item) => visible.has(item.id)) ??
+        items.findLast(
+          (item) => (document.getElementById(item.id)?.getBoundingClientRect().top ?? 88) < 88,
+        );
+      if (first) setActive(first.id);
+    };
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
           if (entry.isIntersecting) visible.set(entry.target.id, entry.boundingClientRect.top);
           else visible.delete(entry.target.id);
         }
-        const first = items.find((item) => visible.has(item.id));
-        if (first) setActive(first.id);
+        settle();
       },
       { rootMargin: '-88px 0px -55% 0px' },
     );
@@ -35,7 +45,16 @@ export function SectionNav({ items }: { items: SectionLink[] }) {
       const element = document.getElementById(item.id);
       if (element) observer.observe(element);
     }
-    return () => observer.disconnect();
+    const onScroll = () => {
+      window.cancelAnimationFrame(frame);
+      frame = window.requestAnimationFrame(settle);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('scroll', onScroll);
+      window.cancelAnimationFrame(frame);
+    };
   }, [items]);
 
   function go(event: React.MouseEvent<HTMLAnchorElement>, id: string) {

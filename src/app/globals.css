@@ -10,7 +10,9 @@
  * signage, carries the reading text. Price tags are cut at one corner, the
  * way store stickers are. Corners: 4px on controls, 8px on cards, 12px on the
  * large page heroes. Tokens are defined once per theme; data-theme on <html>
- * wins over the system preference.
+ * wins over the system preference. The support placements (footer block,
+ * header pill and panel, drawer section), the install button and the
+ * installable app's update notice share the controls' look at the end.
  */
 
 @import 'tailwindcss';
@@ -453,7 +455,7 @@ body {
   background: color-mix(in srgb, var(--bg-deep) 70%, transparent);
 }
 
-.site-footer a:not(.btn):not(.icon-btn):not(.tool) {
+.site-footer a:not(.btn):not(.icon-btn):not(.tool):not(.support-choice) {
   display: inline-block;
   padding-block: 0.2rem;
 }
@@ -1943,4 +1945,258 @@ select.control {
     flex: 1 1 0;
     padding-inline: 0.75rem;
   }
+}
+
+.support-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr));
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.support-choice,
+.support-pill,
+.support-option {
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-control);
+  background: var(--glass-strong);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    color 150ms ease-out,
+    border-color 150ms ease-out,
+    background-color 150ms ease-out;
+}
+
+.support-choice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: var(--control-h);
+  padding: 0.5rem 1rem;
+  white-space: nowrap;
+}
+
+.support-choice:hover,
+.support-option:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.support-choice svg,
+.support-option svg {
+  flex: none;
+}
+
+.support-heart {
+  display: inline-flex;
+  flex: none;
+  color: #c2255c;
+}
+
+:root[data-theme='dark'] .support-heart {
+  color: #ff8fb3;
+}
+
+.nav-support {
+  position: relative;
+}
+
+.support-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: var(--control-h);
+  height: var(--control-h);
+  padding: 0 0.85rem;
+  font-size: 0.95rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.support-pill:hover,
+.support-pill[aria-expanded='true'] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.support-panel {
+  position: absolute;
+  z-index: 50;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  display: grid;
+  gap: 0.5rem;
+  width: min(20rem, calc(100vw - 2rem));
+  padding: 1rem;
+  border: 1px solid var(--glass-edge);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--r-card);
+  background: var(--glass-strong);
+  color: var(--text);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.45);
+  animation: support-drop 150ms ease-out;
+}
+
+.support-panel[hidden] {
+  display: none;
+}
+
+.support-panel-pitch {
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.support-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.5rem 0.85rem;
+  background: var(--glass);
+}
+
+.support-option-text {
+  display: grid;
+  gap: 2px;
+  line-height: 1.25;
+}
+
+.support-option-text strong {
+  font-size: 0.95rem;
+}
+
+.support-option-text small {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.menu-support {
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--glass-edge);
+}
+
+.menu-support-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.menu-support .support-option {
+  width: 100%;
+  min-height: 3.5rem;
+}
+
+@keyframes support-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .support-panel {
+    animation: none;
+  }
+}
+
+@media (max-width: 1099px) {
+  .support-pill {
+    width: var(--control-h);
+    padding: 0;
+  }
+
+  .support-pill-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+}
+
+.site-footer .footer-install {
+  display: none;
+}
+
+html[data-pwa] .site-footer .footer-install {
+  display: inline-flex;
+}
+
+@media (max-width: 1320px) {
+  .site-footer {
+    padding-bottom: 8rem;
+  }
+}
+
+.pwa-toast {
+  position: fixed;
+  z-index: 60;
+  inset-inline: 76px 16px;
+  bottom: 16px;
+  margin-inline: auto;
+  max-width: 32rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.75rem 0.75rem 1rem;
+  border: 1px solid var(--glass-edge);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--r-card);
+  background: var(--glass-strong);
+  color: var(--text);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.45);
+  font-size: 0.95rem;
+}
+
+.pwa-toast p {
+  flex: 1;
+  margin: 0;
+}
+
+.pwa-toast button {
+  flex: none;
+  min-width: var(--control-h);
+  min-height: var(--control-h);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-control);
+  background: var(--glass);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pwa-toast button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pwa-toast .pwa-toast-action {
+  padding: 0 1rem;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.pwa-toast .pwa-toast-action:hover {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
 }

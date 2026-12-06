@@ -10,7 +10,7 @@ import nextCoreWebVitals from 'eslint-config-next/core-web-vitals';
 import nextTypescript from 'eslint-config-next/typescript';
 
 const eslintConfig = [
-  { ignores: ['out/**', '.next/**', 'node_modules/**', 'next-env.d.ts'] },
+  { ignores: ['out/**', '.next/**', 'node_modules/**', 'next-env.d.ts', 'public/support/**'] },
   ...nextCoreWebVitals,
   ...nextTypescript,
   {

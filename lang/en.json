@@ -381,5 +381,15 @@
   "picks.lead": "The deepest discounts among games your build can run. Scroll with the arrows, a swipe or the keyboard.",
   "picks.label": "Best deals, scrollable list",
   "carousel.prev": "Previous",
-  "carousel.next": "Next"
+  "carousel.next": "Next",
+  "support.blockTitle": "Support the project",
+  "support.pitch": "Like it? Support RigReady's development.",
+  "support.coffee": "Support on Buy Coffee",
+  "support.coffeeText": "A one-off tip in Polish złoty, paid by BLIK or card.",
+  "navSupport.label": "Support",
+  "navSupport.title": "Support RigReady",
+  "navSupport.pitch": "Like it? Support development",
+  "navSupport.sponsorsNote": "monthly or one-time",
+  "navSupport.coffeeNote": "one-time, BLIK or card",
+  "footer.install": "Install app"
 }
