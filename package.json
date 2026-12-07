@@ -1,6 +1,6 @@
 {
   "name": "rigready",
-  "version": "1.0.0-rc.2",
+  "version": "1.0.0",
   "private": true,
   "description": "RigReady: PC game deals and all-time lows checked against your own build. Next.js 16 static export.",
   "type": "module",
