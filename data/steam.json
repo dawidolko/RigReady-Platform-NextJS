@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-08T02:22:18.437Z",
+  "updatedAt": "2026-12-08T18:48:39.359Z",
   "apps": {
     "3170": {
       "appId": "3170",
@@ -651,6 +651,38 @@
       },
       "fetchedAt": "2026-12-08T02:19:50.550Z"
     },
+    "46500": {
+      "appId": "46500",
+      "name": "Syberia",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/header.jpg?t=1743167577",
+      "genres": [
+        "Adventure",
+        "Casual"
+      ],
+      "releaseDate": "May 19, 2011",
+      "releaseIso": "2011-05-19",
+      "developers": [
+        "Microids"
+      ],
+      "shortDescription": "Join Kate Walker as she travels to remote locations and time periods in this timeless voyage to discover her true destiny.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne"
+        ],
+        "shortDescription": "Dostępna jest także Syberia II!"
+      },
+      "minimum": {
+        "os": "Windows XP/Vista/7/10",
+        "processor": "1GHz CPU",
+        "memory": "512MB",
+        "storage": "1.2GB",
+        "graphics": "DirectX compatible graphics card with 128 MB memory",
+        "directx": "9.0c"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-08T18:48:33.845Z"
+    },
     "46510": {
       "appId": "46510",
       "name": "Syberia II",
@@ -680,6 +712,40 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:01:48.592Z"
+    },
+    "48000": {
+      "appId": "48000",
+      "name": "LIMBO",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg?t=1761819450",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Aug 2, 2011",
+      "releaseIso": "2011-08-02",
+      "developers": [
+        "Playdead"
+      ],
+      "shortDescription": "Uncertain of his sister's fate, a boy enters LIMBO",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Niepewny losu swojej siostry, chłopiec wkracza do LIMBO"
+      },
+      "minimum": {
+        "os": "Windows 10 or later",
+        "processor": "2 GHz",
+        "memory": "4GB",
+        "storage": "150MB",
+        "graphics": "Integrated graphics from 2020 or later. Shader Model 3.0 required",
+        "directx": "9.0c"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-08T18:48:07.037Z"
     },
     "48190": {
       "appId": "48190",
@@ -2444,6 +2510,47 @@
       },
       "fetchedAt": "2026-12-08T02:20:37.874Z"
     },
+    "304430": {
+      "appId": "304430",
+      "name": "INSIDE",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg?t=1793958852",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 7, 2016",
+      "releaseIso": "2016-07-07",
+      "developers": [
+        "Playdead"
+      ],
+      "shortDescription": "Hunted and alone, a boy finds himself drawn into the center of a dark project. INSIDE is a dark, narrative-driven platformer combining intense action with challenging puzzles. It has been critically acclaimed for its moody art style, ambient soundtrack and unsettling atmosphere.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Ścigany, samotny chłopiec trafia w samo serce mrocznego projektu."
+      },
+      "minimum": {
+        "os": "Windows 10 (64-bit OS required)",
+        "processor": "Intel Core 2 Quad Q6600 @ 2.4 GHz, AMD FX 8120 @ 3.1 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GT 630 / 650m, AMD Radeon HD6570 or equivalent",
+        "directx": "Version 9.0c",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 or later (64-bit OS required)",
+        "processor": "Intel i7 920 @ 2.7 GHz, AMD Phenom II 945 @ 3.0 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 660, Radeon R9-270",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-08T18:48:10.886Z"
+    },
     "310510": {
       "appId": "310510",
       "name": "Deathtrap",
@@ -3284,6 +3391,46 @@
         "storage": "40 GB available space"
       },
       "fetchedAt": "2026-12-08T02:19:37.177Z"
+    },
+    "410710": {
+      "appId": "410710",
+      "name": "System Shock: Enhanced Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Oct 22, 2015",
+      "releaseIso": "2015-10-22",
+      "developers": [
+        "Looking Glass Studios",
+        "Nightdive Studios"
+      ],
+      "shortDescription": "Re-discover what made System Shock the first of it's kind, a ground breaking immersive sim that would inspire a generation of games to come....",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "1 GHz Processor",
+        "memory": "128 MB RAM",
+        "graphics": "Any 100% OpenGL capable card (Card or Onboard)",
+        "storage": "1 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "1.5 GHz Processor",
+        "memory": "256 MB RAM",
+        "graphics": "Any 100% OpenGL capable card (Card or Onboard)",
+        "storage": "1 GB available space"
+      },
+      "fetchedAt": "2026-12-08T18:48:18.397Z"
     },
     "416600": {
       "appId": "416600",
@@ -5226,6 +5373,47 @@
       },
       "fetchedAt": "2026-12-03T19:42:08.850Z"
     },
+    "894020": {
+      "appId": "894020",
+      "name": "Death's Door",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/header.jpg?t=1788311627",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jul 20, 2021",
+      "releaseIso": "2021-07-20",
+      "developers": [
+        "Acid Nerve"
+      ],
+      "shortDescription": "Reaping souls of the dead and punching a clock might get monotonous but it's honest work for a Crow. The job gets lively when your assigned soul is stolen and you must track down a desperate thief to a realm untouched by death - where creatures grow far past their expiry.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Codzienne zbieranie dusz zmarłych może wydać się nieco monotonne, ale Kruk lubi swoją pracę. Bywa jednak, że sprawy się komplikują – przykładowo, gdy dusza zostanie skradziona i nasz bohater musi wytropić zdesperowanego złodzieja w krainie nieskalanej przez śmierć."
+      },
+      "minimum": {
+        "os": "Windows 10 x64",
+        "processor": "Intel Core i5-8250U (4 * 1800) or equivalent; AMD Phenom II X4 965 (4 * 3400) or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce MX 150 ( 2048 MB); Radeon R7 260X (2048 MB)",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 x64",
+        "processor": "Intel Core i5-4670K (4 * 3400) or equivalent; AMD FX-8350 (8 * 4700) or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1050 ( 2048 MB); Radeon RX 580 (8192 MB)",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-08T18:48:26.337Z"
+    },
     "900270": {
       "appId": "900270",
       "name": "Reventure",
@@ -6484,6 +6672,45 @@
       },
       "fetchedAt": "2026-12-03T13:06:52.990Z"
     },
+    "1137350": {
+      "appId": "1137350",
+      "name": "Filament",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137350/header.jpg?t=1762525549",
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 23, 2020",
+      "releaseIso": "2020-04-23",
+      "developers": [
+        "Beard Envy"
+      ],
+      "shortDescription": "Solve challenging cable-based puzzles and uncover what really happened to the crew of The Alabaster. Now with Hint System (for those ultra tricky puzzles).",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "64-bit Windows 7, 64-bit Windows 8 (8.1) or 64-bit Windows 10",
+        "processor": "Quad Core",
+        "memory": "4 GB RAM",
+        "graphics": "1GB AMD Radeon HD 6870, 1GB NVIDIA GeForce GTX 745 or better",
+        "storage": "1 GB available space",
+        "notes": "Requires a 64bit Processor and Operating System"
+      },
+      "recommended": {
+        "os": "64-bit Windows 7, 64-bit Windows 8 (8.1) or 64-bit Windows 10",
+        "processor": "Quad Core",
+        "memory": "8 GB RAM",
+        "graphics": "2GB AMD Radeon R9 280, 2GB NVIDIA GeForce GTX 950 or better",
+        "storage": "1 GB available space",
+        "notes": "Requires a 64bit Processor and Operating System"
+      },
+      "fetchedAt": "2026-12-08T18:48:37.758Z"
+    },
     "1141120": {
       "appId": "1141120",
       "name": "Scarlet Hood and the Wicked Wood",
@@ -6809,6 +7036,46 @@
       },
       "fetchedAt": "2026-12-03T13:06:32.770Z"
     },
+    "1234430": {
+      "appId": "1234430",
+      "name": "Ad Infinitum",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1234430/header.jpg?t=1778169586",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Sep 14, 2023",
+      "releaseIso": "2023-09-14",
+      "developers": [
+        "Hekate"
+      ],
+      "shortDescription": "When reality is a nightmare, nightmares become real. In this psychological horror game, you fight the terrifying creatures invading your mind. Can you save your sanity?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Kiedy rzeczywistość staje się koszmarem, koszmary stają się rzeczywistością. W tym psychologicznym horrorze walczysz z przerażającymi stworami wdzierającymi się do twojego umysłu. Czy potrafisz nie oszaleć?"
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-8400 or AMD Ryzen 5 1600X",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 750 Ti, 2 GB or AMD Radeon RX 7850, 2 GB or Intel Arc A380, 6 GB",
+        "directx": "Version 11",
+        "storage": "21 GB available space",
+        "notes": "To run at Low 720p @ 30 FPS"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-10400 or AMD Ryzen 5 3600",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GeForce RTX 3060, 12 GB or AMD Radeon RX 6650 XT, 8 GB",
+        "directx": "Version 11",
+        "storage": "21 GB available space"
+      },
+      "fetchedAt": "2026-12-08T18:48:30.081Z"
+    },
     "1252830": {
       "appId": "1252830",
       "name": "A Juggler's Tale",
@@ -7102,6 +7369,43 @@
         "graphics": "Nvidia GTX 1650 - 4GB"
       },
       "fetchedAt": "2026-12-08T02:21:42.667Z"
+    },
+    "1347780": {
+      "appId": "1347780",
+      "name": "Freedom Fighters",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1347780/header.jpg?t=1600704099",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Sep 21, 2020",
+      "releaseIso": "2020-09-21",
+      "developers": [
+        "IO Interactive A/S"
+      ],
+      "shortDescription": "Freedom Fighters is an intense third-person action game set in an alternate history New York during the invasion of a foreign superpower. Take on the role of Chris Stone, a hard-working plumber, and rise through the ranks of the resistance to prove yourself as a charismatic leader.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Freedom Fighters to emocjonująca, trzecioosobowa gra akcji opowiadająca osadzoną w alternatywnej rzeczywistości historię o inwazji wrogiego supermocarstwa na Nowy Jork. Wciel się w Chrisa Stone’a, ciężko pracującego hydraulika, awansuj w szeregach ruchu oporu i zostań jego charyzmatycznym przywódcą."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Pentium 4 1.5Ghz or Athlon XP Equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "100% DirectX 10 compatible video card",
+        "directx": "Version 10",
+        "storage": "800 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Pentium 4 2.4Ghz or Athlon XP/64-bit equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "100% DirectX 10 compatible video card",
+        "directx": "Version 10",
+        "storage": "1 GB available space"
+      },
+      "fetchedAt": "2026-12-08T18:48:14.701Z"
     },
     "1353230": {
       "appId": "1353230",
@@ -8406,6 +8710,43 @@
         "notes": "Estimated performance: 1080p/60fps ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2070 required to support ray tracing."
       },
       "fetchedAt": "2026-12-04T13:30:00.076Z"
+    },
+    "2060870": {
+      "appId": "2060870",
+      "name": "Invincible Presents: Atom Eve",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060870/header.jpg?t=1731368197",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Nov 14, 2023",
+      "releaseIso": "2023-11-14",
+      "developers": [
+        "Terrible Posture Games"
+      ],
+      "shortDescription": "Become Atom Eve and take control of your own path as one of the most powerful superheroes in the Invincible universe! Unravel a mystery and balance the dangers and responsibilities of being a superhero with the relatable challenges of everyday life.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7/8/10 64 bit",
+        "processor": "3.0 GHz Intel Core i5 or AMD FX",
+        "memory": "8 GB RAM",
+        "graphics": "nVidia GTS 660 or AMD Radeon HD 7870 with 2 GB RAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10 64 bit",
+        "processor": "3.5 GHz Intel Core i5 or AMD FX",
+        "memory": "8 GB RAM",
+        "graphics": "nVidia GTS 960 or AMD Radeon HD 7990 with 4 GB RAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-08T18:48:22.507Z"
     },
     "2103680": {
       "appId": "2103680",
