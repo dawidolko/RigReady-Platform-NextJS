@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-08T18:48:39.359Z",
+  "updatedAt": "2026-12-09T11:43:35.641Z",
   "apps": {
     "3170": {
       "appId": "3170",
@@ -1071,6 +1071,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:03:17.208Z"
+    },
+    "204450": {
+      "appId": "204450",
+      "name": "Call of Juarez: Gunslinger",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "May 22, 2013",
+      "releaseIso": "2013-05-22",
+      "developers": [
+        "Techland"
+      ],
+      "shortDescription": "From the dust of a gold mine to the dirt of a saloon, Call of Juarez Gunslinger is a real homage to the Wild West tales. Live the epic and violent journey of a ruthless bounty hunter on the trail of the West’s most notorious outlaws.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Od opuszczonych kopalni złota aż po brudne saloony, Call of Juarez Gunslinger składa hołd legendom o Dzikim Zachodzie. Przeżyj pełną niebezpieczeństw przygodę jako nieustraszony łowca nagród ścigający najsłynniejszych złoczyńców."
+      },
+      "minimum": {
+        "os": "Windows XP (SP3) / Windows Vista (SP2) / Windows 7 (SP1) / Windows 8",
+        "processor": "2 GHz Intel Core2 Duo or 2 GHz AMD Athlon 64 X2",
+        "memory": "2 GB RAM",
+        "graphics": "512 MB DirectX 9.0c–compliant",
+        "directx": "9.0c",
+        "storage": "5 GB HD space",
+        "notes": "Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+      },
+      "recommended": {
+        "os": "Windows 7 (SP1)",
+        "processor": "3 GHz Intel Core2 Duo or 3 GHz AMD Athlon 64 X2 or better",
+        "memory": "4 GB RAM",
+        "graphics": "1024 MB DirectX 10–compliant or higher",
+        "directx": "10",
+        "storage": "5 GB HD space",
+        "notes": "Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+      },
+      "fetchedAt": "2026-12-09T11:42:52.407Z"
     },
     "205650": {
       "appId": "205650",
@@ -3267,6 +3306,47 @@
       },
       "fetchedAt": "2026-12-04T13:29:15.247Z"
     },
+    "396750": {
+      "appId": "396750",
+      "name": "EVERSPACE™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396750/header.jpg?t=1784066303",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "May 25, 2017",
+      "releaseIso": "2017-05-25",
+      "developers": [
+        "ROCKFISH Games"
+      ],
+      "shortDescription": "EVERSPACE combines fast-paced combat with roguelike elements, great visuals and a captivating story. It takes you on a challenging journey through an ever-changing, beautifully crafted universe full of surprises. Shoot, craft and loot your way to victory while the odds are stacked against you.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "EVERSPACE łączy dynamiczną walkę z elementami gry roguelike, wspaniałą grafiką i porywającą fabułą. Udaj się w podróż poprzez pełen niespodzianek, wciąż ulegający zmianie, lecz nieustannie piękny wszechświat. Strzelaj, majsterkuj i zbieraj łupy na pełnej przeciwieństw losu drodze ku zwycięstwu."
+      },
+      "minimum": {
+        "os": "32/64-bit Windows 7 / 8.1 / 10",
+        "processor": "Intel CPU Core i3",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 480 / AMD Radeon HD 5870",
+        "directx": "Version 10",
+        "storage": "12 GB available space",
+        "notes": "VR Support is optional"
+      },
+      "recommended": {
+        "os": "32/64-bit Windows 7 / 8.1 / 10",
+        "processor": "Intel CPU Core i5",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 770 / AMD Radeon R9 280X",
+        "directx": "Version 11",
+        "storage": "12 GB available space",
+        "notes": "VR Support is optional"
+      },
+      "fetchedAt": "2026-12-09T11:42:48.927Z"
+    },
     "396900": {
       "appId": "396900",
       "name": "GRIP: Combat Racing",
@@ -3785,6 +3865,45 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:02:18.214Z"
     },
+    "488730": {
+      "appId": "488730",
+      "name": "God's Trigger",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/488730/header.jpg?t=1728908991",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Apr 18, 2019",
+      "releaseIso": "2019-04-18",
+      "developers": [
+        "One More Level"
+      ],
+      "shortDescription": "Slay enemies with speed and precision in an over-the-top show of blood and explosions. Play solo or with others, make split-second decisions, dodge bullets, and use weapons and abilities to inflict violence in the most graphic way possible.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Z gracją morduj przeciwników tworząc festiwal krwi i eksplozji. Graj sam lub w trybie współpracy, podejmuj decyzje w ułamku sekundy oraz wykorzystuj broń i umiejętności, by urządzić krwawą jatkę, jakiej jeszcze świat nie widział."
+      },
+      "minimum": {
+        "os": "Windows 7 / 8.1 / 10 (64 bit)",
+        "processor": "Intel Core i5 2,3 GHz or AMD equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce 560 GTX 2 GB",
+        "directx": "Version 11",
+        "storage": "9 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 (64 bit)",
+        "processor": "Intel Core i7 3,0 GHz or AMD equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970 4 GB",
+        "directx": "Version 11",
+        "storage": "9 GB available space"
+      },
+      "fetchedAt": "2026-12-09T11:43:20.231Z"
+    },
     "508440": {
       "appId": "508440",
       "name": "Totally Accurate Battle Simulator",
@@ -3859,6 +3978,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T02:21:49.415Z"
+    },
+    "534370": {
+      "appId": "534370",
+      "name": "Pure Farming 2018",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534370/header.jpg?t=1639505951",
+      "genres": [
+        "Simulation"
+      ],
+      "releaseDate": "Mar 13, 2018",
+      "releaseIso": "2018-03-13",
+      "developers": [
+        "Ice Flames"
+      ],
+      "shortDescription": "Use the latest technology and state-of-the-art licensed machines to manage all aspects of modern farming. Travel between Europe, Asia, and both Americas to plant region-specific crops such as hemp, coffee beans, and olives. Farm your way thanks to three unique game modes tailored to both simulation veterans and newcomers to farming games.",
+      "pl": {
+        "genres": [
+          "Symulacje"
+        ],
+        "shortDescription": "ROLNICTWO IDZIE W ŚWIAT! Korzystaj z najnowszych technologii i licencjonowanych nowoczesnych maszyn, aby zarządzać wszystkimi elementami pracy współczesnego rolnika."
+      },
+      "minimum": {
+        "os": "Windows 10,8,7 (64 bit)",
+        "processor": "Intel Core I5 2,3 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Geforce 560 GTX 2 GB",
+        "directx": "Version 11",
+        "storage": "5 GB available space",
+        "notes": "Supports 21:9 displays"
+      },
+      "recommended": {
+        "os": "Windows 10,8,7 (64 bit)",
+        "processor": "Intel Core I7, 3,0 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Geforce GTX 970 4 GB",
+        "directx": "Version 11",
+        "storage": "5 GB available space",
+        "notes": "Supports 21:9 displays"
+      },
+      "fetchedAt": "2026-12-09T11:42:59.310Z"
     },
     "546560": {
       "appId": "546560",
@@ -6074,6 +6232,51 @@
       },
       "fetchedAt": "2026-12-02T17:05:08.699Z"
     },
+    "1040420": {
+      "appId": "1040420",
+      "name": "Dreamscaper",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040420/header.jpg?t=1795165585",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Aug 5, 2021",
+      "releaseIso": "2021-08-05",
+      "developers": [
+        "Afterburner Studios"
+      ],
+      "shortDescription": "By night, delve deep into your subconscious and discover powerful artifacts to conquer your nightmares. By day, explore the city of Redhaven and build relationships to unlock the power of your dreams. DREAM. DIE. WAKE. REPEAT.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Nocą zagłębiaj się w swoją podświadomość i odkrywaj potężne artefakty, aby pokonać swoje koszmary. Dniem eksploruj miasto Redhaven i buduj relacje, aby odblokować moc swoich snów. ŚNIJ. UMRZYJ. OBIEŃ SIĘ. POWTÓRZ."
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Core i3",
+        "memory": "3 GB RAM",
+        "graphics": "GeForce GT 640",
+        "directx": "Version 10",
+        "storage": "6 GB available space",
+        "notes": "Requires a 64-bit processor and operating system"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 970",
+        "directx": "Version 10",
+        "storage": "6 GB available space",
+        "notes": "Requires a 64-bit processor and operating system"
+      },
+      "fetchedAt": "2026-12-09T11:43:16.774Z"
+    },
     "1045720": {
       "appId": "1045720",
       "name": "The Coma 2: Vicious Sisters",
@@ -6589,6 +6792,50 @@
       },
       "fetchedAt": "2026-12-08T02:21:39.198Z"
     },
+    "1128920": {
+      "appId": "1128920",
+      "name": "EVERSPACE™ 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128920/bb6d0273bdc984a934a216db1425e21b44077cef/header.jpg?t=1783351221",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Apr 6, 2023",
+      "releaseIso": "2023-04-06",
+      "developers": [
+        "ROCKFISH Games"
+      ],
+      "shortDescription": "EVERSPACE 2 is a fast-paced single-player spaceship shooter with exploration in space and on planets, tons of loot, RPG elements, mining, and crafting. Experience an exciting sci-fi story set in a vivid, handcrafted open world full of secrets, puzzles, and perils.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": "EVERSPACE 2 to polegająca na odkrywaniu wszechświata strzelanka dla 1 gracza. Czekają na ciebie łupy i surowce, elementy gry RPG i możliwość tworzenia przedmiotów. Poznaj niesamowitą historię SF osadzoną w żywym, ręcznie zaprojektowanym wszechświecie pełnym tajemnic, łamigłówek i niebezpieczeństw."
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-2500K@3.3GHz or AMD FX 6300@3.5GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 970 (4 GB) or AMD Radeon RX 6400 (4GB)",
+        "directx": "Version 11",
+        "storage": "35 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i7-4770K@3.5GHz or Ryzen 5 1500X@3.5GHz",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GeForce RTX 2070 (8 GB) or AMD Radeon RX 5700 XT (8GB)",
+        "directx": "Version 12",
+        "storage": "35 GB available space",
+        "notes": "SSD recommended."
+      },
+      "fetchedAt": "2026-12-09T11:43:34.039Z"
+    },
     "1135910": {
       "appId": "1135910",
       "name": "Hunting Simulator 2",
@@ -6710,6 +6957,41 @@
         "notes": "Requires a 64bit Processor and Operating System"
       },
       "fetchedAt": "2026-12-08T18:48:37.758Z"
+    },
+    "1137450": {
+      "appId": "1137450",
+      "name": "ENCODYA",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137450/header.jpg?t=1792054704",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Jan 26, 2021",
+      "releaseIso": "2021-01-26",
+      "developers": [
+        "Chaosmonger Studio"
+      ],
+      "shortDescription": "Neo Berlin 2062. Tina – a nine-year-old orphan – lives with SAM-53 – her big clumsy robot guardian –in a rooftop makeshift shelter in Neo-Berlin, a dark megalopolis controlled by corporations.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Win 7 (64bit)",
+        "processor": "i5-8250U @ 1.60GHz (or equivalent)",
+        "memory": "4 GB RAM",
+        "graphics": "Intel(R) UHD Graphics 620 (or equivalent)",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Win 10 (64bit)",
+        "processor": "i7-9700 @ 3.00GHz (or faster)",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060 (or newer)",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-09T11:43:06.382Z"
     },
     "1141120": {
       "appId": "1141120",
@@ -7035,6 +7317,45 @@
         "graphics": "NVIDIA 1050 or equivalent"
       },
       "fetchedAt": "2026-12-03T13:06:32.770Z"
+    },
+    "1229240": {
+      "appId": "1229240",
+      "name": "Chained Echoes",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg?t=1796652333",
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Dec 8, 2022",
+      "releaseIso": "2022-12-08",
+      "developers": [
+        "Umami Tiger (Matthias Linda)"
+      ],
+      "shortDescription": "Take up your sword, channel your magic or board your Mech. Chained Echoes is a 16-bit style RPG set in a fantasy world where dragons are as common as piloted mechanical suits.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Walcz mieczem, opanuj magię lub wejdź do swojego mecha. Chained Echoes to utrzymana w 16-bitowym stylu gra RPG osadzona w świecie fantasy, w którym smoki są równie powszechne co pilotowane machiny wojenne."
+      },
+      "minimum": {
+        "os": "Windows 7 or newer",
+        "processor": "Dual Core Processor",
+        "memory": "4 GB RAM",
+        "graphics": "Radeon R9 200 or equal",
+        "directx": "Version 11",
+        "storage": "900 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "i5 Generation or equal",
+        "memory": "6 GB RAM",
+        "graphics": "GeForce 780 or equal",
+        "directx": "Version 11",
+        "storage": "900 MB available space"
+      },
+      "fetchedAt": "2026-12-09T11:42:55.833Z"
     },
     "1234430": {
       "appId": "1234430",
@@ -7554,6 +7875,47 @@
       },
       "fetchedAt": "2026-12-02T17:02:44.097Z"
     },
+    "1374840": {
+      "appId": "1374840",
+      "name": "Dark Deity",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374840/header.jpg?t=1796163146",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Jun 15, 2021",
+      "releaseIso": "2021-06-15",
+      "developers": [
+        "Sword & Axe LLC"
+      ],
+      "shortDescription": "Step into the world of Terrazael and lead soon-to-be legendary heroes in a quest to restore a land fractured by broken oaths, reckless wars, and untamed magic. Fight back in turn-based battles, manage character relationships, collect dangerous artifacts, and hopefully restore the world...",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "Wejdź do świata Terrazael i poprowadź przyszłych legendarnych bohaterów w misji przywrócenia krainy rozdartej przez złamane przysięgi, lekkomyślne wojny i nieokiełznaną magię. Walcz w turowych bitwach, zarządzaj relacjami między postaciami, zbieraj niebezpieczne artefakty i miejmy nadzieję, przywróć świat do życia..."
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "i3",
+        "memory": "4 GB RAM",
+        "graphics": "Modern GPU recommended",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "i3",
+        "memory": "4 MB RAM",
+        "graphics": "Modern GPU recommended",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-09T11:43:13.308Z"
+    },
     "1376760": {
       "appId": "1376760",
       "name": "Life of Delta",
@@ -7764,6 +8126,47 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:02:51.384Z"
     },
+    "1470390": {
+      "appId": "1470390",
+      "name": "City of Beats",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1470390/header.jpg?t=1795133770",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "May 1, 2023",
+      "releaseIso": "2023-05-01",
+      "developers": [
+        "Torched Hill"
+      ],
+      "shortDescription": "Shoot. Groove. Loot. Repeat. Cross an ever-changing city skyline, flowing through encounters in tune with the cityscape’s beat. From the weapons you fire, to the enemies you shoot, to the zen-like flow, the only way to win is to become one with the beat.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Strzelaj. Wczuwaj się w rytm. Zbieraj łupy. Powtarzaj. Przemierzaj ciągle zmieniające się miejskie niebo, płynąc przez spotkania w rytm bitu miejskiego krajobrazu. Od broni, którą strzelasz, przez wrogów, do których celujesz, po zenowy flow – jedynym sposobem na zwycięstwo jest stać się jednością z rytmem."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "x64 Quad Core",
+        "memory": "4 GB RAM",
+        "graphics": "Dedicated graphics card (not onboard) with &gt;= 1GB RAM",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "x64 Quad Core",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1060 or similar",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-09T11:43:02.805Z"
+    },
     "1506440": {
       "appId": "1506440",
       "name": "Batora: Lost Haven",
@@ -7960,6 +8363,37 @@
         "storage": "400 MB available space"
       },
       "fetchedAt": "2026-12-02T17:03:43.192Z"
+    },
+    "1585440": {
+      "appId": "1585440",
+      "name": "They Always Run",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585440/header.jpg?t=1729766429",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Oct 20, 2021",
+      "releaseIso": "2021-10-20",
+      "developers": [
+        "Alawar"
+      ],
+      "shortDescription": "Become Aiden, a three-armed mutant who hunts the most dangerous bounties in the galaxy. Catch, slice, dice and destroy enemies in this exciting 2D platformer with a space-western setting.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or later",
+        "processor": "Intel Core i5 or equvalent",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 650 or equvalent",
+        "directx": "Version 11"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-09T11:43:09.820Z"
     },
     "1602080": {
       "appId": "1602080",
@@ -8340,6 +8774,49 @@
         "notes": "Requires a 64-bit processor and operating system"
       },
       "fetchedAt": "2026-12-02T17:03:35.845Z"
+    },
+    "1693040": {
+      "appId": "1693040",
+      "name": "Synthwave Burnout",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693040/cea0e0474103b34fba1395aa6d527bc6f0072682/header.jpg?t=1786015797",
+      "genres": [
+        "Action",
+        "Indie",
+        "Racing",
+        "Sports"
+      ],
+      "releaseDate": "Sep 19, 2025",
+      "releaseIso": "2025-09-19",
+      "developers": [
+        "Whale Rock Games"
+      ],
+      "shortDescription": "Synthwave Burnout is an atmospheric arcade racing experience set on neon-soaked tracks. Take control of a futuristic supercar, build up speed, generate energy, and battle physics-driven rivals—all to the pulse of a powerful synthwave soundtrack.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "Wyścigowe",
+          "Sportowe"
+        ],
+        "shortDescription": "Zagubiona autostrada czeka na Ciebie, by zabrać Cię poza horyzont. Zrelaksuj się i pozwól dźwiękom synthwave otworzyć drogę do królestwa neonu - świata odrodzonej wyobraźni i fantazji, bardziej realnego niż sama rzeczywistość."
+      },
+      "minimum": {
+        "os": "Windows 8, 10, 11 (x64)",
+        "processor": "Intel core i5-9xxx",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1060",
+        "directx": "Version 11",
+        "storage": "6 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10, 11 (x64)",
+        "processor": "Intel core i5-10xxx",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1630",
+        "directx": "Version 11",
+        "storage": "8 GB available space"
+      },
+      "fetchedAt": "2026-12-09T11:43:27.109Z"
     },
     "1701520": {
       "appId": "1701520",
@@ -8821,6 +9298,41 @@
       },
       "fetchedAt": "2026-12-02T17:03:39.546Z"
     },
+    "2187290": {
+      "appId": "2187290",
+      "name": "Wall World",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187290/header.jpg?t=1794398990",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 5, 2023",
+      "releaseIso": "2023-04-05",
+      "developers": [
+        "Alawar"
+      ],
+      "shortDescription": "Explore the mysterious Wall World on your giant robospider: mine for valuable resources, upgrade your equipment to fight off hordes of monsters, and discover exotic biomes in-between attacks. Will you be able to survive and learn the secrets of the Wall World?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Odkrywaj tajemniczy świat World Wall z pomocą robopająka: wydobywaj cenne surowce, ulepszaj sprzęt, walcz z hordami potworów i odkrywaj egzotyczne biosfery pomiędzy atakami. Czy przetrwasz i poznasz tajemnice World Wall?"
+      },
+      "minimum": {
+        "os": "Windows 7 or later",
+        "processor": "Intel Core i5 or equvalent",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 650 or equvalent",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-09T11:43:30.530Z"
+    },
     "2208920": {
       "appId": "2208920",
       "name": "Assassin's Creed Valhalla",
@@ -9176,6 +9688,40 @@
         "storage": "7 GB available space"
       },
       "fetchedAt": "2026-12-04T13:29:05.347Z"
+    },
+    "2825110": {
+      "appId": "2825110",
+      "name": "Technotopia",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825110/header.jpg?t=1769408118",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 23, 2024",
+      "releaseIso": "2024-10-23",
+      "developers": [
+        "Yustas"
+      ],
+      "shortDescription": "Welcome to Technotopia, a city-builder card game. Take on the role of an AI designed to build a perfect city. Build districts, meet the needs of diverse communities and maintain the delicate balance between factions vying for control over you!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Technotopia to karciana gra w budowanie miasta. Wciel się w AI stworzoną do zbudowania idealnego miasta. Buduj dzielnice, spełniaj potrzeby różnych społeczności i utrzymaj delikatną równowagę między stronami, które chcą cię kontrolować!"
+      },
+      "minimum": {
+        "os": "Windows 10 64 bit",
+        "processor": "Intel(R) Core(TM) i5-4440 CPU/AMD Ryzen 5 1600",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 960/AMD Radeon RX 760",
+        "storage": "3 GB available space",
+        "notes": "Stay Hydrated"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-09T11:43:23.677Z"
     },
     "2885870": {
       "appId": "2885870",
