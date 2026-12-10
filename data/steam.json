@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-10T03:24:45.842Z",
+  "updatedAt": "2026-12-10T23:10:27.796Z",
   "apps": {
     "3010": {
       "appId": "3010",
@@ -100,6 +100,29 @@
         "storage": "5.5 GB of free space"
       },
       "fetchedAt": "2026-12-10T03:23:20.458Z"
+    },
+    "3480": {
+      "appId": "3480",
+      "name": "Peggle Deluxe",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/header.jpg?t=1777394376",
+      "genres": [
+        "Casual"
+      ],
+      "releaseDate": "Mar 6, 2007",
+      "releaseIso": "2007-03-06",
+      "developers": [
+        "PopCap Games, Inc."
+      ],
+      "shortDescription": "Take your best shot with energizing arcade fun! Aim, shoot, clear the orange pegs, then sit back and cheer as 10 whimsical teachers guide you to Peggle greatness.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:10:00.814Z"
     },
     "3900": {
       "appId": "3900",
@@ -584,6 +607,37 @@
       "recommended": null,
       "fetchedAt": "2026-12-08T02:20:58.078Z"
     },
+    "20900": {
+      "appId": "20900",
+      "name": "The Witcher: Enhanced Edition Director's Cut",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20900/header.jpg?t=1749200362",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Sep 19, 2008",
+      "releaseIso": "2008-09-19",
+      "developers": [
+        "CD PROJEKT RED"
+      ],
+      "shortDescription": "Become The Witcher, Geralt of Rivia, a legendary monster slayer caught in a web of intrigue woven by forces vying for control of the world. Make difficult decisions and live with the consequences in a game that will immerse you in an extraordinary tale like no other.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": "Wciel się w Geralta, legendarnego wiedźmina, mimo woli wciągniętego w intrygi sił walczących o władzę nad światem. Podejmuj decyzje i stawiaj czoła ich konsekwencjom w niesamowitej, pełnej zwrotów akcji opowieści."
+      },
+      "minimum": {
+        "directx": "DirectX 9.0c (included) or higher",
+        "processor": "Intel Pentium 4 2.4 GHz or Athlon 64 +2800 (Intel Pentium 4 3.0 GHz or AMD Athlon 64 +3000 recommended). Athlon XP series, such as the Athlon XP +2400, is not supported",
+        "graphics": "NVIDIA GeForce 6600 or ATI Radeon 9800 or better (NVIDIA GeForce 7800 GTX or ATI Radeon X1950 XT or better recommended)",
+        "memory": "1 GB RAM (2 GB RAM recommended)",
+        "storage": "15 GB Free"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:08:12.242Z"
+    },
     "20920": {
       "appId": "20920",
       "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
@@ -619,7 +673,7 @@
         "directx": "DirectX 9.29 has to be installed.",
         "storage": "25GB"
       },
-      "fetchedAt": "2026-12-02T17:13:30.369Z"
+      "fetchedAt": "2026-12-10T23:08:01.592Z"
     },
     "23490": {
       "appId": "23490",
@@ -916,6 +970,37 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:01:48.592Z"
+    },
+    "47780": {
+      "appId": "47780",
+      "name": "Dead Space™ 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47780/header.jpg?t=1782255426",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jan 25, 2011",
+      "releaseIso": "2011-01-25",
+      "developers": [
+        "Visceral Games"
+      ],
+      "shortDescription": "Three years after the Necromorph infestation aboard the USS Ishimura, Isaac Clarke awakens from a coma, confused, disoriented, and on a space station called The Sprawl. Explore this world and its zero-g environments to discover the truth about the Unitology and its role in the Necromorph epidemic.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "KOSZMAR POWRACA."
+      },
+      "minimum": {
+        "processor": "2.8 GHz processor or equivalent",
+        "memory": "1 GB RAM (XP), 2 GB RAM (Vista or Windows 7)",
+        "storage": "At least 10GB of hard drive space for installation, plus additional space for saved games",
+        "graphics": "NVIDIA GeForce 6800 or better (7300, 7600 GS, and 8500 are below minimum system requirements), ATI X1600 Pro or better (X1300, X1300 Pro and HD2400 are below minimum system requirements), 256MB Video Card and Shader Model 3.0 required",
+        "directx": "DirectX 9.0c"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:09:46.621Z"
     },
     "48000": {
       "appId": "48000",
@@ -1905,7 +1990,7 @@
         "directx": "Version 9.0c",
         "storage": "17 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:00:37.262Z"
+      "fetchedAt": "2026-12-10T23:08:22.971Z"
     },
     "239140": {
       "appId": "239140",
@@ -2106,12 +2191,12 @@
         "storage": "20 GB available space",
         "notes": "* Game engine uses OpenGL3.3 It is important that you get the latest drivers for your video card to ensure compatibility with this product."
       },
-      "fetchedAt": "2026-12-02T17:02:29.268Z"
+      "fetchedAt": "2026-12-10T23:08:52.145Z"
     },
     "247080": {
       "appId": "247080",
       "name": "Crypt of the NecroDancer",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1791916929",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1796342161",
       "genres": [
         "Action",
         "Indie",
@@ -2139,7 +2224,7 @@
         "storage": "1600 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-03T19:42:03.680Z"
+      "fetchedAt": "2026-12-10T23:09:53.662Z"
     },
     "251430": {
       "appId": "251430",
@@ -2174,7 +2259,7 @@
         "memory": "4 GB RAM",
         "storage": "1400 MB available space"
       },
-      "fetchedAt": "2026-12-03T13:07:16.623Z"
+      "fetchedAt": "2026-12-10T23:10:15.358Z"
     },
     "252410": {
       "appId": "252410",
@@ -2558,7 +2643,7 @@
         "graphics": "GeForce GTX 770 (2048 MB) / Radeon HD 7770 (1024 MB)",
         "storage": "12 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:03:46.900Z"
+      "fetchedAt": "2026-12-10T23:09:10.306Z"
     },
     "282070": {
       "appId": "282070",
@@ -2754,7 +2839,7 @@
         "storage": "60 SSD GB available space",
         "notes": "VRAM 8 GB"
       },
-      "fetchedAt": "2026-12-02T17:02:47.733Z"
+      "fetchedAt": "2026-12-10T23:07:54.401Z"
     },
     "297060": {
       "appId": "297060",
@@ -3137,7 +3222,7 @@
         "directx": "Version 9.0c",
         "storage": "1400 MB available space"
       },
-      "fetchedAt": "2026-12-02T17:13:07.938Z"
+      "fetchedAt": "2026-12-10T23:09:50.161Z"
     },
     "329380": {
       "appId": "329380",
@@ -3398,7 +3483,7 @@
         "storage": "55 GB available space",
         "notes": "55GB HD space includes DLC"
       },
-      "fetchedAt": "2026-12-02T17:01:11.332Z"
+      "fetchedAt": "2026-12-10T23:08:05.120Z"
     },
     "337480": {
       "appId": "337480",
@@ -3431,6 +3516,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T03:23:41.507Z"
+    },
+    "351970": {
+      "appId": "351970",
+      "name": "Tales of Zestiria",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/351970/header.jpg?t=1718967588",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "Oct 19, 2015",
+      "releaseIso": "2015-10-19",
+      "developers": [
+        "BANDAI NAMCO Studio Inc."
+      ],
+      "shortDescription": "In a world torn by war and political skirmishes, accept the burden of the Shepherd and fight human darkness to protect your world from Malevolence and reunite humans and Seraphim.",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": "W świecie targanym wojną i starciami politycznymi, przyjmij na siebie brzemię pasterza i walcz z ludzką podłością, aby chronić swój świat przed złem i zjednoczyć ludzi oraz Seraphimów."
+      },
+      "minimum": {
+        "os": "Windows Vista, 7, 8, 10",
+        "processor": "Intel Core 2 Duo 2.4Ghz / AMD Athlon 64 X2 5200+, 2.6GHz",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia GeForce 8800GT / ATI Radeon HD 4830 or equivalent",
+        "directx": "Version 9.0c",
+        "storage": "12 GB available space",
+        "notes": "Gamepad support"
+      },
+      "recommended": {
+        "os": "Windows 7 (x64) / Windows 8 (x64) / Windows 10 (x64)",
+        "processor": "Intel Core i3-530, 2.93 GHz / AMD Phenom II X4 940, 3.0GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 560 Ti / AMD Radeon HD 7850 or equivalent",
+        "directx": "Version 9.0c",
+        "storage": "12 GB available space",
+        "notes": "Gamepad support"
+      },
+      "fetchedAt": "2026-12-10T23:09:39.514Z"
     },
     "359230": {
       "appId": "359230",
@@ -3586,6 +3710,36 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-03T19:42:22.809Z"
+    },
+    "376300": {
+      "appId": "376300",
+      "name": "GUILTY GEAR Xrd -SIGN-",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376300/header.jpg?t=1671009243",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Dec 9, 2015",
+      "releaseIso": "2015-12-09",
+      "developers": [
+        "Arc System Works"
+      ],
+      "shortDescription": "Kept you waitin'. GUILTY GEAR Xrd -SIGN- is finally here on Steam!",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 / 8 / 8.1",
+        "processor": "Intel Core i5, 2.0 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia GeForce GTX 560 / Radeon HD 7770",
+        "directx": "Version 9.0c",
+        "storage": "12 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:07:58.035Z"
     },
     "390720": {
       "appId": "390720",
@@ -4140,6 +4294,38 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:05:01.262Z"
     },
+    "446840": {
+      "appId": "446840",
+      "name": "Splasher",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/446840/header.jpg?t=1656581950",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Feb 7, 2017",
+      "releaseIso": "2017-02-07",
+      "developers": [
+        "Splashteam"
+      ],
+      "shortDescription": "Splasher is a fun and challenging 2D Platformer filled with humor and surprises. Armed with a paint cannon, you’ll face the dangers of the Inkorp mega-factory in order to save your companions, the Splashers, and put an end to the Machiavellian projects of the evil boss, Le Docteur.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7+ 64-bit",
+        "processor": "AMD Athlon IIX2 250 equivalent or more",
+        "memory": "2 GB RAM",
+        "graphics": "ATI Radeon HD 5700 Series equivalent or more",
+        "directx": "Version 9.0c",
+        "storage": "700 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:08:41.130Z"
+    },
     "447820": {
       "appId": "447820",
       "name": "Day of Infamy",
@@ -4180,6 +4366,43 @@
         "storage": "15 GB available space"
       },
       "fetchedAt": "2026-12-02T17:02:07.134Z"
+    },
+    "448510": {
+      "appId": "448510",
+      "name": "Overcooked",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/header.jpg?t=1788969012",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Aug 3, 2016",
+      "releaseIso": "2016-08-03",
+      "developers": [
+        "Ghost Town Games Ltd."
+      ],
+      "shortDescription": "Overcooked is a chaotic couch co-op cooking game for one to four players. Working as a team, you and your fellow chefs must prepare, cook and serve up a variety of tasty orders before the baying customers storm out in a huff.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "Overcooked to pełna chaosu kanapowa kooperacyjna gra kulinarna dla od jednego do czterech graczy. Pracując jako zespół, wraz z pozostałymi kucharzami musisz przygotować, ugotować i podać najróżniejsze pyszne zamówienia, zanim zezłoszczeni klienci sobie pójdą."
+      },
+      "minimum": {
+        "os": "Windows 7 (32-bit)",
+        "processor": "Dual Core 2.4Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "GeForce 8800 GT / AMD HD 6850 / Intel HD Graphics 4400 or above",
+        "directx": "Version 11",
+        "storage": "750 MB available space",
+        "notes": "Gamepads Recommended"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:08:19.340Z"
     },
     "454410": {
       "appId": "454410",
@@ -4478,6 +4701,44 @@
         "notes": "Supports 21:9 displays"
       },
       "fetchedAt": "2026-12-09T11:42:59.310Z"
+    },
+    "544750": {
+      "appId": "544750",
+      "name": "SOULCALIBUR VI",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/header.jpg?t=1718967845",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Oct 18, 2018",
+      "releaseIso": "2018-10-18",
+      "developers": [
+        "BANDAI NAMCO Studios Inc.",
+        "Dimps Corporation"
+      ],
+      "shortDescription": "Bring more than your fists to the fight! Featuring all-new battle mechanics and characters, SOULCALIBUR VI marks a new era of the historic franchise. Welcome back to the stage of history!",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Zabierz na arenę coś więcej niż tylko własne pięści! SOULCALIBUR VI zawiera zupełnie nowe mechaniki walki i postacie, zarazem rozpoczynając nową erę w tej kultowej serii. Witaj z powrotem na arenie historii!"
+      },
+      "minimum": {
+        "os": "Windows 7, 8.1, 10 (64-bit)",
+        "processor": "Intel Core i3-4160 @ 3.60GHz or equivalent",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7, 8.1, 10 (64-bit)",
+        "processor": "Intel Core i5-4690 3.5 GHz or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1060 or equivalent",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:09:06.685Z"
     },
     "546560": {
       "appId": "546560",
@@ -4884,7 +5145,7 @@
         "storage": "4 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-03T13:05:49.026Z"
+      "fetchedAt": "2026-12-10T23:08:48.486Z"
     },
     "617480": {
       "appId": "617480",
@@ -4960,6 +5221,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T03:22:38.511Z"
+    },
+    "629760": {
+      "appId": "629760",
+      "name": "MORDHAU",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/header.jpg?t=1777933284",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Apr 29, 2019",
+      "releaseIso": "2019-04-29",
+      "developers": [
+        "Triternion"
+      ],
+      "shortDescription": "MORDHAU is a multiplayer medieval slasher. Create your mercenary and fight in brutal battles where you will experience fast paced combat, castle sieges, cavalry charges, and more.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "MORDHAU to pierwszoosobowa sieciowa gra akcji osadzona w średniowieczu. Stwórz własnego najemnika, walcz w brutalnych bitwach gdzie doświadczysz szybką walkę, oblężeń zamków, szarży kawalerii oraz wiele więcej!"
+      },
+      "minimum": {
+        "os": "Windows 10 64 Bit (latest update)",
+        "processor": "Intel Core i5 - 4670 or AMD equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 680 or AMD equivalent",
+        "directx": "Version 11",
+        "storage": "40 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64 Bit (latest update) or Windows 11 64 Bit (latest update)",
+        "processor": "Intel Core i5 - 6600k or AMD equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GTX 1060 or AMD equivalent",
+        "directx": "Version 11",
+        "storage": "40 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:08:30.263Z"
     },
     "632470": {
       "appId": "632470",
@@ -5620,6 +5920,47 @@
       },
       "fetchedAt": "2026-12-10T03:23:59.007Z"
     },
+    "791240": {
+      "appId": "791240",
+      "name": "Lumote: The Mastermote Chronicles",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/791240/header.jpg?t=1747925567",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Feb 20, 2020",
+      "releaseIso": "2020-02-20",
+      "developers": [
+        "Luminawesome Games Ltd."
+      ],
+      "shortDescription": "Meet Lumote, the squishiest bioluminescent creature, in this beautiful 3D puzzle platformer. Take control of the world’s inhabitants on a quest into the Great Depths to seize control from the Mastermote.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Wciel się w rolę Lumote – miękkiej, bioluminescencyjnej istoty i wyrusz na misję obalenia Mastermote'a. Przejmuj kontrolę, skacz i główkuj w tej pięknej, trójwymiarowej platformówce z elementami łamigłówki, która zaskoczy Cię jaskrawymi elementami wizualnymi i przedziwnymi postaciami."
+      },
+      "minimum": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel i5 3.7 GHz (4 Cores) or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 770 2GB or equivalent",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel i5 4.0 GHz (4 Cores) or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 1060 4GB or equivalent",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:10:08.126Z"
+    },
     "792300": {
       "appId": "792300",
       "name": "The Beast Inside",
@@ -5663,6 +6004,81 @@
       },
       "fetchedAt": "2026-12-03T13:07:03.078Z"
     },
+    "798460": {
+      "appId": "798460",
+      "name": "Ni no Kuni Wrath of the White Witch™ Remastered",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798460/header.jpg?t=1771958172",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Sep 19, 2019",
+      "releaseIso": "2019-09-19",
+      "developers": [
+        "LEVEL5 Inc.",
+        "QLOC"
+      ],
+      "shortDescription": "Journey back to the other world in Ni no Kuni: Wrath of the White Witch Remastered. LEVEL-5’s classic tale returns better than ever, with improved graphics and performance.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "Ruszaj z powrotem do innego świata w Ni no Kuni: Wrath of the White Witch Remastered. Klasyczna opowieść od LEVEL-5 powraca lepsza niż kiedykolwiek, z odświeżoną grafiką i lepszą wydajnością."
+      },
+      "minimum": {
+        "os": "Windows 7, 64-bit",
+        "processor": "Intel Core i3-2100 or AMD FX-4100",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTS 450 or Radeon HD 5750",
+        "directx": "Version 11",
+        "storage": "45 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10, 64-bit",
+        "processor": "Intel Core i3-2100 or AMD FX-4100",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTS 450 or Radeon HD 5750",
+        "directx": "Version 11",
+        "storage": "45 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:10:18.921Z"
+    },
+    "808090": {
+      "appId": "808090",
+      "name": "Bury Me, My Love",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/808090/header.jpg?t=1781885052",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Jan 10, 2019",
+      "releaseIso": "2019-01-10",
+      "developers": [
+        "The Pixel Hunt",
+        "ARTE France",
+        "FIGS"
+      ],
+      "shortDescription": "Bury me, my Love tells the story of Syrian refugee Nour and her husband Majd, as Nour undertakes a perilous journey to safety in Europe.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7+",
+        "memory": "4 GB RAM",
+        "storage": "250 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:08:15.800Z"
+    },
     "809230": {
       "appId": "809230",
       "name": "Unity of Command II",
@@ -5704,6 +6120,45 @@
         "notes": "Optimized for High settings / 60FPS @ 1080p"
       },
       "fetchedAt": "2026-12-02T17:03:28.405Z"
+    },
+    "811270": {
+      "appId": "811270",
+      "name": "Impulsion",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811270/header.jpg?t=1722517971",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Jul 19, 2018",
+      "releaseIso": "2018-07-19",
+      "developers": [
+        "Driving Force Games"
+      ],
+      "shortDescription": "Impulsion is a fast-paced first-person platformer designed to play with your nerves and reflexes! Make your way through 25 levels of increasing difficulty by manipulating physics to your advantage, shooting force fields to slow down or speed yourself up and the environment!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Impulsion to superszybka platformówka pierwszoosobowa, która podda próbie twoje nerwy i refleks! Przepraw się przez 25 coraz trudniejszych poziomów, wykorzystując fizykę i wystrzeliwując pola siłowe."
+      },
+      "minimum": {
+        "os": "Windows 7 64 bit",
+        "processor": "2.9 GHz Dual-Core Processor",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia GTX 660 or equivalent",
+        "directx": "Version 10",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64 bit",
+        "processor": "3.3 GHz Quad-Core Processor",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 960 or equivalent",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:08:37.544Z"
     },
     "812140": {
       "appId": "812140",
@@ -5985,6 +6440,48 @@
         "notes": "Additional Features: Widescreen support 21:9 / Remappable controls / Uncapped frame-rate / G-Sync / Freesync support"
       },
       "fetchedAt": "2026-12-04T13:29:36.865Z"
+    },
+    "874260": {
+      "appId": "874260",
+      "name": "The Forgotten City",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/874260/header.jpg?t=1769440598",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jul 28, 2021",
+      "releaseIso": "2021-07-28",
+      "developers": [
+        "Modern Storyteller"
+      ],
+      "shortDescription": "The Forgotten City is a narrative-driven time loop adventure in ancient Rome. Discover the ruins of an ancient underground city, travel 2000 years into the past, and unravel the mystery of who destroyed it by cleverly exploiting the power to wind back time. The fate of the city is in your hands.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Cofnij się o 2000 lat w przeszłość, do czasów upadku przeklętego miasta Rzymian, w którym wszyscy giną, gdy jedna osoba zgrzeszy. Odkryj tajemnicę zagłady w sercu miasta, wykorzystując pętlę czasową, wypytując mieszkańców, zwiedzając i rozwiązując zagadki. Los miasta spoczywa w Twoich rękach."
+      },
+      "minimum": {
+        "os": "Windows 7 SP1 64-bit",
+        "processor": "3GHz (4 Core) CPU",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 750 Ti 2GB | AMD Radeon R7 265",
+        "directx": "Version 11",
+        "storage": "26 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "3.2 GHz (4 Core) CPU",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 1060 | AMD Radeon RX 580",
+        "directx": "Version 11",
+        "storage": "26 GB available space",
+        "notes": "Recommend installing on SSD"
+      },
+      "fetchedAt": "2026-12-10T23:08:55.664Z"
     },
     "883710": {
       "appId": "883710",
@@ -6291,7 +6788,7 @@
         "directx": "Version 11",
         "storage": "4600 MB available space"
       },
-      "fetchedAt": "2026-12-03T19:42:26.346Z"
+      "fetchedAt": "2026-12-10T23:10:22.541Z"
     },
     "920210": {
       "appId": "920210",
@@ -6728,7 +7225,7 @@
         "storage": "85 GB available space",
         "notes": "SSD, 1080p/60 fps, High Quality Settings"
       },
-      "fetchedAt": "2026-12-02T17:00:56.173Z"
+      "fetchedAt": "2026-12-10T23:08:26.650Z"
     },
     "990630": {
       "appId": "990630",
@@ -6766,6 +7263,46 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-10T03:22:41.925Z"
+    },
+    "996580": {
+      "appId": "996580",
+      "name": "Spyro™ Reignited Trilogy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Sep 3, 2019",
+      "releaseIso": "2019-09-03",
+      "developers": [
+        "Toys for Bob",
+        "Iron Galaxy Studios"
+      ],
+      "shortDescription": "Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro Reignited Trilogy! Rekindle the fire with remastered versions of the original three games, Spyro the Dragon, Spyro 2: Ripto's Rage! and Spyro: Year of the Dragon.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Spyro powraca w Spyro Reignited Trilogy! Znów zieje ogniem i poraża rozbuchaną osobowością, ale tym razem robi to w jakości HD. Wznieć płomień z trzema zremasterowanymi wersjami Spyro the Dragon, Spyro 2: Ripto's Rage! i Spyro: Year of the Dragon."
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i3-2100 | AMD FX-6300",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 660 (2 GB) | AMD Radeon HD 7850 (2 GB)",
+        "directx": "Version 9.0",
+        "storage": "40 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "Intel Core i5-2500K | AMD FX-8350",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 960 (2 GB) | AMD Radeon RX 480",
+        "directx": "Version 9.0",
+        "storage": "40 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:10:11.774Z"
     },
     "1030840": {
       "appId": "1030840",
@@ -6996,6 +7533,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T02:19:40.516Z"
+    },
+    "1067540": {
+      "appId": "1067540",
+      "name": "Röki",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1067540/header.jpg?t=1728376743",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 23, 2020",
+      "releaseIso": "2020-07-23",
+      "developers": [
+        "Polygon Treehouse"
+      ],
+      "shortDescription": "Röki is a stunning adventure set in the snowcapped wilderness. As Tove, you must explore an uncharted world of hidden legends and forgotten monsters. Solve puzzles, collect curiosities, and uncover a tale of tragic loss, as you chart your path to redemption.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Röki to zdumiewająca przygoda rozgrywająca się wśród ośnieżonej dziczy. Jako Tove musisz odkryć niezbadany świat ukrytych legend i zapomnianych potworów. Rozwiązuj łamigłówki, zbieraj ciekawe przedmioty i poznaj tragiczną opowieść o stracie, krocząc ścieżką do odkupienia."
+      },
+      "minimum": {
+        "os": "Windows 7/8.1/10 64-bit",
+        "processor": "Intel Core i5 2500 or AMD FX 6350",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD Graphics 4600 or Radeon RX Vega 8",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5 4690k or AMD Ryzen 5 1600",
+        "memory": "8 GB RAM",
+        "graphics": "Geforce GTX 970 or AMD Radeon RX 480",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:09:28.695Z"
     },
     "1071870": {
       "appId": "1071870",
@@ -7363,6 +7939,49 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T03:22:59.382Z"
+    },
+    "1108590": {
+      "appId": "1108590",
+      "name": "Eldest Souls",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/header.jpg?t=1728376679",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jul 29, 2021",
+      "releaseIso": "2021-07-29",
+      "developers": [
+        "Fallen Flag Studio"
+      ],
+      "shortDescription": "Fast-paced and brutally challenging, Eldest Souls is a unique Soulslike experience. In a final act of vengeance, the Old Gods have unleashed a great Desolation upon the world. Mankind's only hope lies with a lone warrior… and his greatsword of pure Obsydian.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Szybka i brutalnie trudna rozgrywka. Eldest Souls to wyjątkowa gra typu boss rush w stylu serii Souls. W ostatecznym akcie zemsty Stare Bóstwa zesłały na świat Spustoszenie. Jedyną nadzieją ludzkości pozostaje samotny wojownik... i jego miecz z czystego obsydianu."
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Processor: 2.8 GHz Dual Core CPU",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 660 or equivalent with 2 GB of video RAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "3.2 GHz Quad Core Processor",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce 960 or equivalent with 4GB of video RAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:09:25.055Z"
     },
     "1110050": {
       "appId": "1110050",
@@ -7861,7 +8480,7 @@
         "graphics": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB",
         "storage": "150 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:13:15.349Z"
+      "fetchedAt": "2026-12-10T23:09:14.111Z"
     },
     "1175840": {
       "appId": "1175840",
@@ -8038,6 +8657,76 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-02T17:05:54.106Z"
+    },
+    "1222700": {
+      "appId": "1222700",
+      "name": "A Way Out",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222700/header.jpg?t=1777323433",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jun 18, 2020",
+      "releaseIso": "2020-06-18",
+      "developers": [
+        "Hazelight Studios"
+      ],
+      "shortDescription": "A Way Out is an exclusively co-op adventure where you play the role of one of two prisoners making their daring escape from prison.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "A Way Out to wyjątkowa kooperacyjna gra przygodowa, w której gracz wciela się w rolę jednego z dwójki więźniów planujących śmiałą ucieczkę z więzienia."
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit, 8.1 64-bit or Windows 10 64-bit",
+        "processor": "Intel core i3-2100T @ 2.5GHz/AMD FX 6100, or better",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 650Ti 2GB, AMD Radeon HD 7750 2GB",
+        "storage": "25 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 64-bit, 8.1 64-bit or Windows 10 64-bit",
+        "processor": "Intel Core i5 3570K; AMD Ryzen 3 1300x or equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GTX 960; AMD R9 290 or equivalent",
+        "storage": "25 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:09:03.099Z"
+    },
+    "1225560": {
+      "appId": "1225560",
+      "name": "Unravel",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225560/header.jpg?t=1777484649",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jun 4, 2020",
+      "releaseIso": "2020-06-04",
+      "developers": [
+        "Coldwood Interactive"
+      ],
+      "shortDescription": "Unravel is a physics-based puzzle platformer. Yarny, a character made from a single thread of yarn, must embark on a larger than life adventure.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Unravel to gra platformowa oparta na zagadkach i prawach fizyki. Yarny, bohater stworzony z pojedynczej nici włóczki, musi wyruszyć na przygodę życia."
+      },
+      "minimum": {
+        "os": "Windows 7, Windows 8.1, Windows 10 64-bit",
+        "processor": "Intel Core 2 Duo @ 2.4GHz or AMD Athlon Phenom X2 @ 2.8Ghz AMD",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce 450GT or Radeon HD 5750 or better, with 512Mb or greater",
+        "directx": "Version 11"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:10:04.487Z"
     },
     "1227690": {
       "appId": "1227690",
@@ -8271,6 +8960,45 @@
       },
       "fetchedAt": "2026-12-10T03:24:33.706Z"
     },
+    "1282100": {
+      "appId": "1282100",
+      "name": "REMNANT II®",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Jul 25, 2023",
+      "releaseIso": "2023-07-25",
+      "developers": [
+        "Gunfire Games"
+      ],
+      "shortDescription": "REMNANT II pits survivors of humanity against new deadly creatures and god-like bosses across terrifying worlds. Play solo or co-op with two other friends to explore the depths of the unknown to stop an evil from destroying reality itself.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "Remnant II to gra, w której ocalali ludzie muszą zmierzyć się z nowymi śmiercionośnymi stworzeniami i przypominającymi bogów bossami w przerażających światach. Graj solo lub we współpracy z dwójką znajomych, aby odkrywać nieznane krainy i powstrzymać zło przed zniszczeniem rzeczywistości."
+      },
+      "minimum": {
+        "os": "Win 10",
+        "processor": "Intel Core i5-7600 / AMD Ryzen 5 2600",
+        "memory": "16 GB RAM",
+        "graphics": "GeForce GTX 1650 / AMD Radeon RX 590",
+        "storage": "80 GB available space"
+      },
+      "recommended": {
+        "os": "Win 10",
+        "processor": "Intel i5-10600k / AMD R5 3600",
+        "memory": "16 GB RAM",
+        "graphics": "GeForce RTX 2060 / AMD Radeon RX 5700",
+        "storage": "80 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:08:59.564Z"
+    },
     "1283410": {
       "appId": "1283410",
       "name": "Tails of Iron",
@@ -8451,6 +9179,49 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:04:16.528Z"
+    },
+    "1309620": {
+      "appId": "1309620",
+      "name": "Bears In Space",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1309620/header.jpg?t=1758953155",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Mar 22, 2024",
+      "releaseIso": "2024-03-22",
+      "developers": [
+        "Broadside Games"
+      ],
+      "shortDescription": "Unleash your inner bear in this over-the-top bullet-hell FPS! Embark on a zany retro-futuristic adventure and destroy oil-thirsty robots with an outrageous arsenal. Transform into a bear, wield unique powers, and embrace the absurd fast-paced action of Bears in Space!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Uwolnij wewnętrznego misia w karykaturalnej strzelance typu bullet-hell! Przeżyj retro-futurystyczną przygodę, niszcz spragnione ropy roboty przy użyciu przeciwnego arsenału. Zmieniaj się w misia, korzystaj z mocy i ciesz błyskawiczną akcją w Bears in Space!"
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "4-core CPU @ 3.2 GHz (4th Generation Intel Core i5 or higher or AMD equivalent)",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970/GeForce 1060 or AMD equivalent (3 GB VRAM or more)",
+        "directx": "Version 12",
+        "storage": "23 GB available space",
+        "notes": "* Requirements are based on 1080p rendering resolution at 60 FPS at High graphics settings * SSD recommended"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "6-core CPU @ 3.6 GHz (9th Generation Intel Core i5 Processors or higher or AMD equivalent)",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1080 or AMD equivalent (8 GB VRAM)",
+        "directx": "Version 12",
+        "storage": "23 GB available space",
+        "notes": "* Requirements are based on 1080p rendering resolution at 60 FPS at High graphics settings * SSD recommended"
+      },
+      "fetchedAt": "2026-12-10T23:08:44.781Z"
     },
     "1315610": {
       "appId": "1315610",
@@ -8994,7 +9765,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:02:51.384Z"
+      "fetchedAt": "2026-12-10T23:10:26.195Z"
     },
     "1470390": {
       "appId": "1470390",
@@ -9077,6 +9848,43 @@
         "notes": "Though not required, SSD for storage is recommended"
       },
       "fetchedAt": "2026-12-03T13:07:23.438Z"
+    },
+    "1517180": {
+      "appId": "1517180",
+      "name": "Mindcop",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517180/header.jpg?t=1744981735",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Nov 14, 2024",
+      "releaseIso": "2024-11-14",
+      "developers": [
+        "Andre Gareis"
+      ],
+      "shortDescription": "Mindcop is a non-linear „whodunnit“ detective game. It mixes a story driven adventure with real-time puzzle gaming. As the infamous Mindcop, you can dive into the minds of your suspects to uncover their secrets and unravel their lies.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Mindcop to nieliniowa gra detektywistyczna typu \"Whodunit\". Łączy ona fabularną przygodę z rozgrywanymi w czasie rzeczywistym łamigłówkami typu \"match-3\". Jako niesławny Mindcop możesz zagłębić się w umysły podejrzanych, aby odkryć ich sekrety i ujawnić ich kłamstwa."
+      },
+      "minimum": {
+        "os": "Windows 7/8/10+",
+        "memory": "4 GB RAM",
+        "graphics": "GPU with at least 256MB of VRAM",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10+",
+        "memory": "8 GB RAM",
+        "graphics": "GPU with at least 512MB of VRAM",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:08:08.733Z"
     },
     "1525660": {
       "appId": "1525660",
@@ -9194,6 +10002,45 @@
         "storage": "900 MB available space"
       },
       "fetchedAt": "2026-12-02T17:03:02.443Z"
+    },
+    "1553000": {
+      "appId": "1553000",
+      "name": "War Hospital",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1553000/header.jpg?t=1764149578",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Jan 11, 2024",
+      "releaseIso": "2024-01-11",
+      "developers": [
+        "Brave Lamb Studio S.A."
+      ],
+      "shortDescription": "Take charge of a WW1 field hospital on the Western Front, and make all the decisions necessary to help the soldiers recover and to support the war effort. In this narrative management game, you are the last bastion of humanity.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "Stojąc na czele szpitala polowego podczas I wojny światowej, będziesz podejmować decyzje konieczne do tego, by zapewnić przetrwanie żołnierzom i wesprzeć front. To właśnie Ty jesteś ostatnim bastionem ludzkości w tej narracyjnej grze strategicznej."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7-3770 or AMD Ryzen 5 1500X",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 750, 2 GB or AMD Radeon R7 360, 2 GB",
+        "directx": "Version 11",
+        "storage": "30 GB available space",
+        "notes": "Low 720p @ 30 FPS"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-8400 or AMD Ryzen 5 2600X",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970, 4 GB or AMD Radeon R9 290X, 4 GB",
+        "directx": "Version 12",
+        "storage": "30 GB available space",
+        "notes": "High 1080p @ 45 FPS"
+      },
+      "fetchedAt": "2026-12-10T23:09:17.781Z"
     },
     "1577120": {
       "appId": "1577120",
@@ -9380,6 +10227,45 @@
       },
       "fetchedAt": "2026-12-02T17:00:15.211Z"
     },
+    "1608230": {
+      "appId": "1608230",
+      "name": "Planet of Lana",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/afc987687f2f80c5c4a93293f2f0f53a62032212/header.jpg?t=1772728759",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "May 23, 2023",
+      "releaseIso": "2023-05-23",
+      "developers": [
+        "Wishfully"
+      ],
+      "shortDescription": "In a world torn between nature’s grace and cold machine invasion, one girl and her companion must rely on their bond to survive and protect what they hold dear. Their story of hope, loss, and love will stay with you long after the journey ends.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Gdy inwazja bezdusznych maszyn rozdziera ich piękny, naturalny świat, pewna dziewczynka i jej towarzyszka muszą zaufać swojej więzi, aby przetrwać i ocalić to, co dla nich najcenniejsze. Ich historia pełna nadziei, straty i miłości zostanie z tobą na długo po ukończeniu podróży."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5",
+        "memory": "4 GB RAM",
+        "graphics": "GTX 660",
+        "storage": "10 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7",
+        "memory": "4 GB RAM",
+        "graphics": "GTX 1060",
+        "storage": "10 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:08:33.978Z"
+    },
     "1614270": {
       "appId": "1614270",
       "name": "Submerged: Hidden Depths",
@@ -9456,6 +10342,37 @@
       },
       "fetchedAt": "2026-12-08T02:20:03.887Z"
     },
+    "1634080": {
+      "appId": "1634080",
+      "name": "Nocturnal",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634080/d6906a04c502c2507ad67e2fb34ad901ab02a8f5/header.jpg?t=1794743156",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jun 7, 2023",
+      "releaseIso": "2023-06-07",
+      "developers": [
+        "Sunnyside Games"
+      ],
+      "shortDescription": "Carve your way with fire and steel to find out what secrets lie beyond the Mist in this intense 2-hour-long action-platformer game. Get ready to wield the flames and burn everything!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Core i7-3610QM or AMD Ryzen 5 3500U",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GT 650M or Radeon HD 4870 X2",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T23:09:57.290Z"
+    },
     "1634860": {
       "appId": "1634860",
       "name": "Minishoot' Adventures",
@@ -9490,6 +10407,51 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:05:57.816Z"
+    },
+    "1649080": {
+      "appId": "1649080",
+      "name": "Two Point Campus",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/header.jpg?t=1763646611",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Aug 9, 2022",
+      "releaseIso": "2022-08-09",
+      "developers": [
+        "Two Point Studios"
+      ],
+      "shortDescription": "Build the university of your dreams with Two Point Campus, the sim with a twist from the makers of Two Point Hospital. Build, hire staff and run an academic institution packed with wild courses.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Stwórz uniwersytet marzeń dzięki Two Point Campus, innowacyjnemu symulatorowi od twórców Two Point Hospital. Buduj, zatrudniaj personel i prowadź instytucję akademicką pełną odjechanych kursów."
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Core i3 6100 or AMD FX-4350",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA Geforce GT 1030, 2GB (Legacy: NVIDIA GeForce GTX 460), AMD RX550, 2GB (Legacy: AMD Radeon HD 6850), Integrated: Intel HD Graphics 630",
+        "directx": "Version 11",
+        "storage": "6 GB available space",
+        "notes": "Microsoft no longer supports Windows 10 or older versions."
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5 6600 or AMD Ryzen 1600x",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA Geforce GTX 1060, 3 GB (Legacy: NVIDIA Geforce GTX 780, 4GB) or AMD RX 580, 4 GB (Legacy: AMD R9 290X, 4GB)",
+        "directx": "Version 11",
+        "storage": "6 GB available space",
+        "notes": "Microsoft no longer supports Windows 10 or older versions."
+      },
+      "fetchedAt": "2026-12-10T23:09:32.283Z"
     },
     "1658920": {
       "appId": "1658920",
@@ -9609,6 +10571,45 @@
       },
       "fetchedAt": "2026-12-02T17:01:41.232Z"
     },
+    "1677350": {
+      "appId": "1677350",
+      "name": "EA SPORTS™ PGA TOUR™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677350/header.jpg?t=1777395708",
+      "genres": [
+        "RPG",
+        "Sports"
+      ],
+      "releaseDate": "Apr 6, 2023",
+      "releaseIso": "2023-04-06",
+      "developers": [
+        "Electronic Arts - Tiburon"
+      ],
+      "shortDescription": "The exclusive home of the Majors, EA SPORTS PGA TOUR features Pure Strike for superior golf gameplay, powered by ShotLink, and unrivaled access to the world’s most exclusive golf courses.",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Sportowe"
+        ],
+        "shortDescription": "EA SPORTS PGA TOUR to ekskluzywne miejsce rozgrywania Majors, w którym dostępne są najbardziej luksusowe pola golfowe na świecie oraz funkcja „Czyste uderzenie”, wykorzystująca ShotLink i umożliwiająca perfekcyjną grę w golfa."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Ryzen 5 1600 / Core i5 6600k",
+        "memory": "8 GB RAM",
+        "graphics": "Radeon RX 570 /Geforce GTX 1050 Ti",
+        "directx": "Version 12",
+        "storage": "100 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Ryzen 7 2700X /Core i7 6700",
+        "memory": "12 GB RAM",
+        "graphics": "Radeon RX 5700 XT / GeForce RTX 2060 Super",
+        "directx": "Version 12",
+        "storage": "100 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:07:40.236Z"
+    },
     "1677770": {
       "appId": "1677770",
       "name": "The Case of the Golden Idol",
@@ -9678,7 +10679,7 @@
         "storage": "51 GB available space",
         "notes": "Requires a 64-bit processor and operating system"
       },
-      "fetchedAt": "2026-12-02T17:03:35.845Z"
+      "fetchedAt": "2026-12-10T23:09:43.111Z"
     },
     "1693040": {
       "appId": "1693040",
@@ -9722,6 +10723,47 @@
         "storage": "8 GB available space"
       },
       "fetchedAt": "2026-12-09T11:43:27.109Z"
+    },
+    "1693980": {
+      "appId": "1693980",
+      "name": "Dead Space",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg?t=1777396576",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jan 27, 2023",
+      "releaseIso": "2023-01-27",
+      "developers": [
+        "Motive"
+      ],
+      "shortDescription": "The sci-fi survival-horror classic returns, completely rebuilt to offer an even more immersive experience — including visual, audio, and gameplay improvements — while staying faithful to the original game’s thrilling vision.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Klasyczny horror science fiction powraca w zupełnie nowej odsłonie oferującej jeszcze bardziej immersyjne doświadczenie, z niezrównaną grafiką, oprawą dźwiękową i ulepszeniami rozgrywki – zachowując jednocześnie wierność emocjonującej idei oryginału."
+      },
+      "minimum": {
+        "os": "Window 10 64-bit +",
+        "processor": "Ryzen 5 2600x, Core i5 8600",
+        "memory": "16 GB RAM",
+        "graphics": "AMD RX 5700, GTX 1070",
+        "directx": "Version 12",
+        "storage": "50 GB available space",
+        "notes": "50GB SATA SSD"
+      },
+      "recommended": {
+        "os": "Window 10 64-bit +",
+        "processor": "Ryzen 5 5600X,Core i5 11600K",
+        "memory": "16 GB RAM",
+        "graphics": "Radeon RX 6700 XT, Geforce RTX 2070",
+        "directx": "Version 12",
+        "storage": "50 GB available space",
+        "notes": "50GB SSD PCIe compatible"
+      },
+      "fetchedAt": "2026-12-10T23:07:50.848Z"
     },
     "1701520": {
       "appId": "1701520",
@@ -9876,6 +10918,43 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:04:50.049Z"
+    },
+    "1796220": {
+      "appId": "1796220",
+      "name": "Laika: Aged Through Blood",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1796220/header.jpg?t=1790618048",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Oct 19, 2023",
+      "releaseIso": "2023-10-19",
+      "developers": [
+        "Brainwash Gang"
+      ],
+      "shortDescription": "Laika: Aged Through Blood is an action-adventure Metroidvania set in a post-apocalyptic western world. Play as Laika, a coyote mother and fierce warrior, and carve your motorbike through a land ravaged by betrayal and loss as you uncover dark secrets in the pursuit of vengeance against oppression.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 or better",
+        "processor": "Intel Core i5 or similar",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 660 or similar",
+        "storage": "15 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 or better",
+        "processor": "Intel Core i7",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 1060 or similar",
+        "storage": "15 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:09:21.305Z"
     },
     "1815570": {
       "appId": "1815570",
@@ -10128,6 +11207,43 @@
         "notes": "60 FPS average, 1920x1080 with High preset"
       },
       "fetchedAt": "2026-12-02T17:05:16.168Z"
+    },
+    "1939970": {
+      "appId": "1939970",
+      "name": "Nobody Wants to Die",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939970/6190f0d2c8d27ccedf921e70b373a8a82c7a4ec8/header.jpg?t=1780926708",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Jul 17, 2024",
+      "releaseIso": "2024-07-17",
+      "developers": [
+        "Critical Hit Games"
+      ],
+      "shortDescription": "Lose yourself in the dystopian world of New York, 2329; immortality comes at a price that someone has to pay. In this interactive noir story, lead the investigation using advanced technology, as Detective James Karra who risks it all in pursuit of a serial killer targeting the city’s elite.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": "Zatrać się w nowojorskiej dystopii 2329 roku, gdzie nieśmiertelność ma swoją cenę. W interaktywnej opowieści z gatunku noir jako detektyw James Karra ścigasz seryjnego mordercę, który na cel wziął miejskie elity. Prowadzisz ryzykowne śledztwo, używając zaawansowanej technologii…"
+      },
+      "minimum": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core I3-8100 or AMD Ryzen 5 2600X",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1660 Super or AMD Radeon RX VEGA 56 or Intel Arc A750",
+        "directx": "Version 12",
+        "storage": "30 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel Core i5-10400 or AMD Ryzen 5 3600",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce RTX 3070 Ti or AMD Radeon RX 6750 XT or Intel Arc A770",
+        "directx": "Version 12",
+        "storage": "30 GB available space"
+      },
+      "fetchedAt": "2026-12-10T23:09:35.970Z"
     },
     "1949030": {
       "appId": "1949030",
