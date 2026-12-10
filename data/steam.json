@@ -2,12 +2,72 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-09T11:43:35.641Z",
+  "updatedAt": "2026-12-10T03:24:45.842Z",
   "apps": {
+    "3010": {
+      "appId": "3010",
+      "name": "Xpand Rally",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010/header.jpg?t=1729249898",
+      "genres": [
+        "Racing"
+      ],
+      "releaseDate": "Aug 24, 2006",
+      "releaseIso": "2006-08-24",
+      "developers": [
+        "Techland"
+      ],
+      "shortDescription": "Please note as of October 2024, the online features for this game will no longer be supported.Xpand Rally is a breathtaking game that gives you the true to life experience of driving powerful rally cars amidst photorealistic sceneries. Realistic weather effects, rolling hills, and animated scenery all add to game's visual perfection.",
+      "pl": {
+        "genres": [
+          "Wyścigowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:23:27.472Z"
+    },
+    "3130": {
+      "appId": "3130",
+      "name": "Men of War: Red Tide",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3130/7aeddc19b81225d2cd22fda69a9f97bc378d2ce1/header.jpg?t=1773656494",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Nov 1, 2009",
+      "releaseIso": "2009-11-01",
+      "developers": [
+        "Fulqrum Publishing"
+      ],
+      "shortDescription": "Red Tide blends deep RTS tactics with the raw intensity of third-person combat. Created in collaboration with author Alexander Zorich, this standalone expansion tells the story of the Black Coats – Soviet Naval Infantry famed for their ruthless precision in the Black Sea campaigns.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "Red Tide łączy głęboką taktykę RTS z intensywnością walki z perspektywy trzeciej osoby. Powstałe we współpracy z autorem Aleksandrem Zorichem rozszerzenie opowiada historię Czarnych Płaszczy, sowieckiej piechoty morskiej słynącej z bezwzględnej precyzji na Morzu Czarnym."
+      },
+      "minimum": {
+        "os": "Windows XP (service pack 1)",
+        "processor": "Intel Pentium 4 2,6 GHz (Athlon 3000+)",
+        "memory": "1 GB RAM",
+        "graphics": "NVIDIA GeForce 6200 or ATI Radeon 9600 (128 MB RAM)",
+        "directx": "9.0c",
+        "storage": "5 GB of free hard disc space"
+      },
+      "recommended": {
+        "os": "Windows XP (service pack 1) / Windows Vista",
+        "processor": "Core 2 Duo 2,33 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "NVIDIA GeForce 8600 or ATI Radeon HD 2600 (256 MB RAM)",
+        "directx": "9.0c",
+        "storage": "5 GB of free hard disc space"
+      },
+      "fetchedAt": "2026-12-10T03:24:16.363Z"
+    },
     "3170": {
       "appId": "3170",
       "name": "King's Bounty: Armored Princess",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170/62f947b3451b3f5dfb0fd5410408a4fee5036dff/header.jpg?t=1786626361",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170/62f947b3451b3f5dfb0fd5410408a4fee5036dff/header.jpg?t=1796847425",
       "genres": [
         "RPG",
         "Strategy"
@@ -39,7 +99,7 @@
         "graphics": "nVidia GeForce 7950GT with 512 MB or equivalent ATI",
         "storage": "5.5 GB of free space"
       },
-      "fetchedAt": "2026-12-02T17:12:56.591Z"
+      "fetchedAt": "2026-12-10T03:23:20.458Z"
     },
     "3900": {
       "appId": "3900",
@@ -85,7 +145,7 @@
       },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:03:13.465Z"
+      "fetchedAt": "2026-12-10T03:22:14.183Z"
     },
     "7000": {
       "appId": "7000",
@@ -111,6 +171,80 @@
       "minimum": null,
       "recommended": null,
       "fetchedAt": "2026-12-03T13:05:38.869Z"
+    },
+    "7670": {
+      "appId": "7670",
+      "name": "BioShock™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1730172622",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Aug 21, 2007",
+      "releaseIso": "2007-08-21",
+      "developers": [
+        "2K Boston",
+        "2K Australia"
+      ],
+      "shortDescription": "BioShock is a shooter unlike any you've ever played, loaded with weapons and tactics never seen. You'll have a complete arsenal at your disposal from simple revolvers to grenade launchers and chemical throwers, but you'll also be forced to genetically modify your DNA to create an even more deadly weapon: you.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": "BioShock to strzelanina, w jaką nigdy jeszcze nie udało ci się zagrać. Dostaniesz w swoje ręce pełen arsenał, począwszy od prostych rewolwerów przez granatniki do wyrzutni chemicznych. Czasem jednak sytuacja zmusi cię do modyfikacji swojego DNA i stworzenia najniebezpieczniejszej broni: siebie."
+      },
+      "minimum": {
+        "os": "Windows XP (with Service Pack 2) or Windows Vista",
+        "processor": "Intel single-core Pentium 4 processor at 2.4GHz",
+        "memory": "1 GB",
+        "graphics": "Direct X 9.0c compliant video card with 128MB RAM and Pixel Shader 3.0 (NVIDIA 6600 or better/ATI X1300 or better, excluding ATI X1550)",
+        "storage": "8GB"
+      },
+      "recommended": {
+        "processor": "Intel Core 2 Duo processor",
+        "memory": "2GB",
+        "graphics": "DX 9 - Direct X 9.0c compliant video card with 512 MB RAM and Pixel Shader 3.0 (NVIDIA GeForce 7900 GT or better), DX 10 - NVIDIA GeForce 8600 or better"
+      },
+      "fetchedAt": "2026-12-10T03:22:00.402Z"
+    },
+    "7830": {
+      "appId": "7830",
+      "name": "Men of War™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7830/ef2cdf5c059824f29fb6426130037b29a5acf381/header.jpg?t=1796147647",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "May 6, 2009",
+      "releaseIso": "2009-05-06",
+      "developers": [
+        "Best Way",
+        "Digitalmindsoft"
+      ],
+      "shortDescription": "Men of War is a stunning Real-Time Strategy game that takes place during the height of World War II. Intense battles span Europe and North Africa as gamers play as Soviet, Allied or German forces across 19 massive single-player missions.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "Men of War to imponująca strategia czasu rzeczywistego rozgrywająca się w szczytowym okresie II wojny światowej. Intensywne bitwy toczą się w Europie i Afryce Północnej, a gracze dowodzą wojskami sowieckimi, alianckimi lub niemieckimi w 19 rozbudowanych misjach dla jednego gracza."
+      },
+      "minimum": {
+        "os": "Microsoft Windows XP SP3 / Windows Vista SP1 — This product does not support Windows 95/98/ME/2000/NT or XP x64/Vista x64!",
+        "processor": "Intel Pentium 4 3.0 GHz or AMD Athlon 64 3000+",
+        "memory": "XP – 1 GB RAM / Vista – 2 GB RAM",
+        "storage": "6.5 GB + 1 GB Swap File",
+        "graphics": "3D Hardware Accelerator Card Required – 100% DirectX 9.0c compatible 128 MB Video Memory. ATI Radeon 9600 or Nvidia GeForce 5900",
+        "directx": "DirectX 9.0c"
+      },
+      "recommended": {
+        "os": "Microsoft Windows XP SP3 / Windows Vista SP1 — This product does not support Windows 95/98/ME/2000/NT or XP x64/Vista x64!",
+        "processor": "Intel Core 2 Duo 2.33 GHz or AMD Athlon 4400+",
+        "memory": "2 GB RAM",
+        "storage": "5.5 GB + 1 GB Swap File",
+        "graphics": "256 MB 3D Hardware Accelerator Card with Shader 3.0 support ** - ATI Radeon 2600 or Nvidia GeForce 8600",
+        "directx": "DirectX 9.0c"
+      },
+      "fetchedAt": "2026-12-10T03:23:48.590Z"
     },
     "8000": {
       "appId": "8000",
@@ -172,6 +306,44 @@
       },
       "fetchedAt": "2026-12-03T13:05:35.540Z"
     },
+    "8850": {
+      "appId": "8850",
+      "name": "BioShock® 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg?t=1730174099",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Feb 9, 2010",
+      "releaseIso": "2010-02-09",
+      "developers": [
+        "2K Marin",
+        "2K China",
+        "Digital Extremes",
+        "2K Australia"
+      ],
+      "shortDescription": "Set approximately 10 years after the events of the original BioShock, the halls of Rapture once again echo with sins of the past. Along the Atlantic coastline, a monster has been snatching little girls and bringing them back to the undersea city of Rapture.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP, Vista, Windows 7",
+        "processor": "AMD Athlon 64 Processor 3800+ 2.4Ghz or better, Intel Pentium 4 530 3.0Ghz Processor or better",
+        "memory": "2GB",
+        "graphics": "NVIDIA 7800GT 256MB graphics card or better, ATI Radeon X1900 256MB graphics card or better",
+        "directx": "DirectX 9.0c",
+        "storage": "11GB"
+      },
+      "recommended": {
+        "processor": "AMD Athlon 64 X2 5200+ Dual Core 2.60Ghz, Intel Core 2 Duo E6420 Dual Core 2.13Ghz",
+        "memory": "3GB",
+        "graphics": "NVIDIA 8800GT 512MB graphics card or better, ATI Radeon HD4830 512MB graphics card or better",
+        "notes": "Initial installation requires one-time internet connection; software installations required including Microsoft Visual C++2008 Runtime Libraries, Microsoft DirectX."
+      },
+      "fetchedAt": "2026-12-10T03:22:03.928Z"
+    },
     "8870": {
       "appId": "8870",
       "name": "BioShock Infinite",
@@ -206,7 +378,7 @@
         "storage": "30 GB free",
         "graphics": "DirectX11 Compatible, AMD Radeon HD 6950 / NVIDIA GeForce GTX 560"
       },
-      "fetchedAt": "2026-12-02T17:02:14.527Z"
+      "fetchedAt": "2026-12-10T03:24:37.230Z"
     },
     "8930": {
       "appId": "8930",
@@ -378,7 +550,7 @@
         "storage": "1.1+ GB"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:14:18.798Z"
+      "fetchedAt": "2026-12-10T03:23:52.098Z"
     },
     "19980": {
       "appId": "19980",
@@ -480,6 +652,38 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T02:19:09.364Z"
+    },
+    "25900": {
+      "appId": "25900",
+      "name": "King's Bounty: The Legend",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/25900/e50870d24fc62347f2d6f7bf11609e2510467cb8/header.jpg?t=1796823176",
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "May 1, 2009",
+      "releaseIso": "2009-05-01",
+      "developers": [
+        "Katauri Interactive"
+      ],
+      "shortDescription": "King’s Bounty: The Legend is a fan-favorite classic fantasy adventure and an early entry into the modern King’s Bounty era, built around tough battles, smart decisions, and turn-based tactics.",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "King’s Bounty: The Legend to uwielbiana przez fanów klasyczna przygodowa gra fantasy i jeden z pierwszych tytułów nowoczesnej ery King’s Bounty, oparta na wymagających bitwach, trafnych decyzjach i taktyce turowej."
+      },
+      "minimum": {
+        "os": "Windows XP/Vista 32-bit",
+        "processor": "Intel Pentium 4 2.6 GHz or Athlon 64 +2800 (Intel Pentium 4 3.0 GHz or Athlon 64 +3200 recommended)",
+        "memory": "1 GB RAM under XP and 2 GB RAM under Vista (2GB recommended)",
+        "graphics": "NVIDIA GeForce 6800 256MB or ATI Radeon X800 256MB or better (NVIDIA GeForce 7900 512MB or ATI Radeon X1900 512MB or better recommended)",
+        "storage": "5.5 GB",
+        "directx": "DirectX version 9.0c (included) or higher"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:24:05.991Z"
     },
     "33230": {
       "appId": "33230",
@@ -827,6 +1031,76 @@
       },
       "fetchedAt": "2026-12-02T17:01:52.325Z"
     },
+    "63910": {
+      "appId": "63910",
+      "name": "King's Bounty: Crossworlds",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63910/3bad0a971116bc033dda3ca4e15fcf40fe60a43a/header.jpg?t=1796829327",
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Sep 17, 2010",
+      "releaseIso": "2010-09-17",
+      "developers": [
+        "Katauri Interactive"
+      ],
+      "shortDescription": "King’s Bounty: Crossworlds is a standalone expansion that includes Armored Princess, two additional campaigns, and a world editor, expanding the classic King’s Bounty formula with new challenges and content.",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "King’s Bounty: Crossworlds to samodzielne rozszerzenie zawierające Armored Princess, dwie dodatkowe kampanie oraz edytor światów, rozbudowujące klasyczną formułę King’s Bounty o nowe wyzwania i zawartość."
+      },
+      "minimum": {
+        "os": "Windows XP/Vista",
+        "processor": "2.6 GHz",
+        "memory": "1 GB",
+        "graphics": "nVidia GeForce 6600 with 128 MB or equivalent ATI",
+        "storage": "5.5 GB free hard disk space"
+      },
+      "recommended": {
+        "os": "Windows XP/Vista",
+        "processor": "3 GHz",
+        "memory": "2 GB",
+        "graphics": "nVidia GeForce 7950GT with 512 MB or equivalent ATI",
+        "storage": "5.5 GB free hard disk space"
+      },
+      "fetchedAt": "2026-12-10T03:24:19.812Z"
+    },
+    "63940": {
+      "appId": "63940",
+      "name": "Men of War: Vietnam",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63940/abed0ac52af8bd98a2c8f52c853592f6c3db0e91/header.jpg?t=1773656535",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Sep 8, 2011",
+      "releaseIso": "2011-09-08",
+      "developers": [
+        "Fulqrum Publishing"
+      ],
+      "shortDescription": "Men of War: Vietnam brings the acclaimed real-time tactics series into a new theater of war – the jungles of Southeast Asia, 1968. Experience the chaos of the Vietnam War through two story-driven campaigns that reveal both sides of the conflict.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "Men of War: Vietnam przenosi uznaną serię taktyki czasu rzeczywistego na nowy front – do dżungli Azji Południowo-Wschodniej w 1968 roku. Doświadcz chaosu wojny w Wietnamie w dwóch fabularnych kampaniach ukazujących obie strony konfliktu."
+      },
+      "minimum": {
+        "os": "Windows XP(SP1), Windows Vista or Windows 7",
+        "processor": "P4 2.6GHz (Athlon 3000+)",
+        "memory": "1GB",
+        "storage": "3 GB free hard disk space",
+        "graphics": "GeForce 6600 (Radeon 1950) 128Mb"
+      },
+      "recommended": {
+        "processor": "Core 2 Duo 2.33GHz (Athlon X2 5000+)",
+        "memory": "2GB",
+        "graphics": "GeForce FX 8800 (Radeon HD3850) 256Mb"
+      },
+      "fetchedAt": "2026-12-10T03:24:23.270Z"
+    },
     "64000": {
       "appId": "64000",
       "name": "Men of War: Assault Squad",
@@ -855,7 +1129,7 @@
         "storage": "4GB"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:03:06.134Z"
+      "fetchedAt": "2026-12-10T03:23:06.380Z"
     },
     "67370": {
       "appId": "67370",
@@ -1633,6 +1907,49 @@
       },
       "fetchedAt": "2026-12-02T17:00:37.262Z"
     },
+    "239140": {
+      "appId": "239140",
+      "name": "Dying Light",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/9d1b810b85ae46a0acbdfddf583ccbb81271183e/header.jpg?t=1793627304",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Jan 26, 2015",
+      "releaseIso": "2015-01-26",
+      "developers": [
+        "Techland"
+      ],
+      "shortDescription": "First-person action survival game set in a post-apocalyptic open world overrun by flesh-hungry zombies. Roam a city devastated by a mysterious virus epidemic. Scavenge for supplies, craft weapons, and face hordes of the infected.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "Pierwszoosobowa gra action-survival osadzona w otwartym, postapokaliptycznym świecie opanowanym przez krwiożercze zombie. Przemierzaj miasto zniszczone przez epidemię tajemniczego wirusa. Szukaj zasobów, twórz broń i staw czoła hordom zarażonych."
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit / Windows 8 64-bit / Windows 8.1 64-bit",
+        "processor": "Intel Core i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz",
+        "memory": "4 GB RAM DDR3",
+        "storage": "40 GB free space",
+        "graphics": "NVIDIA GeForce GTX 560 / AMD Radeon HD 6870 (1GB VRAM)",
+        "directx": "Version 11",
+        "notes": "Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+      },
+      "recommended": {
+        "os": "Windows 7 64-bit / Windows 8 64-bit / Windows 8.1 64-bit",
+        "processor": "Intel Core i5-4670K @3.4 GHz / AMD FX-8350 @4.0 GHz",
+        "memory": "8 GB RAM DDR3",
+        "storage": "40 GB free space",
+        "graphics": "NVIDIA GeForce GTX 780 / AMD Radeon R9 290 (2GB VRAM)",
+        "directx": "Version 11",
+        "notes": "Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+      },
+      "fetchedAt": "2026-12-10T03:23:45.072Z"
+    },
     "241260": {
       "appId": "241260",
       "name": "Sherlock Holmes: Crimes and Punishments",
@@ -1749,7 +2066,7 @@
         "storage": "2 GB HD space",
         "notes": "Microsoft Xbox 360 Controller or Direct Input compatible controller"
       },
-      "fetchedAt": "2026-12-02T17:00:52.387Z"
+      "fetchedAt": "2026-12-10T03:22:24.541Z"
     },
     "244160": {
       "appId": "244160",
@@ -2670,7 +2987,7 @@
         "storage": "65 GB available space",
         "notes": "RAM: 16 GB (2x8); SSD Recommended"
       },
-      "fetchedAt": "2026-12-02T17:00:11.558Z"
+      "fetchedAt": "2026-12-10T03:21:53.512Z"
     },
     "322190": {
       "appId": "322190",
@@ -2931,7 +3248,7 @@
       "recommended": {
         "os": "Windows 7"
       },
-      "fetchedAt": "2026-12-02T17:01:07.380Z"
+      "fetchedAt": "2026-12-10T03:23:24.010Z"
     },
     "332250": {
       "appId": "332250",
@@ -3082,6 +3399,38 @@
         "notes": "55GB HD space includes DLC"
       },
       "fetchedAt": "2026-12-02T17:01:11.332Z"
+    },
+    "337480": {
+      "appId": "337480",
+      "name": "Zombie Vikings",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337480/header.jpg?t=1707165692",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Dec 7, 2015",
+      "releaseIso": "2015-12-07",
+      "developers": [
+        "Zoink Games"
+      ],
+      "shortDescription": "From the creators of indie smash hit Stick It to The Man! comes a new one to four-player co-op stab-you-in-the-gut-a-thon. Embark on a dead funny adventure with the Zombie Vikings. A putrid posse sent on a mission through the most epic of worlds to retrieve Odin’s lost eye.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Najnowsze dzieło twórców przeboju indie: Stick It to The Man! Krwawa rozgrywka z udziałem od 1 do 4 graczy w trybie współpracy. Dołącz do śmiertelnie zabawnej przygody w grze Zombie Vikings. Gnijący oddział wyrusza na misję w fantastyczne światy, a jego celem jest odzyskanie zaginionego oka Odyna."
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Dual-Core 2.1 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GT 520 or better",
+        "directx": "Version 9.0",
+        "storage": "5 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:23:41.507Z"
     },
     "359230": {
       "appId": "359230",
@@ -3512,6 +3861,45 @@
       },
       "fetchedAt": "2026-12-08T18:48:18.397Z"
     },
+    "412020": {
+      "appId": "412020",
+      "name": "Metro Exodus",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1796835825",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Feb 14, 2020",
+      "releaseIso": "2020-02-14",
+      "developers": [
+        "4A Games"
+      ],
+      "shortDescription": "Flee the shattered ruins of the Moscow Metro and embark on an epic, continent-spanning journey across the post-apocalyptic Russian wilderness. Explore vast, non-linear levels, lose yourself in an immersive, sandbox survival experience, and follow a thrilling story-line that spans an entire year in the greatest Metro adventure yet.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Czas umknąć z ruin moskiewskiego metra i udać się w wielką podróż przez kontynent i postapokaliptyczne dzikie ostępy na terenie Rosji. Odkrywaj rozległe nieliniowe poziomy, zanurz się we wciągającej rozgrywce typu sandbox, w której stawką jest przeżycie. Stań się częścią ekscytującej historii, rozgrywającej się w ciągu całego roku."
+      },
+      "minimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i5-4440 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870",
+        "directx": "Version 11",
+        "storage": "59 GB available space",
+        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7-4770k or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1070 / GeForce RTX 2060 / AMD RX VEGA 56",
+        "directx": "Version 12",
+        "storage": "59 GB available space",
+        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU"
+      },
+      "fetchedAt": "2026-12-10T03:22:31.483Z"
+    },
     "416600": {
       "appId": "416600",
       "name": "Full Metal Furies",
@@ -3638,7 +4026,7 @@
         "storage": "13 GB available space",
         "notes": "Installing the game on an SSD improves loading times."
       },
-      "fetchedAt": "2026-12-02T17:12:44.508Z"
+      "fetchedAt": "2026-12-10T03:24:40.743Z"
     },
     "421050": {
       "appId": "421050",
@@ -3793,6 +4181,38 @@
       },
       "fetchedAt": "2026-12-02T17:02:07.134Z"
     },
+    "454410": {
+      "appId": "454410",
+      "name": "GIGA WRECKER",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454410/header.jpg?t=1553785513",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Feb 6, 2017",
+      "releaseIso": "2017-02-06",
+      "developers": [
+        "GAME FREAK inc."
+      ],
+      "shortDescription": "Become more than human and save mankind from total annihilation! From legendary developer Game Freak comes an action adventure like no other - manipulate the world around you and smash the evil Ajeet to smithereens!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Przekrocz granice człowieczeństwa i ocal ludzkość przed całkowitym unicestwieniem! Legendarny deweloper Game Freak prezentuje unikalną przygodową grę akcji: przekształcaj otoczenie i rozbij podłe roboty Ajeets w drobny mak!"
+      },
+      "minimum": {
+        "os": "64-bit Win 7 or above",
+        "processor": "Core 2 Duo ~2GHz or higher (or equivalent)",
+        "memory": "2 GB RAM",
+        "graphics": "Graphics Card NVIDIA GTS 240 or higher (or equivalent)",
+        "directx": "Version 9.0",
+        "storage": "4 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:23:38.030Z"
+    },
     "464060": {
       "appId": "464060",
       "name": "RUINER",
@@ -3864,6 +4284,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:02:18.214Z"
+    },
+    "475550": {
+      "appId": "475550",
+      "name": "Beholder",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/475550/header.jpg?t=1794572346",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Nov 9, 2016",
+      "releaseIso": "2016-11-09",
+      "developers": [
+        "Alawar Stargaze (Warm Lamp Games)"
+      ],
+      "shortDescription": "You’re a state-installed landlord in a totalitarian country. Place listening devices, steal and sneak into your tenants’ apartments. Use what you uncovered to report anyone capable of plotting against the state. You MUST! But WILL you?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Jesteś wyznaczonym przez Państwo zarządcą domu w totalitarnym Państwie. Musisz szpiegować lokatorów, podglądać, podsłuchiwać i tworzyć teczki! Musisz donosić na każdego, kto może spiskować przeciwko Państwu. MUSISZ! Ale czy BĘDZIESZ?"
+      },
+      "minimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Pentium Dual CPU E2180 2.00GHz",
+        "memory": "2 GB RAM",
+        "graphics": "GeForce 600M / ATI Radeon HD 5450 (1GB)",
+        "directx": "Version 9.0c",
+        "storage": "1600 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i5 – 2.4 GHz",
+        "memory": "3 GB RAM",
+        "graphics": "GeForce GT 730 (1Gb) / Radeon R7 A10-7700K",
+        "directx": "Version 11",
+        "storage": "1600 MB available space"
+      },
+      "fetchedAt": "2026-12-10T03:22:35.016Z"
     },
     "488730": {
       "appId": "488730",
@@ -4467,6 +4928,39 @@
       },
       "fetchedAt": "2026-12-04T13:29:18.595Z"
     },
+    "626660": {
+      "appId": "626660",
+      "name": "Flipping Death",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/626660/header.jpg?t=1587728311",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Aug 6, 2018",
+      "releaseIso": "2018-08-06",
+      "developers": [
+        "Zoink Games"
+      ],
+      "shortDescription": "Possess the living, aid the dead and flip between the worlds of Flipping Death - a puzzling adventure platformer where you find yourself filling in for Death. Maybe your new powers will help you solve the mystery of your own demise?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Kontroluj żywych, pomóż Śmierci i przechodź między światami w grze Flipping Death – przygodowej platformówce logicznej, w której zastąpisz Kostuchę w obowiązkach. Być może dzięki swoim nowym zdolnościom dowiesz się, dlaczego spotkała cię śmierć?"
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Dual-Core 2.1 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GT 550 or better",
+        "directx": "Version 9.0",
+        "storage": "3 GB available space",
+        "notes": "Controller required"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:22:38.511Z"
+    },
     "632470": {
       "appId": "632470",
       "name": "Disco Elysium - The Final Cut",
@@ -4502,7 +4996,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:00:33.547Z"
+      "fetchedAt": "2026-12-10T03:22:07.382Z"
     },
     "638000": {
       "appId": "638000",
@@ -4647,7 +5141,7 @@
         "graphics": "4GB AMD Radeon R9 380, 4GB NVIDIA GeForce GTX 960 or better",
         "storage": "11 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:03:32.097Z"
+      "fetchedAt": "2026-12-10T03:23:55.549Z"
     },
     "690640": {
       "appId": "690640",
@@ -4765,6 +5259,47 @@
         "notes": "SSD (Solid State Drive)"
       },
       "fetchedAt": "2026-12-04T13:30:03.383Z"
+    },
+    "699170": {
+      "appId": "699170",
+      "name": "Fell Seal: Arbiter's Mark",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699170/header.jpg?t=1789474578",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 30, 2019",
+      "releaseIso": "2019-04-30",
+      "developers": [
+        "6 Eyes Studio"
+      ],
+      "shortDescription": "Fell Seal: Arbiter's Mark is a turn-based tactical RPG with a focus on storytelling and strategic battles. Unfold a mature story as you progress through hand-crafted scenarios, controlling your own group of Arbiters, with each character customizable from a wide selection of classes and abilities!",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "Fell Seal: Arbiter's Mark to turowa gra taktyczna RPG, kładąca nacisk na fabułę i strategię walki. Poznaj poruszającą historię, rozgrywając kolejne scenariusze i kierując własnoręcznie wybraną grupą mogących należeć do rozmaitych klas i wyposażonych w mnóstwo zdolności Arbiterów!"
+      },
+      "minimum": {
+        "os": "Windows 7 SP1+",
+        "processor": "1.2 Ghz, Pentium 4+",
+        "memory": "3 GB RAM",
+        "graphics": "DirectX 9.0c compatible with 512 MB",
+        "directx": "Version 9.0c",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8.1/10",
+        "processor": "2+ Ghz",
+        "memory": "4 GB RAM",
+        "graphics": "DirectX 9.0c compatible with 1024MB",
+        "directx": "Version 9.0c",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:22:27.978Z"
     },
     "699670": {
       "appId": "699670",
@@ -5045,6 +5580,45 @@
         "storage": "4 GB available space"
       },
       "fetchedAt": "2026-12-03T13:05:45.638Z"
+    },
+    "779290": {
+      "appId": "779290",
+      "name": "Stygian: Reign of the Old Ones",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/779290/687249ef8f7b027f39172943941dfc0331c360d2/header.jpg?t=1782219398",
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Sep 26, 2019",
+      "releaseIso": "2019-09-26",
+      "developers": [
+        "Cultic Games"
+      ],
+      "shortDescription": "Delve into a role-playing game of horror, loss and madness set in the strange worlds of HP Lovecraft. Stygian: Reign of the Old Ones offers a mix of rich role-playing and turn-based tactical combat, represented in an illustrative visual style. Can you find salvation in a dead world?",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Zanurz się w fabularnym CRPG pełnym horroru, straty i szaleństwa osadzonym w światach H.P. Lovecrafta. Stygian łączy rozbudowane RPG z turową walką taktyczną, gdzie wybory mają znaczenie, a poczytalność jest krucha. Czy znajdziesz zbawienie w martwym świecie?"
+      },
+      "minimum": {
+        "os": "Windows 7 - 64bit",
+        "processor": "Intel i3",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia 450 GTS / Radeon HD 5750 or better",
+        "directx": "Version 10",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 - 64bit",
+        "processor": "Intel i5",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce 700 Series or Radeon HD 7730 and above",
+        "directx": "Version 12",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:23:59.007Z"
     },
     "792300": {
       "appId": "792300",
@@ -6191,7 +6765,46 @@
         "graphics": "NVIDIA GTX 1660/AMD RX 5600 XT",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:01:03.560Z"
+      "fetchedAt": "2026-12-10T03:22:41.925Z"
+    },
+    "1030840": {
+      "appId": "1030840",
+      "name": "Mafia: Definitive Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/header.jpg?t=1786727529",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Sep 24, 2020",
+      "releaseIso": "2020-09-24",
+      "developers": [
+        "Hangar 13"
+      ],
+      "shortDescription": "An inadvertent brush with the mob thrusts cabdriver Tommy Angelo into the world of organized crime. Initially uneasy about falling in with the Salieri family, the rewards become too big to ignore.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Przypadkowo wplątany w sprawy mafii Tommy Angelo wkracza do świata zorganizowanej przestępczości. Początkowo nie chce mieć nic wspólnego z rodziną Salieri, ale zyski wydają się być zbyt kuszące."
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core-i5 2550K 3.4GHz / AMD FX 8120 3.1 GHz",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 660 / AMD Radeon HD 7870",
+        "directx": "Version 11",
+        "storage": "50 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core-i7 3770 3.4GHz / AMD FX-8350 4.2GHz",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700",
+        "directx": "Version 11",
+        "storage": "50 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:24:02.495Z"
     },
     "1040200": {
       "appId": "1040200",
@@ -6596,7 +7209,7 @@
         "graphics": "AMD RX 480, NVIDIA GTX 970, 4 GB of Video Memory and above",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:05:12.431Z"
+      "fetchedAt": "2026-12-10T03:23:30.951Z"
     },
     "1085220": {
       "appId": "1085220",
@@ -6641,6 +7254,45 @@
       },
       "fetchedAt": "2026-12-08T02:19:43.865Z"
     },
+    "1087760": {
+      "appId": "1087760",
+      "name": "The Gunk",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1087760/header.jpg?t=1759331134",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Apr 29, 2022",
+      "releaseIso": "2022-04-29",
+      "developers": [
+        "Image & Form Games"
+      ],
+      "shortDescription": "The Gunk is an action-adventure game in which you play as Rani, part of our duo of gritty space haulers. As they’re struggling to bring in funds, they chance upon an untouched planet brimming with life. They came in search of valuable resources, and it looks like they’ve hit the jackpot…",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 version 18362.0 or higher",
+        "processor": "AMD FX-6100/Intel i3-3220 or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "AMD Radeon RX 580/NVIDIA GeForce GTX 660",
+        "directx": "Version 12",
+        "storage": "11 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 version 18362.0 or higher",
+        "processor": "AMD Ryzen 7 1700/Intel i7-6700K or equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "AMD Radeon RX Vega 56/NVIDIA Geforce GTX 970",
+        "directx": "Version 12",
+        "storage": "11 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:23:10.025Z"
+    },
     "1089980": {
       "appId": "1089980",
       "name": "The Henry Stickmin Collection",
@@ -6679,6 +7331,38 @@
         "storage": "1 GB available space"
       },
       "fetchedAt": "2026-12-02T17:05:04.927Z"
+    },
+    "1095120": {
+      "appId": "1095120",
+      "name": "Helheim Hassle",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1095120/header.jpg?t=1728990639",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Aug 18, 2020",
+      "releaseIso": "2020-08-18",
+      "developers": [
+        "Perfectly Paranormal"
+      ],
+      "shortDescription": "Helheim Hassle is a narrative adventure game with puzzle platforming elements. Play as Bjørn, a pacifist Viking that can detach and combine limbs at will to solve challenging puzzles and get out of uncomfortable situations involving desperate Norse Gods, Goblins, Dragons, and angry skeletons.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 SP1+",
+        "processor": "SSE2 instruction set support.",
+        "memory": "4 GB RAM",
+        "graphics": "Graphics card with DX10 (shader model 4.0) capabilities. 2GB VRAM.",
+        "directx": "Version 10",
+        "storage": "1500 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:22:59.382Z"
     },
     "1110050": {
       "appId": "1110050",
@@ -7073,6 +7757,47 @@
       },
       "fetchedAt": "2026-12-02T17:04:46.360Z"
     },
+    "1158890": {
+      "appId": "1158890",
+      "name": "White Shadows",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158890/header.jpg?t=1777883509",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Dec 7, 2021",
+      "releaseIso": "2021-12-07",
+      "developers": [
+        "Monokel"
+      ],
+      "shortDescription": "The wolves are watching! Venture through a captivating but brutal dystopia where our young adventurer Ravengirl will travel through this huge city’s brightest highs and delve to its darkest depths on her perilous journey of discovery and finding her destiny where hope seems in short supply.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Wilki patrzą! Młoda poszukiwaczka przygód Ravengirl udaje się w niebezpieczną podróż po porywającej, lecz brutalnej dystopii, aby odnaleźć siebie i swoje przeznaczenie w miejscu, gdzie gaśnie nadzieja. Przemierzaj ogromne miasto, wejdź na jego najwyższe szczyty i zejdź w najmroczniejsze głębiny."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Core i5-6500 | Ryzen 5 1600",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 960 | AMD R9 380",
+        "storage": "6 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Core i5-7600 | Ryzen 5 3600",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 1660 | AMD RX Vega-56",
+        "storage": "6 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:23:02.817Z"
+    },
     "1163060": {
       "appId": "1163060",
       "name": "The Making of Karateka",
@@ -7246,6 +7971,37 @@
       },
       "fetchedAt": "2026-12-03T13:06:26.027Z"
     },
+    "1191900": {
+      "appId": "1191900",
+      "name": "Say No! More",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191900/header.jpg?t=1759331341",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Apr 9, 2021",
+      "releaseIso": "2021-04-09",
+      "developers": [
+        "Studio Fizbin"
+      ],
+      "shortDescription": "SAY NO! MORE is the world’s first NPG (NO!-Playing Game). Play as an intern with a burning desire to say NO! to everything and everyone. Customize your character, say NO! in different styles and languages, clap back at mean colleagues and change the world!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "2,5 GHz Dual Core",
+        "memory": "4 GB RAM",
+        "graphics": "Geforce GT540 (1024 MB) / Radeon HD 5570 (1024 MB)",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:24:26.771Z"
+    },
     "1201270": {
       "appId": "1201270",
       "name": "A Space for the Unbound",
@@ -7356,6 +8112,42 @@
         "storage": "900 MB available space"
       },
       "fetchedAt": "2026-12-09T11:42:55.833Z"
+    },
+    "1229420": {
+      "appId": "1229420",
+      "name": "Company of Crime",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229420/header.jpg?t=1794392558",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Aug 7, 2020",
+      "releaseIso": "2020-08-07",
+      "developers": [
+        "Resistance Games"
+      ],
+      "shortDescription": "Company of Crime places you in the heart of 1960s London. Will you build an influential criminal empire, or head up an elite Scotland Yard task force and crack down on the rising tide of corruption? Case out targets, then dive into the melee with your hand-picked team of gangsters or detectives.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5 7400",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 760 with 2GB of VRAM or equivalent",
+        "directx": "Version 9.0c",
+        "storage": "20 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:24:44.242Z"
     },
     "1234430": {
       "appId": "1234430",
@@ -7477,7 +8269,48 @@
         "directx": "Version 12",
         "storage": "30 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:01:22.667Z"
+      "fetchedAt": "2026-12-10T03:24:33.706Z"
+    },
+    "1283410": {
+      "appId": "1283410",
+      "name": "Tails of Iron",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283410/header.jpg?t=1737877432",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 17, 2021",
+      "releaseIso": "2021-09-17",
+      "developers": [
+        "Odd Bug Studio"
+      ],
+      "shortDescription": "Tails of Iron is an epic RPG Adventure with punishingly brutal combat. As Redgi, heir to the throne, you must embark on a perilous quest to reclaim your Kingdom. Explore a deceivingly charming world. Assemble a band of brave companions. Banish the merciless Frog clan!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Tails of Iron to niezwykła przygoda z gatunku RPG, którą cechuje wymagający system walki. Jako Redgi, następca tronu szczurzego królestwa, wyrusz na niebezpieczną misję, by odzyskać koronę. Przemierzaj zwodniczo uroczy świat. Zbierz odważnych towarzyszy. Wygnaj bezlitosny klan żab!"
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Processor: 2.8 GHz Dual Core CPU",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 660 or equivalent with 2 GB of video RAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "3.2 GHz Quad Core Processor",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce 960 or equivalent with 4GB of video RAM",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:23:34.474Z"
     },
     "1293170": {
       "appId": "1293170",
@@ -7540,7 +8373,7 @@
         "storage": "1000 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:02:10.805Z"
+      "fetchedAt": "2026-12-10T03:24:12.908Z"
     },
     "1301950": {
       "appId": "1301950",
@@ -7618,6 +8451,43 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:04:16.528Z"
+    },
+    "1315610": {
+      "appId": "1315610",
+      "name": "Source of Madness",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315610/header.jpg?t=1759331079",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "May 11, 2022",
+      "releaseIso": "2022-05-11",
+      "developers": [
+        "Carry Castle"
+      ],
+      "shortDescription": "Source of Madness is a side-scrolling dark action roguelite set in a twisted Lovecraftian inspired world powered by procedural generation and AI machine learning. Take on the role of a new Acolyte as they embark on a nightmarish odyssey.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7+",
+        "processor": "Intel i5+",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia 450 GTS / Radeon HD 5750 or better",
+        "storage": "500 MB available space",
+        "notes": "DirectX 9.1+ or OpenGL 3.2+"
+      },
+      "recommended": {
+        "os": "Windows 7+",
+        "processor": "Intel i5+",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 460 / Radeon HD 7800 or better",
+        "storage": "500 MB available space",
+        "notes": "DirectX 9.1+ or OpenGL 3.2+"
+      },
+      "fetchedAt": "2026-12-10T03:24:30.258Z"
     },
     "1318970": {
       "appId": "1318970",
@@ -7873,7 +8743,7 @@
         "directx": "Version 12",
         "storage": "8 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:02:44.097Z"
+      "fetchedAt": "2026-12-10T03:22:17.657Z"
     },
     "1374840": {
       "appId": "1374840",
@@ -8325,6 +9195,41 @@
       },
       "fetchedAt": "2026-12-02T17:03:02.443Z"
     },
+    "1577120": {
+      "appId": "1577120",
+      "name": "The Quarry",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577120/header.jpg?t=1730303267",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Jun 9, 2022",
+      "releaseIso": "2022-06-09",
+      "developers": [
+        "Supermassive Games"
+      ],
+      "shortDescription": "When the sun goes down on the last night of summer camp, nine teenage counselors are plunged into an unpredictable night of horror. The only thing worse than the blood-drenched locals and creatures hunting them are the unimaginable choices you must make to help them survive.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": "Gdy słońce zachodzi ostatniego dnia obozu letniego, dziewięciu nastoletnich wychowawców zostaje rzuconych wprost w nieprzewidywalną noc grozy. Gorsze od zalanych krwią miejscowych i polujących na nich stworzeń są jedynie niewyobrażalne wybory, które musisz podjąć, aby pomóc nastolatkom przetrwać."
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "AMD FX-8350 \\ Intel i5-3570",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 780 / Radeon RX 470",
+        "storage": "50 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "AMD Ryzen 7-3800XT \\ Intel i9-10900K",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia RTX 2060 / Radeon RX 5700",
+        "storage": "50 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:22:45.401Z"
+    },
     "1582680": {
       "appId": "1582680",
       "name": "Trolley Problem, Inc.",
@@ -8362,7 +9267,7 @@
         "graphics": "Intel HD Graphics 4000 or better",
         "storage": "400 MB available space"
       },
-      "fetchedAt": "2026-12-02T17:03:43.192Z"
+      "fetchedAt": "2026-12-10T03:23:16.980Z"
     },
     "1585440": {
       "appId": "1585440",
@@ -8857,6 +9762,86 @@
       },
       "fetchedAt": "2026-12-02T17:02:25.606Z"
     },
+    "1726120": {
+      "appId": "1726120",
+      "name": "Cursed to Golf",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726120/header.jpg?t=1759331008",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Sports"
+      ],
+      "releaseDate": "Aug 18, 2022",
+      "releaseIso": "2022-08-18",
+      "developers": [
+        "Chuhai Labs"
+      ],
+      "shortDescription": "Cursed to Golf is a challenging golf-like adventure where every shot counts. Players are tasked with making it out of Golf Purgatory to become a Golfing Legend. With insane hazards, otherworldly power-ups and tons of replayability, will you make it back alive or will you forever be… Cursed to Golf!?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "Sportowe"
+        ],
+        "shortDescription": "Cursed to Golf to przygodowa gra golfowa, gdzie każde uderzenie ma znaczenie. Gracze muszą uciec z Golfowego Czyśćca i zostać Legendą Golfa. Są tu szalone niebezpieczeństwa, nieziemskie ulepszenia i mnóstwo regrywalności. Czy ujdziesz z życiem, czy pozostaniesz pod wpływem klątwy w… Cursed to Golf!"
+      },
+      "minimum": {
+        "os": "Windows 7, 8",
+        "processor": "2.4 GHz Dual Core",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 960 / Radeon R9 380 or better",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10"
+      },
+      "fetchedAt": "2026-12-10T03:22:48.860Z"
+    },
+    "1730080": {
+      "appId": "1730080",
+      "name": "Beyond the Long Night",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730080/header.jpg?t=1724771761",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Apr 17, 2023",
+      "releaseIso": "2023-04-17",
+      "developers": [
+        "Noisy Head Games"
+      ],
+      "shortDescription": "Explore a whimsical underground world whilst being chased by a mysterious corrupting force in this charming twin-stick action roguelike! Befriend loveable characters, fend off enemies with chaotic abilities, and uncover the secrets of this subterranean kingdom caught in a time loop.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 64bit",
+        "processor": "AMD Ryzen 5 2500U or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "Radeon Vega Mobile GFX or equivalent",
+        "directx": "Version 12",
+        "storage": "1 GB available space",
+        "notes": "XBox and PS4 controllers natively supported"
+      },
+      "recommended": {
+        "os": "Windows 10 64bit",
+        "processor": "Intel i5-7600K 3.8GHz or equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050 Ti or equivalent",
+        "directx": "Version 12",
+        "storage": "1 GB available space",
+        "notes": "XBox and PS4 controllers natively supported"
+      },
+      "fetchedAt": "2026-12-10T03:22:55.895Z"
+    },
     "1794680": {
       "appId": "1794680",
       "name": "Vampire Survivors",
@@ -8922,7 +9907,37 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:00:40.991Z"
+      "fetchedAt": "2026-12-10T03:22:21.098Z"
+    },
+    "1823930": {
+      "appId": "1823930",
+      "name": "Wavetale",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1823930/header.jpg?t=1759330606",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Dec 12, 2022",
+      "releaseIso": "2022-12-12",
+      "developers": [
+        "Thunderful Development"
+      ],
+      "shortDescription": "Surf the waters of a submerged city! Unravel the past, save the islanders from mysterious sea monsters and discover secrets hidden under the surface.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "WIndows 10",
+        "processor": "Intel i3-4170 / Ryzen 3 1200",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 660 2GB / AMD RX 560",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-10T03:23:13.555Z"
     },
     "1867510": {
       "appId": "1867510",
@@ -8957,6 +9972,49 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T02:21:01.513Z"
+    },
+    "1872680": {
+      "appId": "1872680",
+      "name": "The Knight Witch",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872680/header.jpg?t=1778532415",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Nov 29, 2022",
+      "releaseIso": "2022-11-29",
+      "developers": [
+        "Super Mega Team"
+      ],
+      "shortDescription": "The Knight Witch is a metroidvania adventure game with fast-paced, shoot 'em up combat set in a beautifully hand-drawn world. Cast devastating card-based spells, forge close bonds, and make moral choices all in your quest to save your home and discover who's behind the War Golem invasion.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "The Knight Witch to gra przygodowa typu metroidvania z szybkim trybem walki shoot ’em up umieszczona w pięknym, ręcznie rysowanym świecie. Rzucaj potężne zaklęcia oparte na kartach, nawiązuj bliskie więzi i podejmuj wybory moralne, aby ocalić swój dom i odkryć, kto stoi za inwazją Golemów Wojny."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2400 or AMD FX-6350",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTS 250, 1 GB or AMD Radeon HD 7570, 1 GB",
+        "directx": "Version 10",
+        "storage": "11 GB available space",
+        "notes": "720p @ 60 FPS"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-3470 or AMD Ryzen 3 1300X",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 470, 1 GB or AMD Radeon R7 360 2 GB",
+        "directx": "Version 10",
+        "storage": "11 GB available space",
+        "notes": "1080p @ 60 FPS"
+      },
+      "fetchedAt": "2026-12-10T03:22:52.446Z"
     },
     "1911360": {
       "appId": "1911360",
@@ -9109,6 +10167,45 @@
         "notes": "SSD recommended"
       },
       "fetchedAt": "2026-12-03T19:42:29.838Z"
+    },
+    "1969440": {
+      "appId": "1969440",
+      "name": "Sunday Gold",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969440/header.jpg?t=1762785219",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Oct 13, 2022",
+      "releaseIso": "2022-10-13",
+      "developers": [
+        "BKOM Studios"
+      ],
+      "shortDescription": "Sunday Gold is a point-and-click, turn-based adventure game set in grim, dystopian future. Play as a ragtag trio of criminals to hunt down and expose the dark secrets of an evil mega-corporation and the malevolent billionaire behind it.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Sunday Gold to turowa gra przygodowa typu wskaż i kliknij, której akcja dzieje się w ponurej dystopijnej przyszłości. Wciel się w parszywe trio przestępców, wytrop i ujawnij mroczne sekrety złej megakorporacji oraz podłego miliardera, który stoi na jej czele."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-540 or AMD Phenom II X4 965",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTS 450, 1 GB or AMD Radeon HD 6790, 1 GB",
+        "storage": "7 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-4570 or AMD Ryzen 5 1500X",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 770, 2 GB or AMD Radeon R9 380, 4 GB",
+        "storage": "7 GB available space"
+      },
+      "fetchedAt": "2026-12-10T03:24:09.427Z"
     },
     "1975440": {
       "appId": "1975440",
