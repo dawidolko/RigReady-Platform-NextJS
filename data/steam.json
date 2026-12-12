@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-11T15:27:49.542Z",
+  "updatedAt": "2026-12-12T09:46:38.288Z",
   "apps": {
     "3010": {
       "appId": "3010",
@@ -175,6 +175,29 @@
       "minimum": null,
       "recommended": null,
       "fetchedAt": "2026-12-02T17:00:22.571Z"
+    },
+    "3920": {
+      "appId": "3920",
+      "name": "Sid Meier's Pirates!",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920/header.jpg?t=1777585034",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "Jul 11, 2005",
+      "releaseIso": "2005-07-11",
+      "developers": [
+        "Firaxis Games"
+      ],
+      "shortDescription": "Sail the Caribbean, marauding all on the high seas or ally your ship and crew as a privateer in search of riches - the life you choose is up to you. Face dogged enemies, raid unsuspecting villages, woo fair maidens, avoid capture or dig for buried treasure. Discover what it takes to become one of the most famous pirates in history!",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-12T09:46:36.686Z"
     },
     "6850": {
       "appId": "6850",
@@ -2250,7 +2273,7 @@
         "notes": "INTERNET CONNECTION REQUIRED FOR THE GAME ACTIVATION"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-03T13:06:22.681Z"
+      "fetchedAt": "2026-12-12T09:46:29.808Z"
     },
     "241600": {
       "appId": "241600",
@@ -5531,6 +5554,41 @@
         "notes": "It is recommended to install the game on an SSD to improve loading times"
       },
       "fetchedAt": "2026-12-02T17:02:58.751Z"
+    },
+    "612880": {
+      "appId": "612880",
+      "name": "Wolfenstein II: The New Colossus",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg?t=1750784115",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Oct 26, 2017",
+      "releaseIso": "2017-10-26",
+      "developers": [
+        "MachineGames"
+      ],
+      "shortDescription": "America, 1961. The assassination of Nazi General Deathshead was a short-lived victory. The Nazis maintain their stranglehold on the world. You are BJ Blazkowicz, aka “Terror-Billy,” member of the Resistance, scourge of the Nazi empire, and humanity’s last hope for liberty.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Ameryka, rok 1961. Zamach na generała Trupią Główkę okazał się krótkotrwałym zwycięstwem. Mimo dotkliwej straty naziści wciąż mają władzę nad światem. Nazywasz się B.J. Blazkowicz, choć niektórzy znają cię jako Terror-Billy. Jesteś członkiem ruchu oporu, zmorą nazistowskiego imperium i ostatnią nadzieją ludzkości na wolność."
+      },
+      "minimum": {
+        "os": "Win7, 8.1, or 10 (64-Bit versions)",
+        "processor": "AMD FX-8350/Ryzen 5 1400 or Intel Core i5-3570/i7-3770",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 770 4GB/AMD Radeon R9 290 4GB or better",
+        "storage": "55 GB available space"
+      },
+      "recommended": {
+        "os": "Win7, 8.1, or 10 64-Bit",
+        "processor": "AMD FX-9370/Ryzen 5 1600X or Intel Core i7-4770",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GTX 1060 6GB/AMD Radeon RX 470 4GB or better",
+        "storage": "55 GB available space"
+      },
+      "fetchedAt": "2026-12-12T09:46:33.255Z"
     },
     "613470": {
       "appId": "613470",
