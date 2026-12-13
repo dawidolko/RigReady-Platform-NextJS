@@ -1,7 +1,7 @@
 {
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
-  "fetchedAt": "2026-12-12T09:46:59.742Z",
+  "fetchedAt": "2026-12-13T04:42:26.390Z",
   "regions": {
     "PLN": {
       "3720": {
@@ -148,6 +148,11 @@
         "final": 10.99,
         "initial": 109.99,
         "discount": 90
+      },
+      "310510": {
+        "final": 91.99,
+        "initial": 91.99,
+        "discount": 0
       },
       "312660": {
         "final": 214.99,
@@ -439,11 +444,6 @@
         "initial": 91.99,
         "discount": 90
       },
-      "1823930": {
-        "final": 10.79,
-        "initial": 107.99,
-        "discount": 90
-      },
       "1967260": {
         "final": 70.58,
         "initial": 70.58,
@@ -605,6 +605,11 @@
         "final": 2.29,
         "initial": 22.99,
         "discount": 90
+      },
+      "310510": {
+        "final": 19.99,
+        "initial": 19.99,
+        "discount": 0
       },
       "312660": {
         "final": 59.99,
@@ -896,11 +901,6 @@
         "initial": 19.5,
         "discount": 90
       },
-      "1823930": {
-        "final": 2.99,
-        "initial": 29.99,
-        "discount": 90
-      },
       "1967260": {
         "final": 24.99,
         "initial": 24.99,
@@ -1062,6 +1062,11 @@
         "final": 2.09,
         "initial": 20.99,
         "discount": 90
+      },
+      "310510": {
+        "final": 16.75,
+        "initial": 16.75,
+        "discount": 0
       },
       "312660": {
         "final": 39.99,
@@ -1353,11 +1358,6 @@
         "initial": 16.75,
         "discount": 90
       },
-      "1823930": {
-        "final": 2.49,
-        "initial": 24.99,
-        "discount": 90
-      },
       "1967260": {
         "final": 19.57,
         "initial": 19.57,
@@ -1519,6 +1519,11 @@
         "final": 2.49,
         "initial": 24.99,
         "discount": 90
+      },
+      "310510": {
+        "final": 19.99,
+        "initial": 19.99,
+        "discount": 0
       },
       "312660": {
         "final": 59.99,
@@ -1808,11 +1813,6 @@
       "1815570": {
         "final": 1.99,
         "initial": 19.99,
-        "discount": 90
-      },
-      "1823930": {
-        "final": 2.99,
-        "initial": 29.99,
         "discount": 90
       },
       "1967260": {
