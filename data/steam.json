@@ -2,8 +2,31 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-13T21:57:44.111Z",
+  "updatedAt": "2026-12-14T14:33:48.893Z",
   "apps": {
+    "2500": {
+      "appId": "2500",
+      "name": "Shadowgrounds",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500/header.jpg?t=1725011450",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "May 8, 2006",
+      "releaseIso": "2006-05-08",
+      "developers": [
+        "Frozenbyte"
+      ],
+      "shortDescription": "Shadowgrounds breathes fresh air into the action genre with explosive combat sequences, an innovative weapon upgrade system, and an intriguing storyline. The adrenaline-pumping, top-down gameplay and audiovisual fireworks set the scene for this new action experience which also includes single computer (split keyboard or joystick) co-op...",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Shadowgrounds to nowa jakość na rynku gier akcji, charakteryzująca się dynamicznymi sekwencjami walki, innowacyjnym systemem ulepszania broni i intrygującą fabułą. Niezwykle dynamiczna i wciągająca rozgrywka, znakomite efekty audiowizualne, możliwość gry w trybie współpracy na jednym komputerze (podzielona klawiatura lub joystick)."
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:32:51.538Z"
+    },
     "3010": {
       "appId": "3010",
       "name": "Xpand Rally",
@@ -595,7 +618,159 @@
         "storage": "1 GB Hard Drive space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:14:07.691Z"
+      "fetchedAt": "2026-12-14T14:32:17.006Z"
+    },
+    "13530": {
+      "appId": "13530",
+      "name": "Prince of Persia: The Two Thrones™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13530/header.jpg?t=1720535330",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Nov 21, 2008",
+      "releaseIso": "2008-11-21",
+      "developers": [
+        "Ubisoft Montreal"
+      ],
+      "shortDescription": "The Prince of Persia, a seasoned warrior, returns from the Island of Time to Babylon with his love, Kaileena. Instead of the peace that he longs for, he finds his homeland ravaged by war and the kingdom turned against him.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Książę Persji, zaprawiony w boju wojownik, powraca z Wyspy Czasu do Babilonu wraz z ukochaną Kaileeną. Zamiast utęsknionego spokoju odnajduje swoją ojczyznę spustoszoną wojną, a królestwo zwraca się przeciwko niemu. Książę zostaje natychmiastowo pojmany, a Kaileena, nie mając wyboru, poświęca się, uwalniając Piaski Czasu, by go uratować."
+      },
+      "minimum": {
+        "processor": "1.0 GHz AMD Athlon or Intel Pentium III (1.5 GHz Pentium IV or AMD Athlon recommended)",
+        "memory": "256 MB (512 MB recommended)",
+        "graphics": "32 MB DirectX 9.0c compliant (128 MB recommended) (see supported list*)",
+        "directx": "DirectX 9.0c",
+        "storage": "1.5 GB"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:32:55.072Z"
+    },
+    "13560": {
+      "appId": "13560",
+      "name": "Tom Clancy's Splinter Cell®",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13560/header.jpg?t=1764775959",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Apr 1, 2008",
+      "releaseIso": "2008-04-01",
+      "developers": [
+        "Ubisoft"
+      ],
+      "shortDescription": "Enter the world of cinematic stealth action with Splinter Cell, the game that propelled the genre to cult status. You are Sam Fisher, an elite covert agent in the NSA's top-secret division: Third Echelon.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Przejdź do świata filmowej akcji w Splinter Cell, grze która wyniosła ten gatunek do statusu kultowego. Wcielasz się w postać Sama Fishera, elitarnego tajnego agenta ze ściśle tajnego oddziału NSA: Trzeciego Eszelonu."
+      },
+      "minimum": {
+        "processor": "Pentium III or AMD Athlon 800 MHz",
+        "graphics": "32 MB 3D video card (64",
+        "directx": "DirectX version 8.1 or higher",
+        "storage": "1.5 GB available hard disk space"
+      },
+      "recommended": {
+        "processor": "Pentium III or AMD Athlon 1.0 GHz",
+        "graphics": "64 MB 3D video card/",
+        "directx": "Direct X 8.1",
+        "storage": "2.1 GB available hard disk space"
+      },
+      "fetchedAt": "2026-12-14T14:32:27.313Z"
+    },
+    "13570": {
+      "appId": "13570",
+      "name": "Tom Clancy's Splinter Cell Chaos Theory®",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13570/header.jpg?t=1764776065",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Aug 27, 2009",
+      "releaseIso": "2009-08-27",
+      "developers": [
+        "Ubisoft Montreal"
+      ],
+      "shortDescription": "Experience one of the most critically acclaimed stealth-action games of all time. Uncover a conspiracy that hits close to home and stop World War III.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Zagraj w jedną z najlepiej ocenianych gier akcji z działaniem po cichu wszech czasów. Odkryj spisek blisko domu i powstrzymaj wybuch trzeciej wojny światowej."
+      },
+      "minimum": {
+        "processor": "Intel Pentium III or AMD Athlon, 1.4 GHz (Pentium IV or Athlon 2.2 GHz recommended)",
+        "graphics": "64 MB DirectX 9.0c compliant graphics card (128 MB recommended)",
+        "directx": "DirectX version 9.0c or higher",
+        "storage": "4 GB available hard disk space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:32:13.523Z"
+    },
+    "13600": {
+      "appId": "13600",
+      "name": "Prince of Persia®: The Sands of Time",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13600/header.jpg?t=1720535333",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Nov 21, 2008",
+      "releaseIso": "2008-11-21",
+      "developers": [
+        "Kudosoft"
+      ],
+      "shortDescription": "Amidst the scorched sands of ancient Persia, there is a legend spun in an ancient tongue. It speaks of a time borne by blood and ruled by deceit. Drawn to the dark powers of a magic dagger, a young Prince is led to unleash a deadly evil upon a beautiful kingdom.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Pośród spalonych piasków starożytnej Persji istnieje legenda powtarzana w starożytnym narzeczu. Opowiada ona o czasach zrodzonych z krwi i rządzonych przez fałsz. Przyciągany przez ciemne moce magicznego sztyletu, młody Książę jest wiedziony, by uwolnić śmiertelne zło na piękne królestwo."
+      },
+      "minimum": {
+        "processor": "800 MHz Pentium III or AMD Athlon",
+        "graphics": "64 MB GeForce 3 or higher, or ATI Radeon 8500 or higher, Matrox Parhelia. (GeForce4 MX not supported)",
+        "directx": "DirectX version 9.0c or higher",
+        "storage": "1.5 GB available hard disk space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:32:10.104Z"
+    },
+    "15210": {
+      "appId": "15210",
+      "name": "Silent Hunter® III",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15210/header.jpg?t=1765568766",
+      "genres": [
+        "Simulation"
+      ],
+      "releaseDate": "Jun 13, 2008",
+      "releaseIso": "2008-06-13",
+      "developers": [
+        "Ubisoft"
+      ],
+      "shortDescription": "The king of submarine simulations returns with an all-new 3D engine, new crew command features, and more realistic WWII naval action than ever before. The movie-like graphics and simple, tension-filled gameplay make this the perfect game for the realism fanatic and the casual gamer.",
+      "pl": {
+        "genres": [
+          "Symulacje"
+        ],
+        "shortDescription": "Król symulacji okrętów podwodnych powraca z zupełnie nowym silnikiem graficznym, systemem dowodzenia załogą i walką morską bardziej realistyczną niż kiedykolwiek wcześniej. Filmowa grafika i ekscytująca rozgrywka czynią z niej idealną grę dla wielbicieli realizmu, jak również niedzielnych graczy."
+      },
+      "minimum": {
+        "os": "Windows 2000 / XP(only)",
+        "processor": "Pentium III 1.4 GHz or AMD Athlon 1.4 GHz (Pentium 4 2.0 GHz or AMD Athlon 2.0 GHz recommended)",
+        "memory": "512 MB",
+        "graphics": "64 MB (128 MB video card recommended)(see supported list*)",
+        "directx": "DirectX 9.0",
+        "storage": "1.5 GB"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:33:05.762Z"
     },
     "15320": {
       "appId": "15320",
@@ -1697,6 +1872,39 @@
       },
       "fetchedAt": "2026-12-08T02:20:07.227Z"
     },
+    "216910": {
+      "appId": "216910",
+      "name": "Of Orcs And Men",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/216910/header.jpg?t=1758742584",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Oct 11, 2012",
+      "releaseIso": "2012-10-11",
+      "developers": [
+        "Cyanide Studio",
+        "Spiders"
+      ],
+      "shortDescription": "You have been appointed to fulfill an extremely dangerous mission, deep in enemy territory: to kill one man... the Emperor himself. Lead the revolution of the Orcs and Goblins!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": "Wyznaczono cię do wykonania bardzo niebezpiecznego zadania, głęboko na terytorium wroga: masz zabić jednego człowieka… samego cesarza. Poprowadź rewolucję orków i goblinów!"
+      },
+      "minimum": {
+        "os": "WINDOWS XP SP3/WINDOWS VISTA SP2/WINDOWS 7",
+        "processor": "AMD/INTEL DUAL-CORE 2 GHZ",
+        "memory": "2048 MB RAM",
+        "graphics": "512 MB 100% DIRECTX 9 AND SHADERS 4.0 COMPATIBLE ATI RADEON HD 3850/NVIDIA GEFORCE 8800 GT OR HIGHER",
+        "directx": "9.0c",
+        "storage": "6 GB HD space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:33:40.257Z"
+    },
     "218680": {
       "appId": "218680",
       "name": "Scribblenauts Unlimited",
@@ -1768,6 +1976,45 @@
         "storage": "1100 MB HD space"
       },
       "fetchedAt": "2026-12-02T17:13:04.161Z"
+    },
+    "220240": {
+      "appId": "220240",
+      "name": "Far Cry 3",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/3848aafeb6e5cff40cbf6210c34413f3034150da/header.jpg?t=1785282057",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Dec 4, 2012",
+      "releaseIso": "2012-12-04",
+      "developers": [
+        "Ubisoft Montreal, Massive Entertainment, and Ubisoft Shanghai"
+      ],
+      "shortDescription": "Stranded on the Rook Islands as Jason Brody, fight your way through a lawless tropical open world using a powerful arsenal to save your friends and escape the madness of this acclaimed visceral FPS.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Trafiasz na wyspy Rook jako Jason Brody. Walcz w tropikalnym otwartym świecie bezprawia, korzystając z potężnego arsenału, aby ocalić przyjaciół i uciec od szaleństwa, w tym docenionym, brutalnym FPS-ie."
+      },
+      "minimum": {
+        "os": "Windows XP, Windows Vista",
+        "processor": "Intel Core2 Duo E6700 @ 2.6 GHz or AMD Athlon64 X2 6000+ @ 3.0Ghz or better",
+        "memory": "4 GB RAM",
+        "graphics": "512MB Video RAM (1GB Video RAM), DirectX9c (DirectX11) Shader Model 3.0 (Shader Model 5.0)",
+        "directx": "9.0c",
+        "storage": "15 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "recommended": {
+        "memory": "4 GB RAM",
+        "graphics": "512MB Video RAM (1GB Video RAM), DirectX9c (DirectX11) Shader Model 3.0 (Shader Model 5.0)",
+        "directx": "11",
+        "storage": "15 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "fetchedAt": "2026-12-14T14:32:30.747Z"
     },
     "220740": {
       "appId": "220740",
@@ -1953,6 +2200,48 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T02:21:28.788Z"
+    },
+    "234080": {
+      "appId": "234080",
+      "name": "Castlevania: Lords of Shadow – Ultimate Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234080/header.jpg?t=1737486989",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Aug 27, 2013",
+      "releaseIso": "2013-08-27",
+      "developers": [
+        "MercurySteam",
+        "Climax Studios"
+      ],
+      "shortDescription": "Castlevania: Lords of Shadow – Ultimate Edition is the complete edition of Castlevania: Lords of Shadow, a dark and vivid new re-imagining of the Castlevania mythology. It is the end of days and ungodly powers isolate the Earth.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP – Service Pack 3",
+        "processor": "2.4Ghz Intel Core 2 Duo",
+        "memory": "1 GB RAM",
+        "graphics": "Direct X9 compatible video card 512Mb Ram",
+        "directx": "9.0",
+        "storage": "15 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "recommended": {
+        "os": "Windows 7 or higher",
+        "processor": "Quad Core CPU",
+        "memory": "2 GB RAM",
+        "graphics": "Direct X11 compatible video card with 1024Mb Ram",
+        "directx": "11",
+        "storage": "15 GB HD space",
+        "notes": "Broadband Internet connection"
+      },
+      "fetchedAt": "2026-12-14T14:33:33.389Z"
     },
     "234270": {
       "appId": "234270",
@@ -2400,6 +2689,36 @@
         "notes": "Microsoft Xbox 360 Controller or Direct Input compatible controller"
       },
       "fetchedAt": "2026-12-10T03:22:24.541Z"
+    },
+    "242640": {
+      "appId": "242640",
+      "name": "Styx: Master of Shadows",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242640/header.jpg?t=1778174590",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Oct 7, 2014",
+      "releaseIso": "2014-10-07",
+      "developers": [
+        "Cyanide Studio"
+      ],
+      "shortDescription": "Styx: Master of Shadows is an infiltration game with RPG elements taking place in a dark fantasy universe, where you sneak, steal and assassinate your way through as Styx, a Goblin two-centuries of age.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "WINDOWS VISTA SP2/WINDOWS 7/WINDOWS 8",
+        "processor": "AMD/INTEL DUAL-CORE 2.4 GHZ",
+        "memory": "3072 MB RAM",
+        "graphics": "1024 MB 100% DIRECTX 9 AND SHADERS 4.0 COMPATIBLE AMD RADEON HD 5850/NVIDIA GEFORCE GTX 560 OR HIGHER",
+        "storage": "8 GB available space",
+        "notes": "INTERNET CONNECTION REQUIRED FOR THE GAME ACTIVATION"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:33:23.132Z"
     },
     "244160": {
       "appId": "244160",
@@ -3543,7 +3862,7 @@
         "storage": "8 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-04T13:29:43.489Z"
+      "fetchedAt": "2026-12-14T14:33:02.085Z"
     },
     "327220": {
       "appId": "327220",
@@ -4041,6 +4360,47 @@
         "notes": "1) Supports Keyboard+Mouse and XInput/DirectInput devices including Xbox 360, Xbox One, DualShock4 and Steam Controller. 2) Some high end integrated graphics chips and modern gaming laptops with a discrete GPU may work but have not been tested, nor are they officially supported by Capcom."
       },
       "fetchedAt": "2026-12-04T13:29:46.806Z"
+    },
+    "368080": {
+      "appId": "368080",
+      "name": "Aurion: Legacy of the Kori-Odan",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368080/5db08448bdf196625181af1be5a51fa5433382fe/header.jpg?t=1772827105",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Apr 14, 2016",
+      "releaseIso": "2016-04-14",
+      "developers": [
+        "Kiro'o Games"
+      ],
+      "shortDescription": "When Humanity was created,the Goddess of Life challenged us to define our own purpose. This sparked 5,000 years of war that you, as a Kori-Odan, must end. Master your legacy through visceral Anime-style combat and deep narrative stakes.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "WINDOWS 7 / WINDOWS 8 / WINDOWS 8.1 / WINDOWS 10",
+        "processor": "Core Duo 1. 2 Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "512 MB, DirectX 10 Support, ATI Radeon HD 2000 Series / Nvidia GeForce 8800 Series",
+        "directx": "Version 9.0c",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "WINDOWS 7 / WINDOWS 8 / WINDOWS 8.1 / WINDOWS 10",
+        "processor": "Quad Core 1.3 Ghz",
+        "memory": "4 GB RAM",
+        "graphics": "1 GB, Directx 10 support, Ati Radeon HD5000 Series / Nvidia GeForce 600 Series",
+        "directx": "Version 9.0c",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-14T14:33:16.266Z"
     },
     "369070": {
       "appId": "369070",
@@ -4949,6 +5309,50 @@
       },
       "fetchedAt": "2026-12-09T11:43:20.231Z"
     },
+    "493540": {
+      "appId": "493540",
+      "name": "Figment",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493540/header.jpg?t=1729500541",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Sep 22, 2017",
+      "releaseIso": "2017-09-22",
+      "developers": [
+        "Bedtime Digital Games"
+      ],
+      "shortDescription": "Figment is an action-adventure game that invites you to explore a unique surreal universe filled with music, humor and multi layered narrative. Join Dusty and his ever-optimistic friend, Piper, on an adventure through the different sides of the mind seeking to restore the courage that's been lost.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Figment to gra przygodowa akcji, w której gracz poznaje wyjątkowy, surrealistyczny świat pełen muzyki, humoru i wielowarstwowych wątków. Dołącz do Dusty'ego oraz jego zawsze optymistycznie nastawionej przyjaciółki Piper podczas wyprawy do różnych części umysłu, której celem jest przywrócenie utraconej odwagi."
+      },
+      "minimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i5 4670T @2.3 GHz, AMD FX 8370E @3.3 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia Geforce GTX 480, Nvidia GeForce GTX 580M, AMD Radeon R7-265 or equivalent",
+        "directx": "Version 11",
+        "storage": "3 GB available space",
+        "notes": "Screen with support for either 16:9 or 16:10 aspect ratio"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5 2500 @3.3 GHz, AMD FX 6120 @3.6 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia Geforce GTX 650 Ti, Nvidia GeForce GT 750M, Radeon HD5850 or equivalent",
+        "storage": "3 GB available space",
+        "notes": "Controller Support: Xbox One (requires Windows 10), PlayStation 4, Xbox 360, PlayStation 3, Logitech F710, Logitech F310 and several other controllers"
+      },
+      "fetchedAt": "2026-12-14T14:32:37.743Z"
+    },
     "508440": {
       "appId": "508440",
       "name": "Totally Accurate Battle Simulator",
@@ -5363,7 +5767,7 @@
         "directx": "Version 11",
         "storage": "13 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:04:01.865Z"
+      "fetchedAt": "2026-12-14T14:33:19.707Z"
     },
     "597180": {
       "appId": "597180",
@@ -5662,6 +6066,38 @@
         "notes": "8GB+ RAM decreases loading times to almost zero"
       },
       "fetchedAt": "2026-12-04T13:29:18.595Z"
+    },
+    "619700": {
+      "appId": "619700",
+      "name": "Steel Rats™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619700/header.jpg?t=1712231966",
+      "genres": [
+        "Action",
+        "Racing"
+      ],
+      "releaseDate": "Nov 7, 2018",
+      "releaseIso": "2018-11-07",
+      "developers": [
+        "Tate Multimedia"
+      ],
+      "shortDescription": "Wreck and ride in a visceral and ground-breaking evolution of the 2.5D action arcade genre, fusing destructive, octane-fuelled, motorbike combat and death-defying stunt gameplay, set in a visually stylised retro future world. Switch between four unique characters as you wreak havoc!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Wyścigowe"
+        ],
+        "shortDescription": "Demolka, prędkość i ryk silnika w grze akcji 2,5 D łączącej w sobie walkę, zapierające dech ewolucje i zawrotne prędkości. Czeka na Ciebie retrofuturystyczne miasto, oraz 4 bohaterów z unikalnym zestawiem umiejętności, które przydadzą się w walce z zabójczymi Złombotami."
+      },
+      "minimum": {
+        "os": "Win 7 or newer",
+        "processor": "Intel Core 2 Duo E8400 / AMD Phenom II X4 940",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GT 630 / Radeon HD 7570",
+        "directx": "Version 11",
+        "storage": "6 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:33:29.977Z"
     },
     "626660": {
       "appId": "626660",
@@ -5997,7 +6433,7 @@
         "directx": "Version 11",
         "storage": "16 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:13:41.622Z"
+      "fetchedAt": "2026-12-14T14:32:06.703Z"
     },
     "694280": {
       "appId": "694280",
@@ -6391,6 +6827,47 @@
       },
       "fetchedAt": "2026-12-08T02:20:00.559Z"
     },
+    "774241": {
+      "appId": "774241",
+      "name": "Warhammer: Chaosbane",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/header.jpg?t=1778175102",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "May 31, 2019",
+      "releaseIso": "2019-05-31",
+      "developers": [
+        "Eko Software"
+      ],
+      "shortDescription": "In a world ravaged by war and dominated by magic, you must rise up to face the Chaos hordes. Playing solo or with up to four players in local or online co-op, choose a hero from four character classes and prepare for epic battles wielding some of the most powerful artefacts of the Old World.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "W świecie spustoszonym przez wojnę i zdominowanym przez magię musisz stawić czoła hordom Chaosu. Graj solo albo z 4 graczami online i lokalnie w trybie współpracy, wybierz bohatera spośród 5 klas postaci i przygotuj się na spektakularne walki z użyciem najpotężniejszych artefaktów Starego Świata."
+      },
+      "minimum": {
+        "os": "64bits version of Windows 7, Windows 8, Windows 10",
+        "processor": "Intel Core i3 or AMD Phenom II X3",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 660 or AMD Radeon HD 7850 with 2 GB RAM",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "recommended": {
+        "os": "64bits version of Windows 7, Windows 8, Windows 10",
+        "processor": "Intel Core i5 or AMD FX 8150",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 780 or AMD Radeon R9 290 with 2 GB RAM",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-14T14:32:41.166Z"
+    },
     "774361": {
       "appId": "774361",
       "name": "Blasphemous",
@@ -6711,6 +7188,49 @@
       },
       "fetchedAt": "2026-12-02T17:03:28.405Z"
     },
+    "809240": {
+      "appId": "809240",
+      "name": "Vandals",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809240/header.jpg?t=1789484168",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 12, 2018",
+      "releaseIso": "2018-04-12",
+      "developers": [
+        "Cosmografik",
+        "Novelab",
+        "Ex Nihilo",
+        "ARTE France"
+      ],
+      "shortDescription": "Play the role of a young graffiti artist ready to do anything to tag his works on the walls of the world's biggest cities. Be sneaky, sharp and fast. But above all, help him avoid getting caught!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Wciel się w rolę młodego artysty graffiti, gotowego zrobić wszystko, aby oznaczyć swoje dzieła na ścianach największych miast świata. Bądź przebiegły, bystry i szybki. Ale przede wszystkim pomóż mu uniknąć złapania!"
+      },
+      "minimum": {
+        "os": "Windows 7 x64",
+        "processor": "AMD Athlon II X2 245 or higher/greater",
+        "memory": "2 GB RAM",
+        "graphics": "AMD Radeon HD 6450 or higher/greater",
+        "notes": "---"
+      },
+      "recommended": {
+        "os": "Windows 7x64",
+        "processor": "Intel Core2 Duo E6700 @ 2.66GHz or higher/greater",
+        "memory": "2 GB RAM",
+        "graphics": "GeForce GT 630 1G or higher/greater"
+      },
+      "fetchedAt": "2026-12-14T14:32:48.081Z"
+    },
     "811270": {
       "appId": "811270",
       "name": "Impulsion",
@@ -6833,7 +7353,7 @@
         "graphics": "NVIDIA GTX 960 w/2 GB equivalent or better",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-03T19:42:33.274Z"
+      "fetchedAt": "2026-12-14T14:32:58.514Z"
     },
     "814680": {
       "appId": "814680",
@@ -6916,6 +7436,42 @@
         "storage": "8 GB available space"
       },
       "fetchedAt": "2026-12-08T02:19:23.480Z"
+    },
+    "829280": {
+      "appId": "829280",
+      "name": "Kaze and the Wild Masks",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/829280/header.jpg?t=1751537005",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Mar 26, 2021",
+      "releaseIso": "2021-03-26",
+      "developers": [
+        "PixelHive"
+      ],
+      "shortDescription": "Go on a journey as Kaze in this 90’s classics inspired platformer. When the Crystal Islands get cursed, Kaze needs to save her friend Hogo while facing enraged living vegetables. Find the Wild Masks to unleash the powers of the legendary guardians and master land, sky and sea.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Udaj się w podróż jako Kaze w platformówce zainspirowanej klasycznymi tytułami z lat 90. Gdy na Crystal Islands zostaje rzucona klątwa, Kaze musi uratować przyjaciela Hogo, stawiając czoła wściekłym, żywym warzywom. Znajdź Wild Masks, aby zdobyć moce legendarnych strażników."
+      },
+      "minimum": {
+        "os": "Windows 7 or newer",
+        "processor": "Intel Core i3 M380",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD 5000",
+        "directx": "Version 10",
+        "storage": "600 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:32:34.179Z"
     },
     "838110": {
       "appId": "838110",
@@ -7653,6 +8209,46 @@
       },
       "fetchedAt": "2026-12-11T15:27:33.844Z"
     },
+    "966670": {
+      "appId": "966670",
+      "name": "The Wanderer: Frankenstein’s Creature",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/966670/header.jpg?t=1789483798",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Oct 30, 2019",
+      "releaseIso": "2019-10-30",
+      "developers": [
+        "La Belle Games",
+        "ARTE France"
+      ],
+      "shortDescription": "Experience the Myth of Frankenstein through the innocent eyes of his creature. Make decisions and change people's view that you will meet on your way. Now, the myth is in your hands, so how are you going to end it?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Poznaj mit Frankensteina niewinnymi oczami jego stworzenia. Podejmuj decyzje i zmieniaj poglądy ludzi, których spotkasz na swojej drodze. Teraz mit jest w twoich rękach, więc jak zamierzasz go zakończyć?"
+      },
+      "minimum": {
+        "os": "Windows 7 x64",
+        "processor": "AMD Athlon II X2 245 or higher/greater",
+        "memory": "2 GB RAM",
+        "graphics": "AMD Radeon HD 6450 or higher/greater",
+        "storage": "2800 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7x64",
+        "processor": "Intel Core2 Duo E6700 @ 2.66GHz or higher/greater",
+        "memory": "2 GB RAM",
+        "graphics": "GeForce GT 630 1G or higher/greater",
+        "storage": "2800 MB available space"
+      },
+      "fetchedAt": "2026-12-14T14:33:26.541Z"
+    },
     "968370": {
       "appId": "968370",
       "name": "The Blind Prophet",
@@ -8009,6 +8605,50 @@
       },
       "fetchedAt": "2026-12-10T03:24:02.495Z"
     },
+    "1037020": {
+      "appId": "1037020",
+      "name": "ScourgeBringer",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/header.jpg?t=1745582111",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 21, 2020",
+      "releaseIso": "2020-10-21",
+      "developers": [
+        "Flying Oak Games",
+        "E-Studio"
+      ],
+      "shortDescription": "ScourgeBringer is a fast-paced free-moving roguelite platformer. Help Kyhra to explore the unknown and slash her way through ancient machines guarding the seal of her past, and maybe the redemption of humanity.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "ScourgeBringer to szybka, ruchoma platformówka roguelite. Pomóż Kyhrze odkrywać nieznane i przedzierać się przez starożytne maszyny strzegące pieczęci jej przeszłości, a być może odkupienia ludzkości."
+      },
+      "minimum": {
+        "os": "64bit Microsoft Windows 7 SP1, 8.1, 10 (version 1607 or better)",
+        "processor": "64bit 1.5 GHz CPU",
+        "memory": "2048 MB RAM",
+        "graphics": "OpenGL 3.0 (DirectX 10) compliant graphics card and driver",
+        "directx": "Version 10",
+        "storage": "500 MB available space",
+        "notes": "Intel graphics: please read the GPU compatibility thread on the forum"
+      },
+      "recommended": {
+        "os": "64bit Microsoft Windows 10 (version 1607 or better)",
+        "processor": "64bit Multi-core 2Ghz CPU",
+        "memory": "2048 MB RAM",
+        "graphics": "OpenGL 3.0 (DirectX 10) compliant graphics card and driver",
+        "directx": "Version 10",
+        "storage": "500 MB available space",
+        "notes": "Game controller recommended"
+      },
+      "fetchedAt": "2026-12-14T14:33:47.292Z"
+    },
     "1040200": {
       "appId": "1040200",
       "name": "Crime Scene Cleaner",
@@ -8135,6 +8775,38 @@
         "notes": "Earphones! x64, .Net 3.5"
       },
       "fetchedAt": "2026-12-11T15:27:30.382Z"
+    },
+    "1051410": {
+      "appId": "1051410",
+      "name": "Wanderlust: Travel Stories",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051410/header.jpg?t=1724948951",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 26, 2019",
+      "releaseIso": "2019-09-26",
+      "developers": [
+        "Different Tales"
+      ],
+      "shortDescription": "Wanderlust: Travel Stories is a bridge between literature and gaming. Step into the shoes of modern travelers—explore their desires, hopes and fears, and shape how their stories unfold. Make this journey your own.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Łącząc grę z doświadczeniem literackim, Wanderlust: Travel Stories pozwoli ci spojrzeć na świat oczami współczesnych podróżników; poznać ich najskrytsze marzenia, nadzieje i lęki. Twoje decyzje ukształtują kluczowe momenty ich życia. To będzie też twoja podróż."
+      },
+      "minimum": {
+        "os": "Windows 7, 8.1, 10 (64-bit)",
+        "processor": "Dual core or better",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD 4400 or better",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:32:20.481Z"
     },
     "1055540": {
       "appId": "1055540",
@@ -8688,7 +9360,7 @@
         "directx": "Version 10",
         "storage": "500 MB available space"
       },
-      "fetchedAt": "2026-12-03T13:07:33.628Z"
+      "fetchedAt": "2026-12-14T14:33:36.815Z"
     },
     "1119700": {
       "appId": "1119700",
@@ -9147,6 +9819,43 @@
         "storage": "150 GB available space"
       },
       "fetchedAt": "2026-12-10T23:09:14.111Z"
+    },
+    "1175460": {
+      "appId": "1175460",
+      "name": "Revita",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175460/header.jpg?t=1744981718",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Apr 21, 2022",
+      "releaseIso": "2022-04-21",
+      "developers": [
+        "BenStar"
+      ],
+      "shortDescription": "In this fast paced twin-stick roguelite platformer, you play as an unnamed child ascending an ominous clocktower in pursuit of their lost memories. Harvest and sacrifice souls to grow your power in order to challenge procedural encounter rooms and intimidating bosses!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 (version 1607 or better)",
+        "processor": "64bit 1.5 GHz CPU",
+        "memory": "2048 MB RAM",
+        "graphics": "DirectX 10 compliant graphics card and driver",
+        "directx": "Version 10",
+        "storage": "250 MB available space",
+        "notes": "TBA"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:33:09.205Z"
     },
     "1175840": {
       "appId": "1175840",
@@ -10082,6 +10791,40 @@
       },
       "fetchedAt": "2026-12-11T15:26:19.846Z"
     },
+    "1342620": {
+      "appId": "1342620",
+      "name": "Werewolf: The Apocalypse — Heart of the Forest",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/header.jpg?t=1729175144",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Oct 13, 2020",
+      "releaseIso": "2020-10-13",
+      "developers": [
+        "Different Tales"
+      ],
+      "shortDescription": "Explore the myths and monsters of Europe’s last primeval wilderness. Play as Maia, who arrives at the ancient Białowieża Forest looking to explore her family history. Discover Rage in an adventure game inspired by the experience of the legendary tabletop roleplaying game Werewolf: The Apocalypse.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Stań twarzą w twarz z mitami i monstrami ostatniego pierwotnego lasu Europy. Graj jako Maia, która przybywa do starożytnej Puszczy Białowieskiej, chcąc poznać tajemnice swoich przodków. Odkryj potęgę Szału w grze przygodowej inspirowanej legendarnym papierowym RPG Wilkołak: Apokalipsa."
+      },
+      "minimum": {
+        "os": "Windows 7, 8.1, 10 (64-bit)",
+        "processor": "Dual core or better",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD 4400 or better",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:32:23.913Z"
+    },
     "1346010": {
       "appId": "1346010",
       "name": "RiMS Racing",
@@ -10523,6 +11266,45 @@
       },
       "fetchedAt": "2026-12-04T13:30:06.702Z"
     },
+    "1462810": {
+      "appId": "1462810",
+      "name": "WRC 10 FIA World Rally Championship",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462810/header.jpg?t=1725353913",
+      "genres": [
+        "Racing",
+        "Simulation",
+        "Sports"
+      ],
+      "releaseDate": "Sep 2, 2021",
+      "releaseIso": "2021-09-02",
+      "developers": [
+        "KT Racing"
+      ],
+      "shortDescription": "Hailed by reviewers and professional drivers, the standard-setting off-road racing simulation has been reinvented! Reach the 2021 season podium, and to celebrate the 50th anniversary of the competition, relive the highlights at the wheel of legendary cars.",
+      "pl": {
+        "genres": [
+          "Wyścigowe",
+          "Symulacje",
+          "Sportowe"
+        ],
+        "shortDescription": "Entuzjastycznie przyjęta przez krytyków i zawodowych kierowców symulacja wyścigów rajdowych powraca w nowej odsłonie! Osiągnij podium w sezonie 2021, świętuj 50-lecie mistrzostw i wskrześ najlepsze momenty z historii, siadając za kierownicą legendarnych samochodów."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2300 or AMD FX-6300",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 650 Ti, 2 GB or AMD Radeon HD 7790, 2 GB",
+        "directx": "Version 12"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7-4790k or AMD Ryzen 5 2600",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1070, 8 GB or AMD Radeon RX Vega 56, 8 GB",
+        "directx": "Version 12"
+      },
+      "fetchedAt": "2026-12-14T14:33:12.667Z"
+    },
     "1466230": {
       "appId": "1466230",
       "name": "The Holy Gosh Darn",
@@ -10789,6 +11571,37 @@
         "storage": "900 MB available space"
       },
       "fetchedAt": "2026-12-02T17:03:02.443Z"
+    },
+    "1546710": {
+      "appId": "1546710",
+      "name": "Vernal Edge",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546710/header.jpg?t=1748596507",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Mar 14, 2023",
+      "releaseIso": "2023-03-14",
+      "developers": [
+        "Hello Penguin Team LLC"
+      ],
+      "shortDescription": "Vernal Edge is a 2D action-packed Metroidvania featuring an intense combat system, tight platforming sequences and a powerful story of rivalry, revenge and growth.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Vernal Edge to pełna akcji gra 2D w stylu Metroidvanii z intensywną walką, znakomitymi sekwencjami platformowymi i porywającą historią o rywalizacji, zemście i rozwoju."
+      },
+      "minimum": {
+        "os": "Windows 8",
+        "processor": "AMD Ryzen 3 2200G or higher | i5-7600/i3-8100 or higher",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia GeForce GT1030/Radeon RX 550",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-14T14:33:43.711Z"
     },
     "1553000": {
       "appId": "1553000",
@@ -12461,7 +13274,7 @@
     "2290180": {
       "appId": "2290180",
       "name": "Riders Republic",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/c384df0cbfeba26c167fab3d30961f3850b17b3d/header.jpg?t=1796292937",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_6.jpg?t=1796892686",
       "genres": [
         "Massively Multiplayer",
         "Sports"
@@ -12501,7 +13314,7 @@
         "storage": "20 GB available space",
         "notes": "Windows Compatible Mouse & Keyboard. Onmline Connection required. Controller highly recommended"
       },
-      "fetchedAt": "2026-12-03T13:05:52.403Z"
+      "fetchedAt": "2026-12-14T14:32:44.658Z"
     },
     "2379780": {
       "appId": "2379780",
