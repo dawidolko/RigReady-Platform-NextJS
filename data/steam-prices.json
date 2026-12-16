@@ -1,7 +1,7 @@
 {
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
-  "fetchedAt": "2026-12-15T14:12:58.153Z",
+  "fetchedAt": "2026-12-16T08:45:06.363Z",
   "regions": {
     "PLN": {
       "2500": {
@@ -14,24 +14,19 @@
         "initial": 79,
         "discount": 80
       },
-      "7830": {
-        "final": 3.22,
-        "initial": 21.49,
-        "discount": 85
-      },
       "8850": {
         "final": 7.9,
         "initial": 79,
         "discount": 90
       },
+      "8870": {
+        "final": 27.65,
+        "initial": 79,
+        "discount": 65
+      },
       "11200": {
         "final": 35.99,
         "initial": 35.99,
-        "discount": 0
-      },
-      "13530": {
-        "final": 39.9,
-        "initial": 39.9,
         "discount": 0
       },
       "13560": {
@@ -49,25 +44,10 @@
         "initial": 39.9,
         "discount": 0
       },
-      "15210": {
-        "final": 19.9,
-        "initial": 19.9,
+      "32370": {
+        "final": 45.99,
+        "initial": 45.99,
         "discount": 0
-      },
-      "20920": {
-        "final": 39.99,
-        "initial": 39.99,
-        "discount": 0
-      },
-      "48190": {
-        "final": 14.97,
-        "initial": 59.9,
-        "discount": 75
-      },
-      "91200": {
-        "final": 5.59,
-        "initial": 34.99,
-        "discount": 84
       },
       "220240": {
         "final": 79.9,
@@ -84,9 +64,9 @@
         "initial": 49.99,
         "discount": 90
       },
-      "242640": {
-        "final": 71.99,
-        "initial": 71.99,
+      "238010": {
+        "final": 89.9,
+        "initial": 89.9,
         "discount": 0
       },
       "247080": {
@@ -94,9 +74,14 @@
         "initial": 53.99,
         "discount": 90
       },
-      "276810": {
-        "final": 64.9,
-        "initial": 64.9,
+      "251430": {
+        "final": 6.79,
+        "initial": 67.99,
+        "discount": 90
+      },
+      "261640": {
+        "final": 169,
+        "initial": 169,
         "discount": 0
       },
       "282070": {
@@ -109,39 +94,9 @@
         "initial": 84,
         "discount": 0
       },
-      "292030": {
-        "final": 149.99,
-        "initial": 149.99,
-        "discount": 0
-      },
-      "294750": {
-        "final": 3.49,
-        "initial": 34.99,
-        "discount": 90
-      },
-      "297060": {
-        "final": 29.95,
-        "initial": 29.95,
-        "discount": 0
-      },
       "315210": {
         "final": 314,
         "initial": 314,
-        "discount": 0
-      },
-      "320300": {
-        "final": 5.39,
-        "initial": 89.99,
-        "discount": 94
-      },
-      "322190": {
-        "final": 53.99,
-        "initial": 53.99,
-        "discount": 0
-      },
-      "323190": {
-        "final": 138.99,
-        "initial": 138.99,
         "discount": 0
       },
       "323580": {
@@ -149,30 +104,20 @@
         "initial": 62.99,
         "discount": 0
       },
-      "330020": {
-        "final": 11.99,
-        "initial": 79.99,
-        "discount": 85
+      "330820": {
+        "final": 45.99,
+        "initial": 45.99,
+        "discount": 0
       },
       "332250": {
         "final": 35.95,
         "initial": 35.95,
         "discount": 0
       },
-      "367450": {
-        "final": 3.59,
-        "initial": 35.99,
-        "discount": 90
-      },
-      "368080": {
-        "final": 67.99,
-        "initial": 67.99,
+      "337000": {
+        "final": 133.9,
+        "initial": 133.9,
         "discount": 0
-      },
-      "376300": {
-        "final": 10.79,
-        "initial": 107.99,
-        "discount": 90
       },
       "390720": {
         "final": 59.95,
@@ -189,9 +134,24 @@
         "initial": 169.99,
         "discount": 0
       },
+      "420530": {
+        "final": 18.39,
+        "initial": 45.99,
+        "discount": 60
+      },
+      "433340": {
+        "final": 59.99,
+        "initial": 59.99,
+        "discount": 0
+      },
       "446840": {
         "final": 47.9,
         "initial": 47.9,
+        "discount": 0
+      },
+      "475550": {
+        "final": 63.99,
+        "initial": 63.99,
         "discount": 0
       },
       "493540": {
@@ -199,29 +159,14 @@
         "initial": 71.99,
         "discount": 0
       },
-      "530950": {
-        "final": 3.99,
-        "initial": 39.99,
-        "discount": 90
+      "508440": {
+        "final": 59.99,
+        "initial": 59.99,
+        "discount": 0
       },
       "571310": {
         "final": 71.99,
         "initial": 71.99,
-        "discount": 0
-      },
-      "582160": {
-        "final": 37.48,
-        "initial": 249.9,
-        "discount": 85
-      },
-      "585450": {
-        "final": 107.99,
-        "initial": 107.99,
-        "discount": 0
-      },
-      "619700": {
-        "final": 44.99,
-        "initial": 44.99,
         "discount": 0
       },
       "627270": {
@@ -244,14 +189,9 @@
         "initial": 107.99,
         "discount": 0
       },
-      "694280": {
-        "final": 231.99,
-        "initial": 231.99,
-        "discount": 0
-      },
-      "699170": {
-        "final": 12.99,
-        "initial": 129.99,
+      "761620": {
+        "final": 8.29,
+        "initial": 82.99,
         "discount": 90
       },
       "774241": {
@@ -274,19 +214,14 @@
         "initial": 46.99,
         "discount": 0
       },
-      "814360": {
-        "final": 11.38,
-        "initial": 56.9,
-        "discount": 80
-      },
       "829280": {
         "final": 67.99,
         "initial": 67.99,
         "discount": 0
       },
-      "838110": {
-        "final": 64.99,
-        "initial": 64.99,
+      "858940": {
+        "final": 71.99,
+        "initial": 71.99,
         "discount": 0
       },
       "874260": {
@@ -294,34 +229,39 @@
         "initial": 114.99,
         "discount": 0
       },
-      "966670": {
-        "final": 57.99,
-        "initial": 57.99,
-        "discount": 0
+      "940680": {
+        "final": 6.79,
+        "initial": 67.99,
+        "discount": 90
       },
-      "976310": {
-        "final": 229,
-        "initial": 229,
-        "discount": 0
-      },
-      "990080": {
-        "final": 269,
-        "initial": 269,
-        "discount": 0
-      },
-      "1004750": {
-        "final": 107.99,
-        "initial": 107.99,
-        "discount": 0
+      "1045720": {
+        "final": 6.79,
+        "initial": 67.99,
+        "discount": 90
       },
       "1051410": {
         "final": 67.99,
         "initial": 67.99,
         "discount": 0
       },
+      "1055540": {
+        "final": 28.99,
+        "initial": 28.99,
+        "discount": 0
+      },
       "1057800": {
         "final": 36.99,
         "initial": 36.99,
+        "discount": 0
+      },
+      "1067540": {
+        "final": 79.99,
+        "initial": 79.99,
+        "discount": 0
+      },
+      "1071870": {
+        "final": 53.99,
+        "initial": 53.99,
         "discount": 0
       },
       "1076200": {
@@ -334,20 +274,40 @@
         "initial": 114.99,
         "discount": 0
       },
-      "1122340": {
-        "final": 13.89,
-        "initial": 138.99,
-        "discount": 90
-      },
-      "1175460": {
-        "final": 60.99,
-        "initial": 60.99,
+      "1108590": {
+        "final": 71.99,
+        "initial": 71.99,
         "discount": 0
+      },
+      "1141120": {
+        "final": 6.79,
+        "initial": 67.99,
+        "discount": 90
       },
       "1267540": {
         "final": 10.79,
         "initial": 107.99,
         "discount": 90
+      },
+      "1283410": {
+        "final": 99.99,
+        "initial": 99.99,
+        "discount": 0
+      },
+      "1293910": {
+        "final": 67.99,
+        "initial": 67.99,
+        "discount": 0
+      },
+      "1301950": {
+        "final": 36.99,
+        "initial": 36.99,
+        "discount": 0
+      },
+      "1307580": {
+        "final": 59.99,
+        "initial": 59.99,
+        "discount": 0
       },
       "1318970": {
         "final": 35.99,
@@ -357,6 +317,16 @@
       "1328840": {
         "final": 37.75,
         "initial": 37.75,
+        "discount": 0
+      },
+      "1336120": {
+        "final": 45.99,
+        "initial": 45.99,
+        "discount": 0
+      },
+      "1338770": {
+        "final": 99.99,
+        "initial": 99.99,
         "discount": 0
       },
       "1342620": {
@@ -374,15 +344,10 @@
         "initial": 57.99,
         "discount": 0
       },
-      "1371690": {
-        "final": 15.74,
-        "initial": 104.99,
-        "discount": 85
-      },
-      "1462810": {
-        "final": 17.99,
-        "initial": 179.99,
-        "discount": 90
+      "1466230": {
+        "final": 18.39,
+        "initial": 91.99,
+        "discount": 80
       },
       "1517180": {
         "final": 29.99,
@@ -392,11 +357,6 @@
       "1525660": {
         "final": 53.99,
         "initial": 53.99,
-        "discount": 0
-      },
-      "1553000": {
-        "final": 138.99,
-        "initial": 138.99,
         "discount": 0
       },
       "1620720": {
@@ -419,9 +379,9 @@
         "initial": 184.99,
         "discount": 90
       },
-      "1693980": {
-        "final": 269.9,
-        "initial": 269.9,
+      "1698220": {
+        "final": 71.99,
+        "initial": 71.99,
         "discount": 0
       },
       "1701520": {
@@ -429,15 +389,40 @@
         "initial": 89.99,
         "discount": 0
       },
+      "1794680": {
+        "final": 14.99,
+        "initial": 19.99,
+        "discount": 25
+      },
       "1815570": {
         "final": 9.19,
         "initial": 91.99,
         "discount": 90
       },
-      "1967260": {
-        "final": 70.58,
-        "initial": 70.58,
+      "1969080": {
+        "final": 3.74,
+        "initial": 12.49,
+        "discount": 70
+      },
+      "1975440": {
+        "final": 129.99,
+        "initial": 129.99,
         "discount": 0
+      },
+      "2070550": {
+        "final": 7.19,
+        "initial": 17.99,
+        "discount": 60
+      },
+      "2179170": {
+        "final": 13.25,
+        "initial": 26.5,
+        "discount": 50
+      },
+      "2207440": {
+        "final": 40.79,
+        "initial": 67.99,
+        "discount": 40
       },
       "2208920": {
         "final": 24.99,
@@ -454,14 +439,29 @@
         "initial": 159.9,
         "discount": 0
       },
-      "2479810": {
-        "final": 164.99,
-        "initial": 164.99,
+      "2379780": {
+        "final": 64.99,
+        "initial": 64.99,
         "discount": 0
       },
       "2610650": {
         "final": 69.99,
         "initial": 69.99,
+        "discount": 0
+      },
+      "2933200": {
+        "final": 20.99,
+        "initial": 29.99,
+        "discount": 30
+      },
+      "3097300": {
+        "final": 28.49,
+        "initial": 28.49,
+        "discount": 0
+      },
+      "4019220": {
+        "final": 29.99,
+        "initial": 29.99,
         "discount": 0
       }
     },
@@ -476,22 +476,17 @@
         "initial": 19.99,
         "discount": 80
       },
-      "7830": {
-        "final": 0.74,
-        "initial": 4.99,
-        "discount": 85
-      },
       "8850": {
         "final": 1.99,
         "initial": 19.99,
         "discount": 90
       },
-      "11200": {
-        "final": 9.99,
-        "initial": 9.99,
-        "discount": 0
+      "8870": {
+        "final": 7,
+        "initial": 19.99,
+        "discount": 65
       },
-      "13530": {
+      "11200": {
         "final": 9.99,
         "initial": 9.99,
         "discount": 0
@@ -511,25 +506,10 @@
         "initial": 9.99,
         "discount": 0
       },
-      "15210": {
-        "final": 4.99,
-        "initial": 4.99,
+      "32370": {
+        "final": 9.75,
+        "initial": 9.75,
         "discount": 0
-      },
-      "20920": {
-        "final": 19.99,
-        "initial": 19.99,
-        "discount": 0
-      },
-      "48190": {
-        "final": 3.74,
-        "initial": 14.99,
-        "discount": 75
-      },
-      "91200": {
-        "final": 1.59,
-        "initial": 9.99,
-        "discount": 84
       },
       "220240": {
         "final": 19.99,
@@ -546,7 +526,7 @@
         "initial": 13.99,
         "discount": 90
       },
-      "242640": {
+      "238010": {
         "final": 19.99,
         "initial": 19.99,
         "discount": 0
@@ -556,9 +536,14 @@
         "initial": 14.79,
         "discount": 90
       },
-      "276810": {
-        "final": 19.99,
-        "initial": 19.99,
+      "251430": {
+        "final": 1.39,
+        "initial": 13.99,
+        "discount": 90
+      },
+      "261640": {
+        "final": 39.99,
+        "initial": 39.99,
         "discount": 0
       },
       "282070": {
@@ -571,39 +556,9 @@
         "initial": 19.99,
         "discount": 0
       },
-      "292030": {
-        "final": 49.99,
-        "initial": 49.99,
-        "discount": 0
-      },
-      "294750": {
-        "final": 0.99,
-        "initial": 9.99,
-        "discount": 90
-      },
-      "297060": {
-        "final": 9.99,
-        "initial": 9.99,
-        "discount": 0
-      },
       "315210": {
         "final": 69.99,
         "initial": 69.99,
-        "discount": 0
-      },
-      "320300": {
-        "final": 1.17,
-        "initial": 19.5,
-        "discount": 94
-      },
-      "322190": {
-        "final": 14.99,
-        "initial": 14.99,
-        "discount": 0
-      },
-      "323190": {
-        "final": 29.99,
-        "initial": 29.99,
         "discount": 0
       },
       "323580": {
@@ -611,25 +566,20 @@
         "initial": 15.49,
         "discount": 0
       },
-      "330020": {
-        "final": 3.29,
-        "initial": 21.99,
-        "discount": 85
+      "330820": {
+        "final": 8.99,
+        "initial": 8.99,
+        "discount": 0
       },
       "332250": {
         "final": 12.99,
         "initial": 12.99,
         "discount": 0
       },
-      "367450": {
-        "final": 0.81,
-        "initial": 8.19,
-        "discount": 90
-      },
-      "376300": {
-        "final": 2.79,
-        "initial": 27.99,
-        "discount": 90
+      "337000": {
+        "final": 29.99,
+        "initial": 29.99,
+        "discount": 0
       },
       "390720": {
         "final": 14.99,
@@ -646,9 +596,24 @@
         "initial": 39.99,
         "discount": 0
       },
+      "420530": {
+        "final": 3.9,
+        "initial": 9.75,
+        "discount": 60
+      },
+      "433340": {
+        "final": 18.99,
+        "initial": 18.99,
+        "discount": 0
+      },
       "446840": {
         "final": 14.99,
         "initial": 14.99,
+        "discount": 0
+      },
+      "475550": {
+        "final": 13.79,
+        "initial": 13.79,
         "discount": 0
       },
       "493540": {
@@ -656,29 +621,14 @@
         "initial": 19.99,
         "discount": 0
       },
-      "530950": {
-        "final": 1.19,
-        "initial": 11.99,
-        "discount": 90
+      "508440": {
+        "final": 18.99,
+        "initial": 18.99,
+        "discount": 0
       },
       "571310": {
         "final": 19.99,
         "initial": 19.99,
-        "discount": 0
-      },
-      "582160": {
-        "final": 8.99,
-        "initial": 59.99,
-        "discount": 85
-      },
-      "585450": {
-        "final": 29.99,
-        "initial": 29.99,
-        "discount": 0
-      },
-      "619700": {
-        "final": 9.99,
-        "initial": 9.99,
         "discount": 0
       },
       "627270": {
@@ -701,14 +651,9 @@
         "initial": 29.99,
         "discount": 0
       },
-      "694280": {
-        "final": 48.99,
-        "initial": 48.99,
-        "discount": 0
-      },
-      "699170": {
-        "final": 2.99,
-        "initial": 29.99,
+      "761620": {
+        "final": 1.74,
+        "initial": 17.49,
         "discount": 90
       },
       "774241": {
@@ -731,19 +676,14 @@
         "initial": 12.99,
         "discount": 0
       },
-      "814360": {
-        "final": 2.95,
-        "initial": 14.79,
-        "discount": 80
-      },
       "829280": {
         "final": 14.99,
         "initial": 14.99,
         "discount": 0
       },
-      "838110": {
-        "final": 14.99,
-        "initial": 14.99,
+      "858940": {
+        "final": 16.79,
+        "initial": 16.79,
         "discount": 0
       },
       "874260": {
@@ -751,34 +691,39 @@
         "initial": 24.99,
         "discount": 0
       },
-      "966670": {
-        "final": 14.99,
+      "940680": {
+        "final": 1.49,
         "initial": 14.99,
-        "discount": 0
+        "discount": 90
       },
-      "976310": {
-        "final": 49.99,
-        "initial": 49.99,
-        "discount": 0
-      },
-      "990080": {
-        "final": 59.99,
-        "initial": 59.99,
-        "discount": 0
-      },
-      "1004750": {
-        "final": 29.99,
-        "initial": 29.99,
-        "discount": 0
+      "1045720": {
+        "final": 1.49,
+        "initial": 14.99,
+        "discount": 90
       },
       "1051410": {
         "final": 14.79,
         "initial": 14.79,
         "discount": 0
       },
+      "1055540": {
+        "final": 6.59,
+        "initial": 6.59,
+        "discount": 0
+      },
       "1057800": {
         "final": 7.79,
         "initial": 7.79,
+        "discount": 0
+      },
+      "1067540": {
+        "final": 21.99,
+        "initial": 21.99,
+        "discount": 0
+      },
+      "1071870": {
+        "final": 12.49,
+        "initial": 12.49,
         "discount": 0
       },
       "1076200": {
@@ -791,20 +736,40 @@
         "initial": 24.5,
         "discount": 0
       },
-      "1122340": {
-        "final": 2.99,
-        "initial": 29.99,
-        "discount": 90
-      },
-      "1175460": {
-        "final": 16.99,
-        "initial": 16.99,
+      "1108590": {
+        "final": 19.99,
+        "initial": 19.99,
         "discount": 0
+      },
+      "1141120": {
+        "final": 1.49,
+        "initial": 14.99,
+        "discount": 90
       },
       "1267540": {
         "final": 2.99,
         "initial": 29.99,
         "discount": 90
+      },
+      "1283410": {
+        "final": 24.99,
+        "initial": 24.99,
+        "discount": 0
+      },
+      "1293910": {
+        "final": 14.79,
+        "initial": 14.79,
+        "discount": 0
+      },
+      "1301950": {
+        "final": 7.79,
+        "initial": 7.79,
+        "discount": 0
+      },
+      "1307580": {
+        "final": 18.99,
+        "initial": 18.99,
+        "discount": 0
       },
       "1318970": {
         "final": 8.19,
@@ -814,6 +779,16 @@
       "1328840": {
         "final": 14.25,
         "initial": 14.25,
+        "discount": 0
+      },
+      "1336120": {
+        "final": 9.99,
+        "initial": 9.99,
+        "discount": 0
+      },
+      "1338770": {
+        "final": 39.99,
+        "initial": 39.99,
         "discount": 0
       },
       "1342620": {
@@ -831,15 +806,10 @@
         "initial": 15.99,
         "discount": 0
       },
-      "1371690": {
-        "final": 3.74,
-        "initial": 24.99,
-        "discount": 85
-      },
-      "1462810": {
-        "final": 4.99,
-        "initial": 49.99,
-        "discount": 90
+      "1466230": {
+        "final": 3.9,
+        "initial": 19.5,
+        "discount": 80
       },
       "1517180": {
         "final": 14.99,
@@ -849,11 +819,6 @@
       "1525660": {
         "final": 14.99,
         "initial": 14.99,
-        "discount": 0
-      },
-      "1553000": {
-        "final": 29.99,
-        "initial": 29.99,
         "discount": 0
       },
       "1620720": {
@@ -876,9 +841,9 @@
         "initial": 39.99,
         "discount": 90
       },
-      "1693980": {
-        "final": 59.99,
-        "initial": 59.99,
+      "1698220": {
+        "final": 19.5,
+        "initial": 19.5,
         "discount": 0
       },
       "1701520": {
@@ -886,15 +851,40 @@
         "initial": 24.99,
         "discount": 0
       },
+      "1794680": {
+        "final": 3.74,
+        "initial": 4.99,
+        "discount": 25
+      },
       "1815570": {
         "final": 1.95,
         "initial": 19.5,
         "discount": 90
       },
-      "1967260": {
-        "final": 24.99,
-        "initial": 24.99,
+      "1969080": {
+        "final": 0.88,
+        "initial": 2.95,
+        "discount": 70
+      },
+      "1975440": {
+        "final": 29.99,
+        "initial": 29.99,
         "discount": 0
+      },
+      "2070550": {
+        "final": 1.56,
+        "initial": 3.9,
+        "discount": 60
+      },
+      "2179170": {
+        "final": 2.94,
+        "initial": 5.89,
+        "discount": 50
+      },
+      "2207440": {
+        "final": 8.87,
+        "initial": 14.79,
+        "discount": 40
       },
       "2208920": {
         "final": 5.99,
@@ -911,14 +901,29 @@
         "initial": 39.99,
         "discount": 0
       },
-      "2479810": {
-        "final": 39.99,
-        "initial": 39.99,
+      "2379780": {
+        "final": 13.99,
+        "initial": 13.99,
         "discount": 0
       },
       "2610650": {
         "final": 19.99,
         "initial": 19.99,
+        "discount": 0
+      },
+      "2933200": {
+        "final": 6.85,
+        "initial": 9.79,
+        "discount": 30
+      },
+      "3097300": {
+        "final": 7.79,
+        "initial": 7.79,
+        "discount": 0
+      },
+      "4019220": {
+        "final": 15.47,
+        "initial": 15.47,
         "discount": 0
       }
     },
@@ -933,24 +938,19 @@
         "initial": 13.99,
         "discount": 80
       },
-      "7830": {
-        "final": 0.64,
-        "initial": 4.29,
-        "discount": 85
-      },
       "8850": {
         "final": 1.39,
         "initial": 13.99,
         "discount": 90
       },
+      "8870": {
+        "final": 4.9,
+        "initial": 13.99,
+        "discount": 65
+      },
       "11200": {
         "final": 6.99,
         "initial": 6.99,
-        "discount": 0
-      },
-      "13530": {
-        "final": 8.59,
-        "initial": 8.59,
         "discount": 0
       },
       "13560": {
@@ -968,25 +968,10 @@
         "initial": 8.59,
         "discount": 0
       },
-      "15210": {
-        "final": 4.29,
-        "initial": 4.29,
+      "32370": {
+        "final": 8.5,
+        "initial": 8.5,
         "discount": 0
-      },
-      "20920": {
-        "final": 14.99,
-        "initial": 14.99,
-        "discount": 0
-      },
-      "48190": {
-        "final": 3.12,
-        "initial": 12.49,
-        "discount": 75
-      },
-      "91200": {
-        "final": 1.27,
-        "initial": 7.99,
-        "discount": 84
       },
       "220240": {
         "final": 16.99,
@@ -1003,9 +988,9 @@
         "initial": 11.49,
         "discount": 90
       },
-      "242640": {
-        "final": 17.99,
-        "initial": 17.99,
+      "238010": {
+        "final": 16.49,
+        "initial": 16.49,
         "discount": 0
       },
       "247080": {
@@ -1013,9 +998,14 @@
         "initial": 12.79,
         "discount": 90
       },
-      "276810": {
-        "final": 17.99,
-        "initial": 17.99,
+      "251430": {
+        "final": 1.19,
+        "initial": 11.99,
+        "discount": 90
+      },
+      "261640": {
+        "final": 29.99,
+        "initial": 29.99,
         "discount": 0
       },
       "282070": {
@@ -1028,39 +1018,9 @@
         "initial": 17.79,
         "discount": 0
       },
-      "292030": {
-        "final": 39.99,
-        "initial": 39.99,
-        "discount": 0
-      },
-      "294750": {
-        "final": 0.79,
-        "initial": 7.99,
-        "discount": 90
-      },
-      "297060": {
-        "final": 7.99,
-        "initial": 7.99,
-        "discount": 0
-      },
       "315210": {
         "final": 59.99,
         "initial": 59.99,
-        "discount": 0
-      },
-      "320300": {
-        "final": 1,
-        "initial": 16.75,
-        "discount": 94
-      },
-      "322190": {
-        "final": 11.39,
-        "initial": 11.39,
-        "discount": 0
-      },
-      "323190": {
-        "final": 24.99,
-        "initial": 24.99,
         "discount": 0
       },
       "323580": {
@@ -1068,30 +1028,20 @@
         "initial": 13.75,
         "discount": 0
       },
-      "330020": {
-        "final": 2.77,
-        "initial": 18.49,
-        "discount": 85
+      "330820": {
+        "final": 7.99,
+        "initial": 7.99,
+        "discount": 0
       },
       "332250": {
         "final": 9.99,
         "initial": 9.99,
         "discount": 0
       },
-      "367450": {
-        "final": 0.71,
-        "initial": 7.19,
-        "discount": 90
-      },
-      "368080": {
-        "final": 14.99,
-        "initial": 14.99,
+      "337000": {
+        "final": 24.99,
+        "initial": 24.99,
         "discount": 0
-      },
-      "376300": {
-        "final": 2.29,
-        "initial": 22.99,
-        "discount": 90
       },
       "390720": {
         "final": 11.99,
@@ -1108,9 +1058,24 @@
         "initial": 34.99,
         "discount": 0
       },
+      "420530": {
+        "final": 3.4,
+        "initial": 8.5,
+        "discount": 60
+      },
+      "433340": {
+        "final": 15.99,
+        "initial": 15.99,
+        "discount": 0
+      },
       "446840": {
         "final": 10.99,
         "initial": 10.99,
+        "discount": 0
+      },
+      "475550": {
+        "final": 11.79,
+        "initial": 11.79,
         "discount": 0
       },
       "493540": {
@@ -1118,29 +1083,14 @@
         "initial": 14.99,
         "discount": 0
       },
-      "530950": {
-        "final": 0.92,
-        "initial": 9.29,
-        "discount": 90
+      "508440": {
+        "final": 15.99,
+        "initial": 15.99,
+        "discount": 0
       },
       "571310": {
         "final": 15.49,
         "initial": 15.49,
-        "discount": 0
-      },
-      "582160": {
-        "final": 7.49,
-        "initial": 49.99,
-        "discount": 85
-      },
-      "585450": {
-        "final": 26.99,
-        "initial": 26.99,
-        "discount": 0
-      },
-      "619700": {
-        "final": 7.99,
-        "initial": 7.99,
         "discount": 0
       },
       "627270": {
@@ -1163,14 +1113,9 @@
         "initial": 24.99,
         "discount": 0
       },
-      "694280": {
-        "final": 41.99,
-        "initial": 41.99,
-        "discount": 0
-      },
-      "699170": {
-        "final": 2.49,
-        "initial": 24.99,
+      "761620": {
+        "final": 1.49,
+        "initial": 14.99,
         "discount": 90
       },
       "774241": {
@@ -1193,19 +1138,14 @@
         "initial": 10.29,
         "discount": 0
       },
-      "814360": {
-        "final": 2.55,
-        "initial": 12.79,
-        "discount": 80
-      },
       "829280": {
         "final": 12.79,
         "initial": 12.79,
         "discount": 0
       },
-      "838110": {
-        "final": 13.99,
-        "initial": 13.99,
+      "858940": {
+        "final": 15.49,
+        "initial": 15.49,
         "discount": 0
       },
       "874260": {
@@ -1213,34 +1153,39 @@
         "initial": 20.99,
         "discount": 0
       },
-      "966670": {
-        "final": 12.99,
-        "initial": 12.99,
-        "discount": 0
+      "940680": {
+        "final": 1.19,
+        "initial": 11.99,
+        "discount": 90
       },
-      "976310": {
-        "final": 39.99,
-        "initial": 39.99,
-        "discount": 0
-      },
-      "990080": {
-        "final": 49.99,
-        "initial": 49.99,
-        "discount": 0
-      },
-      "1004750": {
-        "final": 24.99,
-        "initial": 24.99,
-        "discount": 0
+      "1045720": {
+        "final": 1.19,
+        "initial": 11.99,
+        "discount": 90
       },
       "1051410": {
         "final": 12.79,
         "initial": 12.79,
         "discount": 0
       },
+      "1055540": {
+        "final": 5.79,
+        "initial": 5.79,
+        "discount": 0
+      },
       "1057800": {
         "final": 6.69,
         "initial": 6.69,
+        "discount": 0
+      },
+      "1067540": {
+        "final": 19.49,
+        "initial": 19.49,
+        "discount": 0
+      },
+      "1071870": {
+        "final": 11.39,
+        "initial": 11.39,
         "discount": 0
       },
       "1076200": {
@@ -1253,20 +1198,40 @@
         "initial": 20.99,
         "discount": 0
       },
-      "1122340": {
-        "final": 2.49,
-        "initial": 24.99,
-        "discount": 90
-      },
-      "1175460": {
-        "final": 13.49,
-        "initial": 13.49,
+      "1108590": {
+        "final": 16.99,
+        "initial": 16.99,
         "discount": 0
+      },
+      "1141120": {
+        "final": 1.19,
+        "initial": 11.99,
+        "discount": 90
       },
       "1267540": {
         "final": 2.49,
         "initial": 24.99,
         "discount": 90
+      },
+      "1283410": {
+        "final": 21.99,
+        "initial": 21.99,
+        "discount": 0
+      },
+      "1293910": {
+        "final": 12.79,
+        "initial": 12.79,
+        "discount": 0
+      },
+      "1301950": {
+        "final": 6.69,
+        "initial": 6.69,
+        "discount": 0
+      },
+      "1307580": {
+        "final": 15.99,
+        "initial": 15.99,
+        "discount": 0
       },
       "1318970": {
         "final": 7.19,
@@ -1276,6 +1241,16 @@
       "1328840": {
         "final": 13.49,
         "initial": 13.49,
+        "discount": 0
+      },
+      "1336120": {
+        "final": 7.99,
+        "initial": 7.99,
+        "discount": 0
+      },
+      "1338770": {
+        "final": 34.99,
+        "initial": 34.99,
         "discount": 0
       },
       "1342620": {
@@ -1293,15 +1268,10 @@
         "initial": 12.39,
         "discount": 0
       },
-      "1371690": {
-        "final": 3.14,
-        "initial": 20.99,
-        "discount": 85
-      },
-      "1462810": {
-        "final": 3.99,
-        "initial": 39.99,
-        "discount": 90
+      "1466230": {
+        "final": 3.35,
+        "initial": 16.75,
+        "discount": 80
       },
       "1517180": {
         "final": 12.99,
@@ -1311,11 +1281,6 @@
       "1525660": {
         "final": 12.39,
         "initial": 12.39,
-        "discount": 0
-      },
-      "1553000": {
-        "final": 24.99,
-        "initial": 24.99,
         "discount": 0
       },
       "1620720": {
@@ -1338,9 +1303,9 @@
         "initial": 34.99,
         "discount": 90
       },
-      "1693980": {
-        "final": 49.99,
-        "initial": 49.99,
+      "1698220": {
+        "final": 16.75,
+        "initial": 16.75,
         "discount": 0
       },
       "1701520": {
@@ -1348,15 +1313,40 @@
         "initial": 20.99,
         "discount": 0
       },
+      "1794680": {
+        "final": 2.99,
+        "initial": 3.99,
+        "discount": 25
+      },
       "1815570": {
         "final": 1.67,
         "initial": 16.75,
         "discount": 90
       },
-      "1967260": {
-        "final": 19.57,
-        "initial": 19.57,
+      "1969080": {
+        "final": 0.73,
+        "initial": 2.45,
+        "discount": 70
+      },
+      "1975440": {
+        "final": 24.99,
+        "initial": 24.99,
         "discount": 0
+      },
+      "2070550": {
+        "final": 1.32,
+        "initial": 3.3,
+        "discount": 60
+      },
+      "2179170": {
+        "final": 2.49,
+        "initial": 4.99,
+        "discount": 50
+      },
+      "2207440": {
+        "final": 7.67,
+        "initial": 12.79,
+        "discount": 40
       },
       "2208920": {
         "final": 4.99,
@@ -1373,14 +1363,29 @@
         "initial": 34.99,
         "discount": 0
       },
-      "2479810": {
-        "final": 34.99,
-        "initial": 34.99,
+      "2379780": {
+        "final": 12.79,
+        "initial": 12.79,
         "discount": 0
       },
       "2610650": {
         "final": 16.99,
         "initial": 16.99,
+        "discount": 0
+      },
+      "2933200": {
+        "final": 5.94,
+        "initial": 8.49,
+        "discount": 30
+      },
+      "3097300": {
+        "final": 6.69,
+        "initial": 6.69,
+        "discount": 0
+      },
+      "4019220": {
+        "final": 13.6,
+        "initial": 13.6,
         "discount": 0
       }
     },
@@ -1395,22 +1400,17 @@
         "initial": 19.99,
         "discount": 80
       },
-      "7830": {
-        "final": 0.74,
-        "initial": 4.99,
-        "discount": 85
-      },
       "8850": {
         "final": 1.99,
         "initial": 19.99,
         "discount": 90
       },
-      "11200": {
-        "final": 9.99,
-        "initial": 9.99,
-        "discount": 0
+      "8870": {
+        "final": 7,
+        "initial": 19.99,
+        "discount": 65
       },
-      "13530": {
+      "11200": {
         "final": 9.99,
         "initial": 9.99,
         "discount": 0
@@ -1430,25 +1430,10 @@
         "initial": 9.99,
         "discount": 0
       },
-      "15210": {
+      "32370": {
         "final": 9.99,
         "initial": 9.99,
         "discount": 0
-      },
-      "20920": {
-        "final": 19.99,
-        "initial": 19.99,
-        "discount": 0
-      },
-      "48190": {
-        "final": 4.99,
-        "initial": 19.99,
-        "discount": 75
-      },
-      "91200": {
-        "final": 1.59,
-        "initial": 9.99,
-        "discount": 84
       },
       "220240": {
         "final": 19.99,
@@ -1465,7 +1450,7 @@
         "initial": 14.99,
         "discount": 90
       },
-      "242640": {
+      "238010": {
         "final": 19.99,
         "initial": 19.99,
         "discount": 0
@@ -1475,9 +1460,14 @@
         "initial": 14.99,
         "discount": 90
       },
-      "276810": {
-        "final": 19.99,
-        "initial": 19.99,
+      "251430": {
+        "final": 1.49,
+        "initial": 14.99,
+        "discount": 90
+      },
+      "261640": {
+        "final": 39.99,
+        "initial": 39.99,
         "discount": 0
       },
       "282070": {
@@ -1490,39 +1480,9 @@
         "initial": 19.99,
         "discount": 0
       },
-      "292030": {
-        "final": 49.99,
-        "initial": 49.99,
-        "discount": 0
-      },
-      "294750": {
-        "final": 0.99,
-        "initial": 9.99,
-        "discount": 90
-      },
-      "297060": {
-        "final": 9.99,
-        "initial": 9.99,
-        "discount": 0
-      },
       "315210": {
         "final": 69.99,
         "initial": 69.99,
-        "discount": 0
-      },
-      "320300": {
-        "final": 1.19,
-        "initial": 19.99,
-        "discount": 94
-      },
-      "322190": {
-        "final": 14.99,
-        "initial": 14.99,
-        "discount": 0
-      },
-      "323190": {
-        "final": 29.99,
-        "initial": 29.99,
         "discount": 0
       },
       "323580": {
@@ -1530,30 +1490,20 @@
         "initial": 14.99,
         "discount": 0
       },
-      "330020": {
-        "final": 3.29,
-        "initial": 21.99,
-        "discount": 85
+      "330820": {
+        "final": 9.99,
+        "initial": 9.99,
+        "discount": 0
       },
       "332250": {
         "final": 12.99,
         "initial": 12.99,
         "discount": 0
       },
-      "367450": {
-        "final": 0.99,
-        "initial": 9.99,
-        "discount": 90
-      },
-      "368080": {
-        "final": 14.99,
-        "initial": 14.99,
-        "discount": 0
-      },
-      "376300": {
-        "final": 2.99,
+      "337000": {
+        "final": 29.99,
         "initial": 29.99,
-        "discount": 90
+        "discount": 0
       },
       "390720": {
         "final": 14.99,
@@ -1570,9 +1520,24 @@
         "initial": 39.99,
         "discount": 0
       },
+      "420530": {
+        "final": 3.99,
+        "initial": 9.99,
+        "discount": 60
+      },
+      "433340": {
+        "final": 19.99,
+        "initial": 19.99,
+        "discount": 0
+      },
       "446840": {
         "final": 14.99,
         "initial": 14.99,
+        "discount": 0
+      },
+      "475550": {
+        "final": 13.99,
+        "initial": 13.99,
         "discount": 0
       },
       "493540": {
@@ -1580,29 +1545,14 @@
         "initial": 19.99,
         "discount": 0
       },
-      "530950": {
-        "final": 1.19,
-        "initial": 11.99,
-        "discount": 90
-      },
-      "571310": {
+      "508440": {
         "final": 19.99,
         "initial": 19.99,
         "discount": 0
       },
-      "582160": {
-        "final": 8.99,
-        "initial": 59.99,
-        "discount": 85
-      },
-      "585450": {
-        "final": 29.99,
-        "initial": 29.99,
-        "discount": 0
-      },
-      "619700": {
-        "final": 9.99,
-        "initial": 9.99,
+      "571310": {
+        "final": 19.99,
+        "initial": 19.99,
         "discount": 0
       },
       "627270": {
@@ -1625,14 +1575,9 @@
         "initial": 29.99,
         "discount": 0
       },
-      "694280": {
-        "final": 49.99,
-        "initial": 49.99,
-        "discount": 0
-      },
-      "699170": {
-        "final": 2.99,
-        "initial": 29.99,
+      "761620": {
+        "final": 1.79,
+        "initial": 17.99,
         "discount": 90
       },
       "774241": {
@@ -1655,19 +1600,14 @@
         "initial": 12.99,
         "discount": 0
       },
-      "814360": {
-        "final": 2.99,
-        "initial": 14.99,
-        "discount": 80
-      },
       "829280": {
         "final": 9.99,
         "initial": 9.99,
         "discount": 0
       },
-      "838110": {
-        "final": 17.99,
-        "initial": 17.99,
+      "858940": {
+        "final": 19.99,
+        "initial": 19.99,
         "discount": 0
       },
       "874260": {
@@ -1675,34 +1615,39 @@
         "initial": 24.99,
         "discount": 0
       },
-      "966670": {
-        "final": 15.99,
-        "initial": 15.99,
-        "discount": 0
+      "940680": {
+        "final": 1.49,
+        "initial": 14.99,
+        "discount": 90
       },
-      "976310": {
-        "final": 49.99,
-        "initial": 49.99,
-        "discount": 0
-      },
-      "990080": {
-        "final": 59.99,
-        "initial": 59.99,
-        "discount": 0
-      },
-      "1004750": {
-        "final": 29.99,
-        "initial": 29.99,
-        "discount": 0
+      "1045720": {
+        "final": 1.49,
+        "initial": 14.99,
+        "discount": 90
       },
       "1051410": {
         "final": 14.99,
         "initial": 14.99,
         "discount": 0
       },
+      "1055540": {
+        "final": 7.99,
+        "initial": 7.99,
+        "discount": 0
+      },
       "1057800": {
         "final": 7.99,
         "initial": 7.99,
+        "discount": 0
+      },
+      "1067540": {
+        "final": 19.99,
+        "initial": 19.99,
+        "discount": 0
+      },
+      "1071870": {
+        "final": 14.99,
+        "initial": 14.99,
         "discount": 0
       },
       "1076200": {
@@ -1715,20 +1660,40 @@
         "initial": 24.99,
         "discount": 0
       },
-      "1122340": {
-        "final": 2.99,
-        "initial": 29.99,
-        "discount": 90
-      },
-      "1175460": {
-        "final": 16.99,
-        "initial": 16.99,
+      "1108590": {
+        "final": 19.99,
+        "initial": 19.99,
         "discount": 0
+      },
+      "1141120": {
+        "final": 1.49,
+        "initial": 14.99,
+        "discount": 90
       },
       "1267540": {
         "final": 2.99,
         "initial": 29.99,
         "discount": 90
+      },
+      "1283410": {
+        "final": 24.99,
+        "initial": 24.99,
+        "discount": 0
+      },
+      "1293910": {
+        "final": 14.99,
+        "initial": 14.99,
+        "discount": 0
+      },
+      "1301950": {
+        "final": 7.99,
+        "initial": 7.99,
+        "discount": 0
+      },
+      "1307580": {
+        "final": 19.99,
+        "initial": 19.99,
+        "discount": 0
       },
       "1318970": {
         "final": 9.99,
@@ -1738,6 +1703,16 @@
       "1328840": {
         "final": 19.99,
         "initial": 19.99,
+        "discount": 0
+      },
+      "1336120": {
+        "final": 9.99,
+        "initial": 9.99,
+        "discount": 0
+      },
+      "1338770": {
+        "final": 39.99,
+        "initial": 39.99,
         "discount": 0
       },
       "1342620": {
@@ -1755,15 +1730,10 @@
         "initial": 15.99,
         "discount": 0
       },
-      "1371690": {
-        "final": 3.74,
-        "initial": 24.99,
-        "discount": 85
-      },
-      "1462810": {
-        "final": 4.99,
-        "initial": 49.99,
-        "discount": 90
+      "1466230": {
+        "final": 3.99,
+        "initial": 19.99,
+        "discount": 80
       },
       "1517180": {
         "final": 14.99,
@@ -1773,11 +1743,6 @@
       "1525660": {
         "final": 14.99,
         "initial": 14.99,
-        "discount": 0
-      },
-      "1553000": {
-        "final": 29.99,
-        "initial": 29.99,
         "discount": 0
       },
       "1620720": {
@@ -1800,9 +1765,9 @@
         "initial": 39.99,
         "discount": 90
       },
-      "1693980": {
-        "final": 59.99,
-        "initial": 59.99,
+      "1698220": {
+        "final": 19.99,
+        "initial": 19.99,
         "discount": 0
       },
       "1701520": {
@@ -1810,15 +1775,40 @@
         "initial": 24.99,
         "discount": 0
       },
+      "1794680": {
+        "final": 3.74,
+        "initial": 4.99,
+        "discount": 25
+      },
       "1815570": {
         "final": 1.99,
         "initial": 19.99,
         "discount": 90
       },
-      "1967260": {
-        "final": 24.99,
-        "initial": 24.99,
+      "1969080": {
+        "final": 0.89,
+        "initial": 2.99,
+        "discount": 70
+      },
+      "1975440": {
+        "final": 29.99,
+        "initial": 29.99,
         "discount": 0
+      },
+      "2070550": {
+        "final": 1.59,
+        "initial": 3.99,
+        "discount": 60
+      },
+      "2179170": {
+        "final": 2.99,
+        "initial": 5.99,
+        "discount": 50
+      },
+      "2207440": {
+        "final": 8.99,
+        "initial": 14.99,
+        "discount": 40
       },
       "2208920": {
         "final": 5.99,
@@ -1835,14 +1825,29 @@
         "initial": 39.99,
         "discount": 0
       },
-      "2479810": {
-        "final": 39.99,
-        "initial": 39.99,
+      "2379780": {
+        "final": 14.99,
+        "initial": 14.99,
         "discount": 0
       },
       "2610650": {
         "final": 19.99,
         "initial": 19.99,
+        "discount": 0
+      },
+      "2933200": {
+        "final": 6.99,
+        "initial": 9.99,
+        "discount": 30
+      },
+      "3097300": {
+        "final": 7.99,
+        "initial": 7.99,
+        "discount": 0
+      },
+      "4019220": {
+        "final": 14.99,
+        "initial": 14.99,
         "discount": 0
       }
     }

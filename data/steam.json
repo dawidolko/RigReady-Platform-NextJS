@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-15T14:12:36.468Z",
+  "updatedAt": "2026-12-16T08:44:45.079Z",
   "apps": {
     "2500": {
       "appId": "2500",
@@ -965,6 +965,39 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T03:24:05.991Z"
+    },
+    "32370": {
+      "appId": "32370",
+      "name": "STAR WARS™ Knights of the Old Republic™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Sep 5, 2009",
+      "releaseIso": "2009-09-05",
+      "developers": [
+        "BioWare",
+        "Aspyr (Mac)"
+      ],
+      "shortDescription": "It is four thousand years before the Galactic Empire and hundreds of Jedi Knights have fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force on your quest to save the Republic? Or will you fall to the lure of the dark side?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP and Windows Vista",
+        "processor": "Intel Pentium 3 1Ghz or AMD Athlon 1GHz",
+        "memory": "256 RAM",
+        "graphics": "32 MB with Hardware T&L",
+        "directx": "Directx 9.0b or better",
+        "storage": "3.5 GB"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-16T08:43:30.919Z"
     },
     "33230": {
       "appId": "33230",
@@ -2902,6 +2935,48 @@
         "notes": "Requires Windows Media Player, Internet Explorer"
       },
       "fetchedAt": "2026-12-11T15:26:16.367Z"
+    },
+    "261640": {
+      "appId": "261640",
+      "name": "Borderlands: The Pre-Sequel",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261640/header.jpg?t=1795638477",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Oct 13, 2014",
+      "releaseIso": "2014-10-13",
+      "developers": [
+        "2K Australia",
+        "Gearbox Software",
+        "Aspyr (Linux)"
+      ],
+      "shortDescription": "Launch into the Borderlands universe and shoot ‘n’ loot your way through a brand new adventure that rockets you onto Pandora’s moon in Borderlands: The Pre-Sequel!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP SP3",
+        "processor": "2.4 GHz Dual Core Processor",
+        "memory": "2048 MB RAM",
+        "graphics": "NVIDIA GeForce 8500 / ATI Radeon HD 2600",
+        "directx": "Version 9.0",
+        "storage": "13 GB available space",
+        "notes": "Other Requirements & Supports: Initial installation requires one time internet connection for Steam authentication; software installations required (included with the game) include Steam Client, directX 9, Microsoft .NET 4 Framework, Visual C++ Redistributable 2005, Visual C++ Redistributable 2008, Visual C++ Redistributable 2010, and AMD CPU Drivers (XP Only/AMD Only). Windows Imaging Component (Windows XP 64-Bit only)"
+      },
+      "recommended": {
+        "os": "Windows XP SP3/Vista/Win 7/Win 8",
+        "processor": "2.3 GHz Quad Core processor",
+        "memory": "2048 MB RAM",
+        "graphics": "NVIDIA GeForce GTX 560 / ATI Radeon HD 5850",
+        "directx": "Version 10",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-16T08:43:27.479Z"
     },
     "262060": {
       "appId": "262060",
@@ -5015,6 +5090,39 @@
       },
       "fetchedAt": "2026-12-10T03:24:40.743Z"
     },
+    "420530": {
+      "appId": "420530",
+      "name": "OneShot",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg?t=1785326211",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Dec 8, 2016",
+      "releaseIso": "2016-12-08",
+      "developers": [
+        "Future Cat LLC"
+      ],
+      "shortDescription": "OneShot is a surreal top down Puzzle/Adventure game with unique gameplay capabilities. You are to guide a child through a mysterious world on a mission to restore its long-dead sun. The world knows you exist.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows Vista or later",
+        "memory": "4 GB RAM",
+        "graphics": "OpenGL 2.1 compatible"
+      },
+      "recommended": {
+        "memory": "4 GB RAM"
+      },
+      "fetchedAt": "2026-12-16T08:44:43.477Z"
+    },
     "421050": {
       "appId": "421050",
       "name": "Deponia Doomsday",
@@ -5125,7 +5233,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:01.262Z"
+      "fetchedAt": "2026-12-16T08:44:40.038Z"
     },
     "446840": {
       "appId": "446840",
@@ -5506,7 +5614,7 @@
         "storage": "6 GB available space",
         "notes": "Only runs on 64 bit systems"
       },
-      "fetchedAt": "2026-12-02T17:04:57.493Z"
+      "fetchedAt": "2026-12-16T08:44:36.594Z"
     },
     "517780": {
       "appId": "517780",
@@ -6937,7 +7045,7 @@
         "directx": "Version 11",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-08T02:20:00.559Z"
+      "fetchedAt": "2026-12-16T08:43:20.576Z"
     },
     "774241": {
       "appId": "774241",
@@ -7656,7 +7764,7 @@
         "directx": "Version 9.0",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:04:35.172Z"
+      "fetchedAt": "2026-12-16T08:44:19.271Z"
     },
     "870780": {
       "appId": "870780",
@@ -8923,7 +9031,7 @@
     "1055540": {
       "appId": "1055540",
       "name": "A Short Hike",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg?t=1777758958",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg?t=1797389488",
       "genres": [
         "Adventure",
         "Indie"
@@ -8950,7 +9058,7 @@
         "storage": "400 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:09.176Z"
+      "fetchedAt": "2026-12-16T08:43:58.506Z"
     },
     "1057800": {
       "appId": "1057800",
@@ -9070,7 +9178,7 @@
         "storage": "8 GB available space",
         "notes": "Controller recommended"
       },
-      "fetchedAt": "2026-12-08T02:19:26.907Z"
+      "fetchedAt": "2026-12-16T08:43:24.029Z"
     },
     "1076200": {
       "appId": "1076200",
@@ -9785,7 +9893,7 @@
         "storage": "6 GB available space",
         "notes": "x64, .Net 3.5"
       },
-      "fetchedAt": "2026-12-03T13:06:49.593Z"
+      "fetchedAt": "2026-12-16T08:43:41.322Z"
     },
     "1145360": {
       "appId": "1145360",
@@ -10681,7 +10789,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-08T02:19:47.231Z"
+      "fetchedAt": "2026-12-16T08:43:37.862Z"
     },
     "1307580": {
       "appId": "1307580",
@@ -10710,7 +10818,7 @@
         "os": "Windows 7 or later"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:16.528Z"
+      "fetchedAt": "2026-12-16T08:44:05.459Z"
     },
     "1309620": {
       "appId": "1309620",
@@ -10899,6 +11007,35 @@
       },
       "fetchedAt": "2026-12-15T14:12:04.158Z"
     },
+    "1336120": {
+      "appId": "1336120",
+      "name": "Bridge Constructor: The Walking Dead",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336120/header.jpg?t=1717675056",
+      "genres": [
+        "Simulation"
+      ],
+      "releaseDate": "Nov 19, 2020",
+      "releaseIso": "2020-11-19",
+      "developers": [
+        "ClockStone"
+      ],
+      "shortDescription": "Bridge Constructor: The Walking Dead combines the legendary and challenging puzzle gameplay of Bridge Constructor with the post-apocalyptic zombie universe of AMC’s The Walking Dead.",
+      "pl": {
+        "genres": [
+          "Symulacje"
+        ],
+        "shortDescription": "Przygotuj się na niezwykły mashup! Bridge Constructor: The Walking Dead to połączenie legendarnej i pełnej wyzwań łamigłówki Bridge Constructor z postapokaliptycznym uniwersum szwendaczy przedstawionym w serialu The Walking Dead od AMC."
+      },
+      "minimum": {
+        "os": "Windows 8, 10",
+        "processor": "3 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "DirectX10 compatible",
+        "storage": "400 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-16T08:43:34.424Z"
+    },
     "1336490": {
       "appId": "1336490",
       "name": "Against the Storm",
@@ -10937,6 +11074,43 @@
         "storage": "5 GB available space"
       },
       "fetchedAt": "2026-12-11T15:26:19.846Z"
+    },
+    "1338770": {
+      "appId": "1338770",
+      "name": "Sniper Ghost Warrior Contracts 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338770/header.jpg?t=1747413239",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Jun 4, 2021",
+      "releaseIso": "2021-06-04",
+      "developers": [
+        "CI Games"
+      ],
+      "shortDescription": "SGW Contracts 2 is a modern warfare shooter set in the Middle East. Play as Raven, Contract Sniper Assassin, as you take out a series of targets across a dramatic single-player campaign. With extreme-range shots exceeding 1000m, gear up for the most challenging entry to the series yet.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "SGW Contracts 2 to strzelanka osadzona na Bliskim Wschodzie. Zostań Ravenem, snajperem-zabójcą i likwiduj liczne cele w kampanii dla jednego gracza. Czekają cię strzały na ekstremalne dystanse przekraczające 1000m, przygotuj sprzęt i zakosztuj najbardziej ekscytującej części serii."
+      },
+      "minimum": {
+        "os": "Operating system: Windows 8.1 / 10 (64-bit)",
+        "processor": "Intel Core i5 7600 / AMD Ryzen 5 1600",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia Geforce 970 / Radeon RX 580",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "recommended": {
+        "os": "Operating system: Windows 8.1 / 10 (64-bit)",
+        "processor": "Intel Core i7 7700 / AMD Ryzen 7 1700",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1070 or AMD Radeon 5600 XT",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-16T08:43:48.179Z"
     },
     "1342620": {
       "appId": "1342620",
@@ -12512,6 +12686,47 @@
       },
       "fetchedAt": "2026-12-10T23:07:50.848Z"
     },
+    "1698220": {
+      "appId": "1698220",
+      "name": "Teslagrad 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1698220/header.jpg?t=1725488586",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Apr 19, 2023",
+      "releaseIso": "2023-04-19",
+      "developers": [
+        "Rain Games"
+      ],
+      "shortDescription": "Lumina, a young Teslamancer, finds herself stranded after her airship crash lands in Wyrmheim, a remote and treacherous land to the North. Embark on a dangerous adventure, exploring a gigantic, abandoned tower looming over a fjordside valley, on a quest to get Lumina home and back to her family.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "WINDOWS 7, 8, 8.1, 10 (64-BIT Required)",
+        "processor": "AMD FX-4350 / Intel Core i3-3210",
+        "memory": "4 GB RAM",
+        "graphics": "AMD Radeon R7 260X (2GB VRAM) / NVIDIA GeForce GTX 750(2GB VRAM)",
+        "storage": "2 GB available space",
+        "notes": "30+ FPS @ 1280x720 and graphics pre-set \"LOW (minimum quality)\""
+      },
+      "recommended": {
+        "os": "WINDOWS 7, 8, 8.1, 10 (64-BIT Required)",
+        "processor": "AMD Ryzen 5 1700 / Intel Core i7-4770S",
+        "memory": "6 GB RAM",
+        "graphics": "Radeon RX 470(4GB VRAM) / NVIDIA GeForce GTX 1060 6 GB VRAM",
+        "storage": "2 GB available space",
+        "notes": "Expected Framerate: 60 FPS @ 1920x1080 - You may be aiming for Very High (highest quality), but you may end up with Standard (standard quality). - The GPU specification may be raised in the special note as 4K is not capable of 60FPS with this setup."
+      },
+      "fetchedAt": "2026-12-16T08:43:44.747Z"
+    },
     "1701520": {
       "appId": "1701520",
       "name": "Afterimage",
@@ -12664,7 +12879,7 @@
         "storage": "2500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:50.049Z"
+      "fetchedAt": "2026-12-16T08:44:29.761Z"
     },
     "1796220": {
       "appId": "1796220",
@@ -13072,6 +13287,35 @@
       },
       "fetchedAt": "2026-12-11T15:25:48.316Z"
     },
+    "1969080": {
+      "appId": "1969080",
+      "name": "A Building Full of Cats",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969080/header.jpg?t=1786300731",
+      "genres": [
+        "Casual"
+      ],
+      "releaseDate": "Jul 7, 2022",
+      "releaseIso": "2022-07-07",
+      "developers": [
+        "Devcats"
+      ],
+      "shortDescription": "A Building Full of Cats is a hidden object game where you need to pet all the cats in the building. Don't leave any cats behind!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne"
+        ],
+        "shortDescription": "A Building Full of Cats to gra typu hidden object, w której musisz pogłaskać wszystkie koty znajdujące się w budynku. Nie zostawiaj żadnego kota za sobą!"
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Requires a 64-bit processor and operating system",
+        "memory": "1 GB RAM",
+        "graphics": "512 MB display memory",
+        "storage": "100 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-16T08:44:12.344Z"
+    },
     "1969440": {
       "appId": "1969440",
       "name": "Sunday Gold",
@@ -13148,7 +13392,7 @@
         "directx": "Version 12",
         "storage": "10 GB available space"
       },
-      "fetchedAt": "2026-12-03T13:06:59.721Z"
+      "fetchedAt": "2026-12-16T08:43:51.600Z"
     },
     "2050650": {
       "appId": "2050650",
@@ -13226,6 +13470,43 @@
       },
       "fetchedAt": "2026-12-08T18:48:22.507Z"
     },
+    "2070550": {
+      "appId": "2070550",
+      "name": "A Castle Full of Cats",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070550/header.jpg?t=1764106481",
+      "genres": [
+        "Adventure",
+        "Casual"
+      ],
+      "releaseDate": "Nov 9, 2022",
+      "releaseIso": "2022-11-09",
+      "developers": [
+        "Devcats"
+      ],
+      "shortDescription": "A Castle Full of Cats is a catvania hidden object game where you need to find all the cursed cats in the castle. Save each and every cat and unleash the power of love! ♡",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne"
+        ],
+        "shortDescription": "A Castle Full of Cats to gra typu ukryte obiekty catvania, w której musisz znaleźć wszystkie przeklęte koty w zamku. Uratuj każdego kota i uwolnij moc miłości! ♥"
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Requires a 64-bit processor and operating system",
+        "memory": "4 GB RAM",
+        "graphics": "Any with OpenGL 3.3 Support or better, Intel HD Graphics 4000 or better",
+        "storage": "300 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7",
+        "processor": "processor and operating system, 2.2Ghz quad-core or more",
+        "memory": "8 GB RAM",
+        "graphics": "GTX 1050 or equivalent",
+        "storage": "300 MB available space"
+      },
+      "fetchedAt": "2026-12-16T08:44:08.910Z"
+    },
     "2103680": {
       "appId": "2103680",
       "name": "Mediterranea Inferno",
@@ -13299,6 +13580,37 @@
       },
       "fetchedAt": "2026-12-02T17:03:39.546Z"
     },
+    "2179170": {
+      "appId": "2179170",
+      "name": "A Tower Full of Cats",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179170/header.jpg?t=1764106676",
+      "genres": [
+        "Adventure",
+        "Casual"
+      ],
+      "releaseDate": "May 20, 2024",
+      "releaseIso": "2024-05-20",
+      "developers": [
+        "Devcats"
+      ],
+      "shortDescription": "A Tower Full of Cats is a hidden object game where you need to gather cats through the whole history of catkind... and beyond!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne"
+        ],
+        "shortDescription": "Wieża pełna kotów to gra typu hidden object, w której musisz głaskać kotki podążając przez całą historię ludzkości... i nie tylko!"
+      },
+      "minimum": {
+        "os": "Windows 10 or superior",
+        "processor": "Requires a 64-bit processor and operating system",
+        "memory": "1 GB RAM",
+        "graphics": "512 MB display memory",
+        "storage": "800 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-16T08:44:15.819Z"
+    },
     "2187290": {
       "appId": "2187290",
       "name": "Wall World",
@@ -13333,6 +13645,37 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-09T11:43:30.530Z"
+    },
+    "2207440": {
+      "appId": "2207440",
+      "name": "LOK Digital",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207440/7dda1309b4cb876ce577a4c3693bb9f7cb1eda50/header.jpg?t=1791415251",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Dec 11, 2024",
+      "releaseIso": "2024-12-11",
+      "developers": [
+        "Letibus Design",
+        "Icedrop Games"
+      ],
+      "shortDescription": "Learn a cryptic language of world-changing words and master their mind-bending effects. Embark on your charming puzzle-solving journey to help the LOK creatures thrive.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 (64-bit Version)",
+        "processor": "x86, x64 architecture with SSE2 instruction set support.",
+        "memory": "2 GB RAM",
+        "storage": "3 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-16T08:44:26.270Z"
     },
     "2208920": {
       "appId": "2208920",
@@ -13537,7 +13880,7 @@
         "storage": "150 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:53.756Z"
+      "fetchedAt": "2026-12-16T08:44:33.182Z"
     },
     "2393760": {
       "appId": "2393760",
@@ -13849,7 +14192,7 @@
     "2933200": {
       "appId": "2933200",
       "name": "Tukoni: Forest Keepers",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933200/1e43bf56149cb967bc1f33b61ca3410aa1a62fec/header.jpg?t=1794730043",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933200/1e43bf56149cb967bc1f33b61ca3410aa1a62fec/header.jpg?t=1797003004",
       "genres": [
         "Adventure",
         "Casual",
@@ -13885,7 +14228,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:04:38.888Z"
+      "fetchedAt": "2026-12-16T08:44:22.797Z"
     },
     "3084280": {
       "appId": "3084280",
@@ -13922,7 +14265,7 @@
     "3097300": {
       "appId": "3097300",
       "name": "Creature Kitchen",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/6017a90ffb283f5ce167026d307420dc09b363ea/header.jpg?t=1795230365",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/6017a90ffb283f5ce167026d307420dc09b363ea/header.jpg?t=1796794406",
       "genres": [
         "Casual",
         "Indie",
@@ -13956,7 +14299,7 @@
         "graphics": "Nvidia GTX 1060",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:04:12.869Z"
+      "fetchedAt": "2026-12-16T08:44:01.973Z"
     },
     "3373660": {
       "appId": "3373660",
@@ -14165,7 +14508,7 @@
     "4019220": {
       "appId": "4019220",
       "name": "Dressmaker",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1794041965",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796732691",
       "genres": [
         "Casual",
         "Simulation"
@@ -14192,7 +14535,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:05.551Z"
+      "fetchedAt": "2026-12-16T08:43:55.056Z"
     },
     "4259360": {
       "appId": "4259360",
