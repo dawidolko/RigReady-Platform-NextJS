@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-16T08:44:45.079Z",
+  "updatedAt": "2026-12-16T21:15:30.695Z",
   "apps": {
     "2500": {
       "appId": "2500",
@@ -1037,6 +1037,37 @@
         "storage": "8 GB free space"
       },
       "fetchedAt": "2026-12-08T02:22:16.835Z"
+    },
+    "34810": {
+      "appId": "34810",
+      "name": "Project Freedom",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/34810/header.jpg?t=1587034175",
+      "genres": [
+        "Action",
+        "Simulation"
+      ],
+      "releaseDate": "Oct 14, 2009",
+      "releaseIso": "2009-10-14",
+      "developers": [
+        "City Interactive"
+      ],
+      "shortDescription": "Get your dream job with a company called Project Freedom. Become a space pilot and serve for the corporation. You're going to get all the excitement and adventure you've ever wanted. Perhaps even more... 21 missions in the campaign Outstanding 3D graphics and special effects Original storyline with unexpected turns and surprises A...",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 98/ME/2000/XP",
+        "processor": "Pentium III 700 MHz processor",
+        "memory": "256 MB RAM",
+        "graphics": "ATI Radeon 7500 or GeForce 2 with 32 MB RAM",
+        "directx": "DirectX 9.0"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-16T21:15:15.498Z"
     },
     "40800": {
       "appId": "40800",
@@ -7805,7 +7836,7 @@
         "storage": "42 GB available space",
         "notes": "Additional Features: Widescreen support 21:9 / Remappable controls / Uncapped frame-rate / G-Sync / Freesync support"
       },
-      "fetchedAt": "2026-12-04T13:29:36.865Z"
+      "fetchedAt": "2026-12-16T21:15:12.170Z"
     },
     "874260": {
       "appId": "874260",
@@ -8906,7 +8937,7 @@
         "storage": "35 GB available space",
         "notes": "Integrated Graphic Cards are not supported. Intel ARC series may not be supported yet."
       },
-      "fetchedAt": "2026-12-02T17:05:08.699Z"
+      "fetchedAt": "2026-12-16T21:15:22.321Z"
     },
     "1040420": {
       "appId": "1040420",
@@ -9305,7 +9336,7 @@
         "storage": "6 GB available space",
         "notes": "High Settings"
       },
-      "fetchedAt": "2026-12-08T02:20:13.989Z"
+      "fetchedAt": "2026-12-16T21:15:18.920Z"
     },
     "1082430": {
       "appId": "1082430",
@@ -11847,7 +11878,7 @@
         "graphics": "NVIDIA GeForce GTX 750 Ti, 2 GB | AMD Radeon HD 7850, 2 GB",
         "storage": "6 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:05:19.897Z"
+      "fetchedAt": "2026-12-16T21:15:29.095Z"
     },
     "1536620": {
       "appId": "1536620",
@@ -13134,7 +13165,7 @@
     "1931770": {
       "appId": "1931770",
       "name": "Chants of Sennaar",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1774006124",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1797432275",
       "genres": [
         "Adventure",
         "Indie"
@@ -13168,7 +13199,7 @@
         "storage": "601 MB available space",
         "notes": "60 FPS average, 1920x1080 with High preset"
       },
-      "fetchedAt": "2026-12-02T17:05:16.168Z"
+      "fetchedAt": "2026-12-16T21:15:25.701Z"
     },
     "1939970": {
       "appId": "1939970",
