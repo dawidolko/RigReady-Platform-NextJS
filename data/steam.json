@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-17T06:10:29.181Z",
+  "updatedAt": "2026-12-17T13:29:52.731Z",
   "apps": {
     "2500": {
       "appId": "2500",
@@ -1689,7 +1689,7 @@
         "storage": "20 GB HD space",
         "notes": "Broadband Internet connection"
       },
-      "fetchedAt": "2026-12-02T17:02:03.438Z"
+      "fetchedAt": "2026-12-17T13:28:54.843Z"
     },
     "200710": {
       "appId": "200710",
@@ -2264,6 +2264,40 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T02:21:28.788Z"
+    },
+    "233450": {
+      "appId": "233450",
+      "name": "Prison Architect",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg?t=1759221867",
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 6, 2015",
+      "releaseIso": "2015-10-06",
+      "developers": [
+        "Introversion Software",
+        "Double Eleven"
+      ],
+      "shortDescription": "Only the world’s most ruthless Warden can contain the world’s most ruthless inmates. Design and develop your personalized penitentiary in Prison Architect.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Tylko wyjątkowo bezwzględny naczelnik zdoła poskromić najbezwzględniejszych więźniów świata. Zaprojektuj i rozwijaj własny zakład karny w grze Prison Architect."
+      },
+      "minimum": {
+        "os": "Windows 10 Home 64 Bit",
+        "processor": "Intel Core2 Duo 2.4Ghz or Higher / AMD 3Ghz or Higher",
+        "memory": "6 GB RAM",
+        "graphics": "Nvidia 8600 / Radeon equivalent (2009 era)",
+        "storage": "400 MB HD space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:28:44.294Z"
     },
     "234080": {
       "appId": "234080",
@@ -3901,6 +3935,39 @@
       },
       "fetchedAt": "2026-12-17T06:07:59.602Z"
     },
+    "319450": {
+      "appId": "319450",
+      "name": "Chariot",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319450/header.jpg?t=1616687689",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Nov 12, 2014",
+      "releaseIso": "2014-11-12",
+      "developers": [
+        "Frima Studio"
+      ],
+      "shortDescription": "Embark on a journey to give his majesty the ride of his afterlife. Guide a chariot containing the King's remains through underground caves using physics-based mechanics such as pushing, pulling, riding and swinging.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Rozpocznij przygodę, w trakcie której jego wysokość zakosztuje ekscytacji - nawet po śmierci. Poprowadź rydwan zawierający szczątki królewskie przez podziemne jaskinie i pchaj, ciągnij, ciągnąć, rozpędzaj i bujaj rydwanem."
+      },
+      "minimum": {
+        "os": "Windows Vista",
+        "processor": "Dual Core 2.5 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "ATI Radeon HD 4850 / NVIDIA GeForce GTX 260",
+        "directx": "Version 11",
+        "storage": "3 GB available space",
+        "notes": "Notice: We highly recommend playing Chariot with a controller."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:01.854Z"
+    },
     "320300": {
       "appId": "320300",
       "name": "Car Mechanic Simulator 2015",
@@ -4952,6 +5019,38 @@
         "storage": "40 GB available space"
       },
       "fetchedAt": "2026-12-17T06:08:47.389Z"
+    },
+    "410110": {
+      "appId": "410110",
+      "name": "12 is Better Than 6",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410110/header.jpg?t=1770219342",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Nov 20, 2015",
+      "releaseIso": "2015-11-20",
+      "developers": [
+        "Ink Stains Games"
+      ],
+      "shortDescription": "12 is Better Than 6 is a dynamic top-down shooter with stealth elements, presented in a Wild West theme. The story puts you in the shoes of escaped slave fleeing to the United States in 1873.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows Vista / Windows 7 / Windows 8.1",
+        "processor": "Intel Pentium 2.9 Ghz or equivalent",
+        "memory": "2048 MB RAM",
+        "graphics": "512 Mb DirectX 9 compatible video card with shader model 3.0 support",
+        "directx": "Version 9.0c",
+        "storage": "300 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:05.340Z"
     },
     "410710": {
       "appId": "410710",
@@ -6167,7 +6266,7 @@
         "storage": "700 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-03T13:05:20.416Z"
+      "fetchedAt": "2026-12-17T13:28:37.271Z"
     },
     "609320": {
       "appId": "609320",
@@ -6248,6 +6347,37 @@
         "notes": "It is recommended to install the game on an SSD to improve loading times"
       },
       "fetchedAt": "2026-12-02T17:02:58.751Z"
+    },
+    "611760": {
+      "appId": "611760",
+      "name": "Don't Escape: 4 Days to Survive",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/header.jpg?t=1726580887",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Mar 11, 2019",
+      "releaseIso": "2019-03-11",
+      "developers": [
+        "scriptwelder"
+      ],
+      "shortDescription": "Survive through four days at the end of the world in this post-apocalyptic point-and-click thriller where your choices could keep you alive... or not.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Przetrwaj ostatnie cztery dni przed końcem świata w post-apokaliptycznej grze point-and-click, gdzie twoje wybory mogą utrzymać cię przy życiu... lub sprowadzić bolesną śmierć."
+      },
+      "minimum": {
+        "os": "Windows XP SP2, Windows Vista, Windows 7, 8, 10",
+        "processor": "Dual Core 1.4 GHz",
+        "memory": "500 MB RAM",
+        "graphics": "supporting DX9 (shader model 3.0)",
+        "storage": "800 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:47.651Z"
     },
     "612880": {
       "appId": "612880",
@@ -6679,7 +6809,7 @@
         "graphics": "4GB AMD Radeon R9 380, 4GB NVIDIA GeForce GTX 960 or better",
         "storage": "11 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:23:55.549Z"
+      "fetchedAt": "2026-12-17T13:28:58.325Z"
     },
     "690640": {
       "appId": "690640",
@@ -8856,6 +8986,40 @@
       },
       "fetchedAt": "2026-12-11T15:26:12.890Z"
     },
+    "1018850": {
+      "appId": "1018850",
+      "name": "Smile For Me",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/header.jpg?t=1746734374",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "May 31, 2019",
+      "releaseIso": "2019-05-31",
+      "developers": [
+        "LimboLane"
+      ],
+      "shortDescription": "A heartbroken clown, wayward souls, and juicy mechanical lips. As “The Big Event\" draws near, help the troubled residents of the Habitat and de-mask the mysterious Doctor Habit... before it's too late.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 SP1+",
+        "processor": "SSE2 instruction set support",
+        "memory": "4 GB RAM",
+        "graphics": "Graphics card with DX10 (shader model 4.0) capabilities",
+        "directx": "Version 10",
+        "storage": "3 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:40.407Z"
+    },
     "1030840": {
       "appId": "1030840",
       "name": "Mafia: Definitive Edition",
@@ -10323,6 +10487,43 @@
       },
       "fetchedAt": "2026-12-17T06:09:59.953Z"
     },
+    "1205170": {
+      "appId": "1205170",
+      "name": "Super Magbot",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/header.jpg?t=1778535076",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jun 22, 2021",
+      "releaseIso": "2021-06-22",
+      "developers": [
+        "Astral Pixel"
+      ],
+      "shortDescription": "A precise 2D platformer with a twist. NO JUMPING. Master your magnetic powers to beat each level with speed and skill. Enjoy classic 16-bit gaming vibes, tackle challenging achievements and compete for global leaderboard supremacy along the way.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Wymagająca precyzji platformówka 2D z nietypową mechaniką. BEZ SKAKANIA. Korzystając z magnetycznych mocy, musisz szybko i umiejętnie pokonywać kolejne poziomy. Zmierz się z trudnymi wyzwaniami w klasycznej 16-bitowej stylistyce i rywalizuj o czołowe miejsca w globalnym rankingu."
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Core 2 Duo E6750 or AMD Athlon II X2 6400+",
+        "memory": "2 GB RAM",
+        "graphics": "NVIDIA GeForce GTS 450, 1 GB or AMD Radeon HD 5750, 1 GB"
+      },
+      "recommended": {
+        "os": "Windows 10 64 bit",
+        "processor": "Intel Core i5-650 orAMD Phenom II X4 965",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIAGeForce GTX 650, 1 GB or AMD Radeon HD 7750, 1 GB"
+      },
+      "fetchedAt": "2026-12-17T13:29:08.828Z"
+    },
     "1222700": {
       "appId": "1222700",
       "name": "A Way Out",
@@ -10623,7 +10824,7 @@
         "directx": "Version 12",
         "storage": "30 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:24:33.706Z"
+      "fetchedAt": "2026-12-17T13:28:47.797Z"
     },
     "1282100": {
       "appId": "1282100",
@@ -12033,6 +12234,36 @@
       },
       "fetchedAt": "2026-12-10T23:09:17.781Z"
     },
+    "1574270": {
+      "appId": "1574270",
+      "name": "Sucker for Love: First Date",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574270/header.jpg?t=1730135477",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Jan 20, 2022",
+      "releaseIso": "2022-01-20",
+      "developers": [
+        "Akabaka"
+      ],
+      "shortDescription": "Put the 'love' in 'Lovecraftian horror'! Perform terrifying rituals to win the affections of eldritch horrors and smooch 'em... at any cost!",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "memory": "4 GB RAM"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:23.131Z"
+    },
     "1577120": {
       "appId": "1577120",
       "name": "The Quarry",
@@ -12562,6 +12793,42 @@
       },
       "fetchedAt": "2026-12-17T06:10:13.711Z"
     },
+    "1647920": {
+      "appId": "1647920",
+      "name": "Valfaris: Mecha Therion",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647920/header.jpg?t=1738686981",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Nov 21, 2023",
+      "releaseIso": "2023-11-21",
+      "developers": [
+        "Steel Mantis"
+      ],
+      "shortDescription": "Therion returns as the hunt for Lord Vroll continues. Pilot an advanced machine of death and destruction in this explosive 2.5D side-scrolling shoot ‘em up, and sequel to the critically acclaimed Valfaris. Strap in and unleash mecha hell!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Therion powraca, by kontynuować polowanie na Lorda Vrolla. Wciel się w zaawansowane narzędzie śmierci i zniszczenia w tej wybuchowej strzelance platformowej 2,5D, będącej kontynuacją szeroko uznanej gry Valfaris. Zapnij pasy i rozpętaj mechaniczne piekło!"
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "2.4GHZ Quad Core Processor Or Higher",
+        "memory": "4 GB RAM",
+        "graphics": "GTX 970 or equivalent",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "2.4GHZ Quad Core Processor Or Higher",
+        "graphics": "NVIDIA 1070 or equivalent",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-17T13:29:12.427Z"
+    },
     "1649080": {
       "appId": "1649080",
       "name": "Two Point Campus",
@@ -13033,6 +13300,74 @@
       },
       "fetchedAt": "2026-12-11T15:25:37.524Z"
     },
+    "1717510": {
+      "appId": "1717510",
+      "name": "Time on Frog Island",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717510/header.jpg?t=1784224916",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 12, 2022",
+      "releaseIso": "2022-07-12",
+      "developers": [
+        "Half Past Yellow"
+      ],
+      "shortDescription": "Cast away on an island paradise complete with a cast of friendly frogs. Enjoy sandbox island life and explore at your own pace, solving sticky situations for your new friends and trading your way to fixing your ship!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Twój statek rozbił się na rajskiej wyspie pełnej przyjaznych żab. Korzystaj z wyspiarskiego życia i odkrywaj wyspę we własnym tempie, rozwiązując trudne sytuacje dla swoich nowych znajomych i handlując przedmiotami, aby naprawić swój statek!"
+      },
+      "minimum": {
+        "os": "Windows 10 or later",
+        "processor": "Intel Core i5",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970 / Equivalent",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 or later",
+        "processor": "Inter Core i7",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-17T13:28:51.317Z"
+    },
+    "1725640": {
+      "appId": "1725640",
+      "name": "Sudocats",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725640/header.jpg?t=1764106777",
+      "genres": [
+        "Casual"
+      ],
+      "releaseDate": "Mar 14, 2022",
+      "releaseIso": "2022-03-14",
+      "developers": [
+        "Devcats"
+      ],
+      "shortDescription": "Sudoku for cat people. Cats are wonderful creatures but you better not put them together without proper introduction. So, plan ahead to display them in the right order so they get along!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Requires a 64-bit processor and operating system",
+        "memory": "1 GB RAM",
+        "graphics": "512 MB display memory",
+        "storage": "150 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:43.857Z"
+    },
     "1726120": {
       "appId": "1726120",
       "name": "Cursed to Golf",
@@ -13112,6 +13447,47 @@
         "notes": "XBox and PS4 controllers natively supported"
       },
       "fetchedAt": "2026-12-17T06:09:15.117Z"
+    },
+    "1740300": {
+      "appId": "1740300",
+      "name": "Smushi Come Home",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740300/header.jpg?t=1788375443",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jun 10, 2023",
+      "releaseIso": "2023-06-10",
+      "developers": [
+        "SomeHumbleOnion"
+      ],
+      "shortDescription": "Play as a tiny lil' mushroom who's lost in the forest and can't find its way home. Explore unique areas freely at your own pace, chat with friendly inhabitants, and take on different adventures to get back home!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 (or later)",
+        "processor": "3.5 GHz processor",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 460 (1024 MB) or equivalent | Radeon HD 7770 (1024 MB",
+        "storage": "800 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 (or later)",
+        "processor": "3.5 GHz processor",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 460 (1024 MB) or equivalent | Radeon HD 7770 (1024 MB",
+        "storage": "800 MB available space"
+      },
+      "fetchedAt": "2026-12-17T13:29:33.440Z"
     },
     "1794680": {
       "appId": "1794680",
@@ -13774,6 +14150,39 @@
       },
       "fetchedAt": "2026-12-16T08:44:08.910Z"
     },
+    "2097570": {
+      "appId": "2097570",
+      "name": "StarVaders",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/header.jpg?t=1796927658",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 30, 2025",
+      "releaseIso": "2025-04-30",
+      "developers": [
+        "Pengonauts"
+      ],
+      "shortDescription": "Pilot a powerful mech to fight off the alien invasion in this ULTIMATE fusion of deckbuilding and grid-based tactics. Discover game-breaking combos, rewind time to alter your fate, and protect the future of humanity in this endlessly replayable roguelike.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP, Vista, 7, 8/8.1, 10, 11",
+        "processor": "2.0 Ghz",
+        "memory": "4 GB RAM",
+        "graphics": "4GB Video Memory",
+        "storage": "3 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:19.488Z"
+    },
     "2103680": {
       "appId": "2103680",
       "name": "Mediterranea Inferno",
@@ -14343,6 +14752,45 @@
       },
       "fetchedAt": "2026-12-17T06:10:24.013Z"
     },
+    "2572040": {
+      "appId": "2572040",
+      "name": "Woodo",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572040/657ed2f573b4ea8f751eaac1725eea7cab596d8e/header_alt_assets_2.jpg?t=1797332119",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Sep 16, 2026",
+      "releaseIso": "2026-09-16",
+      "developers": [
+        "Tiny Monks Tales"
+      ],
+      "shortDescription": "Woodo feels like a 3D coloring book you can touch, a relaxing puzzle-tale told through handcrafted wooden dioramas. A toy for those who never forgot how to be a child.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Woodo jest jak trójwymiarowa kolorowanka, której można dotknąć. To relaksująca opowieść snuta za pomocą ręcznie wykonanych drewnianych dioram. Żadnej presji. Tylko przytulny świat, który pamięta, jak to jest być dzieckiem."
+      },
+      "minimum": {
+        "os": "Windows 10 (64bit)",
+        "processor": "AMD Ryzen 5 3400g / Intel Core i5-9400",
+        "memory": "4 GB RAM",
+        "graphics": "AMD Radeon RX 560 (4 GB) / NVIDIA GeForce GTX 1050 Ti (4 GB)",
+        "directx": "Version 11",
+        "storage": "2700 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 11 (64bit)",
+        "processor": "AMD Ryzen 5 5600X / Intel Core i5-12400F",
+        "memory": "8 GB RAM",
+        "graphics": "AMD Radeon RX 5600 XT / NVIDIA GeForce RTX 2060",
+        "directx": "Version 12",
+        "storage": "2700 MB available space"
+      },
+      "fetchedAt": "2026-12-17T13:29:36.971Z"
+    },
     "2610650": {
       "appId": "2610650",
       "name": "Don't Stop, Girlypop!",
@@ -14485,6 +14933,40 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T06:08:03.004Z"
+    },
+    "2869860": {
+      "appId": "2869860",
+      "name": "Monster Prom 4: Monster Con",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869860/1692e630c198bd5a8d6ea33366e374b11a46a28b/header.jpg?t=1766067469",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 24, 2025",
+      "releaseIso": "2025-04-24",
+      "developers": [
+        "Beautiful Glitch"
+      ],
+      "shortDescription": "Can you find love at the nerdiest convention ever? \"Monster Con\" goes back to the multiplayer dating sim formula: go through absurd and funny situations as you find love among six sexy monsters! Who will you romance? The mimic who cosplays? The idol clown? Or the eldritch cutie? (There's also Liam)",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 8 or higher",
+        "processor": "Anything from the last 5 years",
+        "memory": "8 GB RAM",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:30.014Z"
     },
     "2885870": {
       "appId": "2885870",
@@ -14807,6 +15289,41 @@
       "recommended": null,
       "fetchedAt": "2026-12-17T06:10:20.609Z"
     },
+    "3832490": {
+      "appId": "3832490",
+      "name": "Antivirus Survivors 2003 Professional",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3832490/415610bddeabc8f114271c451d73d5818585bd08/header_alt_assets_0.jpg?t=1797262564",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Sep 28, 2026",
+      "releaseIso": "2026-09-28",
+      "developers": [
+        "Shaun Hammond Business Solutions Limited"
+      ],
+      "shortDescription": "The family computer is infected again and it’s your job to fend off waves of viruses and adware foes with an arsenal of nostalgic Y2K-inspired weapons. Antivirus Survivors 2003 Professional is a survivor-like auto-shooter filled with nods to the days when computers were actually fun.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": "Fale wirusów i złowrogich programów znów zaatakowały rodzinny komputer, a teraz musisz je odeprzeć. Antivirus Survivors 2003 Professional jest grą przypominającą survival, typu auto-shooter, pełną nawiązań do czasów nostalgicznej ery Y2K, kiedy korzystanie z komputerów sprawiało prawdziwą frajdę."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "2.0 GHz",
+        "memory": "1 GB RAM",
+        "graphics": "512 MB VRAM",
+        "storage": "256 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:51.130Z"
+    },
     "3862670": {
       "appId": "3862670",
       "name": "Shelldiver",
@@ -14952,6 +15469,48 @@
       },
       "fetchedAt": "2026-12-17T06:10:17.153Z"
     },
+    "4160210": {
+      "appId": "4160210",
+      "name": "The Artisan of Glimmith",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160210/9ee76e41d658980856feaf5b4b9380866c428db5/header.jpg?t=1797281159",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Mar 17, 2026",
+      "releaseIso": "2026-03-17",
+      "developers": [
+        "Lunarch Studios"
+      ],
+      "shortDescription": "The Artisan of Glimmith is a cozy, relaxing puzzle game about coloring stained glass and restoring the artworks of a kingdom above the clouds. Explore a world of handcrafted puzzles designed with intent, where simple rules lead to delightful surprises.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "The Artisan of Glimmith to przytulna i relaksująca gra logiczna o barwieniu witraży i odnawianiu dzieł sztuki w królestwie ponad chmurami. Odkryj świat ręcznie tworzonych zagadek, zaprojektowanych z pasją, gdzie proste zasady prowadzą do zachwycających niespodzianek."
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i3-8100 or i5-6600, AMD Ryzen 3 1300X",
+        "memory": "4 GB RAM",
+        "graphics": "NVidia GTX 950, AMD Radeon RX 550, or a recent integrated GPU (e.g. Ryzen with Radeon Graphics)",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-9300, AMD Ryzen 3 3300X",
+        "memory": "4 GB RAM",
+        "graphics": "NVidia GTX 1660 or AMD Radeon RX 5500",
+        "directx": "Version 11",
+        "storage": "2 GB available space",
+        "notes": "4k video output requires a more powerful GPU"
+      },
+      "fetchedAt": "2026-12-17T13:29:26.586Z"
+    },
     "4259360": {
       "appId": "4259360",
       "name": "Milki Delivery",
@@ -14988,6 +15547,42 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:04:31.485Z"
+    },
+    "4348910": {
+      "appId": "4348910",
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/8e4007011f88fe325fc27b05f676420682c8c6fd/header_alt_assets_3.jpg?t=1797226482",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 28, 2026",
+      "releaseIso": "2026-10-28",
+      "developers": [
+        "Questing Goose Studio"
+      ],
+      "shortDescription": "Probably Stolen is a cyberpunk shopkeeping simulator set in a dystopian space station. Craft, trade, and smuggle goods of questionable origin, navigate faction loyalties, and decide how far you’re willing to go to stay afloat. Earn enough to buy out your shop before rising rent forces your hand.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Probably Stolen to cyberpunkowy symulator prowadzenia sklepu na dystopijnej stacji kosmicznej. Wytwarzaj, sprzedawaj i przemycaj towary wątpliwego pochodzenia, lawiruj między frakcjami i zdecyduj, jak daleko się posuniesz, by przetrwać. Wykup swój sklep, zanim rosnący czynsz puści cię z torbami."
+      },
+      "minimum": {
+        "os": "Win 10, x64",
+        "processor": "Intel Core i3 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GTX 650ti equivalent or higher",
+        "directx": "Version 10",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T13:29:15.901Z"
     },
     "4576490": {
       "appId": "4576490",
