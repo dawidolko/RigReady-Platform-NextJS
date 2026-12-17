@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-16T21:15:30.695Z",
+  "updatedAt": "2026-12-17T06:10:29.181Z",
   "apps": {
     "2500": {
       "appId": "2500",
@@ -272,8 +272,8 @@
     },
     "7670": {
       "appId": "7670",
-      "name": "BioShock™",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1730172622",
+      "name": "BioShock™ (2007)",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1796926728",
       "genres": [
         "Action",
         "RPG"
@@ -304,7 +304,7 @@
         "memory": "2GB",
         "graphics": "DX 9 - Direct X 9.0c compliant video card with 512 MB RAM and Pixel Shader 3.0 (NVIDIA GeForce 7900 GT or better), DX 10 - NVIDIA GeForce 8600 or better"
       },
-      "fetchedAt": "2026-12-10T03:22:00.402Z"
+      "fetchedAt": "2026-12-17T06:08:13.143Z"
     },
     "7830": {
       "appId": "7830",
@@ -407,7 +407,7 @@
     "8850": {
       "appId": "8850",
       "name": "BioShock® 2",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg?t=1730174099",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg?t=1796926904",
       "genres": [
         "Action"
       ],
@@ -440,27 +440,27 @@
         "graphics": "NVIDIA 8800GT 512MB graphics card or better, ATI Radeon HD4830 512MB graphics card or better",
         "notes": "Initial installation requires one-time internet connection; software installations required including Microsoft Visual C++2008 Runtime Libraries, Microsoft DirectX."
       },
-      "fetchedAt": "2026-12-10T03:22:03.928Z"
+      "fetchedAt": "2026-12-17T06:08:16.555Z"
     },
     "8870": {
       "appId": "8870",
-      "name": "BioShock Infinite",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/header.jpg?t=1728673518",
+      "name": "BioShock Infinite: Legacy Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/86c754c2289fec5c955df422bf67df7cbb40a398/header_alt_assets_0.jpg?t=1797276202",
       "genres": [
         "Action"
       ],
-      "releaseDate": "Mar 25, 2013",
-      "releaseIso": "2013-03-25",
+      "releaseDate": "Mar 26, 2013",
+      "releaseIso": "2013-03-26",
       "developers": [
         "Irrational Games",
         "Virtual Programming (Linux)"
       ],
-      "shortDescription": "Indebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia.",
+      "shortDescription": "Bear witness to the beauty and horror that holds the flying city of Columbia afloat in this thrilling first-person shooter, where your desperate rescue mission will reshape reality.",
       "pl": {
         "genres": [
           "Akcja"
         ],
-        "shortDescription": null
+        "shortDescription": "Doświadcz piękna i grozy, które utrzymują latające miasto Kolumbia w powietrzu, w tej ekscytującej strzelance pierwszoosobowej, w której Twoja desperacka misja ratunkowa zmieni oblicze rzeczywistości."
       },
       "minimum": {
         "os": "Windows Vista Service Pack 2 32-bit",
@@ -476,7 +476,7 @@
         "storage": "30 GB free",
         "graphics": "DirectX11 Compatible, AMD Radeon HD 6950 / NVIDIA GeForce GTX 560"
       },
-      "fetchedAt": "2026-12-10T03:24:37.230Z"
+      "fetchedAt": "2026-12-17T06:09:21.925Z"
     },
     "8930": {
       "appId": "8930",
@@ -2752,7 +2752,7 @@
         "storage": "2 GB HD space",
         "notes": "Microsoft Xbox 360 Controller or Direct Input compatible controller"
       },
-      "fetchedAt": "2026-12-10T03:22:24.541Z"
+      "fetchedAt": "2026-12-17T06:08:33.659Z"
     },
     "242640": {
       "appId": "242640",
@@ -3046,7 +3046,7 @@
         "storage": "2 GB available space",
         "notes": "1080p, 16:9 recommended"
       },
-      "fetchedAt": "2026-12-03T19:42:12.338Z"
+      "fetchedAt": "2026-12-17T06:09:18.534Z"
     },
     "269650": {
       "appId": "269650",
@@ -3167,7 +3167,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-08T02:19:30.370Z"
+      "fetchedAt": "2026-12-17T06:08:54.292Z"
     },
     "274310": {
       "appId": "274310",
@@ -3437,7 +3437,7 @@
     "289070": {
       "appId": "289070",
       "name": "Sid Meier’s Civilization® VI",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/45313f1ddb68c91c639ae4c9c6938e7dcf214b82/header.jpg?t=1797456354",
       "genres": [
         "Strategy"
       ],
@@ -3472,7 +3472,7 @@
         "directx": "Version 11",
         "storage": "23 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:00:26.224Z"
+      "fetchedAt": "2026-12-17T06:08:19.964Z"
     },
     "290300": {
       "appId": "290300",
@@ -3827,7 +3827,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-08T02:19:33.795Z"
+      "fetchedAt": "2026-12-17T06:09:04.710Z"
     },
     "312660": {
       "appId": "312660",
@@ -3899,7 +3899,7 @@
         "storage": "65 GB available space",
         "notes": "RAM: 16 GB (2x8); SSD Recommended"
       },
-      "fetchedAt": "2026-12-10T03:21:53.512Z"
+      "fetchedAt": "2026-12-17T06:07:59.602Z"
     },
     "320300": {
       "appId": "320300",
@@ -4199,7 +4199,7 @@
       "recommended": {
         "os": "Windows 7"
       },
-      "fetchedAt": "2026-12-10T03:23:24.010Z"
+      "fetchedAt": "2026-12-17T06:09:08.176Z"
     },
     "332250": {
       "appId": "332250",
@@ -4620,6 +4620,45 @@
       },
       "fetchedAt": "2026-12-14T14:33:16.266Z"
     },
+    "368260": {
+      "appId": "368260",
+      "name": "Marvel's Midnight Suns",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/d196b7c7f06339695d602b59f654893bddb11085/header.jpg?t=1797369142",
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Dec 1, 2022",
+      "releaseIso": "2022-12-01",
+      "developers": [
+        "Firaxis Games"
+      ],
+      "shortDescription": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": "WALCZ I PLANUJ JAK SUPERBOHATER, ABY OCZYŚCIĆ NAJMROCZNIEJSZE ZAKĄTKI UNIWERSUM MARVELA. Graj jako Hunter, legendarny zabójca demonów, który musi poprowadzić drużynę superbohaterów i wojowników o nadprzyrodzonych mocach, stawiających czoła apokaliptycznym zagrożeniom."
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "AMD Ryzen 3-2200G / Intel Core i5-4430",
+        "memory": "8 GB RAM",
+        "graphics": "AMD RX 470 / GeForce GTX 960 - 4GB",
+        "directx": "Version 12",
+        "storage": "60 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "AMD Ryzen 5-2600X / Intel Core i7-6700",
+        "memory": "16 GB RAM",
+        "graphics": "AMD RX 5700 / GeForce GTX 1070",
+        "directx": "Version 12",
+        "storage": "60 GB available space"
+      },
+      "fetchedAt": "2026-12-17T06:08:40.478Z"
+    },
     "369070": {
       "appId": "369070",
       "name": "Slain: Back from Hell",
@@ -4869,7 +4908,7 @@
         "directx": "Version 12",
         "storage": "75 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:01:56.018Z"
+      "fetchedAt": "2026-12-17T06:09:01.199Z"
     },
     "400170": {
       "appId": "400170",
@@ -4912,7 +4951,7 @@
         "directx": "Version 11",
         "storage": "40 GB available space"
       },
-      "fetchedAt": "2026-12-08T02:19:37.177Z"
+      "fetchedAt": "2026-12-17T06:08:47.389Z"
     },
     "410710": {
       "appId": "410710",
@@ -6098,7 +6137,7 @@
         "graphics": "1 GB",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:05:35.163Z"
+      "fetchedAt": "2026-12-17T06:09:42.615Z"
     },
     "600130": {
       "appId": "600130",
@@ -6495,7 +6534,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:22:07.382Z"
+      "fetchedAt": "2026-12-17T06:08:25.047Z"
     },
     "638000": {
       "appId": "638000",
@@ -6531,7 +6570,7 @@
         "notes": "Requires a 64-bit processor and operating system"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:01:59.743Z"
+      "fetchedAt": "2026-12-17T06:08:43.956Z"
     },
     "639470": {
       "appId": "639470",
@@ -8732,7 +8771,7 @@
         "graphics": "NVIDIA GTX 1660/AMD RX 5600 XT",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:22:41.925Z"
+      "fetchedAt": "2026-12-17T06:08:37.066Z"
     },
     "996580": {
       "appId": "996580",
@@ -9374,7 +9413,7 @@
         "graphics": "AMD RX 480, NVIDIA GTX 970, 4 GB of Video Memory and above",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:23:30.951Z"
+      "fetchedAt": "2026-12-17T06:09:28.883Z"
     },
     "1085220": {
       "appId": "1085220",
@@ -9527,7 +9566,7 @@
         "storage": "1500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-10T03:22:59.382Z"
+      "fetchedAt": "2026-12-17T06:08:57.689Z"
     },
     "1108590": {
       "appId": "1108590",
@@ -10282,7 +10321,7 @@
         "graphics": "GeForce GTX 1050 or equivalent",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:05:54.106Z"
+      "fetchedAt": "2026-12-17T06:09:59.953Z"
     },
     "1222700": {
       "appId": "1222700",
@@ -10664,7 +10703,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:23:34.474Z"
+      "fetchedAt": "2026-12-17T06:08:50.822Z"
     },
     "1291860": {
       "appId": "1291860",
@@ -11283,7 +11322,7 @@
         "notes": "Intel onboard video cards are not recommended"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:27.528Z"
+      "fetchedAt": "2026-12-17T06:09:35.805Z"
     },
     "1355090": {
       "appId": "1355090",
@@ -11547,7 +11586,7 @@
     "1424330": {
       "appId": "1424330",
       "name": "Wobbledogs",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/header.jpg?t=1783596978",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/498b7789bba24acb8c172640e7604eb141d733c3/header_alt_assets_0.jpg?t=1796811542",
       "genres": [
         "Casual",
         "Indie",
@@ -11577,7 +11616,7 @@
         "notes": "Lower-spec computers may still be able to run the game with fewer active dogs."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:23.808Z"
+      "fetchedAt": "2026-12-17T06:09:32.378Z"
     },
     "1446780": {
       "appId": "1446780",
@@ -12027,7 +12066,7 @@
         "graphics": "Nvidia RTX 2060 / Radeon RX 5700",
         "storage": "50 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:22:45.401Z"
+      "fetchedAt": "2026-12-17T06:09:25.441Z"
     },
     "1582680": {
       "appId": "1582680",
@@ -12066,7 +12105,51 @@
         "graphics": "Intel HD Graphics 4000 or better",
         "storage": "400 MB available space"
       },
-      "fetchedAt": "2026-12-10T03:23:16.980Z"
+      "fetchedAt": "2026-12-17T06:09:11.571Z"
+    },
+    "1584090": {
+      "appId": "1584090",
+      "name": "Touhou Mystia's Izakaya",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584090/header.jpg?t=1788596587",
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Oct 1, 2021",
+      "releaseIso": "2021-10-01",
+      "developers": [
+        "二色幽紫蝶",
+        "Re零同人社"
+      ],
+      "shortDescription": "A brand new pixel art restaurant simulator based on the Touhou Project! Play as Mystia, the owner of a small izakaya. Collect ingredients by day, cater to the customers by night, learn recipes from familiar characters, and become the best izakaya owner in all of Gensokyo!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows7",
+        "processor": "Intel Pentium G5500 / Core i3-6100 / AMD Ryzen3 1200",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 750Ti / AMD HD 7790",
+        "directx": "Version 11",
+        "storage": "1 GB available space"
+      },
+      "recommended": {
+        "os": "Windows7Windows 10",
+        "processor": "Core i5-8400 / AMD Ryzen5 1600",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GTX 1050 / AMD RX560",
+        "directx": "Version 11",
+        "storage": "1 GB available space"
+      },
+      "fetchedAt": "2026-12-17T06:10:10.274Z"
     },
     "1585440": {
       "appId": "1585440",
@@ -12098,6 +12181,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-09T11:43:09.820Z"
+    },
+    "1586800": {
+      "appId": "1586800",
+      "name": "Lil Gator Game",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/36b3e069a7a154328ff852dc3fff76cdc4f9ed6c/header.jpg?t=1772459218",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Dec 14, 2022",
+      "releaseIso": "2022-12-14",
+      "developers": [
+        "MegaWobble"
+      ],
+      "shortDescription": "Embark on an adorable adventure, discover new friends and uncover everything the island has to offer. Climb, Swim, Glide and slide your way into the hearts of the many different characters you meet on your travels!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or later",
+        "processor": "3.0 GHz processor",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GT 740 (2048 MB) or equivalent | Radeon HD 5770 (1024 MB)",
+        "storage": "500 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 or later",
+        "processor": "3.5 GHz processor",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 460 (1024 MB) or equivalent | Radeon HD 7770 (1024 MB",
+        "storage": "500 MB available space"
+      },
+      "fetchedAt": "2026-12-17T06:10:06.776Z"
     },
     "1602080": {
       "appId": "1602080",
@@ -12217,6 +12341,43 @@
         "storage": "10 GB available space"
       },
       "fetchedAt": "2026-12-10T23:08:33.978Z"
+    },
+    "1609230": {
+      "appId": "1609230",
+      "name": "Scarlet Hollow",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609230/d4f8fbd2a9e2dee092816572ffc1e45a30e24568/header.jpg?t=1790184504",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Early Access"
+      ],
+      "releaseDate": "Jun 11, 2021",
+      "releaseIso": "2021-06-11",
+      "developers": [
+        "Black Tabby Games"
+      ],
+      "shortDescription": "Your aunt’s dead, your cousin hates you, and you’re stuck in the dead-end town of Scarlet Hollow. Choose your path through a branching narrative so dense that you'll see less than 1/5 of the game on a single playthrough. You won't be able to save everyone. Good luck, and welcome home.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne",
+          "RPG",
+          "Wczesny dostęp"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "1.8 ghz dual core",
+        "memory": "2 GB RAM",
+        "graphics": "Integrated Graphics",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T06:10:03.358Z"
     },
     "1614270": {
       "appId": "1614270",
@@ -12360,6 +12521,47 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:05:57.816Z"
     },
+    "1644940": {
+      "appId": "1644940",
+      "name": "Loddlenaut",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/header.jpg?t=1785749996",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Nov 16, 2023",
+      "releaseIso": "2023-11-16",
+      "developers": [
+        "Moon Lagoon"
+      ],
+      "shortDescription": "Play as an interstellar custodian sent to clean up a polluted ocean planet. Pick up trash, explore the vibrant waters, and take care of axolotl-like alien creatures!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Zostań międzygwiezdnym opiekunem środowiska przysłanym na zanieczyszczoną planetę oceaniczną. Zbieraj śmieci, odkrywaj tętniące życiem wody i opiekuj się stworami przypominającymi aksolotle."
+      },
+      "minimum": {
+        "os": "Windows 7 SPI+ or later",
+        "processor": "Intel / AMD Dual Core @ 1+ GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Radeon RX 550",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 SPI+ or later",
+        "processor": "Intel / AMD Dual Core @ 2+ GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "fetchedAt": "2026-12-17T06:10:13.711Z"
+    },
     "1649080": {
       "appId": "1649080",
       "name": "Two Point Campus",
@@ -12481,6 +12683,40 @@
       "recommended": null,
       "fetchedAt": "2026-12-08T02:21:52.808Z"
     },
+    "1665190": {
+      "appId": "1665190",
+      "name": "Monster Prom 3: Monster Roadtrip",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/header.jpg?t=1793609325",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 21, 2022",
+      "releaseIso": "2022-10-21",
+      "developers": [
+        "Beautiful Glitch"
+      ],
+      "shortDescription": "Embark on a road trip like no other in this co-op narrative survival adventure. Visit fun locations, meet wacky characters, and manage your resources wisely. And yes: you still can date some hot monsters ;)",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or higher",
+        "processor": "Anything from the last 5 years",
+        "memory": "4 GB RAM",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T06:10:27.580Z"
+    },
     "1676910": {
       "appId": "1676910",
       "name": "Onde",
@@ -12565,7 +12801,7 @@
     "1677770": {
       "appId": "1677770",
       "name": "The Case of the Golden Idol",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/71f6989b1a20b121d7ad64e1191fb65a9520c498/header.jpg?t=1793622874",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/71f6989b1a20b121d7ad64e1191fb65a9520c498/header.jpg?t=1796664144",
       "genres": [
         "Adventure",
         "Indie"
@@ -12592,7 +12828,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:38.870Z"
+      "fetchedAt": "2026-12-17T06:09:49.443Z"
     },
     "1681430": {
       "appId": "1681430",
@@ -12875,7 +13111,7 @@
         "storage": "1 GB available space",
         "notes": "XBox and PS4 controllers natively supported"
       },
-      "fetchedAt": "2026-12-10T03:22:55.895Z"
+      "fetchedAt": "2026-12-17T06:09:15.117Z"
     },
     "1794680": {
       "appId": "1794680",
@@ -12979,7 +13215,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-10T03:22:21.098Z"
+      "fetchedAt": "2026-12-17T06:08:28.484Z"
     },
     "1823930": {
       "appId": "1823930",
@@ -14068,6 +14304,45 @@
       },
       "fetchedAt": "2026-12-08T02:22:13.416Z"
     },
+    "2524850": {
+      "appId": "2524850",
+      "name": "Denshattack!",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/9e82089d034705eaa84ecb130d04ed1084ce574c/header.jpg?t=1796316687",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Jul 15, 2026",
+      "releaseIso": "2026-07-15",
+      "developers": [
+        "Undercoders"
+      ],
+      "shortDescription": "Flip, trick and grind your train in a fast-paced, off-the-rails ride through a colourful Japanese dystopia. Outmatch rival gangs, wreck a shady megacorp, and take back the tracks with nothing but skill, speed, and style.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Śmigaj po szynach w szaleńczym tempie przez pełną kolorów, dystopijną Japonię, zaliczając pociągiem flipy, triki i grindy. Daj popalić wrogim gangom, rozbij w pył podejrzaną megakorporację i przejmij tory w wielkim stylu dzięki swoim zdolnościom i zawrotnej prędkości."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-6600K (4 * 3500) or AMD Ryzen 3 2200G (4 * 3500)",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050 Ti (4096 MB) or AMD Radeon RX 570 (4096 MB)",
+        "directx": "Version 12",
+        "storage": "8 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 11",
+        "processor": "Intel Core i5-9600K (6 * 3700) or AMD Ryzen 5 1600 (6 * 3200)",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060 (6144 MB) or AMD Radeon RX 580 (8192 MB)",
+        "directx": "Version 12",
+        "storage": "8 GB available space"
+      },
+      "fetchedAt": "2026-12-17T06:10:24.013Z"
+    },
     "2610650": {
       "appId": "2610650",
       "name": "Don't Stop, Girlypop!",
@@ -14177,6 +14452,39 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-09T11:43:23.677Z"
+    },
+    "2845310": {
+      "appId": "2845310",
+      "name": "Hoodies Squad: Alcoholypse",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845310/66f059e65b54f753eb3e70c898c4c61e49872573/header.jpg?t=1797433138",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Dec 16, 2026",
+      "releaseIso": "2026-12-16",
+      "developers": [
+        "Simplicity Games"
+      ],
+      "shortDescription": "In Grochów, something strange is causing the residents to behave abnormally. Three inseparable buddies must restore balance by discovering the causes of this confusion and heading deep into the mysterious Alcoholypse. Will they succeed in restoring normalcy before the neighborhood collapses?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Na Grochowie coś dziwnego sprawia, że mieszkańcy zachowują się nietypowo. Trzech nierozłącznych kumpli musi przywrócić równowagę, odkrywając przyczyny tego zamieszania i zmierzając w głąb tajemniczej Alkoholipsy. Czy uda im się przywrócić normalność przed upadkiem dzielnicy?"
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "i5-3320M @ 2.60 GHz / AMD Ryzen 3 3200u",
+        "memory": "4 GB RAM",
+        "graphics": "Radeon HD 5000+",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T06:08:03.004Z"
     },
     "2885870": {
       "appId": "2885870",
@@ -14291,7 +14599,7 @@
         "storage": "3 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:46.602Z"
+      "fetchedAt": "2026-12-17T06:09:52.975Z"
     },
     "3097300": {
       "appId": "3097300",
@@ -14361,7 +14669,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:31.356Z"
+      "fetchedAt": "2026-12-17T06:09:39.218Z"
     },
     "3376990": {
       "appId": "3376990",
@@ -14464,6 +14772,41 @@
       "recommended": null,
       "fetchedAt": "2026-12-02T17:04:27.809Z"
     },
+    "3699590": {
+      "appId": "3699590",
+      "name": "Well Dweller",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/49dd898fc6800fb34e599e23b7a015447f8209d5/header.jpg?t=1796317644",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Sep 22, 2026",
+      "releaseIso": "2026-09-22",
+      "developers": [
+        "Kyle Thompson"
+      ],
+      "shortDescription": "Well Dweller is a dark fairy-tale metroidvania, full of charming characters living in a wretched kingdom. Play as Glimmer - a tiny bird armed with a matchstick - who must burn the wicked queen to save his family.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Pentium E2180 (2 * 2000), AMD Athlon Dual Core 4450e (2 * 2300), or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GT 220 (1024 MB), Radeon HD 4650 (1024 VRAM), or equivalent",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T06:10:20.609Z"
+    },
     "3862670": {
       "appId": "3862670",
       "name": "Shelldiver",
@@ -14493,7 +14836,7 @@
         "storage": "500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:50.387Z"
+      "fetchedAt": "2026-12-17T06:09:56.510Z"
     },
     "4015730": {
       "appId": "4015730",
@@ -14568,6 +14911,47 @@
       "recommended": null,
       "fetchedAt": "2026-12-16T08:43:55.056Z"
     },
+    "4064510": {
+      "appId": "4064510",
+      "name": "MOLE",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4064510/2cfdd7060680a2de6337cb065fb9835e4839eb0d/header_alt_assets_0.jpg?t=1793036499",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Jun 15, 2026",
+      "releaseIso": "2026-06-15",
+      "developers": [
+        "Off Black Creations"
+      ],
+      "shortDescription": "Pilot the MOLE, a monstrous post-war drilling machine built to descend deep below the Slavic soil. Fix failing systems, follow voices of the dead, and pray you can survive whatever is sharing your coffin. Will the vessel or your mind break first?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": "Zasiądź za sterami Kreta – przerażającej powojennej maszyny drążącej, dzięki której zapuścisz się w głąb słowiańskiej ziemi. Naprawiaj popsute systemy, podążaj za głosami umarłych i módl się, aby udało ci się umknąć przed tym, co razem z tobą trafiło do tej metalowej trumny. Co zawiedzie pierwsze: twój umysł czy maszyna?"
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-11400, Ryzen 5 3600",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 1660 Ti, AMD RX5700",
+        "directx": "Version 11",
+        "storage": "1200 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 11 64-bit",
+        "processor": "Intel Core i5-11400, Ryzen 5 3600",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia RTX 2050, AMD Radeon RX 660M",
+        "directx": "Version 12",
+        "storage": "1200 MB available space"
+      },
+      "fetchedAt": "2026-12-17T06:10:17.153Z"
+    },
     "4259360": {
       "appId": "4259360",
       "name": "Milki Delivery",
@@ -14635,7 +15019,7 @@
         "notes": "16x9, 16x10, Ultrawide screens supported"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:42.823Z"
+      "fetchedAt": "2026-12-17T06:09:46.018Z"
     }
   }
 }
