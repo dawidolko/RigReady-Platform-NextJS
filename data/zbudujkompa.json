@@ -4,8 +4,8 @@
   "repository": "https://github.com/dawidolko/ZbudujKompa",
   "license": "MIT",
   "attribution": "Parts, performance scores and Polish price bands from ZbudujKompa by Dawid Olko.",
-  "commit": "a423d980d7a2f75bc8d366707d24ed248ec8b6b8",
-  "fetchedAt": "2026-12-08T02:18:15.706Z",
+  "commit": "dbabe5905d19fbe7a90ed19fbb62cca0e6ca264a",
+  "fetchedAt": "2026-12-17T22:15:05.816Z",
   "currency": "PLN",
   "cpus": [
     {
@@ -20,9 +20,9 @@
       ],
       "gamingScore": 72,
       "price": {
-        "min": 720,
-        "max": 809,
-        "checkedAt": "2026-11-21"
+        "min": 649,
+        "max": 849,
+        "checkedAt": "2026-12-17"
       }
     },
     {
@@ -37,9 +37,9 @@
       ],
       "gamingScore": 96,
       "price": {
-        "min": 1349,
-        "max": 1365,
-        "checkedAt": "2026-11-21"
+        "min": 1352,
+        "max": 1419,
+        "checkedAt": "2026-12-17"
       }
     },
     {
@@ -71,9 +71,9 @@
       ],
       "gamingScore": 90,
       "price": {
-        "min": 2035,
-        "max": 2349,
-        "checkedAt": "2026-11-06"
+        "min": 2099,
+        "max": 2299,
+        "checkedAt": "2026-12-17"
       }
     },
     {
@@ -88,9 +88,9 @@
       ],
       "gamingScore": 62,
       "price": {
-        "min": 1105,
-        "max": 1192,
-        "checkedAt": "2026-11-21"
+        "min": 1140,
+        "max": 1295,
+        "checkedAt": "2026-12-17"
       }
     },
     {
@@ -244,9 +244,9 @@
       ],
       "gamingScore": 93,
       "price": {
-        "min": 2249,
-        "max": 2275,
-        "checkedAt": "2026-11-06"
+        "min": 2159,
+        "max": 2612,
+        "checkedAt": "2026-12-17"
       }
     },
     {
@@ -506,9 +506,9 @@
       "performanceScore": 32,
       "targetResolution": "1080p",
       "price": {
-        "min": 1798,
-        "max": 1799,
-        "checkedAt": "2026-11-06"
+        "min": 1799,
+        "max": 2049,
+        "checkedAt": "2026-12-17"
       }
     }
   ],

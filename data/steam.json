@@ -2,8 +2,92 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-17T13:29:52.731Z",
+  "updatedAt": "2026-12-17T22:19:20.006Z",
   "apps": {
+    "220": {
+      "appId": "220",
+      "name": "Half-Life 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg?t=1745368545",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Nov 16, 2004",
+      "releaseIso": "2004-11-16",
+      "developers": [
+        "Valve"
+      ],
+      "shortDescription": "Reawakened from stasis in the occupied metropolis of City 17, Gordon Freeman is joined by Alyx Vance as he leads a desperate human resistance. Experience the landmark first-person shooter packed with immersive world-building, boundary-pushing physics, and exhilarating combat.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Wybudzony z hibernacji w okupowanej metropolii Miasta 17 Gordon Freeman łączy siły z Alyx Vance, by poprowadzić przeciwko Kombinatowi desperacki ruch oporu ludzkości. Zagraj w przełomowego FPS-a z wciągającą kreacją świata gry, przekraczającą granicę fizyką oraz porywającym systemem walki."
+      },
+      "minimum": {
+        "os": "Windows 7, Vista, XP",
+        "processor": "1.7 Ghz",
+        "memory": "512 MB RAM",
+        "graphics": "DirectX 8.1 level Graphics Card (requires support for SSE)",
+        "storage": "6500 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:16:15.076Z"
+    },
+    "400": {
+      "appId": "400",
+      "name": "Portal",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg?t=1745368554",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Oct 10, 2007",
+      "releaseIso": "2007-10-10",
+      "developers": [
+        "Valve"
+      ],
+      "shortDescription": "Portal is a new single player game from Valve. Set in the mysterious Aperture Science Laboratories, Portal has been called one of the most innovative new games on the horizon and will offer gamers hours of unique gameplay.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Portal to nowa gra jednoosobowa firmy Valve. Jej akcja rozgrywa się na terenie tajemniczych laboratoriów Aperture Science i charakteryzuje się wysoce nowatorskim podejściem do rozgrywki, dzięki któremu gracze spędzą całe godziny na tej wyjątkowej zabawie."
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:43.594Z"
+    },
+    "620": {
+      "appId": "620",
+      "name": "Portal 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Apr 18, 2011",
+      "releaseIso": "2011-04-18",
+      "developers": [
+        "Valve"
+      ],
+      "shortDescription": "The \"Perpetual Testing Initiative\" has been expanded to allow you to design co-op puzzles for you and your friends!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe"
+        ],
+        "shortDescription": "Dodatek „Inicjatywa Ustawicznego Testowania” został rozszerzony o możliwość projektowania łamigłówek kooperacyjnych dla ciebie i twoich znajomych!"
+      },
+      "minimum": {
+        "os": "Windows 7 / Vista / XP",
+        "processor": "3.0 GHz P4, Dual Core 2.0 (or higher) or AMD64X2 (or higher)",
+        "memory": "2 GB RAM",
+        "graphics": "Video card must be 128 MB or more and with support for Pixel Shader 2.0b (ATI Radeon X800 or higher / NVIDIA GeForce 7600 or higher / Intel HD Graphics 2000 or higher).",
+        "directx": "Version 9.0c",
+        "storage": "8 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:16:21.966Z"
+    },
     "2500": {
       "appId": "2500",
       "name": "Shadowgrounds",
@@ -197,7 +281,7 @@
       },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:00:22.571Z"
+      "fetchedAt": "2026-12-17T22:16:49.796Z"
     },
     "3920": {
       "appId": "3920",
@@ -243,7 +327,7 @@
       },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-10T03:22:14.183Z"
+      "fetchedAt": "2026-12-17T22:16:39.448Z"
     },
     "7000": {
       "appId": "7000",
@@ -481,7 +565,7 @@
     "8930": {
       "appId": "8930",
       "name": "Sid Meier's Civilization® V",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg?t=1724341158",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/053e9f4a1c17baadb6750e362735e0790c6a6bdd/header.jpg?t=1797468685",
       "genres": [
         "Strategy"
       ],
@@ -515,7 +599,7 @@
         "directx": "DirectX version 11",
         "storage": "8 GB Free"
       },
-      "fetchedAt": "2026-12-02T17:00:48.602Z"
+      "fetchedAt": "2026-12-17T22:16:18.522Z"
     },
     "11040": {
       "appId": "11040",
@@ -1097,7 +1181,7 @@
         "storage": "300 MB"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-04T13:29:11.963Z"
+      "fetchedAt": "2026-12-17T22:16:32.401Z"
     },
     "41500": {
       "appId": "41500",
@@ -1325,7 +1409,7 @@
         "directx": "9.0c"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-08T18:48:07.037Z"
+      "fetchedAt": "2026-12-17T22:16:35.891Z"
     },
     "48190": {
       "appId": "48190",
@@ -1405,7 +1489,7 @@
         "graphics": "512MB",
         "notes": "Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include Steam Client, DirectX 9, Microsoft .NET 4 Framework, Visual C++ Redistributable 2005, Visual C++ Redistributable 2008, Visual C++ Redistributable 2010, and AMD CPU Drivers (XP Only/AMD Only)"
       },
-      "fetchedAt": "2026-12-02T17:01:52.325Z"
+      "fetchedAt": "2026-12-17T22:16:25.470Z"
     },
     "63910": {
       "appId": "63910",
@@ -3082,6 +3166,49 @@
       },
       "fetchedAt": "2026-12-17T06:09:18.534Z"
     },
+    "264200": {
+      "appId": "264200",
+      "name": "One Finger Death Punch",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/header.jpg?t=1669226772",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Mar 3, 2014",
+      "releaseIso": "2014-03-03",
+      "developers": [
+        "Silver Dollar Games"
+      ],
+      "shortDescription": "Experience cinematic kung-fu battles in the fastest, most intense brawler the indie world has ever seen! With the unique 1:1 response system of One Finger Death Punch, players will feel the immediate feedback of every bone-crunching hit. Pay tribute to the masters using five classic kung-fu styles mixed with additional weapons.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP / Vista / 7 / 8",
+        "processor": "2.0 GHz+ Dual Core Processor or higher",
+        "memory": "1 GB RAM",
+        "graphics": "512 MB VRAM with Shader Model 3.0 support and needs a directX 10 capable video card.",
+        "directx": "Version 9.0c",
+        "storage": "200 MB available space",
+        "notes": "This game requires Microsoft XNA Framework Redistributable 4.0 and Microsoft NET Framework 4.0. If you need, you can download from and"
+      },
+      "recommended": {
+        "os": "Windows XP / Vista / 7 / 8",
+        "processor": "2.0 GHz+ Dual Core Processor or higher",
+        "memory": "2 GB RAM",
+        "graphics": "512 MB VRAM with Shader Model 3.0 support and needs a directX 10 capable video card.",
+        "directx": "Version 9.0c",
+        "storage": "200 MB available space",
+        "notes": "Xbox 360 controller officially supported"
+      },
+      "fetchedAt": "2026-12-17T22:19:11.271Z"
+    },
     "269650": {
       "appId": "269650",
       "name": "Dex",
@@ -3816,7 +3943,7 @@
         "directx": "Version 11",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-08T18:48:10.886Z"
+      "fetchedAt": "2026-12-17T22:16:46.354Z"
     },
     "310510": {
       "appId": "310510",
@@ -4450,6 +4577,36 @@
       "recommended": null,
       "fetchedAt": "2026-12-10T03:23:41.507Z"
     },
+    "341800": {
+      "appId": "341800",
+      "name": "Keep Talking and Nobody Explodes",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/header.jpg?t=1797457156",
+      "genres": [
+        "Indie"
+      ],
+      "releaseDate": "Oct 8, 2015",
+      "releaseIso": "2015-10-08",
+      "developers": [
+        "Steel Crate Games"
+      ],
+      "shortDescription": "Find yourself trapped alone in a room with a ticking time bomb. Your friends have the manual to defuse it, but they can't see the bomb, so you're going to have to talk it out – fast!",
+      "pl": {
+        "genres": [
+          "Niezależne"
+        ],
+        "shortDescription": "Jesteś sam w pomieszczeniu z tykającą bombą. Twoi przyjaciele mają podręcznik, dzięki któremu mogą ją rozbroić. Problem w tym, że jej nie widzą, więc będziesz musiał ją opisać - i to szybko! Ta gra z lokalną kooperacją wymaga dwóch lub więcej graczy."
+      },
+      "minimum": {
+        "os": "Windows 7 or higher",
+        "processor": "1.5 Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "256MB DirectX 9 or higher",
+        "storage": "1 GB available space",
+        "notes": "A printed copy of the Bomb Defusal Manual or an additional web-enabled device to view the Bomb Defusal Manual is required. The Bomb Defusal Manual is freely available at . HTC Vive or Oculus Rift/DK2 required for VR play. Gamepad or motion controllers required for VR play."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:19:14.917Z"
+    },
     "351970": {
       "appId": "351970",
       "name": "Tales of Zestiria",
@@ -4646,6 +4803,37 @@
       },
       "fetchedAt": "2026-12-04T13:29:46.806Z"
     },
+    "367570": {
+      "appId": "367570",
+      "name": "oO",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367570/header.jpg?t=1728467138",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Jul 6, 2015",
+      "releaseIso": "2015-07-06",
+      "developers": [
+        "Maciej Targoni"
+      ],
+      "shortDescription": "\"oO\" is a hardcore minimal arcade game.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP/Vista/7/8",
+        "processor": "2 Ghz Dual Core",
+        "memory": "2 GB RAM",
+        "graphics": "Graphics card supporting DirectX 9.0c and Shader Model 3.0",
+        "storage": "100 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:19.147Z"
+    },
     "368080": {
       "appId": "368080",
       "name": "Aurion: Legacy of the Kori-Odan",
@@ -4755,6 +4943,49 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-03T19:42:22.809Z"
+    },
+    "373420": {
+      "appId": "373420",
+      "name": "Divinity: Original Sin - Enhanced Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/373420/header.jpg?t=1765505119",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 27, 2015",
+      "releaseIso": "2015-10-27",
+      "developers": [
+        "Larian Studios"
+      ],
+      "shortDescription": "Gather your party and get ready for the kick-ass new version of GameSpot's PC Game of the Year 2014. With hours of new content, new game modes, full voiceovers, split-screen multiplayer, and thousands of improvements, there's never been a better time to explore the epic world of Rivellon!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 SP1 64-bit or Windows 8.1 64-bit or Windows 10 64-bit",
+        "processor": "Intel Core2 Duo E6600 or equivalent",
+        "memory": "2048 MB RAM",
+        "graphics": "DirectX 11 Compatible GPU",
+        "directx": "Version 11",
+        "storage": "10000 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 SP1 64-bit or Windows 8.1 64-bit or Windows 10 64-bit",
+        "processor": "Intel i5 2400 or higher",
+        "memory": "4096 MB RAM",
+        "graphics": "NVIDIA GeForce GTX 550 or ATI Radeon HD 6XXX or higher",
+        "directx": "Version 11",
+        "storage": "10000 MB available space"
+      },
+      "fetchedAt": "2026-12-17T22:16:04.596Z"
     },
     "376300": {
       "appId": "376300",
@@ -5131,6 +5362,40 @@
       },
       "fetchedAt": "2026-12-10T03:22:31.483Z"
     },
+    "413150": {
+      "appId": "413150",
+      "name": "Stardew Valley",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Feb 26, 2016",
+      "releaseIso": "2016-02-26",
+      "developers": [
+        "ConcernedApe"
+      ],
+      "shortDescription": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows Vista or greater",
+        "processor": "2 Ghz",
+        "memory": "2 GB RAM",
+        "graphics": "256 mb video memory, shader model 3.0+",
+        "directx": "Version 10",
+        "storage": "500 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:36.716Z"
+    },
     "416600": {
       "appId": "416600",
       "name": "Full Metal Furies",
@@ -5257,7 +5522,7 @@
         "storage": "13 GB available space",
         "notes": "Installing the game on an SSD improves loading times."
       },
-      "fetchedAt": "2026-12-10T03:24:40.743Z"
+      "fetchedAt": "2026-12-17T22:16:54.980Z"
     },
     "420530": {
       "appId": "420530",
@@ -5959,7 +6224,7 @@
         "graphics": "GTX 1060 / RX 580 - 6GB VRAM"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-04T13:29:50.128Z"
+      "fetchedAt": "2026-12-17T22:18:46.991Z"
     },
     "556740": {
       "appId": "556740",
@@ -6775,6 +7040,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-04T13:30:10.034Z"
+    },
+    "667970": {
+      "appId": "667970",
+      "name": "VTOL VR",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/667970/header.jpg?t=1786041518",
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Aug 3, 2017",
+      "releaseIso": "2017-08-03",
+      "developers": [
+        "Boundless Dynamics, LLC"
+      ],
+      "shortDescription": "VTOL VR is a near-futuristic combat flight game built for Virtual Reality. Pilot advanced multi-role jets, using your hands to flip switches, press buttons, and manipulate the virtual flight controls.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Microsoft Windows 10",
+        "processor": "Intel Core i5-3570K or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 970 or equivalent",
+        "directx": "Version 11",
+        "storage": "3 GB available space"
+      },
+      "recommended": {
+        "os": "Microsoft Windows 10",
+        "processor": "Intel Core i7",
+        "memory": "16 GB RAM",
+        "graphics": "GTX 1070 or equivalent",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:19:00.927Z"
     },
     "673880": {
       "appId": "673880",
@@ -7606,7 +7912,7 @@
         "storage": "5 GB available space",
         "notes": "Optimized for High settings / 60FPS @ 1080p"
       },
-      "fetchedAt": "2026-12-02T17:03:28.405Z"
+      "fetchedAt": "2026-12-17T22:16:42.884Z"
     },
     "809240": {
       "appId": "809240",
@@ -9059,6 +9365,40 @@
       },
       "fetchedAt": "2026-12-10T03:24:02.495Z"
     },
+    "1035990": {
+      "appId": "1035990",
+      "name": "Dialtown: Phone Dating Sim",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035990/header.jpg?t=1762878764",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Feb 14, 2022",
+      "releaseIso": "2022-02-14",
+      "developers": [
+        "DirectDoggo"
+      ],
+      "shortDescription": "If you've ever wanted to romantically pursue a phone, then hot DARN, do I have just the game for you.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7/8/8.1/10 (32bit/64bit)",
+        "processor": "Intel Core 2 Duo or better",
+        "memory": "4 GB GB RAM",
+        "graphics": "DirectX 9/OpenGL 4.1 capable GPU",
+        "directx": "Version 9.0",
+        "storage": "2750 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/8.1/10 (64bit)"
+      },
+      "fetchedAt": "2026-12-17T22:17:40.900Z"
+    },
     "1037020": {
       "appId": "1037020",
       "name": "ScourgeBringer",
@@ -9325,6 +9665,37 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-15T14:11:43.679Z"
+    },
+    "1059990": {
+      "appId": "1059990",
+      "name": "Trombone Champ",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/header.jpg?t=1789361594",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Sep 15, 2022",
+      "releaseIso": "2022-09-15",
+      "developers": [
+        "Holy Wow Studios LLC"
+      ],
+      "shortDescription": "Honk, blow, & toot your way through over 60 songs, collect all 50 unique Tromboner Cards, and uncover the mysteries of the Trombiverse. Do you have what it takes to become the true Trombone Champ?",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel 3rd generation Core (ie. Core i7-3770) or higher",
+        "memory": "2 GB RAM",
+        "graphics": "Intel HD 4000 or higher",
+        "storage": "723 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:19:18.403Z"
     },
     "1067540": {
       "appId": "1067540",
@@ -9698,7 +10069,7 @@
         "graphics": "Dedicated Graphics",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:05:04.927Z"
+      "fetchedAt": "2026-12-17T22:18:57.431Z"
     },
     "1095120": {
       "appId": "1095120",
@@ -10166,7 +10537,7 @@
         "graphics": "2GB VRAM / DirectX 10+ support",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-02T17:04:46.360Z"
+      "fetchedAt": "2026-12-17T22:18:40.166Z"
     },
     "1158890": {
       "appId": "1158890",
@@ -10744,6 +11115,117 @@
       },
       "fetchedAt": "2026-12-08T18:48:30.081Z"
     },
+    "1238820": {
+      "appId": "1238820",
+      "name": "Battlefield 3™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238820/header.jpg?t=1777326004",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Jun 11, 2020",
+      "releaseIso": "2020-06-11",
+      "developers": [
+        "DICE"
+      ],
+      "shortDescription": "Enjoy total freedom to fight the way you want. Explore 29 massive multiplayer maps and use loads of vehicles, weapons, and gadgets to help you turn up the heat. Every second of battle gets you closer to unlocking tons of extras and moving up in the Ranks. So get in the action.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Ciesz się pełną swobodą podczas walki. Walcz na 29 olbrzymich mapach w trybie online i korzystaj z licznych pojazdów, broni i gadżetów, by przechylić szalę na swoją korzyść. Każda chwila walki zbliża cię do odblokowania wielu dodatków i pięcia się w rankingach. Ruszaj do walki."
+      },
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "2 GHz Dual Core (Core 2 Duo 2.4 GHz or Althon X2 2.7 GHz)",
+        "memory": "2 GB RAM",
+        "graphics": "Graphics card (AMD): DirectX 10.1 compatible with 512 MB RAM (ATI Radeon 3000, 4000, 5000 or 6000 series, with ATI Radeon 3870 or higher performance) Graphics card (NVIDIA): DirectX 10.0 compatible with 512 MB RAM (NVIDIA GeForce 8, 9, 200, 300, 400 or 500 series with NVIDIA GeForce 8800 GT or higher performance)",
+        "directx": "Version 10",
+        "storage": "20 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 64-bit",
+        "processor": "Quad-core CPU",
+        "memory": "4 GB RAM",
+        "graphics": "Graphics Card: DirectX 11 compatible with 1024 MB RAM (NVIDIA GeForce GTX 560 or ATI Radeon 6950)",
+        "directx": "Version 11",
+        "storage": "20 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:16:07.986Z"
+    },
+    "1238840": {
+      "appId": "1238840",
+      "name": "Battlefield™ 1",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg?t=1777324289",
+      "genres": [
+        "Action",
+        "Massively Multiplayer"
+      ],
+      "releaseDate": "Jun 11, 2020",
+      "releaseIso": "2020-06-11",
+      "developers": [
+        "DICE"
+      ],
+      "shortDescription": "Battlefield 1 takes you back to The Great War, WW1, where new technology and worldwide conflict changed the face of warfare forever.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "MMO"
+        ],
+        "shortDescription": "Dołącz do społeczności Battlefield i doświadcz narodzin wojny totalnej w bitwach online lub w kampaniach zawierających fascynujące wojenne opowieści."
+      },
+      "minimum": {
+        "os": "64-bit Windows 10",
+        "processor": "Processor (AMD): AMD FX-6350 Processor (Intel): Intel Core i5 6600K",
+        "memory": "8 GB RAM",
+        "graphics": "Graphics card (AMD): AMD Radeon HD 7850 2GB Graphics card (NVIDIA): NVIDIA GeForce GTX 660 2GB",
+        "directx": "Version 11",
+        "storage": "50 GB available space"
+      },
+      "recommended": {
+        "os": "64-bit Windows 10 or later",
+        "processor": "Processor (AMD): AMD FX 8350 Wraith Processor (Intel): Intel Core i7 4790 or equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "Graphics card (AMD): AMD Radeon RX 480 4GB Graphics card (NVIDIA): NVIDIA GeForce GTX 1060 3GB",
+        "directx": "Version 11",
+        "storage": "50 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:16:11.516Z"
+    },
+    "1238860": {
+      "appId": "1238860",
+      "name": "Battlefield 4™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238860/header.jpg?t=1777391884",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Jun 11, 2020",
+      "releaseIso": "2020-06-11",
+      "developers": [
+        "DICE"
+      ],
+      "shortDescription": "Embrace unrivaled destruction in Battlefield 4. Revel in the glorious chaos of all-out war packed with rewarding, tactical challenges in an interactive environment.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Zdominuj pole bitwy dzięki dodatkom Premium"
+      },
+      "minimum": {
+        "os": "Windows 8 32-bit",
+        "processor": "Processor (AMD): Athlon X2 2.8 GHz Processor (Intel): Core 2 Duo 2.4 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Graphics card (AMD): AMD Radeon HD 3870 Graphics card (NVIDIA): Nvidia GeForce 8800 GT",
+        "storage": "30 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 8 64-bit",
+        "processor": "Processor (AMD): Six-core CPU Processor (Intel): Quad-core CPU",
+        "memory": "8 GB RAM",
+        "graphics": "Graphics card (AMD): AMD Radeon HD 7870 Graphics card (Nvidia): NVIDIA GeForce GTX 660",
+        "storage": "30 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:16:58.437Z"
+    },
     "1252830": {
       "appId": "1252830",
       "name": "A Juggler's Tale",
@@ -10784,6 +11266,37 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-02T17:14:11.396Z"
+    },
+    "1260520": {
+      "appId": "1260520",
+      "name": "Patrick's Parabox",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260520/header.jpg?t=1745611653",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Mar 29, 2022",
+      "releaseIso": "2022-03-29",
+      "developers": [
+        "Patrick Traynor"
+      ],
+      "shortDescription": "A mind-bending recursive puzzle game about boxes within boxes within boxes within boxes. Learn to use infinity to your advantage as you explore a deep and elegant system.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7+",
+        "memory": "1 GB RAM",
+        "storage": "250 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:22.679Z"
     },
     "1267540": {
       "appId": "1267540",
@@ -11563,6 +12076,36 @@
       },
       "fetchedAt": "2026-12-11T15:27:02.572Z"
     },
+    "1361320": {
+      "appId": "1361320",
+      "name": "The Room 4: Old Sins",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361320/header.jpg?t=1646758366",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Feb 11, 2021",
+      "releaseIso": "2021-02-11",
+      "developers": [
+        "Fireproof Games"
+      ],
+      "shortDescription": "The disappearance of an ambitious engineer and his high-society wife provokes a hunt for a precious artefact. The trail leads you to the attic of their home, and the discovery of an old, peculiar dollhouse. What secrets lie within these walls?",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or higher",
+        "processor": "2.8 GHz Dual Core Processor",
+        "memory": "4 GB RAM",
+        "graphics": "Video card with 1024MB of VRAM",
+        "directx": "Version 11",
+        "storage": "10 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:19:07.810Z"
+    },
     "1364100": {
       "appId": "1364100",
       "name": "Lacuna – A Sci-Fi Noir Adventure",
@@ -11782,7 +12325,7 @@
         "storage": "1000 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:00:59.856Z"
+      "fetchedAt": "2026-12-17T22:16:28.969Z"
     },
     "1424330": {
       "appId": "1424330",
@@ -12984,6 +13527,42 @@
       "recommended": null,
       "fetchedAt": "2026-12-17T06:10:27.580Z"
     },
+    "1671210": {
+      "appId": "1671210",
+      "name": "DELTARUNE",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/7ccda5b1631d2e60cc756a3271e845dbb9168821/header.jpg?t=1782314340",
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Jun 4, 2025",
+      "releaseIso": "2025-06-04",
+      "developers": [
+        "tobyfox"
+      ],
+      "shortDescription": "Dive into the parallel story to UNDERTALE! Fight or spare your way through action-packed battles as you explore a mysterious world alongside an endearing cast of new and familiar characters. Chapters 1-5 are available now, with more planned as free updates!",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 or higher",
+        "memory": "2 GB RAM",
+        "graphics": "128 MB",
+        "directx": "Version 12",
+        "storage": "1 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 or higher",
+        "memory": "4 GB RAM",
+        "graphics": "512MB",
+        "storage": "1 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:18:50.484Z"
+    },
     "1676910": {
       "appId": "1676910",
       "name": "Onde",
@@ -13136,6 +13715,35 @@
       },
       "fetchedAt": "2026-12-10T23:09:43.111Z"
     },
+    "1684410": {
+      "appId": "1684410",
+      "name": "Seal World",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684410/8ff8d82e9a4607cb98bbd975317695e04fd9f46f/header.jpg?t=1788288579",
+      "genres": [
+        "Casual"
+      ],
+      "releaseDate": "Dec 26, 2023",
+      "releaseIso": "2023-12-26",
+      "developers": [
+        "SealDev"
+      ],
+      "shortDescription": "Meet silly seals, eat fibsh, swim, and relax!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne"
+        ],
+        "shortDescription": "Poznaj zabawne foki, zjedz rybsze, popływaj i zrelaksuj się!"
+      },
+      "minimum": {
+        "os": "Win 7+",
+        "processor": "2GHz",
+        "memory": "1 GB RAM",
+        "graphics": "Intel HD 4400",
+        "storage": "350 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:05.296Z"
+    },
     "1693040": {
       "appId": "1693040",
       "name": "Synthwave Burnout",
@@ -13219,6 +13827,39 @@
         "notes": "50GB SSD PCIe compatible"
       },
       "fetchedAt": "2026-12-10T23:07:50.848Z"
+    },
+    "1696770": {
+      "appId": "1696770",
+      "name": "The Mermaid Mask",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696770/7fb7b905c4004e882bc7671e55507acadc5cd5bb/header.jpg?t=1796835956",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Jul 16, 2026",
+      "releaseIso": "2026-07-16",
+      "developers": [
+        "SFB Games"
+      ],
+      "shortDescription": "An impossible locked-room murder: Captain Mortuga lies dead beside an ancient cauldron aboard the world’s strangest submarine, crewed by sketchy suspects. A handcrafted point-and-click with sharp humour and tricky puzzles. Dive into the next mystery from the creators of Tangle Tower & Crow Country.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 or later",
+        "processor": "Intel Core i3 or equivalent",
+        "memory": "2 GB RAM",
+        "graphics": "Intel HD Graphics",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:15.662Z"
     },
     "1698220": {
       "appId": "1698220",
@@ -13488,6 +14129,39 @@
         "storage": "800 MB available space"
       },
       "fetchedAt": "2026-12-17T13:29:33.440Z"
+    },
+    "1747050": {
+      "appId": "1747050",
+      "name": "Sam & Max: Beyond Time and Space",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747050/header.jpg?t=1748294807",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Dec 8, 2021",
+      "releaseIso": "2021-12-08",
+      "developers": [
+        "Skunkape Games"
+      ],
+      "shortDescription": "The Freelance Police are back on the crime beat in a newly remastered version of their second episodic season. Zombies will dance. Mariachis will sing. A giant battle robot will trash the streets. And when their friends’ lives are at stake, Sam & Max will risk their very souls to set things right.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 64Bit Service Pack 1",
+        "processor": "Intel Core 2 Duo 2.4GHz",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia GTS 450+ with 1024MB+ VRAM (excluding GT)",
+        "directx": "Version 11",
+        "storage": "2 GB available space",
+        "notes": "Intel integrated graphics not supported"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:33.219Z"
     },
     "1794680": {
       "appId": "1794680",
@@ -14219,6 +14893,34 @@
       },
       "fetchedAt": "2026-12-08T02:19:19.850Z"
     },
+    "2112520": {
+      "appId": "2112520",
+      "name": "her tears were my light",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2112520/header.jpg?t=1782758341",
+      "genres": [
+        "Simulation"
+      ],
+      "releaseDate": "Sep 28, 2022",
+      "releaseIso": "2022-09-28",
+      "developers": [
+        "NomnomNami"
+      ],
+      "shortDescription": "a love story between time and space",
+      "pl": {
+        "genres": [
+          "Symulacje"
+        ],
+        "shortDescription": "historia miłosna o czasie i przestrzeni"
+      },
+      "minimum": {
+        "os": "Windows 10 or higher.",
+        "processor": "2.0 Ghz 64-bit Intel-compatible",
+        "memory": "2 GB RAM",
+        "graphics": "OpenGL 3.0 or DirectX 11"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:12.322Z"
+    },
     "2161620": {
       "appId": "2161620",
       "name": "Lysfanga: The Time Shift Warrior",
@@ -14321,6 +15023,40 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-09T11:43:30.530Z"
+    },
+    "2206340": {
+      "appId": "2206340",
+      "name": "Aokana - Four Rhythms Across the Blue - EXTRA2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2206340/header.jpg?t=1724439926",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Sports"
+      ],
+      "releaseDate": "Dec 16, 2022",
+      "releaseIso": "2022-12-16",
+      "developers": [
+        "sprite",
+        "NekoNyan Ltd."
+      ],
+      "shortDescription": "Aokana - EXTRA2 is the official Misaki after story for Aokana.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Sportowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or newer",
+        "processor": "1.7 GHz or above",
+        "memory": "1 GB RAM",
+        "graphics": "1GB VRAM",
+        "storage": "3 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:54.689Z"
     },
     "2207440": {
       "appId": "2207440",
@@ -14480,6 +15216,38 @@
       },
       "fetchedAt": "2026-12-11T15:27:44.375Z"
     },
+    "2231450": {
+      "appId": "2231450",
+      "name": "Pizza Tower",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231450/header.jpg?t=1732516978",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Jan 26, 2023",
+      "releaseIso": "2023-01-26",
+      "developers": [
+        "Tour De Pizza"
+      ],
+      "shortDescription": "Pizza Tower is a fast paced 2D platformer, with an emphasis on movement, exploration and score attack. Featuring highly stylized pixel art inspired by the cartoons from the '90s, and a highly energetic soundtrack.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel or AMD Dual Core CPU",
+        "memory": "512 MB RAM",
+        "graphics": "GeForce GT 1030 (2 GB) or equivalent",
+        "directx": "Version 11",
+        "storage": "300 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:53.976Z"
+    },
     "2290180": {
       "appId": "2290180",
       "name": "Riders Republic",
@@ -14524,6 +15292,44 @@
         "notes": "Windows Compatible Mouse & Keyboard. Onmline Connection required. Controller highly recommended"
       },
       "fetchedAt": "2026-12-14T14:32:44.658Z"
+    },
+    "2291760": {
+      "appId": "2291760",
+      "name": "Papa's Freezeria Deluxe",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291760/header.jpg?t=1700157490",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Mar 31, 2023",
+      "releaseIso": "2023-03-31",
+      "developers": [
+        "Flipline Studios"
+      ],
+      "shortDescription": "Return to Calypso Island to serve seasonal sundae treats in Papa's Freezeria Deluxe! Craft sundaes in the Freezeria for all your quirky customers while earning tips, points and Special Recipes. Switch gears and take a trip in the Food Truck to concoct your own chilly creations and see who shows up!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or newer",
+        "processor": "1.8 GHz Processor",
+        "memory": "1 GB RAM",
+        "graphics": "DirectX 9.0c Compatible Video Card",
+        "directx": "Version 9.0c",
+        "storage": "100 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:01.936Z"
     },
     "2379780": {
       "appId": "2379780",
@@ -14592,7 +15398,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:42.648Z"
+      "fetchedAt": "2026-12-17T22:18:15.769Z"
     },
     "2478970": {
       "appId": "2478970",
@@ -14828,6 +15634,38 @@
       },
       "fetchedAt": "2026-12-11T15:25:07.788Z"
     },
+    "2684630": {
+      "appId": "2684630",
+      "name": "Endacopia",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684630/8b5af90a03ce4cc33653c50a998387e3e9082103/header.jpg?t=1786381683",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 27, 2026",
+      "releaseIso": "2026-07-27",
+      "developers": [
+        "Andyland"
+      ],
+      "shortDescription": "Endacopia is a Point-and-Click Puzzle Adventure that is visually reminiscent of early computer edutainment games... with underlying horrors.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 32/64-bit / Vista 32/64 / XP",
+        "processor": "Pentium 4 3.0GHz",
+        "memory": "2 GB RAM",
+        "graphics": "Video card with 128 MB, Shader model 2.0. ATI X800, NVidia 6600 or better",
+        "directx": "Version 9.0c",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:05.361Z"
+    },
     "2686570": {
       "appId": "2686570",
       "name": "Waltz and Jam",
@@ -14866,6 +15704,40 @@
         "storage": "7 GB available space"
       },
       "fetchedAt": "2026-12-04T13:29:05.347Z"
+    },
+    "2702170": {
+      "appId": "2702170",
+      "name": "Strange Jigsaws",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2702170/fb48930b7cd516449aaabda3c92b80cd6aae8ed5/header.jpg?t=1783619130",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Aug 7, 2025",
+      "releaseIso": "2025-08-07",
+      "developers": [
+        "FLEB"
+      ],
+      "shortDescription": "A game of strange jigsaws.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 or later",
+        "processor": "1.8 GHz",
+        "memory": "2 GB RAM",
+        "graphics": "Direct X 9.0c, 900MB VRAM",
+        "directx": "Version 9.0c",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:08.778Z"
     },
     "2825110": {
       "appId": "2825110",
@@ -15010,6 +15882,34 @@
       },
       "fetchedAt": "2026-12-03T19:41:56.679Z"
     },
+    "2912430": {
+      "appId": "2912430",
+      "name": "Platypus Reclayed",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2912430/dcb7e5a0a9221025db1a04929493f0986b3cf27e/header.jpg?t=1796989108",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Sep 17, 2025",
+      "releaseIso": "2025-09-17",
+      "developers": [
+        "Claymatic Games"
+      ],
+      "shortDescription": "A clay animated shoot-em-up focused on swarming enemies, numerous weapons, and end of level bosses, Platypus Reclayed marks the return of Anthony Flack to his classic hit, combining fun single and 2 player co-op gameplay, retro tunes, and physical stop-motion artwork into a game for all to enjoy.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "22 lata po swoim debiucie kultowa niezależna strzelanka Platypus powraca – lepsza niż kiedykolwiek! Pod przewodnictwem oryginalnego twórcy Anthony'ego Flacka oraz utalentowanego zespołu Claymatic wyruszamy w podróż, by przenieść ukochany klasyk w teraźniejszość."
+      },
+      "minimum": {
+        "os": "Windows 7 SP1+",
+        "directx": "Version 10"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:19.289Z"
+    },
     "2933200": {
       "appId": "2933200",
       "name": "Tukoni: Forest Keepers",
@@ -15122,6 +16022,145 @@
       },
       "fetchedAt": "2026-12-16T08:44:01.973Z"
     },
+    "3144010": {
+      "appId": "3144010",
+      "name": "Usagi Shima: Bunny Island",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144010/header.jpg?t=1796431781",
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "releaseDate": "Oct 29, 2026",
+      "releaseIso": "2026-10-29",
+      "developers": [
+        "studio rabbiko"
+      ],
+      "shortDescription": "Welcome to Usagi Shima! Build your own bunny paradise, attract fluffy tourists with toys and decorations, and befriend lovable bunnies by feeding, petting, and playing with them. Relax with rabbits in a beautiful sandbox of your own design.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "2.0 GHz Dual-Core (e.g. Intel Core i5-7200U or equivalent)",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD Graphics 620",
+        "storage": "1 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 11",
+        "processor": "2.5 GHz 6-Core (e.g. Intel Core i5-12400 / AMD Ryzen 5 7600X3D or equivalent)",
+        "memory": "16 GB RAM",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:18:22.778Z"
+    },
+    "3195790": {
+      "appId": "3195790",
+      "name": "White Knuckle",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3195790/header.jpg?t=1795461736",
+      "genres": [
+        "Early Access"
+      ],
+      "releaseDate": "Apr 17, 2025",
+      "releaseIso": "2025-04-17",
+      "developers": [
+        "Dark Machine Games"
+      ],
+      "shortDescription": "White Knuckle is a first-person roguelite speed-climbing game. Ascend through the guts of SUB-STRUCTURE 17 using precision movement mechanics. Sharp reflexes and resource management will bring you out from under ten thousand meters of concrete and decay.",
+      "pl": {
+        "genres": [
+          "Wczesny dostęp"
+        ],
+        "shortDescription": "„White Knuckle” to pierwszoosobowa gra roguelite o wspinaczce na czas. Pokonuj kolejne kondygnacje SUBSTRUKTURY 17, polegając na wymagającej precyzji mechanice ruchu. Tylko szybki refleks i zarządzanie zasobami pozwolą ci się wydobyć spod dziesięciu tysięcy metrów betonu i zniszczenia."
+      },
+      "minimum": {
+        "os": "Windows 7 Or Later",
+        "processor": "2.4GHZ Dual Core Processor Or Higher",
+        "memory": "2 GB RAM",
+        "graphics": "GTX 670 or Equivalent",
+        "directx": "Version 9.0",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "2.4 GHZ Quad Core Processor Or Higher",
+        "memory": "4 GB RAM",
+        "graphics": "GTX 1060 or Equivalent",
+        "directx": "Version 9.0",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:19:04.409Z"
+    },
+    "3238580": {
+      "appId": "3238580",
+      "name": "A World of Keflings",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238580/0404fab73a5c13381217abb7ec813fdd985f409d/header.jpg?t=1794009843",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Simulation"
+      ],
+      "releaseDate": "Jul 29, 2025",
+      "releaseIso": "2025-07-29",
+      "developers": [
+        "NinjaBee"
+      ],
+      "shortDescription": "Keflings may be small, but their kingdom-building adventures are gigantic! Build a world with your friends in A World of Keflings! Harvest resources, construct robots, befriend a dragon, and help a creepy witch get even creepier in this update of the classic 2010 city-building adventure.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 (64bit)",
+        "processor": "x86, x64 architecture",
+        "memory": "8 GB RAM",
+        "graphics": "DX11 capable",
+        "directx": "Version 11",
+        "storage": "600 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:26.331Z"
+    },
+    "3309750": {
+      "appId": "3309750",
+      "name": "As Long As You're Here",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309750/61afdb13c28f2042d9f94a9551fb6918ee8fe667/header.jpg?t=1796303546",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 28, 2025",
+      "releaseIso": "2025-10-28",
+      "developers": [
+        "Autoscopia"
+      ],
+      "shortDescription": "What if you lost all your memories? An emotional family drama seen through the eyes of a woman with Alzheimer's disease. As Annie’s life slowly unravels, uncover memories of her deceased brother as her past bleeds into the present.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 64-Bit",
+        "processor": "Intel Core i5-8300H, 2.30 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1050M",
+        "directx": "Version 10",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:18:29.764Z"
+    },
     "3373660": {
       "appId": "3373660",
       "name": "Look Outside",
@@ -15189,12 +16228,12 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:20.209Z"
+      "fetchedAt": "2026-12-17T22:17:12.233Z"
     },
     "3534790": {
       "appId": "3534790",
       "name": "Mesmalie",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3534790/555fe109b7ffc548bea016a60df6f9e642d78cd1/header.jpg?t=1790720260",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3534790/555fe109b7ffc548bea016a60df6f9e642d78cd1/header.jpg?t=1797374862",
       "genres": [
         "Adventure",
         "Indie"
@@ -15220,12 +16259,52 @@
         "storage": "200 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:24.121Z"
+      "fetchedAt": "2026-12-17T22:17:30.659Z"
+    },
+    "3599690": {
+      "appId": "3599690",
+      "name": "Funi Raccoon Game",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3599690/301825c1ffd5d3b39aeac4b920077bfe9c102bfa/header.jpg?t=1793445708",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Mar 13, 2026",
+      "releaseIso": "2026-03-13",
+      "developers": [
+        "Crayon",
+        "Kit "
+      ],
+      "shortDescription": "Explore a series of whimsical, interconnected worlds to steal everything not nailed down. Make a garbage bin a garbage home :)",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 9",
+        "memory": "9 GB RAM",
+        "graphics": "Vulkan support required",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "memory": "8 GB RAM",
+        "graphics": "Vulkan support required",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:17:44.356Z"
     },
     "3618850": {
       "appId": "3618850",
       "name": "Pronoun Palace",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/4bb610e91592ca05b9c3365425b15271336cedf7/header_alt_assets_1.jpg?t=1795676861",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/b1a78c1fdb0ae031b42fa5f9997c70e5d4d592be/header.jpg?t=1795676861",
       "genres": [
         "Casual",
         "Indie"
@@ -15252,7 +16331,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:27.809Z"
+      "fetchedAt": "2026-12-17T22:17:37.135Z"
     },
     "3699590": {
       "appId": "3699590",
@@ -15288,6 +16367,43 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T06:10:20.609Z"
+    },
+    "3793580": {
+      "appId": "3793580",
+      "name": "MAHOUTEQ!",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3793580/7ee9567e12bd796759da808b4b192602bf83acf3/header.jpg?t=1797517737",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 12, 2025",
+      "releaseIso": "2025-09-12",
+      "developers": [
+        "motijan"
+      ],
+      "shortDescription": "A story about an unemployed girl named Luna, who wanted to buy her favorite figure so much that she had to get a job.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "2.0 GHz 64-bit Intel-compatible",
+        "memory": "4 GB RAM",
+        "graphics": "OpenGL 3.0",
+        "storage": "300 MB available space"
+      },
+      "recommended": {
+        "os": "Windows yes",
+        "processor": "Intel enough",
+        "memory": "8 GB RAM",
+        "graphics": "Washing machine",
+        "storage": "2341234 MB available space"
+      },
+      "fetchedAt": "2026-12-17T22:17:51.256Z"
     },
     "3832490": {
       "appId": "3832490",
@@ -15469,6 +16585,43 @@
       },
       "fetchedAt": "2026-12-17T06:10:17.153Z"
     },
+    "4088360": {
+      "appId": "4088360",
+      "name": "Funeral for the Sun",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4088360/4133ea3727c30395a6f6c6d3ed94eee63319650e/header.jpg?t=1794225623",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Nov 9, 2026",
+      "releaseIso": "2026-11-09",
+      "developers": [
+        "Nicolás G. Cid Delgado"
+      ],
+      "shortDescription": "Search the ashes of an abandoned Latin American town and uncover 400 years of secrets. An epic non-linear mystery where you travel back in time and untangle the history of a community cursed by generations of supernatural forces.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 (64-bit)",
+        "processor": "Intel Core i3 or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "Integrated graphics (Intel HD 4000 or better)",
+        "storage": "1 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10/11 (64-bit)",
+        "processor": "Intel Core i5 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "Dedicated GPU (NVIDIA GTX 1050 or equivalent)",
+        "storage": "1 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:18:01.860Z"
+    },
     "4160210": {
       "appId": "4160210",
       "name": "The Artisan of Glimmith",
@@ -15511,10 +16664,81 @@
       },
       "fetchedAt": "2026-12-17T13:29:26.586Z"
     },
+    "4169820": {
+      "appId": "4169820",
+      "name": "Our Brief Eternity",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4169820/836ad1614a73700a179224ea5dc11cb88ae52bbd/header.jpg?t=1795399135",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Jul 16, 2026",
+      "releaseIso": "2026-07-16",
+      "developers": [
+        "土豆花制作组"
+      ],
+      "shortDescription": "Our Brief Eternity is a visual novel in which you play as Lin Xiaocou, an ordinary office worker whose quiet life is turned upside down when two girls from another world unexpectedly move in. Amid the warmth, comedy, and chaos of everyday life together, can you find a happy ending for everyone?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Celeron G3930 Intel Core i5-6500",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD Graphics 610 Intel HD Graphics 530",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 11",
+        "memory": "16 GB RAM",
+        "storage": "4 GB available space"
+      },
+      "fetchedAt": "2026-12-17T22:18:08.820Z"
+    },
+    "4241920": {
+      "appId": "4241920",
+      "name": "BRAZILIAN DRUG DEALER BEFORE 4: DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/b4b84d5914953f26df4bef31d2586be3a7956398/header_alt_assets_1.jpg?t=1797532167",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Simulation"
+      ],
+      "releaseDate": "Sep 16, 2026",
+      "releaseIso": "2026-09-16",
+      "developers": [
+        "Joeveno"
+      ],
+      "shortDescription": "THE STANDALONE SEQUEL OF THE BRAZILIAN BOOMER SHOOTER GAME MADE USING THE ID TECH 2 ENGINE! SHOOT, JUMP, DOUBLE JUMP AND DASH! EMBARK ON A JOURNEY THROUGHOUT THE STATE OF RIO DE JANEIRO, SÃO PAULO, SALVADOR, HELL AND EVEN HEAVEN! SAVE BRAZIL!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Symulacje"
+        ],
+        "shortDescription": "SEQUEL BRAZYLIJSKIEGO BOOMER SHOOTERA WYKONANY Z UŻYCIEM SILNIKA ID TECH 2! STRZELAJ, SKACZ, WYKONUJ PODWÓJNE SKOKI I PĘDŹ! WYRUSZ W PODRÓŻ PO STANACH RIO DE JANEIRO I SÃO PAULO, SALVADORZE, PIEKLE, A NAWET PO NIEBIE! OCAL BRAZYLIĘ!"
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3 3110M",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD Graphics 4000",
+        "directx": "Version 11",
+        "storage": "700 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:58.441Z"
+    },
     "4259360": {
       "appId": "4259360",
       "name": "Milki Delivery",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/505a9c5e2d1366f1dced34c661218a16e321c13f/header.jpg?t=1795642558",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/505a9c5e2d1366f1dced34c661218a16e321c13f/header.jpg?t=1797323689",
       "genres": [
         "Adventure",
         "Casual",
@@ -15546,7 +16770,7 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:04:31.485Z"
+      "fetchedAt": "2026-12-17T22:17:47.818Z"
     },
     "4348910": {
       "appId": "4348910",
@@ -15615,6 +16839,35 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T06:09:46.018Z"
+    },
+    "4585340": {
+      "appId": "4585340",
+      "name": "Horse Magnifier: The Full Horse",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4585340/51add09e1efe9ada76b19a7350ce2a8c11252373/header.jpg?t=1796010083",
+      "genres": [
+        "Casual"
+      ],
+      "releaseDate": "Aug 10, 2026",
+      "releaseIso": "2026-08-10",
+      "developers": [
+        "sketbordcat"
+      ],
+      "shortDescription": "this is a game about magnifying horses.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "horserating system",
+        "processor": "horsecessor",
+        "memory": "1 GB RAM",
+        "graphics": "hyper horse graphics",
+        "storage": "300 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-17T22:17:26.230Z"
     }
   }
 }
