@@ -2,8 +2,31 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-17T22:19:20.006Z",
+  "updatedAt": "2026-12-18T05:38:19.341Z",
   "apps": {
+    "70": {
+      "appId": "70",
+      "name": "Half-Life",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/70/header.jpg?t=1745368462",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Nov 19, 1998",
+      "releaseIso": "1998-11-19",
+      "developers": [
+        "Valve"
+      ],
+      "shortDescription": "Named Game of the Year by over 50 publications, Valve's debut title blends action and adventure with award-winning technology to create a frighteningly realistic world where players must think to survive. Also includes an exciting multiplayer mode that allows you to play against friends and enemies around the world.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Okrzyknięty grą roku przez ponad 50 publikacji debiutancki tytuł Valve przeplata akcję i przygodę z wielokrotnie nagradzaną technologią w celu stworzenia przerażająco realistycznego świata, w którym przeżycie wymaga od graczy myślenia."
+      },
+      "minimum": null,
+      "recommended": null,
+      "fetchedAt": "2026-12-18T05:37:58.816Z"
+    },
     "220": {
       "appId": "220",
       "name": "Half-Life 2",
@@ -2628,7 +2651,7 @@
         "directx": "Version 9.0c",
         "storage": "17 GB available space"
       },
-      "fetchedAt": "2026-12-10T23:08:22.971Z"
+      "fetchedAt": "2026-12-18T05:38:02.262Z"
     },
     "238320": {
       "appId": "238320",
@@ -3043,6 +3066,43 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:14:15.065Z"
+    },
+    "253230": {
+      "appId": "253230",
+      "name": "A Hat in Time",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/253230/header.jpg?t=1790173529",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 5, 2017",
+      "releaseIso": "2017-10-05",
+      "developers": [
+        "Gears for Breakfast"
+      ],
+      "shortDescription": "A Hat in Time is a cute-as-heck 3D platformer featuring a little girl who stitches hats for wicked powers! Freely explore giant worlds and recover Time Pieces to travel to new heights!",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP SP3 / Windows Vista / Windows 7 / Windows 8 / Windows 10 64-bit only",
+        "processor": "3.0 GHz processor",
+        "memory": "4 GB RAM",
+        "directx": "Version 9.0c",
+        "storage": "8 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7 / Windows 8 / Windows 10 64-bit only",
+        "processor": "3.5 GHz processor",
+        "memory": "8 GB RAM",
+        "directx": "Version 9.0c",
+        "storage": "8 GB available space"
+      },
+      "fetchedAt": "2026-12-18T05:38:14.319Z"
     },
     "261470": {
       "appId": "261470",
@@ -11115,6 +11175,43 @@
       },
       "fetchedAt": "2026-12-08T18:48:30.081Z"
     },
+    "1238810": {
+      "appId": "1238810",
+      "name": "Battlefield™ V",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg?t=1772707365",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Oct 22, 2020",
+      "releaseIso": "2020-10-22",
+      "developers": [
+        "DICE"
+      ],
+      "shortDescription": "This is the ultimate Battlefield V experience. Enter mankind’s greatest conflict with the complete arsenal of weapons, vehicles, and gadgets plus the best customization content of Year 1 and 2.",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "Oto kompletna edycja Battlefield V. Weź udział w największym konflikcie w historii ludzkości dzięki pełnemu arsenałowi broni, pojazdów i gadżetów, a także najlepszej zawartości do personalizacji z roku 1. i 2."
+      },
+      "minimum": {
+        "os": "64-bit Windows 10",
+        "processor": "AMD FX-8350/ Core i5 6600K",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050 / NVIDIA GeForce GTX 660 2GB or AMD Radeon RX 560 / HD 7850 2GB",
+        "directx": "Version 11",
+        "storage": "50 GB available space"
+      },
+      "recommended": {
+        "os": "64-bit Windows 10 or later",
+        "processor": "AMD Ryzen 3 1300X/Intel Core i7 4790",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1060 6GB/AMD Radeon RX 580 8GB",
+        "directx": "Version 11",
+        "storage": "50 GB available space"
+      },
+      "fetchedAt": "2026-12-18T05:38:05.755Z"
+    },
     "1238820": {
       "appId": "1238820",
       "name": "Battlefield 3™",
@@ -13642,7 +13739,7 @@
         "directx": "Version 12",
         "storage": "100 GB available space"
       },
-      "fetchedAt": "2026-12-10T23:07:40.236Z"
+      "fetchedAt": "2026-12-18T05:37:48.558Z"
     },
     "1677770": {
       "appId": "1677770",
@@ -14958,6 +15055,51 @@
       },
       "fetchedAt": "2026-12-02T17:03:39.546Z"
     },
+    "2166050": {
+      "appId": "2166050",
+      "name": "Moonleap",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166050/header.jpg?t=1715915858",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 11, 2023",
+      "releaseIso": "2023-04-11",
+      "developers": [
+        "guselect"
+      ],
+      "shortDescription": "Explore a world full of mysteries that transform with each jump! Moonleap is a game about a moon boy on his journey to recover shooting stars. Change day to night with your jump and catch all the stars in this challenging puzzle-platformer!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7+",
+        "processor": "Intel i3+",
+        "memory": "2 GB RAM",
+        "graphics": "Nvidia 450 GTS / Radeon HD 5750",
+        "directx": "Version 11",
+        "storage": "50 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 7+",
+        "processor": "Intel i3+",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 460 / Radeon HD 7800 or better",
+        "directx": "Version 11",
+        "storage": "50 MB available space"
+      },
+      "fetchedAt": "2026-12-18T05:38:10.874Z"
+    },
     "2179170": {
       "appId": "2179170",
       "name": "A Tower Full of Cats",
@@ -16260,6 +16402,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T22:17:30.659Z"
+    },
+    "3548580": {
+      "appId": "3548580",
+      "name": "Chill with You : Lo-Fi Story",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/2c7a564c618bbfb933436be119f0f8cb040bae4b/header.jpg?t=1797563322",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Nov 16, 2025",
+      "releaseIso": "2025-11-16",
+      "developers": [
+        "Nestopi Inc."
+      ],
+      "shortDescription": "\"Chill with You : Lo-Fi Story\" is a sound novel game where you work alongside Satone, a girl who loves writing stories. Customize lo-fi music, ambient sounds, and landscapes to create a focused environment. As you deepen your bond with Satone, you may discover a special connection with her.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10/11",
+        "processor": "Intel Core i5-7400",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050 Ti",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10/11",
+        "processor": "Intel Core i7-9700",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce RTX 2060",
+        "directx": "Version 11",
+        "storage": "5 GB available space"
+      },
+      "fetchedAt": "2026-12-18T05:38:17.740Z"
     },
     "3599690": {
       "appId": "3599690",
