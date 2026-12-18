@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-18T13:01:15.004Z",
+  "updatedAt": "2026-12-18T22:12:45.189Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -11920,7 +11920,7 @@
     "1336490": {
       "appId": "1336490",
       "name": "Against the Storm",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/4df5edc84dea5dae1269f3f95c2bd2cf22333af6/header.jpg?t=1796993151",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/4df5edc84dea5dae1269f3f95c2bd2cf22333af6/header.jpg?t=1797516394",
       "genres": [
         "Simulation",
         "Strategy"
@@ -11954,7 +11954,7 @@
         "directx": "Version 12",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-11T15:26:19.846Z"
+      "fetchedAt": "2026-12-18T22:12:38.235Z"
     },
     "1338770": {
       "appId": "1338770",
@@ -13093,6 +13093,45 @@
         "storage": "500 MB available space"
       },
       "fetchedAt": "2026-12-17T06:10:06.776Z"
+    },
+    "1599600": {
+      "appId": "1599600",
+      "name": "PlateUp!",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/fb43872161bed61b812c1875810f5a7b5f120ef9/header_alt_assets_21.jpg?t=1796928077",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Aug 4, 2022",
+      "releaseIso": "2022-08-04",
+      "developers": [
+        "It's happening"
+      ],
+      "shortDescription": "Cook and serve your dishes, design and decorate your restaurants, and expand your culinary kingdom with new unlocks, abilities and dishes in procedurally-generated locations. Classic cooking action with permanent roguelite progression. Hire your friends - or do it all yourself!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Gotuj i serwuj potrawy, projektuj i dekoruj restauracje, rozszerzaj swoje gastronomiczne królestwo, odblokowując nowe funkcje, umiejętności i dania w unikalnych, stworzonych przez algorytm lokalizacjach. Klasyczna gra kulinarna z ciągłym zapisywaniem postępów."
+      },
+      "minimum": {
+        "processor": "Quad Core I5 or AMD equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD Graphics 530 or AMD equivalent",
+        "storage": "2 GB available space"
+      },
+      "recommended": {
+        "processor": "Quad Core I5 / Ryzen 5",
+        "memory": "16 GB RAM",
+        "graphics": "GTX 960 or AMD equivalent",
+        "storage": "2 GB available space"
+      },
+      "fetchedAt": "2026-12-18T22:12:29.511Z"
     },
     "1602080": {
       "appId": "1602080",
@@ -15578,7 +15617,7 @@
     "2479810": {
       "appId": "2479810",
       "name": "Gray Zone Warfare",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/cce8bf6b32325d29562a6c1dc24c8e705204ff6a/header_alt_assets_7.jpg?t=1796995445",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/50e2f4a617bf9cf4629b920a240c57cd2ece57dc/header_alt_assets_8.jpg?t=1797530708",
       "genres": [
         "Action",
         "Massively Multiplayer",
@@ -15618,7 +15657,7 @@
         "storage": "40 GB available space",
         "notes": "SSD required"
       },
-      "fetchedAt": "2026-12-11T15:24:59.030Z"
+      "fetchedAt": "2026-12-18T22:12:24.339Z"
     },
     "2481670": {
       "appId": "2481670",
@@ -15811,7 +15850,7 @@
     "2686570": {
       "appId": "2686570",
       "name": "Waltz and Jam",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/b64566030dcd0842a3f0c8eb4ed21681b828ed85/header.jpg?t=1796378218",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/b64566030dcd0842a3f0c8eb4ed21681b828ed85/header.jpg?t=1796709170",
       "genres": [
         "Action",
         "Adventure",
@@ -15845,7 +15884,7 @@
         "graphics": "RTX 2070, RX 6600",
         "storage": "7 GB available space"
       },
-      "fetchedAt": "2026-12-04T13:29:05.347Z"
+      "fetchedAt": "2026-12-18T22:12:17.452Z"
     },
     "2702170": {
       "appId": "2702170",
@@ -16270,6 +16309,51 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T22:18:26.331Z"
+    },
+    "3247030": {
+      "appId": "3247030",
+      "name": "Rhell: Warped Worlds & Troubled Times",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247030/ebbaf591179087ea0816bde0518431af69ddb0a8/header.jpg?t=1784904176",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Mar 12, 2026",
+      "releaseIso": "2026-03-12",
+      "developers": [
+        "SlugGlove"
+      ],
+      "shortDescription": "Create unique spells by combining magical runes to solve puzzles your way. Transform objects, manipulate time, and discover the mysteries of a world where everyone has vanished, leaving only 12 people behind. Every puzzle has multiple solutions - if you can imagine it, you can probably do it.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": "Twórz unikalne zaklęcia, łącząc runy, by rozwiązywać zagadki na swój sposób. Przekształcaj obiekty, manipuluj czasem i odkrywaj tajemnice świata, którego większość mieszkańców przepadła. Każda łamigłówka oferuje wiele rozwiązań – jeśli potrafisz je sobie wyobrazić, to pewnie wcielisz je w życie."
+      },
+      "minimum": {
+        "os": "Windows 11",
+        "processor": "Intel 6th generation / Ryzen 5 1600 or Higher",
+        "memory": "8 GB RAM",
+        "graphics": "Dedicated graphics card",
+        "directx": "Version 11",
+        "storage": "500 MB available space"
+      },
+      "recommended": {
+        "os": "Windows 11",
+        "processor": "Intel 9th generation / Ryzen 5 2600 or Higher",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia 1080 / AMD Radeon RX 5700 Or higher",
+        "directx": "Version 12",
+        "storage": "500 MB available space"
+      },
+      "fetchedAt": "2026-12-18T22:12:41.903Z"
     },
     "3309750": {
       "appId": "3309750",
@@ -17051,6 +17135,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T22:17:26.230Z"
+    },
+    "4893850": {
+      "appId": "4893850",
+      "name": "The Serena Villa Files",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/786c3f442974f0a0b1cfd33bbc651f4f2c6128ee/header_alt_assets_0.jpg?t=1797554508",
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Dec 14, 2026",
+      "releaseIso": "2026-12-14",
+      "developers": [
+        "Storytaco"
+      ],
+      "shortDescription": "The only man in a women-only mansion? That's you! Starring Chinese FMV star Wang Han and popular influencers Winter, Kim Woohyun, Lee Yeonwoo, and Hyeji, this live-action dating sim blends romance, mystery, and danger. Can you catch the stalker and win her heart?",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3",
+        "memory": "4 GB RAM",
+        "graphics": "Discrete graphics card",
+        "directx": "Version 11",
+        "storage": "50 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10/Windows 11",
+        "processor": "Intel Core i5 or AMD equivalent or above",
+        "memory": "4 GB RAM",
+        "graphics": "Discrete graphics card",
+        "directx": "Version 11",
+        "storage": "70 GB available space"
+      },
+      "fetchedAt": "2026-12-18T22:12:20.953Z"
     }
   }
 }
