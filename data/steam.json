@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-19T12:32:03.506Z",
+  "updatedAt": "2026-12-19T21:30:05.127Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -13698,6 +13698,42 @@
         "storage": "1 GB available space"
       },
       "fetchedAt": "2026-12-17T22:18:50.484Z"
+    },
+    "1675830": {
+      "appId": "1675830",
+      "name": "1000xRESIST",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/header.jpg?t=1795802669",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "May 9, 2024",
+      "releaseIso": "2024-05-09",
+      "developers": [
+        "sunset visitor 斜陽過客"
+      ],
+      "shortDescription": "1000xRESIST is a thrilling sci-fi adventure. The year is unknown, and a disease spread by an alien invasion keeps you underground. You are Watcher. You dutifully fulfil your purpose in serving the ALLMOTHER, until the day you discover a shocking secret that changes everything.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10, 11",
+        "processor": "Intel Core i5",
+        "memory": "8 GB RAM",
+        "graphics": "GTX 1650 3GB VRAM",
+        "storage": "10 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10, 11",
+        "processor": "Intel Core i7",
+        "memory": "16 GB RAM",
+        "graphics": "GTX 1060 6GB VRAM"
+      },
+      "fetchedAt": "2026-12-19T21:29:54.325Z"
     },
     "1676910": {
       "appId": "1676910",

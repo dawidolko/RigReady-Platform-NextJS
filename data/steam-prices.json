@@ -1,7 +1,7 @@
 {
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
-  "fetchedAt": "2026-12-19T12:32:24.682Z",
+  "fetchedAt": "2026-12-19T21:30:27.136Z",
   "regions": {
     "PLN": {
       "70": {
@@ -229,15 +229,15 @@
         "initial": 74.99,
         "discount": 60
       },
-      "1599600": {
-        "final": 22.99,
-        "initial": 91.99,
-        "discount": 75
-      },
       "1671210": {
         "final": 66.4,
         "initial": 83,
         "discount": 20
+      },
+      "1675830": {
+        "final": 45.99,
+        "initial": 91.99,
+        "discount": 50
       },
       "1677350": {
         "final": 29.99,
@@ -686,15 +686,15 @@
         "initial": 23.79,
         "discount": 60
       },
-      "1599600": {
-        "final": 4.87,
-        "initial": 19.5,
-        "discount": 75
-      },
       "1671210": {
         "final": 19.19,
         "initial": 23.99,
         "discount": 20
+      },
+      "1675830": {
+        "final": 9.75,
+        "initial": 19.5,
+        "discount": 50
       },
       "1677350": {
         "final": 6.99,
@@ -1143,15 +1143,15 @@
         "initial": 19.99,
         "discount": 60
       },
-      "1599600": {
-        "final": 4.18,
-        "initial": 16.75,
-        "discount": 75
-      },
       "1671210": {
         "final": 16.79,
         "initial": 20.99,
         "discount": 20
+      },
+      "1675830": {
+        "final": 8.37,
+        "initial": 16.75,
+        "discount": 50
       },
       "1677350": {
         "final": 5.99,
@@ -1600,15 +1600,15 @@
         "initial": 24.99,
         "discount": 60
       },
-      "1599600": {
-        "final": 4.99,
-        "initial": 19.99,
-        "discount": 75
-      },
       "1671210": {
         "final": 19.99,
         "initial": 24.99,
         "discount": 20
+      },
+      "1675830": {
+        "final": 9.99,
+        "initial": 19.99,
+        "discount": 50
       },
       "1677350": {
         "final": 6.99,

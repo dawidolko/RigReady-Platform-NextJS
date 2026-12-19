@@ -2,7 +2,7 @@
   "source": "CheapShark",
   "sourceUrl": "https://www.cheapshark.com",
   "attribution": "Deals and price history by CheapShark.",
-  "fetchedAt": "2026-12-19T12:31:51.082Z",
+  "fetchedAt": "2026-12-19T21:29:52.104Z",
   "currency": "USD",
   "stores": [
     {
@@ -80,8 +80,8 @@
       "metacritic": 85,
       "steamRating": {
         "text": "Very Positive",
-        "percent": 92,
-        "count": 475
+        "percent": 93,
+        "count": 491
       },
       "releaseDate": "2026-12-03T00:00:00.000Z",
       "dealRating": 10,
@@ -142,7 +142,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 96,
-        "count": 734
+        "count": 768
       },
       "releaseDate": "2026-12-14T00:00:00.000Z",
       "dealRating": 10,
@@ -168,6 +168,47 @@
       }
     },
     {
+      "gameId": "285955",
+      "steamAppId": "1675830",
+      "title": "1000xRESIST",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1675830/b81cf765f762c10fd2f2e616a9d92b212ebe8d08/capsule_231x87.jpg?t=1795802669",
+      "metacritic": 86,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 96,
+        "count": 4899
+      },
+      "releaseDate": "2024-05-09T00:00:00.000Z",
+      "dealRating": 10,
+      "offers": [
+        {
+          "storeId": "25",
+          "dealId": "%2FQxRH5BHPt6qahAr1o9be5IlmAMePjUmniWTDTAU81U%3D",
+          "price": 0,
+          "retailPrice": 19.99,
+          "savings": 100
+        },
+        {
+          "storeId": "7",
+          "dealId": "MLW94MetTcwfa8ErnEWRa657ht9tcM3ZRIDK04c5a2o%3D",
+          "price": 9.99,
+          "retailPrice": 19.99,
+          "savings": 50
+        },
+        {
+          "storeId": "1",
+          "dealId": "jKCdUoSSljpy3QDav0gn8uvEV2KZZdmMeJOw09G6O8U%3D",
+          "price": 9.99,
+          "retailPrice": 19.99,
+          "savings": 50
+        }
+      ],
+      "allTimeLow": {
+        "price": 0,
+        "date": "2026-12-19T16:34:56.000Z"
+      }
+    },
+    {
       "gameId": "285631",
       "steamAppId": "2479810",
       "title": "Gray Zone Warfare",
@@ -176,7 +217,7 @@
       "steamRating": {
         "text": "Mostly Positive",
         "percent": 74,
-        "count": 49076
+        "count": 49077
       },
       "releaseDate": "2026-12-03T00:00:00.000Z",
       "dealRating": 10,
@@ -266,7 +307,7 @@
       "steamRating": {
         "text": "Mixed",
         "percent": 62,
-        "count": 7862
+        "count": 7864
       },
       "releaseDate": "2024-02-02T00:00:00.000Z",
       "dealRating": 10,
@@ -458,103 +499,6 @@
       }
     },
     {
-      "gameId": "249340",
-      "steamAppId": "1599600",
-      "title": "PlateUp!",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/f7b985ba658bd7fde956747a8539393685017bcc/capsule_231x87_alt_assets_21.jpg?t=1796928077",
-      "metacritic": null,
-      "steamRating": {
-        "text": "Overwhelmingly Positive",
-        "percent": 96,
-        "count": 12867
-      },
-      "releaseDate": "2022-08-04T00:00:00.000Z",
-      "dealRating": 10,
-      "offers": [
-        {
-          "storeId": "25",
-          "dealId": "fG6eP3SUhnupvF8egXJv0jpQZdvvVhvfmG%2FEOmTL0hw%3D",
-          "price": 0,
-          "retailPrice": 19.99,
-          "savings": 100
-        },
-        {
-          "storeId": "32",
-          "dealId": "K0UcaFLMxT9fRxeidF%2Fx7n13FBYPuljD3o5EvixMR84%3D",
-          "price": 1.59,
-          "retailPrice": 19.99,
-          "savings": 92
-        },
-        {
-          "storeId": "23",
-          "dealId": "SuuFMxj2kP0UnyN9iceuZ%2BhDyETtOtksibV84Peai60%3D",
-          "price": 3.61,
-          "retailPrice": 19.99,
-          "savings": 82
-        },
-        {
-          "storeId": "3",
-          "dealId": "TCYG9jJAJfSM2zWeSsYjg%2B5Acg3ugweiMCgnfzEodVM%3D",
-          "price": 3.65,
-          "retailPrice": 19.99,
-          "savings": 82
-        },
-        {
-          "storeId": "15",
-          "dealId": "ajc%2F1NaLgIt9J6cqlGgDD2q8orECe70dzumra7x8IVM%3D",
-          "price": 3.89,
-          "retailPrice": 19.99,
-          "savings": 81
-        },
-        {
-          "storeId": "27",
-          "dealId": "2Q%2F7B3Nj48P%2Bnpa9j03NEEMgSD8Avwopky1KOaHh0bQ%3D",
-          "price": 4.34,
-          "retailPrice": 19.99,
-          "savings": 78
-        },
-        {
-          "storeId": "1",
-          "dealId": "FUtGiVoLluxTxTeoV%2FJdVVQtUZL15waHeiI0hj4HbJo%3D",
-          "price": 4.93,
-          "retailPrice": 33.98,
-          "savings": 85
-        },
-        {
-          "storeId": "30",
-          "dealId": "VjSmOnkmYeyunWHNz9NdClAdRqnvZepk8L%2BOe6t7Gjc%3D",
-          "price": 4.99,
-          "retailPrice": 19.99,
-          "savings": 75
-        },
-        {
-          "storeId": "2",
-          "dealId": "kqHkOP%2BM8ImLO2qA%2Br%2FYr7kVNRf3bpg1Z4%2FiLJp%2BUnc%3D",
-          "price": 5,
-          "retailPrice": 19.99,
-          "savings": 75
-        },
-        {
-          "storeId": "21",
-          "dealId": "s%2BT7lVAaU16PcQHuqE51PAxllYv5L3t1oxRBHv88zmc%3D",
-          "price": 19.99,
-          "retailPrice": 19.99,
-          "savings": 0
-        },
-        {
-          "storeId": "35",
-          "dealId": "0pvyG6mm57%2BuJzQvgXlCKZcu8W24hXnSdau2kGtEjAI%3D",
-          "price": 19.99,
-          "retailPrice": 19.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 0,
-        "date": "2026-12-18T17:48:35.000Z"
-      }
-    },
-    {
       "gameId": "252842",
       "steamAppId": "785847",
       "title": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
@@ -563,7 +507,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 90,
-        "count": 38769
+        "count": 38775
       },
       "releaseDate": "2022-11-01T00:00:00.000Z",
       "dealRating": 10,
@@ -625,7 +569,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 90,
-        "count": 154242
+        "count": 154250
       },
       "releaseDate": null,
       "dealRating": 10,
@@ -694,7 +638,7 @@
       "steamRating": {
         "text": "Mostly Positive",
         "percent": 79,
-        "count": 168790
+        "count": 168863
       },
       "releaseDate": null,
       "dealRating": 10,
@@ -770,7 +714,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 92,
-        "count": 58927
+        "count": 58928
       },
       "releaseDate": "2021-03-30T00:00:00.000Z",
       "dealRating": 10,
@@ -853,7 +797,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 86,
-        "count": 12065
+        "count": 12066
       },
       "releaseDate": "2015-10-27T00:00:00.000Z",
       "dealRating": 10,
@@ -990,7 +934,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 96,
-        "count": 60079
+        "count": 60083
       },
       "releaseDate": "1998-11-19T00:00:00.000Z",
       "dealRating": 10,
@@ -1017,7 +961,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 95,
-        "count": 19543
+        "count": 19549
       },
       "releaseDate": "2023-12-08T00:00:00.000Z",
       "dealRating": 10,
@@ -1072,7 +1016,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 86,
-        "count": 47998
+        "count": 48003
       },
       "releaseDate": "2016-10-21T00:00:00.000Z",
       "dealRating": 10,
@@ -1189,7 +1133,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 97,
-        "count": 92725
+        "count": 92727
       },
       "releaseDate": "2004-11-16T00:00:00.000Z",
       "dealRating": 10,
@@ -1216,7 +1160,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 88,
-        "count": 30178
+        "count": 30182
       },
       "releaseDate": "2014-08-25T00:00:00.000Z",
       "dealRating": 10,
@@ -1361,7 +1305,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 95,
-        "count": 79082
+        "count": 79086
       },
       "releaseDate": "2010-09-21T00:00:00.000Z",
       "dealRating": 10,
@@ -1451,7 +1395,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 86,
-        "count": 5996
+        "count": 5995
       },
       "releaseDate": "2010-02-09T00:00:00.000Z",
       "dealRating": 10,
@@ -1506,7 +1450,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 175639
+        "count": 175646
       },
       "releaseDate": "2011-04-18T00:00:00.000Z",
       "dealRating": 10,
@@ -1533,7 +1477,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 90,
-        "count": 123572
+        "count": 123576
       },
       "releaseDate": "2012-09-17T00:00:00.000Z",
       "dealRating": 10,
@@ -1650,7 +1594,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 93,
-        "count": 14080
+        "count": 14083
       },
       "releaseDate": "2010-11-30T00:00:00.000Z",
       "dealRating": 10,
@@ -1753,7 +1697,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 88,
-        "count": 17608
+        "count": 17610
       },
       "releaseDate": "2012-02-16T00:00:00.000Z",
       "dealRating": 9.9,
@@ -1829,7 +1773,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 91,
-        "count": 13281
+        "count": 13282
       },
       "releaseDate": "2011-08-02T00:00:00.000Z",
       "dealRating": 9.9,
@@ -1856,7 +1800,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 88,
-        "count": 88953
+        "count": 88958
       },
       "releaseDate": "2020-11-17T00:00:00.000Z",
       "dealRating": 9.9,
@@ -1911,7 +1855,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 88,
-        "count": 27692
+        "count": 27696
       },
       "releaseDate": "2020-08-27T00:00:00.000Z",
       "dealRating": 9.9,
@@ -1994,7 +1938,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 85,
-        "count": 108543
+        "count": 108545
       },
       "releaseDate": "2016-10-20T00:00:00.000Z",
       "dealRating": 9.8,
@@ -2077,7 +2021,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 88,
-        "count": 34278
+        "count": 34279
       },
       "releaseDate": "2015-10-06T00:00:00.000Z",
       "dealRating": 9.8,
@@ -2160,7 +2104,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 24272
+        "count": 24290
       },
       "releaseDate": "2026-09-21T00:00:00.000Z",
       "dealRating": 6.1,
@@ -2194,7 +2138,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 12826
+        "count": 12828
       },
       "releaseDate": "2019-07-30T00:00:00.000Z",
       "dealRating": 6,
@@ -2289,7 +2233,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 8433
+        "count": 8437
       },
       "releaseDate": "2026-07-27T00:00:00.000Z",
       "dealRating": 3.9,
@@ -2316,7 +2260,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 3703
+        "count": 3704
       },
       "releaseDate": "2025-08-07T00:00:00.000Z",
       "dealRating": 2.3,
@@ -2419,7 +2363,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 3260
+        "count": 3261
       },
       "releaseDate": "2025-05-28T00:00:00.000Z",
       "dealRating": 2.8,
@@ -2568,7 +2512,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 2097
+        "count": 2098
       },
       "releaseDate": "2026-08-10T00:00:00.000Z",
       "dealRating": 1.5,
@@ -2595,7 +2539,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1964
+        "count": 1965
       },
       "releaseDate": "2026-07-09T00:00:00.000Z",
       "dealRating": 4.1,
@@ -2622,7 +2566,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1946
+        "count": 1947
       },
       "releaseDate": "2026-06-04T00:00:00.000Z",
       "dealRating": 2.3,
@@ -2649,7 +2593,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1918
+        "count": 1919
       },
       "releaseDate": "2022-02-14T00:00:00.000Z",
       "dealRating": 2.3,
@@ -2665,6 +2609,33 @@
       "allTimeLow": {
         "price": 5.99,
         "date": "2022-02-14T19:55:43.000Z"
+      }
+    },
+    {
+      "gameId": "337763",
+      "steamAppId": "4259360",
+      "title": "Milki Delivery",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4259360/323dab793597ec6d840011a4272aa37f4048a9f1/capsule_231x87.jpg?t=1797323689",
+      "metacritic": 80,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 99,
+        "count": 1759
+      },
+      "releaseDate": "2026-11-17T00:00:00.000Z",
+      "dealRating": 6.4,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "p7hkl6SCaNv2ZGM7qPwIHW%2F9AJmF0g5n0LNDNxDwNG8%3D",
+          "price": 5.59,
+          "retailPrice": 6.99,
+          "savings": 20
+        }
+      ],
+      "allTimeLow": {
+        "price": 5.59,
+        "date": "2026-11-18T00:02:09.000Z"
       }
     },
     {
@@ -2695,33 +2666,6 @@
       }
     },
     {
-      "gameId": "337763",
-      "steamAppId": "4259360",
-      "title": "Milki Delivery",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4259360/323dab793597ec6d840011a4272aa37f4048a9f1/capsule_231x87.jpg?t=1797323689",
-      "metacritic": 80,
-      "steamRating": {
-        "text": "Overwhelmingly Positive",
-        "percent": 99,
-        "count": 1754
-      },
-      "releaseDate": "2026-11-17T00:00:00.000Z",
-      "dealRating": 6.4,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "p7hkl6SCaNv2ZGM7qPwIHW%2F9AJmF0g5n0LNDNxDwNG8%3D",
-          "price": 5.59,
-          "retailPrice": 6.99,
-          "savings": 20
-        }
-      ],
-      "allTimeLow": {
-        "price": 5.59,
-        "date": "2026-11-18T00:02:09.000Z"
-      }
-    },
-    {
       "gameId": "308292",
       "steamAppId": "3793580",
       "title": "MAHOUTEQ!",
@@ -2730,7 +2674,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1515
+        "count": 1517
       },
       "releaseDate": "2025-09-12T00:00:00.000Z",
       "dealRating": 2.2,
@@ -2845,7 +2789,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1238
+        "count": 1248
       },
       "releaseDate": "2026-11-09T00:00:00.000Z",
       "dealRating": 3.9,
@@ -2899,7 +2843,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1217
+        "count": 1218
       },
       "releaseDate": "2018-07-26T00:00:00.000Z",
       "dealRating": 3.1,
@@ -2933,7 +2877,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1200
+        "count": 1201
       },
       "releaseDate": "2026-08-17T00:00:00.000Z",
       "dealRating": 0,
@@ -3089,7 +3033,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 665
+        "count": 666
       },
       "releaseDate": "2025-09-18T00:00:00.000Z",
       "dealRating": 6.8,
@@ -3265,7 +3209,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 399464
+        "count": 399478
       },
       "releaseDate": "2016-02-26T00:00:00.000Z",
       "dealRating": 6,
@@ -3299,7 +3243,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 143884
+        "count": 143886
       },
       "releaseDate": "2020-09-17T00:00:00.000Z",
       "dealRating": 9.1,
@@ -3326,7 +3270,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 129446
+        "count": 129449
       },
       "releaseDate": "2022-10-20T00:00:00.000Z",
       "dealRating": 4.5,
@@ -3360,7 +3304,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 106567
+        "count": 106573
       },
       "releaseDate": "2024-02-20T00:00:00.000Z",
       "dealRating": 4.2,
@@ -3512,7 +3456,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 85651
+        "count": 85658
       },
       "releaseDate": "2007-10-10T00:00:00.000Z",
       "dealRating": 9.3,
@@ -3539,7 +3483,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 66298
+        "count": 66304
       },
       "releaseDate": "2017-08-01T00:00:00.000Z",
       "dealRating": 9.3,
@@ -3649,7 +3593,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 55603
+        "count": 55600
       },
       "releaseDate": "2025-06-05T00:00:00.000Z",
       "dealRating": 1.3,
@@ -3676,7 +3620,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 45880
+        "count": 45878
       },
       "releaseDate": "2023-01-26T00:00:00.000Z",
       "dealRating": 6.6,
@@ -3703,7 +3647,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 41450
+        "count": 41451
       },
       "releaseDate": "2020-08-07T00:00:00.000Z",
       "dealRating": 4.9,
@@ -3730,7 +3674,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 33419
+        "count": 33422
       },
       "releaseDate": "2026-12-03T00:00:00.000Z",
       "dealRating": 7.2,
@@ -3798,7 +3742,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 17256
+        "count": 17257
       },
       "releaseDate": null,
       "dealRating": 2.4,
@@ -3825,7 +3769,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 16195
+        "count": 16200
       },
       "releaseDate": "2021-04-08T00:00:00.000Z",
       "dealRating": 9.1,
@@ -3914,7 +3858,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 13764
+        "count": 13766
       },
       "releaseDate": "2023-09-05T00:00:00.000Z",
       "dealRating": 6.4,
@@ -4004,7 +3948,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 12854
+        "count": 12855
       },
       "releaseDate": "2022-06-16T00:00:00.000Z",
       "dealRating": 7.4,
@@ -4094,7 +4038,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 12194
+        "count": 12193
       },
       "releaseDate": null,
       "dealRating": 4.2,
@@ -4177,7 +4121,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 11806
+        "count": 11813
       },
       "releaseDate": null,
       "dealRating": 1.6,
@@ -4245,7 +4189,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 10422
+        "count": 10427
       },
       "releaseDate": "2025-03-21T00:00:00.000Z",
       "dealRating": 5.6,
@@ -4293,7 +4237,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 10307
+        "count": 10319
       },
       "releaseDate": null,
       "dealRating": 0.7,
@@ -4369,7 +4313,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 9168
+        "count": 9170
       },
       "releaseDate": "2021-02-11T00:00:00.000Z",
       "dealRating": 3.6,
