@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-20T12:38:06.101Z",
+  "updatedAt": "2026-12-20T21:47:06.358Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -5077,6 +5077,36 @@
       "recommended": null,
       "fetchedAt": "2026-12-10T23:07:58.035Z"
     },
+    "390290": {
+      "appId": "390290",
+      "name": "Bulb Boy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/390290/header.jpg?t=1762291079",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Oct 29, 2015",
+      "releaseIso": "2015-10-29",
+      "developers": [
+        "Bulbware"
+      ],
+      "shortDescription": "One gloomy night, Bulb Boy wakes suddenly from a frightening nightmare to discover that evil has overshadowed the Bulbhouse. His family has disappeared and there are horrid monsters lurking in the shadows. Gather the courage and use his glass head to save everything he loves.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": "Pewnej ponurej nocy Chłopiec Żarowka zrywa się wystraszony z upiornego koszmaru. Odkrywa, że złowieszczy mrok spowił całą rezydencję Żarówencję. Dziadek Naftalin i Ćmopies zniknęli, a po skrzypiących korytarzach wędrują groteskowe monstra."
+      },
+      "minimum": {
+        "os": "Windows 7, 8, 8.1, 10",
+        "processor": "Intel i3",
+        "memory": "2 GB RAM",
+        "graphics": "Intel HD 4000"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-20T21:47:03.073Z"
+    },
     "390720": {
       "appId": "390720",
       "name": "Anarcute",
@@ -6562,6 +6592,42 @@
         "storage": "4 GB available space"
       },
       "fetchedAt": "2026-12-17T06:09:42.615Z"
+    },
+    "599140": {
+      "appId": "599140",
+      "name": "Graveyard Keeper",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1796125337",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Aug 15, 2018",
+      "releaseIso": "2018-08-15",
+      "developers": [
+        "Lazy Bear Games"
+      ],
+      "shortDescription": "Build and manage a medieval graveyard while facing ethical dilemmas and making questionable decisions. Welcome to Graveyard Keeper, the most inaccurate medieval cemetery sim of the year.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": "Zbuduj średniowieczny cmentarz i zarządzaj nim, mierząc się z dylematami moralnymi i podejmując wątpliwe decyzje. Witaj w Graveyard Keeper, najmniej wiernym historii symulatorze średniowiecznego cmentarza tego roku."
+      },
+      "minimum": {
+        "os": "Windows 7 (SP1+)",
+        "processor": "Intel core i5, 1.5 GHz and up",
+        "memory": "4 GB RAM",
+        "graphics": "1 Gb dedicated video card, shader model 3.0+",
+        "directx": "Version 10",
+        "storage": "1 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-20T21:46:52.857Z"
     },
     "600130": {
       "appId": "600130",
