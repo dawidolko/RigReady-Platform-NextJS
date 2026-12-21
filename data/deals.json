@@ -2,7 +2,7 @@
   "source": "CheapShark",
   "sourceUrl": "https://www.cheapshark.com",
   "attribution": "Deals and price history by CheapShark.",
-  "fetchedAt": "2026-12-20T21:46:50.854Z",
+  "fetchedAt": "2026-12-21T05:54:40.679Z",
   "currency": "USD",
   "stores": [
     {
@@ -81,7 +81,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 93,
-        "count": 509
+        "count": 510
       },
       "releaseDate": "2026-12-03T00:00:00.000Z",
       "dealRating": 10,
@@ -115,7 +115,7 @@
       "steamRating": {
         "text": "Mostly Positive",
         "percent": 70,
-        "count": 139
+        "count": 144
       },
       "releaseDate": "2026-12-16T00:00:00.000Z",
       "dealRating": 10,
@@ -142,7 +142,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 96,
-        "count": 834
+        "count": 838
       },
       "releaseDate": "2026-12-14T00:00:00.000Z",
       "dealRating": 10,
@@ -176,7 +176,7 @@
       "steamRating": {
         "text": "Mostly Positive",
         "percent": 74,
-        "count": 49093
+        "count": 49100
       },
       "releaseDate": "2026-12-03T00:00:00.000Z",
       "dealRating": 10,
@@ -356,7 +356,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 84,
-        "count": 18034
+        "count": 18037
       },
       "releaseDate": "2018-08-15T00:00:00.000Z",
       "dealRating": 10,
@@ -556,7 +556,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 90,
-        "count": 38780
+        "count": 38781
       },
       "releaseDate": "2022-11-01T00:00:00.000Z",
       "dealRating": 10,
@@ -618,7 +618,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 90,
-        "count": 154278
+        "count": 154290
       },
       "releaseDate": null,
       "dealRating": 10,
@@ -687,7 +687,7 @@
       "steamRating": {
         "text": "Mostly Positive",
         "percent": 79,
-        "count": 169042
+        "count": 169087
       },
       "releaseDate": null,
       "dealRating": 10,
@@ -763,7 +763,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 92,
-        "count": 58949
+        "count": 58951
       },
       "releaseDate": "2021-03-30T00:00:00.000Z",
       "dealRating": 10,
@@ -880,7 +880,7 @@
       "steamRating": {
         "text": "Mostly Positive",
         "percent": 70,
-        "count": 5684
+        "count": 5686
       },
       "releaseDate": "2011-10-25T00:00:00.000Z",
       "dealRating": 10,
@@ -907,7 +907,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 91,
-        "count": 13701
+        "count": 13702
       },
       "releaseDate": "2013-10-22T00:00:00.000Z",
       "dealRating": 10,
@@ -983,7 +983,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 96,
-        "count": 60113
+        "count": 60125
       },
       "releaseDate": "1998-11-19T00:00:00.000Z",
       "dealRating": 10,
@@ -1010,7 +1010,7 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 95,
-        "count": 19562
+        "count": 19563
       },
       "releaseDate": "2023-12-08T00:00:00.000Z",
       "dealRating": 10,
@@ -1065,7 +1065,7 @@
       "steamRating": {
         "text": "Very Positive",
         "percent": 86,
-        "count": 48030
+        "count": 48031
       },
       "releaseDate": "2016-10-21T00:00:00.000Z",
       "dealRating": 10,
@@ -1095,7 +1095,7 @@
         "count": 307
       },
       "releaseDate": "2026-03-12T00:00:00.000Z",
-      "dealRating": 10,
+      "dealRating": 9.9,
       "offers": [
         {
           "storeId": "23",
@@ -1174,6 +1174,172 @@
       }
     },
     {
+      "gameId": "221635",
+      "steamAppId": "1371690",
+      "title": "GRAVEN",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1371690/capsule_231x87.jpg?t=1760108537",
+      "metacritic": null,
+      "steamRating": {
+        "text": "Mixed",
+        "percent": 54,
+        "count": 1080
+      },
+      "releaseDate": "2026-12-31T00:00:00.000Z",
+      "dealRating": 9.9,
+      "offers": [
+        {
+          "storeId": "15",
+          "dealId": "vSD1EU%2FtsqtPiXIQ4IqQdMDNewpC%2BRXDGsA3lcwiflo%3D",
+          "price": 3.24,
+          "retailPrice": 24.99,
+          "savings": 87
+        },
+        {
+          "storeId": "27",
+          "dealId": "ABUkzfwHqA8BW9oXDZ0940go%2F33Y%2F6HDQXTrHzaIjIg%3D",
+          "price": 3.37,
+          "retailPrice": 24.99,
+          "savings": 87
+        },
+        {
+          "storeId": "1",
+          "dealId": "i6F1i2o2dz7wkZNc%2F6bq%2FQmnaT6MR7hN%2BMDB%2BEbeQFk%3D",
+          "price": 3.74,
+          "retailPrice": 24.99,
+          "savings": 85
+        },
+        {
+          "storeId": "30",
+          "dealId": "HPlGAhXxx2EZEe2F0wWl9ACkM1sYpSgyKc9OMyFXdow%3D",
+          "price": 3.74,
+          "retailPrice": 24.99,
+          "savings": 85
+        },
+        {
+          "storeId": "23",
+          "dealId": "lZCCpgQBqZMaFsbDThcfikejoIF5FjevhMFe8oaNoYo%3D",
+          "price": 3.75,
+          "retailPrice": 24.99,
+          "savings": 85
+        },
+        {
+          "storeId": "3",
+          "dealId": "S38WeHppySAgs0pl%2BY77cu0Y1VpcP4H%2BAI9QwanyX9g%3D",
+          "price": 3.75,
+          "retailPrice": 24.99,
+          "savings": 85
+        },
+        {
+          "storeId": "32",
+          "dealId": "rQ5PG%2BaRnX3mTbnl%2FLt0p3Xuzo1eSZz73g3DEMWz89g%3D",
+          "price": 5,
+          "retailPrice": 24.99,
+          "savings": 80
+        },
+        {
+          "storeId": "7",
+          "dealId": "VLiUBgVj3H%2FU51BG4f6GFTGPmcQ3BOONKztadDlxjnE%3D",
+          "price": 24.99,
+          "retailPrice": 24.99,
+          "savings": 0
+        },
+        {
+          "storeId": "2",
+          "dealId": "aO7R4XWj3a0OlvjTkfT1JPhySJlu1%2BCUFXgD9k8RZbI%3D",
+          "price": 24.99,
+          "retailPrice": 24.99,
+          "savings": 0
+        },
+        {
+          "storeId": "21",
+          "dealId": "6LXWVgJraLRKEccbvc7Aa0oZRLv4BBFd5mX7H6nrAwY%3D",
+          "price": 24.99,
+          "retailPrice": 24.99,
+          "savings": 0
+        }
+      ],
+      "allTimeLow": {
+        "price": 2.99,
+        "date": "2026-11-25T02:09:14.000Z"
+      }
+    },
+    {
+      "gameId": "294704",
+      "steamAppId": "1517180",
+      "title": "Mindcop",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/capsule_231x87.jpg?t=1744981735",
+      "metacritic": 87,
+      "steamRating": {
+        "text": "Very Positive",
+        "percent": 94,
+        "count": 443
+      },
+      "releaseDate": "2024-11-14T00:00:00.000Z",
+      "dealRating": 9.9,
+      "offers": [
+        {
+          "storeId": "3",
+          "dealId": "jUGbwEi%2BMna6o0kiEUgMuloI5KSHm18UGeTM4ZpxmnA%3D",
+          "price": 1.85,
+          "retailPrice": 14.99,
+          "savings": 88
+        },
+        {
+          "storeId": "27",
+          "dealId": "oNO9CD%2BbeCMdJ4%2FQLeNDD%2FXBk2gVWb6dJbj3Ca21TiA%3D",
+          "price": 1.91,
+          "retailPrice": 14.99,
+          "savings": 87
+        },
+        {
+          "storeId": "15",
+          "dealId": "uX7L3oCUPD4YxhpVkysj3v7vk0kWcmypeRoNxn7EWIw%3D",
+          "price": 1.94,
+          "retailPrice": 14.99,
+          "savings": 87
+        },
+        {
+          "storeId": "1",
+          "dealId": "q1Fc36dOZKcOy4iWahqAvPjsC36g6xaSeZjkhnj8qqk%3D",
+          "price": 2.24,
+          "retailPrice": 14.99,
+          "savings": 85
+        },
+        {
+          "storeId": "30",
+          "dealId": "bcpGnU4MAWFVoJKt5vIwyMCHVQYl3QNEFxvUz0kGHrU%3D",
+          "price": 2.24,
+          "retailPrice": 14.99,
+          "savings": 85
+        },
+        {
+          "storeId": "25",
+          "dealId": "6EFrTrZy9IijYXLOTYCmMobacWKjzJe%2Bq84EZs4ztyo%3D",
+          "price": 2.24,
+          "retailPrice": 14.99,
+          "savings": 85
+        },
+        {
+          "storeId": "35",
+          "dealId": "4ovZoxx%2BIJi5B%2FxT3SAupxx%2B4y%2FKwAgkh7Ex4EsBExs%3D",
+          "price": 2.25,
+          "retailPrice": 14.99,
+          "savings": 85
+        },
+        {
+          "storeId": "21",
+          "dealId": "laRRO5cj8fZR1dgV25wpYA%2B3sZmD%2FautgsowhON8Kk0%3D",
+          "price": 14.99,
+          "retailPrice": 14.99,
+          "savings": 0
+        }
+      ],
+      "allTimeLow": {
+        "price": 0,
+        "date": "2026-09-17T15:27:55.000Z"
+      }
+    },
+    {
       "gameId": "59",
       "steamAppId": "220",
       "title": "Half-Life 2",
@@ -1182,10 +1348,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 97,
-        "count": 92768
+        "count": 92777
       },
       "releaseDate": "2004-11-16T00:00:00.000Z",
-      "dealRating": 10,
+      "dealRating": 9.9,
       "offers": [
         {
           "storeId": "1",
@@ -1201,61 +1367,6 @@
       }
     },
     {
-      "gameId": "109746",
-      "steamAppId": "286690",
-      "title": "Metro 2033 Redux",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
-      "metacritic": 90,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 88,
-        "count": 30193
-      },
-      "releaseDate": "2014-08-25T00:00:00.000Z",
-      "dealRating": 9.9,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D",
-          "price": 1.99,
-          "retailPrice": 19.99,
-          "savings": 90
-        },
-        {
-          "storeId": "7",
-          "dealId": "0lJwpbepaimkcrhG1GOnffv3tDxFtmjkuOzBzsT0TUQ%3D",
-          "price": 1.99,
-          "retailPrice": 19.99,
-          "savings": 90
-        },
-        {
-          "storeId": "15",
-          "dealId": "7xy5A9tNsHVw8JjckcBDRr7PL6MXHN4jBwRXQ9GX6Ps%3D",
-          "price": 1.99,
-          "retailPrice": 19.99,
-          "savings": 90
-        },
-        {
-          "storeId": "27",
-          "dealId": "8EAt7VqPQgeB9vcMifJ320TmdZU6%2FSimSYD8GNp2RSo%3D",
-          "price": 2.99,
-          "retailPrice": 19.99,
-          "savings": 85
-        },
-        {
-          "storeId": "32",
-          "dealId": "qSd%2FilMJgzXG32zkZ1vUfsI9yXISTFR7k3qEeF4DgCk%3D",
-          "price": 21.64,
-          "retailPrice": 21.64,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 0.99,
-        "date": "2026-06-25T18:54:09.000Z"
-      }
-    },
-    {
       "gameId": "158443",
       "steamAppId": "418240",
       "title": "Shadow Tactics: Blades of the Shogun",
@@ -1267,7 +1378,7 @@
         "count": 9131
       },
       "releaseDate": "2016-12-06T00:00:00.000Z",
-      "dealRating": 9.9,
+      "dealRating": 9.8,
       "offers": [
         {
           "storeId": "23",
@@ -1312,18 +1423,18 @@
           "savings": 90
         },
         {
+          "storeId": "2",
+          "dealId": "PVRg%2FyHCMCE6vB37NrqoNsATrSJsc6bxNRAgzv8W72E%3D",
+          "price": 4,
+          "retailPrice": 39.99,
+          "savings": 90
+        },
+        {
           "storeId": "27",
           "dealId": "a21kblXJUbPTLdG3BaS%2B9JuGy68jy1FMgfGp6B9DHgM%3D",
           "price": 33.99,
           "retailPrice": 39.99,
           "savings": 15
-        },
-        {
-          "storeId": "2",
-          "dealId": "PVRg%2FyHCMCE6vB37NrqoNsATrSJsc6bxNRAgzv8W72E%3D",
-          "price": 39.99,
-          "retailPrice": 39.99,
-          "savings": 0
         },
         {
           "storeId": "30",
@@ -1346,6 +1457,144 @@
       }
     },
     {
+      "gameId": "141090",
+      "steamAppId": "332250",
+      "title": "The Next Penelope",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332250/capsule_231x87.jpg?t=1781884634",
+      "metacritic": 82,
+      "steamRating": {
+        "text": "Mostly Positive",
+        "percent": 75,
+        "count": 137
+      },
+      "releaseDate": "2015-01-21T00:00:00.000Z",
+      "dealRating": 9.8,
+      "offers": [
+        {
+          "storeId": "3",
+          "dealId": "RLIVZdMkTtmX3JKwEguR2VK175nHtNS%2FpLo0hgDH0F0%3D",
+          "price": 1.07,
+          "retailPrice": 12.99,
+          "savings": 92
+        },
+        {
+          "storeId": "15",
+          "dealId": "0k8e4w37WO7%2BPChEl2DEIFfo6m8qVdb7kJPSnsXEk8w%3D",
+          "price": 1.16,
+          "retailPrice": 12.99,
+          "savings": 91
+        },
+        {
+          "storeId": "27",
+          "dealId": "UcN3Ob27BNr%2FfGLh%2Buhd8tNyh5DW%2BrZs%2BHecbjrANQs%3D",
+          "price": 1.16,
+          "retailPrice": 12.99,
+          "savings": 91
+        },
+        {
+          "storeId": "1",
+          "dealId": "1w0Q%2BGPAAgMe8QP8lFX5TGO8kH%2FQ%2BF5Qmb5K0MYoE%2FU%3D",
+          "price": 1.29,
+          "retailPrice": 12.99,
+          "savings": 90
+        },
+        {
+          "storeId": "30",
+          "dealId": "T34TShDWMbSgDfcqiX8prXIkeeN9%2FHq2FlIVjP1dwjY%3D",
+          "price": 1.29,
+          "retailPrice": 12.99,
+          "savings": 90
+        },
+        {
+          "storeId": "35",
+          "dealId": "oCiePoNZE7Ez4X3yPvnxaWn9TB5gIarRTaEvo4rG72Y%3D",
+          "price": 1.3,
+          "retailPrice": 12.99,
+          "savings": 90
+        },
+        {
+          "storeId": "2",
+          "dealId": "Dkxi%2Fn68h6TnTvHwZleTrh37i4ysTgvMIK%2FQEvsc4bc%3D",
+          "price": 12.99,
+          "retailPrice": 12.99,
+          "savings": 0
+        },
+        {
+          "storeId": "21",
+          "dealId": "%2Fhe91FSS5h33%2BEjY0G5IMyEKMZPHz%2FVBmQRe7C9ropk%3D",
+          "price": 12.99,
+          "retailPrice": 12.99,
+          "savings": 0
+        },
+        {
+          "storeId": "32",
+          "dealId": "NT1ZFvR%2FWMHW9O0YGendSjIC7N9BjcRc9PAmNMzdtIQ%3D",
+          "price": 12.99,
+          "retailPrice": 12.99,
+          "savings": 0
+        }
+      ],
+      "allTimeLow": {
+        "price": 0.98,
+        "date": "2024-09-22T23:12:27.000Z"
+      }
+    },
+    {
+      "gameId": "109746",
+      "steamAppId": "286690",
+      "title": "Metro 2033 Redux",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
+      "metacritic": 90,
+      "steamRating": {
+        "text": "Very Positive",
+        "percent": 88,
+        "count": 30197
+      },
+      "releaseDate": "2014-08-25T00:00:00.000Z",
+      "dealRating": 9.8,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D",
+          "price": 1.99,
+          "retailPrice": 19.99,
+          "savings": 90
+        },
+        {
+          "storeId": "7",
+          "dealId": "0lJwpbepaimkcrhG1GOnffv3tDxFtmjkuOzBzsT0TUQ%3D",
+          "price": 1.99,
+          "retailPrice": 19.99,
+          "savings": 90
+        },
+        {
+          "storeId": "15",
+          "dealId": "7xy5A9tNsHVw8JjckcBDRr7PL6MXHN4jBwRXQ9GX6Ps%3D",
+          "price": 1.99,
+          "retailPrice": 19.99,
+          "savings": 90
+        },
+        {
+          "storeId": "27",
+          "dealId": "8EAt7VqPQgeB9vcMifJ320TmdZU6%2FSimSYD8GNp2RSo%3D",
+          "price": 2.99,
+          "retailPrice": 19.99,
+          "savings": 85
+        },
+        {
+          "storeId": "32",
+          "dealId": "qSd%2FilMJgzXG32zkZ1vUfsI9yXISTFR7k3qEeF4DgCk%3D",
+          "price": 21.64,
+          "retailPrice": 21.64,
+          "savings": 0
+        }
+      ],
+      "allTimeLow": {
+        "price": 0.99,
+        "date": "2026-06-25T18:54:09.000Z"
+      }
+    },
+    {
       "gameId": "61",
       "steamAppId": "8930",
       "title": "Sid Meier's Civilization V",
@@ -1354,10 +1603,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 95,
-        "count": 79091
+        "count": 79094
       },
       "releaseDate": "2010-09-21T00:00:00.000Z",
-      "dealRating": 9.9,
+      "dealRating": 9.7,
       "offers": [
         {
           "storeId": "1",
@@ -1447,7 +1696,7 @@
         "count": 599
       },
       "releaseDate": "2015-10-29T00:00:00.000Z",
-      "dealRating": 9.9,
+      "dealRating": 9.7,
       "offers": [
         {
           "storeId": "1",
@@ -1495,7 +1744,7 @@
         "count": 5999
       },
       "releaseDate": "2010-02-09T00:00:00.000Z",
-      "dealRating": 9.9,
+      "dealRating": 9.7,
       "offers": [
         {
           "storeId": "23",
@@ -1539,660 +1788,6 @@
       }
     },
     {
-      "gameId": "36",
-      "steamAppId": "620",
-      "title": "Portal 2",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/bd23943dcd0280aa2cdc066e2f86d2185cfd4cce/capsule_231x87.jpg?t=1790187113",
-      "metacritic": 95,
-      "steamRating": {
-        "text": "Overwhelmingly Positive",
-        "percent": 98,
-        "count": 175690
-      },
-      "releaseDate": "2011-04-18T00:00:00.000Z",
-      "dealRating": 9.8,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "rwQ2JCEr5NOySyBsAj6fyPuZg4qMlh9w67U%2BmM6b2VE%3D",
-          "price": 1.99,
-          "retailPrice": 9.99,
-          "savings": 80
-        }
-      ],
-      "allTimeLow": {
-        "price": 0.99,
-        "date": "2019-06-25T18:01:40.000Z"
-      }
-    },
-    {
-      "gameId": "88304",
-      "steamAppId": "49520",
-      "title": "Borderlands 2",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/capsule_231x87.jpg?t=1795638461",
-      "metacritic": 89,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 90,
-        "count": 123582
-      },
-      "releaseDate": "2012-09-17T00:00:00.000Z",
-      "dealRating": 9.8,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "y9vH5Xf2O3lmQzX8IprLnYJ8PT7C2MafD4gPIMz7y%2Fs%3D",
-          "price": 1.99,
-          "retailPrice": 19.99,
-          "savings": 90
-        },
-        {
-          "storeId": "15",
-          "dealId": "3jpYAVDe2cqcTa%2BL0IXoawvkQTwP%2FZJXirGDQ3JcLJU%3D",
-          "price": 4.29,
-          "retailPrice": 19.99,
-          "savings": 79
-        },
-        {
-          "storeId": "35",
-          "dealId": "WXNIzdSnfc54Q3hIGhAYlz4Re5dkZFTyYQBqEMD%2Fh0c%3D",
-          "price": 5,
-          "retailPrice": 19.99,
-          "savings": 75
-        },
-        {
-          "storeId": "23",
-          "dealId": "Pt4lUnvO9YO7awUvd%2Fl%2BL1q%2BscIXF4gyRHKxsj5C7VY%3D",
-          "price": 16.79,
-          "retailPrice": 19.99,
-          "savings": 16
-        },
-        {
-          "storeId": "27",
-          "dealId": "TX7%2BQszwTiertAoXRxNk5o%2BIH6HR7ww5ssYgNC0oEtM%3D",
-          "price": 17.99,
-          "retailPrice": 19.99,
-          "savings": 10
-        },
-        {
-          "storeId": "21",
-          "dealId": "%2F%2BAE6cH6NTYWBu0J7b5KaG1seT0IN9hqLBjdEFxq1Cs%3D",
-          "price": 18.99,
-          "retailPrice": 19.99,
-          "savings": 5
-        },
-        {
-          "storeId": "3",
-          "dealId": "507pzU1ScRNBxlmO930tTsIIOejPUelkMvtj2RVZS5Q%3D",
-          "price": 19.99,
-          "retailPrice": 19.99,
-          "savings": 0
-        },
-        {
-          "storeId": "2",
-          "dealId": "2Xn3Vxq4NhtbGAWhZOx3jfcKGnqu7ISp2NcBZjGO0Dc%3D",
-          "price": 19.99,
-          "retailPrice": 19.99,
-          "savings": 0
-        },
-        {
-          "storeId": "30",
-          "dealId": "weEQ5lpwv57MD9hRzIZXVnS8OtDsfbOjmJPYJ6jianM%3D",
-          "price": 19.99,
-          "retailPrice": 19.99,
-          "savings": 0
-        },
-        {
-          "storeId": "32",
-          "dealId": "Mn6RNdqClysWhBoKcfOSaT9%2Fl68GExYGxIWxaFIyjPQ%3D",
-          "price": 19.99,
-          "retailPrice": 19.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 1.89,
-        "date": "2026-11-25T02:04:23.000Z"
-      }
-    },
-    {
-      "gameId": "224792",
-      "steamAppId": "1388770",
-      "title": "Cruelty Squad",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388770/capsule_231x87.jpg?t=1740330233",
-      "metacritic": 89,
-      "steamRating": {
-        "text": "Overwhelmingly Positive",
-        "percent": 96,
-        "count": 20494
-      },
-      "releaseDate": "2021-06-15T00:00:00.000Z",
-      "dealRating": 9.8,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D",
-          "price": 1.99,
-          "retailPrice": 19.99,
-          "savings": 90
-        }
-      ],
-      "allTimeLow": {
-        "price": 1.99,
-        "date": "2026-06-15T17:10:00.000Z"
-      }
-    },
-    {
-      "gameId": "136",
-      "steamAppId": "40800",
-      "title": "Super Meat Boy",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/capsule_231x87.jpg?t=1700669950",
-      "metacritic": 87,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 93,
-        "count": 14082
-      },
-      "releaseDate": "2010-11-30T00:00:00.000Z",
-      "dealRating": 9.8,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D",
-          "price": 1.19,
-          "retailPrice": 14.99,
-          "savings": 92
-        },
-        {
-          "storeId": "27",
-          "dealId": "CdqCIlYM7hS74A7gasnXNFYEfDmfQMxNU9KlZX9ibYQ%3D",
-          "price": 14.99,
-          "retailPrice": 14.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 0.74,
-        "date": "2014-12-25T06:22:11.000Z"
-      }
-    },
-    {
-      "gameId": "204911",
-      "steamAppId": "600130",
-      "title": "Valfaris",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818",
-      "metacritic": 86,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 85,
-        "count": 1829
-      },
-      "releaseDate": "2019-10-10T00:00:00.000Z",
-      "dealRating": 9.8,
-      "offers": [
-        {
-          "storeId": "30",
-          "dealId": "AimE3rsevIwRCkXQTWfjIEfwKcb%2Ft6G3a2IL%2Fvi5nWg%3D",
-          "price": 2.09,
-          "retailPrice": 24.99,
-          "savings": 92
-        },
-        {
-          "storeId": "23",
-          "dealId": "LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D",
-          "price": 2.18,
-          "retailPrice": 24.99,
-          "savings": 91
-        },
-        {
-          "storeId": "7",
-          "dealId": "hesZl0YEEz4TlFRvpAlgjG94Q0F9wWmMGOSmDFpddPU%3D",
-          "price": 2.49,
-          "retailPrice": 24.99,
-          "savings": 90
-        },
-        {
-          "storeId": "1",
-          "dealId": "1WnSkUl4HVy1GxtpZRKBJ5QaMwxwg%2Fyof1cdmMwAGbE%3D",
-          "price": 2.49,
-          "retailPrice": 24.99,
-          "savings": 90
-        },
-        {
-          "storeId": "21",
-          "dealId": "NgYEAYo8KDLn0djGUJ4o0OxjV1glpnzRhrA5rnmrG%2F8%3D",
-          "price": 2.49,
-          "retailPrice": 24.99,
-          "savings": 90
-        },
-        {
-          "storeId": "27",
-          "dealId": "%2Bp%2Fm02PicSZbFpmoYniFvZUXY9PbD22OmkoFf21L4Zc%3D",
-          "price": 21.24,
-          "retailPrice": 24.99,
-          "savings": 15
-        },
-        {
-          "storeId": "32",
-          "dealId": "DuzQnVBlgfDMTr%2B%2B%2Ftk%2B%2B9JMmiiO5pnTMAfs9297XpQ%3D",
-          "price": 24.99,
-          "retailPrice": 24.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 2.09,
-        "date": "2026-11-23T20:12:27.000Z"
-      }
-    },
-    {
-      "gameId": "193934",
-      "steamAppId": "108710",
-      "title": "Alan Wake",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/a0e04fbe5de4b8116dbf8102354fcf4db5503fe1/capsule_231x87.jpg?t=1769717716",
-      "metacritic": 83,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 88,
-        "count": 17629
-      },
-      "releaseDate": "2012-02-16T00:00:00.000Z",
-      "dealRating": 9.8,
-      "offers": [
-        {
-          "storeId": "23",
-          "dealId": "1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D",
-          "price": 1.2,
-          "retailPrice": 14.99,
-          "savings": 92
-        },
-        {
-          "storeId": "1",
-          "dealId": "xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D",
-          "price": 1.49,
-          "retailPrice": 14.99,
-          "savings": 90
-        },
-        {
-          "storeId": "3",
-          "dealId": "taPszCv8NiJbxKKNqfWsA5wc4WklFykCp7yUf9DURbA%3D",
-          "price": 7.5,
-          "retailPrice": 14.99,
-          "savings": 50
-        },
-        {
-          "storeId": "21",
-          "dealId": "%2FgNU7XVq4DEanFxQxG8ibD2kJl9EHuEY%2Bw%2FQHcgRYfc%3D",
-          "price": 14.99,
-          "retailPrice": 14.99,
-          "savings": 0
-        },
-        {
-          "storeId": "15",
-          "dealId": "xEMPcRRwI66pcTB9I%2Bb8XRSlYaqCOdeBfmum2CVl%2BCI%3D",
-          "price": 14.99,
-          "retailPrice": 14.99,
-          "savings": 0
-        },
-        {
-          "storeId": "7",
-          "dealId": "hpW0muntgKlM8CfUo3XCKx%2Bg8cIPNKx85X3XaS53XZU%3D",
-          "price": 14.99,
-          "retailPrice": 14.99,
-          "savings": 0
-        },
-        {
-          "storeId": "27",
-          "dealId": "CBjZFRve7BbZhuJESFH%2Fj%2FuDjbewrJj2no1tV40bCWI%3D",
-          "price": 14.99,
-          "retailPrice": 14.99,
-          "savings": 0
-        },
-        {
-          "storeId": "2",
-          "dealId": "BFNPNmdj%2B9N0PjBOXCRrFsSpyItbOuhlANQLlQXL%2FDM%3D",
-          "price": 14.99,
-          "retailPrice": 14.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 0.99,
-        "date": "2025-08-24T22:10:49.000Z"
-      }
-    },
-    {
-      "gameId": "57",
-      "steamAppId": "48000",
-      "title": "LIMBO",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/capsule_231x87.jpg?t=1761819450",
-      "metacritic": 88,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 91,
-        "count": 13281
-      },
-      "releaseDate": "2011-08-02T00:00:00.000Z",
-      "dealRating": 9.8,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D",
-          "price": 1.24,
-          "retailPrice": 12.49,
-          "savings": 90
-        }
-      ],
-      "allTimeLow": {
-        "price": 0,
-        "date": "2016-06-21T23:10:48.000Z"
-      }
-    },
-    {
-      "gameId": "223428",
-      "steamAppId": "518699",
-      "title": "Mortal Kombat 11 Ultimate",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573",
-      "metacritic": 91,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 88,
-        "count": 88981
-      },
-      "releaseDate": "2020-11-17T00:00:00.000Z",
-      "dealRating": 9.7,
-      "offers": [
-        {
-          "storeId": "15",
-          "dealId": "CWM3LkqyGlE225Wg8nXpcZFNXfRB6iz1mqEBA%2FSgq3A%3D",
-          "price": 7.49,
-          "retailPrice": 59.99,
-          "savings": 88
-        },
-        {
-          "storeId": "30",
-          "dealId": "DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D",
-          "price": 7.49,
-          "retailPrice": 59.99,
-          "savings": 88
-        },
-        {
-          "storeId": "1",
-          "dealId": "hBzFkwXV5CCVfkjbLZexRx1fhOrxUk1Idvnte3OGtao%3D",
-          "price": 8.99,
-          "retailPrice": 59.99,
-          "savings": 85
-        },
-        {
-          "storeId": "2",
-          "dealId": "cXykklbia0CGeK3o2p7LaMayjx8xAwPfNzMfIzF1xMA%3D",
-          "price": 9,
-          "retailPrice": 59.99,
-          "savings": 85
-        },
-        {
-          "storeId": "32",
-          "dealId": "Tp63fvlSKdwl9SwjApEsMs48VlSXVJTLHjvNHJZkW5Y%3D",
-          "price": 9,
-          "retailPrice": 59.99,
-          "savings": 85
-        }
-      ],
-      "allTimeLow": {
-        "price": 6.99,
-        "date": "2024-11-27T11:48:14.000Z"
-      }
-    },
-    {
-      "gameId": "219615",
-      "steamAppId": "870780",
-      "title": "Control Ultimate Edition",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_231x87.jpg?t=1781607969",
-      "metacritic": 84,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 88,
-        "count": 27712
-      },
-      "releaseDate": "2020-08-27T00:00:00.000Z",
-      "dealRating": 9.7,
-      "offers": [
-        {
-          "storeId": "23",
-          "dealId": "OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D",
-          "price": 3.35,
-          "retailPrice": 39.99,
-          "savings": 92
-        },
-        {
-          "storeId": "30",
-          "dealId": "3nwmTz2vKsMa1K9HDN1POYUQ5GdFqjhqvVh1K3D4qRM%3D",
-          "price": 3.99,
-          "retailPrice": 39.99,
-          "savings": 90
-        },
-        {
-          "storeId": "1",
-          "dealId": "feQSLZIzxKb6QDHbvEx8M35I%2BUwY5gZLIxaBgqHaC6s%3D",
-          "price": 3.99,
-          "retailPrice": 39.99,
-          "savings": 90
-        },
-        {
-          "storeId": "3",
-          "dealId": "X80x0vyi5g383MAq0hMHuh9QQ6KPzvODtlvX6XoePUc%3D",
-          "price": 4,
-          "retailPrice": 39.99,
-          "savings": 90
-        },
-        {
-          "storeId": "2",
-          "dealId": "kPH6XJD4aNpCHqccCXnLU6NKzWP9Hdl3I9KSaOjW%2B40%3D",
-          "price": 4,
-          "retailPrice": 39.99,
-          "savings": 90
-        },
-        {
-          "storeId": "35",
-          "dealId": "RVnuFO817FOHBBiObJu51eJWkkAUHN1uAvz0nKTtUnU%3D",
-          "price": 4,
-          "retailPrice": 39.99,
-          "savings": 90
-        },
-        {
-          "storeId": "21",
-          "dealId": "myzN4w%2BpgRv6nM%2FkjDBVRMkRa0HynIFVX%2Flfh3JwOeQ%3D",
-          "price": 4.29,
-          "retailPrice": 39.99,
-          "savings": 89
-        },
-        {
-          "storeId": "7",
-          "dealId": "xNHsRoDfIboz5UCU5HQJNm1UuAMMC%2FvV9m6%2F8iA6OWU%3D",
-          "price": 39.99,
-          "retailPrice": 39.99,
-          "savings": 0
-        },
-        {
-          "storeId": "32",
-          "dealId": "5CtYD7y4W0DyaVYyxp7HV3%2BXuqEb2saV1F4TsU4HXWQ%3D",
-          "price": 39.99,
-          "retailPrice": 39.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 3.35,
-        "date": "2026-12-19T10:21:46.000Z"
-      }
-    },
-    {
-      "gameId": "152578",
-      "steamAppId": "289070",
-      "title": "Sid Meiers Civilization VI",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
-      "metacritic": 88,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 85,
-        "count": 108553
-      },
-      "releaseDate": "2016-10-20T00:00:00.000Z",
-      "dealRating": 9.7,
-      "offers": [
-        {
-          "storeId": "23",
-          "dealId": "%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D",
-          "price": 5.05,
-          "retailPrice": 59.99,
-          "savings": 92
-        },
-        {
-          "storeId": "15",
-          "dealId": "RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D",
-          "price": 5.09,
-          "retailPrice": 59.99,
-          "savings": 92
-        },
-        {
-          "storeId": "27",
-          "dealId": "w%2B5ojedM7X0TvzRbvuxsC%2FYfJqXI2J8yH%2FwEhXlSDRg%3D",
-          "price": 5.77,
-          "retailPrice": 59.99,
-          "savings": 90
-        },
-        {
-          "storeId": "30",
-          "dealId": "KmJ7PdJp5h1NytnnuNjMpdHV%2B7wRa18fIT6DTbKp994%3D",
-          "price": 5.99,
-          "retailPrice": 59.99,
-          "savings": 90
-        },
-        {
-          "storeId": "1",
-          "dealId": "5xRuVIgFiH0TW2PTPJPlTN4NYMjAt4bg3p1CvKMMJv8%3D",
-          "price": 5.99,
-          "retailPrice": 59.99,
-          "savings": 90
-        },
-        {
-          "storeId": "3",
-          "dealId": "IVz1ISLafRz22ShQTBwlcHsYMiqp4CQr1d5LcQXicTo%3D",
-          "price": 6,
-          "retailPrice": 59.99,
-          "savings": 90
-        },
-        {
-          "storeId": "2",
-          "dealId": "ckx0u2bxCeKbtaweJyEGoXjAnjp9XAYGtAj83Pb6w4s%3D",
-          "price": 6,
-          "retailPrice": 59.99,
-          "savings": 90
-        },
-        {
-          "storeId": "32",
-          "dealId": "9x5kZ1x2dzKakkFRPO4hiQb2cKXgER%2B1YhQ9tmiODpo%3D",
-          "price": 59.99,
-          "retailPrice": 59.99,
-          "savings": 0
-        },
-        {
-          "storeId": "21",
-          "dealId": "OXQEiJVT%2B9IUTqZ5BL4983ZY9Mu0fVphn%2FlZuRKo6hk%3D",
-          "price": 59.99,
-          "retailPrice": 59.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 2.29,
-        "date": "2026-11-25T02:05:21.000Z"
-      }
-    },
-    {
-      "gameId": "96246",
-      "steamAppId": "233450",
-      "title": "Prison Architect",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/capsule_231x87.jpg?t=1759221867",
-      "metacritic": 83,
-      "steamRating": {
-        "text": "Very Positive",
-        "percent": 88,
-        "count": 34283
-      },
-      "releaseDate": "2015-10-06T00:00:00.000Z",
-      "dealRating": 9.7,
-      "offers": [
-        {
-          "storeId": "23",
-          "dealId": "8iT7YayV%2BVkYbIrHIbAQpdRhg0BzDjrIzwOZ3bZQ5wQ%3D",
-          "price": 2.51,
-          "retailPrice": 29.99,
-          "savings": 92
-        },
-        {
-          "storeId": "3",
-          "dealId": "vEKlqdFJ4eyWbeMoP7T%2Fusiv5SX6PVlhIITMSs1bNMQ%3D",
-          "price": 2.55,
-          "retailPrice": 29.99,
-          "savings": 91
-        },
-        {
-          "storeId": "15",
-          "dealId": "NXRrTzwJXdfg%2F74azYMnCzomMNd1FeKKpMmS1JBSlHE%3D",
-          "price": 2.84,
-          "retailPrice": 29.99,
-          "savings": 91
-        },
-        {
-          "storeId": "1",
-          "dealId": "dJu%2F9ZZqaUj7w3LKkdORdn3qBkI9KiMDeXn%2FNKnXScg%3D",
-          "price": 2.99,
-          "retailPrice": 29.99,
-          "savings": 90
-        },
-        {
-          "storeId": "27",
-          "dealId": "dhh8SGTO6abwZNJm%2FtvhUiyFfDtYiVKPbAyOuHWDhdQ%3D",
-          "price": 2.99,
-          "retailPrice": 29.99,
-          "savings": 90
-        },
-        {
-          "storeId": "21",
-          "dealId": "Z6BsZQQWpVgZZ0fv6D47qToGf03ejYQXAGwViUhgkSU%3D",
-          "price": 2.99,
-          "retailPrice": 29.99,
-          "savings": 90
-        },
-        {
-          "storeId": "2",
-          "dealId": "cTKB0EKQf6mopp7dbPckF2nK6vahVtfmnWxu34p23G4%3D",
-          "price": 3,
-          "retailPrice": 29.99,
-          "savings": 90
-        },
-        {
-          "storeId": "7",
-          "dealId": "EIpnn1HNfWbgKQq603WXeX5d4AeUnnV8iHYJpTUYSh0%3D",
-          "price": 7.49,
-          "retailPrice": 29.99,
-          "savings": 75
-        },
-        {
-          "storeId": "32",
-          "dealId": "VDjoAo56mp1iTmViCTTN5TDaDGGTJY2vnzUpHsWpbyk%3D",
-          "price": 29.99,
-          "retailPrice": 29.99,
-          "savings": 0
-        }
-      ],
-      "allTimeLow": {
-        "price": 2.51,
-        "date": "2026-12-19T10:23:14.000Z"
-      }
-    },
-    {
       "gameId": "331996",
       "steamAppId": "4019220",
       "title": "Dressmaker",
@@ -2201,10 +1796,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 24379
+        "count": 24421
       },
       "releaseDate": "2026-09-21T00:00:00.000Z",
-      "dealRating": 5.9,
+      "dealRating": 5.8,
       "offers": [
         {
           "storeId": "15",
@@ -2235,10 +1830,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 12835
+        "count": 12838
       },
       "releaseDate": "2019-07-30T00:00:00.000Z",
-      "dealRating": 5.8,
+      "dealRating": 5.7,
       "offers": [
         {
           "storeId": "1",
@@ -2269,10 +1864,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 9637
+        "count": 9638
       },
       "releaseDate": "2023-03-31T00:00:00.000Z",
-      "dealRating": 1.8,
+      "dealRating": 1.7,
       "offers": [
         {
           "storeId": "1",
@@ -2296,21 +1891,21 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 8882
+        "count": 8884
       },
       "releaseDate": "2026-02-06T00:00:00.000Z",
-      "dealRating": 2.9,
+      "dealRating": 2.7,
       "offers": [
         {
-          "storeId": "7",
-          "dealId": "ucaaKHWnBCNHsoKffVXxgLrTSpAtcqT7bkK07DoSevg%3D",
+          "storeId": "1",
+          "dealId": "pLlqkQRE1quT5HYqTgaJB7xRUQiyRkGmSuTDx9142BI%3D",
           "price": 6.39,
           "retailPrice": 7.99,
           "savings": 20
         },
         {
-          "storeId": "1",
-          "dealId": "pLlqkQRE1quT5HYqTgaJB7xRUQiyRkGmSuTDx9142BI%3D",
+          "storeId": "7",
+          "dealId": "ucaaKHWnBCNHsoKffVXxgLrTSpAtcqT7bkK07DoSevg%3D",
           "price": 6.39,
           "retailPrice": 7.99,
           "savings": 20
@@ -2322,33 +1917,6 @@
       }
     },
     {
-      "gameId": "327794",
-      "steamAppId": "2684630",
-      "title": "Endacopia",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2684630/5621eac53b3a30ea19bf9294d34ea1c7a4e95feb/capsule_231x87.jpg?t=1786381683",
-      "metacritic": null,
-      "steamRating": {
-        "text": "Overwhelmingly Positive",
-        "percent": 99,
-        "count": 8456
-      },
-      "releaseDate": "2026-07-27T00:00:00.000Z",
-      "dealRating": 3.8,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "C8QjW6T%2B%2B4P7ACgXR%2BywS%2FdwpJVW6r2rly8GR20gHbs%3D",
-          "price": 12.37,
-          "retailPrice": 16.5,
-          "savings": 25
-        }
-      ],
-      "allTimeLow": {
-        "price": 12.37,
-        "date": "2026-12-17T20:28:20.000Z"
-      }
-    },
-    {
       "gameId": "306791",
       "steamAppId": "2702170",
       "title": "Strange Jigsaws",
@@ -2357,10 +1925,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 3707
+        "count": 3708
       },
       "releaseDate": "2025-08-07T00:00:00.000Z",
-      "dealRating": 2.1,
+      "dealRating": 2,
       "offers": [
         {
           "storeId": "1",
@@ -2387,7 +1955,7 @@
         "count": 3573
       },
       "releaseDate": null,
-      "dealRating": 7.1,
+      "dealRating": 7,
       "offers": [
         {
           "storeId": "3",
@@ -2395,6 +1963,13 @@
           "price": 1.64,
           "retailPrice": 19.99,
           "savings": 92
+        },
+        {
+          "storeId": "27",
+          "dealId": "BU1Fj2V3F8IvO2bsAM294fuYRRiJTcdfWxAXJoLYz00%3D",
+          "price": 1.75,
+          "retailPrice": 19.99,
+          "savings": 91
         },
         {
           "storeId": "15",
@@ -2420,20 +1995,6 @@
         {
           "storeId": "2",
           "dealId": "xOGLt3ArsM5aC8vgr3j%2BSEpM%2FS7znmhnc6F0iRzd%2BuQ%3D",
-          "price": 2,
-          "retailPrice": 19.99,
-          "savings": 90
-        },
-        {
-          "storeId": "27",
-          "dealId": "BU1Fj2V3F8IvO2bsAM294fuYRRiJTcdfWxAXJoLYz00%3D",
-          "price": 17.99,
-          "retailPrice": 19.99,
-          "savings": 10
-        },
-        {
-          "storeId": "21",
-          "dealId": "a7T9HIOW9ME4T8D6jhz%2BsmA9ALoyoOjbrLVvmosu3ZI%3D",
           "price": 19.99,
           "retailPrice": 19.99,
           "savings": 0
@@ -2441,6 +2002,13 @@
         {
           "storeId": "32",
           "dealId": "84e4npq77bPv2hrFQla%2FfCAUNs1BsHyXW12jyy6Zrcs%3D",
+          "price": 19.99,
+          "retailPrice": 19.99,
+          "savings": 0
+        },
+        {
+          "storeId": "21",
+          "dealId": "a7T9HIOW9ME4T8D6jhz%2BsmA9ALoyoOjbrLVvmosu3ZI%3D",
           "price": 19.99,
           "retailPrice": 19.99,
           "savings": 0
@@ -2460,10 +2028,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 3264
+        "count": 3266
       },
       "releaseDate": "2025-05-28T00:00:00.000Z",
-      "dealRating": 2.6,
+      "dealRating": 2.5,
       "offers": [
         {
           "storeId": "1",
@@ -2490,7 +2058,7 @@
         "count": 2523
       },
       "releaseDate": "2026-07-16T00:00:00.000Z",
-      "dealRating": 5.5,
+      "dealRating": 5.4,
       "offers": [
         {
           "storeId": "1",
@@ -2514,10 +2082,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 2423
+        "count": 2424
       },
       "releaseDate": "2022-11-09T00:00:00.000Z",
-      "dealRating": 1.6,
+      "dealRating": 1.4,
       "offers": [
         {
           "storeId": "1",
@@ -2548,10 +2116,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 2297
+        "count": 2299
       },
       "releaseDate": "2022-03-29T00:00:00.000Z",
-      "dealRating": 4.4,
+      "dealRating": 4.3,
       "offers": [
         {
           "storeId": "1",
@@ -2578,7 +2146,7 @@
         "count": 2106
       },
       "releaseDate": "2022-07-07T00:00:00.000Z",
-      "dealRating": 2.4,
+      "dealRating": 2.2,
       "offers": [
         {
           "storeId": "7",
@@ -2609,10 +2177,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 2104
+        "count": 2106
       },
       "releaseDate": "2026-08-10T00:00:00.000Z",
-      "dealRating": 1.3,
+      "dealRating": 1.2,
       "offers": [
         {
           "storeId": "1",
@@ -2636,10 +2204,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1977
+        "count": 1981
       },
       "releaseDate": "2026-07-09T00:00:00.000Z",
-      "dealRating": 3.9,
+      "dealRating": 3.8,
       "offers": [
         {
           "storeId": "1",
@@ -2663,10 +2231,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1952
+        "count": 1955
       },
       "releaseDate": "2026-06-04T00:00:00.000Z",
-      "dealRating": 2.2,
+      "dealRating": 2,
       "offers": [
         {
           "storeId": "1",
@@ -2690,10 +2258,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1919
+        "count": 1918
       },
       "releaseDate": "2022-02-14T00:00:00.000Z",
-      "dealRating": 2.2,
+      "dealRating": 2,
       "offers": [
         {
           "storeId": "1",
@@ -2717,10 +2285,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1796
+        "count": 1808
       },
       "releaseDate": "2026-11-17T00:00:00.000Z",
-      "dealRating": 6.2,
+      "dealRating": 6.1,
       "offers": [
         {
           "storeId": "1",
@@ -2747,7 +2315,7 @@
         "count": 1755
       },
       "releaseDate": "2026-03-13T00:00:00.000Z",
-      "dealRating": 2.9,
+      "dealRating": 2.7,
       "offers": [
         {
           "storeId": "1",
@@ -2771,10 +2339,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1523
+        "count": 1524
       },
       "releaseDate": "2025-09-12T00:00:00.000Z",
-      "dealRating": 2.1,
+      "dealRating": 1.9,
       "offers": [
         {
           "storeId": "1",
@@ -2798,10 +2366,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1410
+        "count": 1413
       },
       "releaseDate": "2023-04-23T00:00:00.000Z",
-      "dealRating": 3.4,
+      "dealRating": 3.3,
       "offers": [
         {
           "storeId": "1",
@@ -2828,7 +2396,7 @@
         "count": 1361
       },
       "releaseDate": "2024-05-20T00:00:00.000Z",
-      "dealRating": 3.4,
+      "dealRating": 3.2,
       "offers": [
         {
           "storeId": "1",
@@ -2859,10 +2427,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1292
+        "count": 1306
       },
       "releaseDate": "2026-11-09T00:00:00.000Z",
-      "dealRating": 3.7,
+      "dealRating": 3.6,
       "offers": [
         {
           "storeId": "1",
@@ -2889,7 +2457,7 @@
         "count": 1219
       },
       "releaseDate": "2018-07-26T00:00:00.000Z",
-      "dealRating": 3,
+      "dealRating": 2.9,
       "offers": [
         {
           "storeId": "7",
@@ -2940,15 +2508,15 @@
           "savings": 30
         },
         {
-          "storeId": "15",
-          "dealId": "I1jBQbisZX3ct4oOdFAwbtbzBLooEx19VPdTswJCo7A%3D",
+          "storeId": "25",
+          "dealId": "t1OBCBSCdhgjc8kH%2FkA7%2BrAl1xoya5n2KHpwttzZyQA%3D",
           "price": 9.99,
           "retailPrice": 9.99,
           "savings": 0
         },
         {
-          "storeId": "25",
-          "dealId": "t1OBCBSCdhgjc8kH%2FkA7%2BrAl1xoya5n2KHpwttzZyQA%3D",
+          "storeId": "15",
+          "dealId": "I1jBQbisZX3ct4oOdFAwbtbzBLooEx19VPdTswJCo7A%3D",
           "price": 9.99,
           "retailPrice": 9.99,
           "savings": 0
@@ -2968,10 +2536,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 1008
+        "count": 1009
       },
       "releaseDate": "2022-04-01T00:00:00.000Z",
-      "dealRating": 1.9,
+      "dealRating": 1.7,
       "offers": [
         {
           "storeId": "1",
@@ -2998,7 +2566,7 @@
         "count": 989
       },
       "releaseDate": "2026-07-16T00:00:00.000Z",
-      "dealRating": 3.7,
+      "dealRating": 3.6,
       "offers": [
         {
           "storeId": "1",
@@ -3025,7 +2593,7 @@
         "count": 801
       },
       "releaseDate": "2022-09-28T00:00:00.000Z",
-      "dealRating": 1.2,
+      "dealRating": 1.1,
       "offers": [
         {
           "storeId": "1",
@@ -3052,7 +2620,7 @@
         "count": 719
       },
       "releaseDate": "2025-08-04T00:00:00.000Z",
-      "dealRating": 3.1,
+      "dealRating": 3,
       "offers": [
         {
           "storeId": "1",
@@ -3079,7 +2647,7 @@
         "count": 666
       },
       "releaseDate": "2025-09-18T00:00:00.000Z",
-      "dealRating": 6.7,
+      "dealRating": 6.5,
       "offers": [
         {
           "storeId": "1",
@@ -3110,10 +2678,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 552
+        "count": 553
       },
       "releaseDate": "2026-10-29T00:00:00.000Z",
-      "dealRating": 4.1,
+      "dealRating": 4,
       "offers": [
         {
           "storeId": "1",
@@ -3140,7 +2708,7 @@
         "count": 540
       },
       "releaseDate": "2013-03-13T00:00:00.000Z",
-      "dealRating": 0.8,
+      "dealRating": 0.7,
       "offers": [
         {
           "storeId": "1",
@@ -3156,33 +2724,6 @@
       }
     },
     {
-      "gameId": "295700",
-      "steamAppId": "2207440",
-      "title": "LOK Digital",
-      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2207440/capsule_231x87.jpg?t=1791415251",
-      "metacritic": null,
-      "steamRating": {
-        "text": "Overwhelmingly Positive",
-        "percent": 99,
-        "count": 533
-      },
-      "releaseDate": "2024-12-11T00:00:00.000Z",
-      "dealRating": 1.3,
-      "offers": [
-        {
-          "storeId": "1",
-          "dealId": "Ee7qH%2B9dq%2ByBJXvFEwd%2B0e2yuBMhCUFCQjxeKyAm6yI%3D",
-          "price": 8.99,
-          "retailPrice": 14.99,
-          "savings": 40
-        }
-      ],
-      "allTimeLow": {
-        "price": 8.99,
-        "date": "2026-09-02T17:49:47.000Z"
-      }
-    },
-    {
       "gameId": "310882",
       "steamAppId": "3309750",
       "title": "As Long As Youre Here",
@@ -3191,10 +2732,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 99,
-        "count": 533
+        "count": 535
       },
       "releaseDate": "2025-10-28T00:00:00.000Z",
-      "dealRating": 5.1,
+      "dealRating": 4.9,
       "offers": [
         {
           "storeId": "1",
@@ -3210,6 +2751,33 @@
       }
     },
     {
+      "gameId": "295700",
+      "steamAppId": "2207440",
+      "title": "LOK Digital",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2207440/capsule_231x87.jpg?t=1791415251",
+      "metacritic": null,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 99,
+        "count": 533
+      },
+      "releaseDate": "2024-12-11T00:00:00.000Z",
+      "dealRating": 1.1,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "Ee7qH%2B9dq%2ByBJXvFEwd%2B0e2yuBMhCUFCQjxeKyAm6yI%3D",
+          "price": 8.99,
+          "retailPrice": 14.99,
+          "savings": 40
+        }
+      ],
+      "allTimeLow": {
+        "price": 8.99,
+        "date": "2026-09-02T17:49:47.000Z"
+      }
+    },
+    {
       "gameId": "238207",
       "steamAppId": "1747050",
       "title": "Sam and Max: Beyond Time and Space",
@@ -3221,7 +2789,7 @@
         "count": 512
       },
       "releaseDate": "2008-05-16T00:00:00.000Z",
-      "dealRating": 4.2,
+      "dealRating": 4.1,
       "offers": [
         {
           "storeId": "1",
@@ -3252,10 +2820,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 399552
+        "count": 399573
       },
       "releaseDate": "2016-02-26T00:00:00.000Z",
-      "dealRating": 5.8,
+      "dealRating": 5.7,
       "offers": [
         {
           "storeId": "1",
@@ -3278,6 +2846,33 @@
       }
     },
     {
+      "gameId": "36",
+      "steamAppId": "620",
+      "title": "Portal 2",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/bd23943dcd0280aa2cdc066e2f86d2185cfd4cce/capsule_231x87.jpg?t=1790187113",
+      "metacritic": 95,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 175702
+      },
+      "releaseDate": "2011-04-18T00:00:00.000Z",
+      "dealRating": 9.7,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "rwQ2JCEr5NOySyBsAj6fyPuZg4qMlh9w67U%2BmM6b2VE%3D",
+          "price": 1.99,
+          "retailPrice": 9.99,
+          "savings": 80
+        }
+      ],
+      "allTimeLow": {
+        "price": 0.99,
+        "date": "2019-06-25T18:01:40.000Z"
+      }
+    },
+    {
       "gameId": "196149",
       "steamAppId": "1145360",
       "title": "Hades",
@@ -3286,10 +2881,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 143904
+        "count": 143911
       },
       "releaseDate": "2020-09-17T00:00:00.000Z",
-      "dealRating": 9,
+      "dealRating": 8.8,
       "offers": [
         {
           "storeId": "1",
@@ -3313,21 +2908,21 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 129463
+        "count": 129478
       },
       "releaseDate": "2022-10-20T00:00:00.000Z",
-      "dealRating": 4.4,
+      "dealRating": 4.2,
       "offers": [
         {
-          "storeId": "1",
-          "dealId": "bHhFdqPTZBSA9sc20X1jExbqFAxZ5EN4MLA4QbgyFro%3D",
+          "storeId": "25",
+          "dealId": "mg8TDVBZG8SZ%2B8mEAdjVvPB4fARKxYPa3bicl1Ob3QE%3D",
           "price": 3.74,
           "retailPrice": 4.99,
           "savings": 25
         },
         {
-          "storeId": "25",
-          "dealId": "mg8TDVBZG8SZ%2B8mEAdjVvPB4fARKxYPa3bicl1Ob3QE%3D",
+          "storeId": "1",
+          "dealId": "bHhFdqPTZBSA9sc20X1jExbqFAxZ5EN4MLA4QbgyFro%3D",
           "price": 3.74,
           "retailPrice": 4.99,
           "savings": 25
@@ -3347,10 +2942,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 106597
+        "count": 106606
       },
       "releaseDate": "2024-02-20T00:00:00.000Z",
-      "dealRating": 4.1,
+      "dealRating": 3.9,
       "offers": [
         {
           "storeId": "23",
@@ -3374,20 +2969,6 @@
           "savings": 28
         },
         {
-          "storeId": "21",
-          "dealId": "J3fbxHOqzRqhU3O0feWBYcdzZlOQOj97QHdgzSR1OTc%3D",
-          "price": 11.99,
-          "retailPrice": 14.99,
-          "savings": 20
-        },
-        {
-          "storeId": "15",
-          "dealId": "fp73tfq3bm5QdAVU0AO6Dqv9H%2FWAMP8mBfQH2OW5sUk%3D",
-          "price": 11.99,
-          "retailPrice": 14.99,
-          "savings": 20
-        },
-        {
           "storeId": "1",
           "dealId": "RCIUTQLOwqi16XvgsDJaPNK2qFzDJKSY6repEX%2BNLTk%3D",
           "price": 11.99,
@@ -3402,8 +2983,22 @@
           "savings": 20
         },
         {
+          "storeId": "15",
+          "dealId": "fp73tfq3bm5QdAVU0AO6Dqv9H%2FWAMP8mBfQH2OW5sUk%3D",
+          "price": 11.99,
+          "retailPrice": 14.99,
+          "savings": 20
+        },
+        {
           "storeId": "25",
           "dealId": "QkLeh%2FTXRtQa54wWFrjJXsgEDJAOD79z1lb7gIwRgqw%3D",
+          "price": 11.99,
+          "retailPrice": 14.99,
+          "savings": 20
+        },
+        {
+          "storeId": "21",
+          "dealId": "J3fbxHOqzRqhU3O0feWBYcdzZlOQOj97QHdgzSR1OTc%3D",
           "price": 11.99,
           "retailPrice": 14.99,
           "savings": 20
@@ -3437,10 +3032,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 85754
+        "count": 85758
       },
       "releaseDate": "2019-12-17T00:00:00.000Z",
-      "dealRating": 5.2,
+      "dealRating": 5,
       "offers": [
         {
           "storeId": "3",
@@ -3499,10 +3094,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 85702
+        "count": 85716
       },
       "releaseDate": "2007-10-10T00:00:00.000Z",
-      "dealRating": 9.2,
+      "dealRating": 9,
       "offers": [
         {
           "storeId": "1",
@@ -3526,10 +3121,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 66335
+        "count": 66349
       },
       "releaseDate": "2017-08-01T00:00:00.000Z",
-      "dealRating": 9.2,
+      "dealRating": 9,
       "offers": [
         {
           "storeId": "1",
@@ -3574,15 +3169,15 @@
           "savings": 76
         },
         {
-          "storeId": "21",
-          "dealId": "wzVNfgLX0im4jtiokc0BA8wskpl0ukdYzJzPmHES04k%3D",
+          "storeId": "7",
+          "dealId": "KLM1838gIHnbKrHRJd9GXhemny9pl3hfnoscuT0YG3M%3D",
           "price": 4.99,
           "retailPrice": 19.99,
           "savings": 75
         },
         {
-          "storeId": "7",
-          "dealId": "KLM1838gIHnbKrHRJd9GXhemny9pl3hfnoscuT0YG3M%3D",
+          "storeId": "21",
+          "dealId": "wzVNfgLX0im4jtiokc0BA8wskpl0ukdYzJzPmHES04k%3D",
           "price": 4.99,
           "retailPrice": 19.99,
           "savings": 75
@@ -3609,10 +3204,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 62194
+        "count": 62197
       },
       "releaseDate": "2020-03-23T00:00:00.000Z",
-      "dealRating": 8.6,
+      "dealRating": 8.5,
       "offers": [
         {
           "storeId": "1",
@@ -3636,10 +3231,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 55592
+        "count": 55590
       },
       "releaseDate": "2025-06-05T00:00:00.000Z",
-      "dealRating": 1.2,
+      "dealRating": 1,
       "offers": [
         {
           "storeId": "1",
@@ -3663,10 +3258,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 45883
+        "count": 45886
       },
       "releaseDate": "2023-01-26T00:00:00.000Z",
-      "dealRating": 6.5,
+      "dealRating": 6.4,
       "offers": [
         {
           "storeId": "1",
@@ -3690,10 +3285,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 41459
+        "count": 41465
       },
       "releaseDate": "2020-08-07T00:00:00.000Z",
-      "dealRating": 4.7,
+      "dealRating": 4.6,
       "offers": [
         {
           "storeId": "1",
@@ -3717,10 +3312,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 33453
+        "count": 33460
       },
       "releaseDate": "2026-12-03T00:00:00.000Z",
-      "dealRating": 7.1,
+      "dealRating": 6.9,
       "offers": [
         {
           "storeId": "1",
@@ -3751,10 +3346,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 29439
+        "count": 29442
       },
       "releaseDate": "2017-10-05T00:00:00.000Z",
-      "dealRating": 5.7,
+      "dealRating": 5.5,
       "offers": [
         {
           "storeId": "1",
@@ -3785,10 +3380,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 17261
+        "count": 17260
       },
       "releaseDate": null,
-      "dealRating": 2.3,
+      "dealRating": 2.2,
       "offers": [
         {
           "storeId": "1",
@@ -3812,10 +3407,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 16231
+        "count": 16235
       },
       "releaseDate": "2021-04-08T00:00:00.000Z",
-      "dealRating": 9,
+      "dealRating": 8.9,
       "offers": [
         {
           "storeId": "1",
@@ -3867,10 +3462,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 16117
+        "count": 16118
       },
       "releaseDate": "2024-08-14T00:00:00.000Z",
-      "dealRating": 4.2,
+      "dealRating": 4.1,
       "offers": [
         {
           "storeId": "1",
@@ -3904,7 +3499,7 @@
         "count": 13779
       },
       "releaseDate": "2023-09-05T00:00:00.000Z",
-      "dealRating": 6.2,
+      "dealRating": 6.1,
       "offers": [
         {
           "storeId": "23",
@@ -3928,8 +3523,8 @@
           "savings": 52
         },
         {
-          "storeId": "7",
-          "dealId": "uMTU1EJti79B3J7t%2BTZVOXATGfzjNvgrUHIV1fhwvHc%3D",
+          "storeId": "15",
+          "dealId": "rCpAxy2aUt72nx0FGl%2FBOC3fQGkruO8ad6FDf1fQ%2FUg%3D",
           "price": 9.99,
           "retailPrice": 19.99,
           "savings": 50
@@ -3949,8 +3544,8 @@
           "savings": 50
         },
         {
-          "storeId": "15",
-          "dealId": "rCpAxy2aUt72nx0FGl%2FBOC3fQGkruO8ad6FDf1fQ%2FUg%3D",
+          "storeId": "7",
+          "dealId": "uMTU1EJti79B3J7t%2BTZVOXATGfzjNvgrUHIV1fhwvHc%3D",
           "price": 9.99,
           "retailPrice": 19.99,
           "savings": 50
@@ -3994,7 +3589,7 @@
         "count": 12858
       },
       "releaseDate": "2022-06-16T00:00:00.000Z",
-      "dealRating": 7.2,
+      "dealRating": 7.1,
       "offers": [
         {
           "storeId": "23",
@@ -4018,8 +3613,8 @@
           "savings": 66
         },
         {
-          "storeId": "21",
-          "dealId": "3Q%2BBQWT09byGHG9jjAUoPdB2iUBGQITHEKcjG8lqnuU%3D",
+          "storeId": "1",
+          "dealId": "BRo3nj6OKjQ8b7t1nXm42A2Uy%2B7fakFU7%2FP4Kx31tIo%3D",
           "price": 9.99,
           "retailPrice": 24.99,
           "savings": 60
@@ -4032,22 +3627,22 @@
           "savings": 60
         },
         {
-          "storeId": "1",
-          "dealId": "BRo3nj6OKjQ8b7t1nXm42A2Uy%2B7fakFU7%2FP4Kx31tIo%3D",
+          "storeId": "21",
+          "dealId": "3Q%2BBQWT09byGHG9jjAUoPdB2iUBGQITHEKcjG8lqnuU%3D",
           "price": 9.99,
-          "retailPrice": 24.99,
-          "savings": 60
-        },
-        {
-          "storeId": "3",
-          "dealId": "9INL5wpSBqcUkZgtXwPlwIRSPUL9nyankmbiH7P%2Fhis%3D",
-          "price": 10,
           "retailPrice": 24.99,
           "savings": 60
         },
         {
           "storeId": "2",
           "dealId": "%2Bework5HMQ58NZgZFDq%2BOKbl3ZeVvAPUzSHXzpD%2F%2B9g%3D",
+          "price": 10,
+          "retailPrice": 24.99,
+          "savings": 60
+        },
+        {
+          "storeId": "3",
+          "dealId": "9INL5wpSBqcUkZgtXwPlwIRSPUL9nyankmbiH7P%2Fhis%3D",
           "price": 10,
           "retailPrice": 24.99,
           "savings": 60
@@ -4081,15 +3676,15 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 12197
+        "count": 12200
       },
       "releaseDate": null,
-      "dealRating": 4,
+      "dealRating": 3.9,
       "offers": [
         {
           "storeId": "23",
           "dealId": "GFkKSzzvXV3ci8ahQQnH3I5LF91gIP9z9MvE6B%2BJ7YM%3D",
-          "price": 3.8,
+          "price": 3.71,
           "retailPrice": 19.99,
           "savings": 81
         },
@@ -4115,15 +3710,15 @@
           "savings": 75
         },
         {
-          "storeId": "2",
-          "dealId": "EelcrxKqbfbU%2FuFoXUcUdgi%2BsXMnUSWUP8DmpdH7eHY%3D",
+          "storeId": "35",
+          "dealId": "vQUVPactNYLE%2BvzNL00mbmbRVvGaOD%2BqHsseU6G2%2B34%3D",
           "price": 5,
           "retailPrice": 19.99,
           "savings": 75
         },
         {
-          "storeId": "35",
-          "dealId": "vQUVPactNYLE%2BvzNL00mbmbRVvGaOD%2BqHsseU6G2%2B34%3D",
+          "storeId": "2",
+          "dealId": "EelcrxKqbfbU%2FuFoXUcUdgi%2BsXMnUSWUP8DmpdH7eHY%3D",
           "price": 5,
           "retailPrice": 19.99,
           "savings": 75
@@ -4136,15 +3731,15 @@
           "savings": 75
         },
         {
-          "storeId": "30",
-          "dealId": "aOMViSgCTwAu4PApu4ONoOPKiFh4x5pGLQ9Pb8zstps%3D",
+          "storeId": "21",
+          "dealId": "PIakpUBzCOiM5nuzUOu06ui1n1zVqyB4gikS6qWpRes%3D",
           "price": 19.99,
           "retailPrice": 19.99,
           "savings": 0
         },
         {
-          "storeId": "21",
-          "dealId": "PIakpUBzCOiM5nuzUOu06ui1n1zVqyB4gikS6qWpRes%3D",
+          "storeId": "30",
+          "dealId": "aOMViSgCTwAu4PApu4ONoOPKiFh4x5pGLQ9Pb8zstps%3D",
           "price": 19.99,
           "retailPrice": 19.99,
           "savings": 0
@@ -4164,10 +3759,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 11840
+        "count": 11845
       },
       "releaseDate": null,
-      "dealRating": 1.4,
+      "dealRating": 1.3,
       "offers": [
         {
           "storeId": "1",
@@ -4194,7 +3789,7 @@
         "count": 10478
       },
       "releaseDate": "2023-08-18T00:00:00.000Z",
-      "dealRating": 1.9,
+      "dealRating": 1.8,
       "offers": [
         {
           "storeId": "1",
@@ -4232,18 +3827,11 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 10436
+        "count": 10440
       },
       "releaseDate": "2025-03-21T00:00:00.000Z",
-      "dealRating": 5.4,
+      "dealRating": 5.3,
       "offers": [
-        {
-          "storeId": "1",
-          "dealId": "h4T%2BWQMGaLQ5h6Y08us7tUkQZULEPMT6crLyMbX1Qg4%3D",
-          "price": 5.99,
-          "retailPrice": 9.99,
-          "savings": 40
-        },
         {
           "storeId": "7",
           "dealId": "KPQUfCV7RATAwzzuJZVttE%2B56uPVptdVNqXSAg6P4ek%3D",
@@ -4252,15 +3840,22 @@
           "savings": 40
         },
         {
-          "storeId": "15",
-          "dealId": "XO2OuNgR%2BvsthSYq00xeh0aM%2BbymSx%2BaTbjs6AoxvPg%3D",
+          "storeId": "1",
+          "dealId": "h4T%2BWQMGaLQ5h6Y08us7tUkQZULEPMT6crLyMbX1Qg4%3D",
+          "price": 5.99,
+          "retailPrice": 9.99,
+          "savings": 40
+        },
+        {
+          "storeId": "27",
+          "dealId": "YHgp27G402rSAFife76PKWEh84XAok9208aoBXy%2FXeQ%3D",
           "price": 9.99,
           "retailPrice": 9.99,
           "savings": 0
         },
         {
-          "storeId": "27",
-          "dealId": "YHgp27G402rSAFife76PKWEh84XAok9208aoBXy%2FXeQ%3D",
+          "storeId": "15",
+          "dealId": "XO2OuNgR%2BvsthSYq00xeh0aM%2BbymSx%2BaTbjs6AoxvPg%3D",
           "price": 9.99,
           "retailPrice": 9.99,
           "savings": 0
@@ -4283,7 +3878,7 @@
         "count": 9170
       },
       "releaseDate": "2021-02-11T00:00:00.000Z",
-      "dealRating": 3.4,
+      "dealRating": 3.3,
       "offers": [
         {
           "storeId": "1",
@@ -4310,7 +3905,7 @@
         "count": 9126
       },
       "releaseDate": "2013-09-18T00:00:00.000Z",
-      "dealRating": 3.5,
+      "dealRating": 3.3,
       "offers": [
         {
           "storeId": "1",
@@ -4320,15 +3915,15 @@
           "savings": 75
         },
         {
-          "storeId": "15",
-          "dealId": "TkCwxZP4EbHO7HQPoAlx1FH9q5LinDVPrqZNBiD8%2BgU%3D",
+          "storeId": "21",
+          "dealId": "88klIUv1%2BbcObVBOacvsREf7%2FJYa4r71OGftdHukyU0%3D",
           "price": 4.99,
           "retailPrice": 4.99,
           "savings": 0
         },
         {
-          "storeId": "21",
-          "dealId": "88klIUv1%2BbcObVBOacvsREf7%2FJYa4r71OGftdHukyU0%3D",
+          "storeId": "15",
+          "dealId": "TkCwxZP4EbHO7HQPoAlx1FH9q5LinDVPrqZNBiD8%2BgU%3D",
           "price": 4.99,
           "retailPrice": 4.99,
           "savings": 0
@@ -4351,7 +3946,7 @@
         "count": 8730
       },
       "releaseDate": "2017-08-10T00:00:00.000Z",
-      "dealRating": 8,
+      "dealRating": 7.9,
       "offers": [
         {
           "storeId": "1",
@@ -4374,6 +3969,33 @@
       }
     },
     {
+      "gameId": "327794",
+      "steamAppId": "2684630",
+      "title": "Endacopia",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2684630/5621eac53b3a30ea19bf9294d34ea1c7a4e95feb/capsule_231x87.jpg?t=1786381683",
+      "metacritic": null,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 8461
+      },
+      "releaseDate": "2026-07-27T00:00:00.000Z",
+      "dealRating": 3.6,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "C8QjW6T%2B%2B4P7ACgXR%2BywS%2FdwpJVW6r2rly8GR20gHbs%3D",
+          "price": 12.37,
+          "retailPrice": 16.5,
+          "savings": 25
+        }
+      ],
+      "allTimeLow": {
+        "price": 12.37,
+        "date": "2026-12-17T20:28:20.000Z"
+      }
+    },
+    {
       "gameId": "146431",
       "steamAppId": "341800",
       "title": "Keep Talking and Nobody Explodes",
@@ -4382,10 +4004,10 @@
       "steamRating": {
         "text": "Overwhelmingly Positive",
         "percent": 98,
-        "count": 8169
+        "count": 8170
       },
       "releaseDate": "2015-10-08T00:00:00.000Z",
-      "dealRating": 6.8,
+      "dealRating": 6.7,
       "offers": [
         {
           "storeId": "1",
@@ -4398,6 +4020,349 @@
       "allTimeLow": {
         "price": 1.49,
         "date": "2024-12-19T21:05:00.000Z"
+      }
+    },
+    {
+      "gameId": "251074",
+      "steamAppId": "1059990",
+      "title": "Trombone Champ",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1059990/capsule_231x87.jpg?t=1789361594",
+      "metacritic": 82,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 7211
+      },
+      "releaseDate": "2022-09-15T00:00:00.000Z",
+      "dealRating": 7.5,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "4u%2Bo66Ljwy4OBTlav2tAKWp3AiI0QZLOOY4TDvCCaX0%3D",
+          "price": 4.49,
+          "retailPrice": 14.99,
+          "savings": 70
+        }
+      ],
+      "allTimeLow": {
+        "price": 4.49,
+        "date": "2026-03-19T21:54:17.000Z"
+      }
+    },
+    {
+      "gameId": "336867",
+      "steamAppId": "4576490",
+      "title": "Casualties: Unknown",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_231x87.jpg?t=1794232782",
+      "metacritic": null,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 7173
+      },
+      "releaseDate": "2026-11-09T00:00:00.000Z",
+      "dealRating": 2.6,
+      "offers": [
+        {
+          "storeId": "21",
+          "dealId": "tBWKqbABzppSBJ%2B%2FkcMdiWxjOplfwX69KDYCaUucxdQ%3D",
+          "price": 16.49,
+          "retailPrice": 22.99,
+          "savings": 28
+        },
+        {
+          "storeId": "1",
+          "dealId": "sSRW6T7R%2FsEo2vsSERpaaIRfy0KYHb%2FG9uFQzO%2FiEkQ%3D",
+          "price": 18.39,
+          "retailPrice": 22.99,
+          "savings": 20
+        },
+        {
+          "storeId": "35",
+          "dealId": "gw%2FRLKxTxgYYkGLj4oGFfDdjZWZH2qXQJ3gTG2ECtuY%3D",
+          "price": 18.39,
+          "retailPrice": 22.99,
+          "savings": 20
+        },
+        {
+          "storeId": "30",
+          "dealId": "K6NTgtVbiPlWPPEu5QSdZf5i1mM%2BHJsW%2FCMl20j%2BP28%3D",
+          "price": 18.39,
+          "retailPrice": 22.99,
+          "savings": 20
+        },
+        {
+          "storeId": "3",
+          "dealId": "odQAXkj8I6Zt9%2BDlpcP75SQiWmMbFpptCQ0N0KbzdY8%3D",
+          "price": 18.39,
+          "retailPrice": 22.99,
+          "savings": 20
+        },
+        {
+          "storeId": "15",
+          "dealId": "saRvyBMoXRfnbjsm37Sl4ncg8G6rr1Eu3iK2ypnSQn4%3D",
+          "price": 20.69,
+          "retailPrice": 22.99,
+          "savings": 10
+        },
+        {
+          "storeId": "23",
+          "dealId": "QRdP5qjG%2F27Ge0G5xq5ryMIz9sR8GIoReivECxUIT4E%3D",
+          "price": 22.99,
+          "retailPrice": 22.99,
+          "savings": 0
+        },
+        {
+          "storeId": "32",
+          "dealId": "rvZRu9t%2B3yeN84jgW5mAGqMuudX9%2BiqR6FH%2FhsUaJ3E%3D",
+          "price": 22.99,
+          "retailPrice": 22.99,
+          "savings": 0
+        }
+      ],
+      "allTimeLow": {
+        "price": 16.49,
+        "date": "2026-12-11T19:25:29.000Z"
+      }
+    },
+    {
+      "gameId": "250606",
+      "steamAppId": "1677770",
+      "title": "The Case of the Golden Idol",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677770/2dcd55f8da5c86769acbf39a25ddc50423046df9/capsule_231x87.jpg?t=1796664144",
+      "metacritic": 84,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 6676
+      },
+      "releaseDate": "2022-10-13T00:00:00.000Z",
+      "dealRating": 6.4,
+      "offers": [
+        {
+          "storeId": "23",
+          "dealId": "bsPGk2J%2FIg6QFwEhyD%2BDsrXDw7aa%2B51Fen4kg2rfRTA%3D",
+          "price": 7.15,
+          "retailPrice": 17.99,
+          "savings": 60
+        },
+        {
+          "storeId": "30",
+          "dealId": "0gEIo2T%2BwZwoeDeVyapDjDDTNinNB8G0Qx%2BZPcUGKTs%3D",
+          "price": 7.19,
+          "retailPrice": 17.99,
+          "savings": 60
+        },
+        {
+          "storeId": "3",
+          "dealId": "wVs3OqQgcDgXKTCFapngp%2FsvpX2SFIAvidpiwuE41uQ%3D",
+          "price": 7.29,
+          "retailPrice": 17.99,
+          "savings": 59
+        },
+        {
+          "storeId": "1",
+          "dealId": "CgVzZiPjuMWohLMahx2acRjnYWkfS9yOJPGmeA9o5Rs%3D",
+          "price": 8.09,
+          "retailPrice": 17.99,
+          "savings": 55
+        },
+        {
+          "storeId": "7",
+          "dealId": "zEtLFLULoGyMSgCc9Ysvp31Evm6v%2Fn%2FGPdI7YobK4fc%3D",
+          "price": 8.09,
+          "retailPrice": 17.99,
+          "savings": 55
+        },
+        {
+          "storeId": "25",
+          "dealId": "naILG0makeoauOzTD6JtqZX2QxI73mlBHCj9N6QP0nc%3D",
+          "price": 8.09,
+          "retailPrice": 17.99,
+          "savings": 55
+        },
+        {
+          "storeId": "2",
+          "dealId": "Zk966kwb7OQwtAAnowqNr3EX4p6wV4Zi7OA%2FQbpTTKg%3D",
+          "price": 8.99,
+          "retailPrice": 17.99,
+          "savings": 50
+        },
+        {
+          "storeId": "15",
+          "dealId": "SxBW4i5fFaowX6Rvih%2Fqe9gt6NSe1R8p5OlbRwDoN7E%3D",
+          "price": 8.99,
+          "retailPrice": 17.99,
+          "savings": 50
+        },
+        {
+          "storeId": "21",
+          "dealId": "C8aSazn%2FaidkSXgmhLlkkm1ImQIlg6y1LsjOrF%2FDjfI%3D",
+          "price": 8.99,
+          "retailPrice": 17.99,
+          "savings": 50
+        },
+        {
+          "storeId": "27",
+          "dealId": "HIHfPFU47q8%2Bynv99GJ2Gcgv9VzIst0dT%2BIjZphtHxU%3D",
+          "price": 16.19,
+          "retailPrice": 17.99,
+          "savings": 10
+        },
+        {
+          "storeId": "32",
+          "dealId": "gSq2PvfGDBu5iMC7Q9mEBe%2BeJjzC6C4TXVqohDQEUAE%3D",
+          "price": 17.99,
+          "retailPrice": 17.99,
+          "savings": 0
+        }
+      ],
+      "allTimeLow": {
+        "price": 6.79,
+        "date": "2026-03-20T11:05:30.000Z"
+      }
+    },
+    {
+      "gameId": "146341",
+      "steamAppId": "397740",
+      "title": "Hylics",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/397740/capsule_231x87.jpg?t=1796456440",
+      "metacritic": null,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 6025
+      },
+      "releaseDate": "2015-10-02T00:00:00.000Z",
+      "dealRating": 1.5,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "OubH0jt4E0rSlsxeAbOAm0WgLDRnbvlHYEgcy0kefoE%3D",
+          "price": 1.49,
+          "retailPrice": 2.99,
+          "savings": 50
+        }
+      ],
+      "allTimeLow": {
+        "price": 0.98,
+        "date": "2017-06-22T18:15:28.000Z"
+      }
+    },
+    {
+      "gameId": "204930",
+      "steamAppId": "1070710",
+      "title": "Kind Words (lo fi chill beats to write to)",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1070710/capsule_231x87.jpg?t=1733943033",
+      "metacritic": null,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 6015
+      },
+      "releaseDate": "2019-09-12T00:00:00.000Z",
+      "dealRating": 1.7,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "30GgFAxm7WIoN93To%2FM6%2BCYHM2MCzfcmoC37EwcDKCE%3D",
+          "price": 3.99,
+          "retailPrice": 4.99,
+          "savings": 20
+        }
+      ],
+      "allTimeLow": {
+        "price": 3.99,
+        "date": "2020-03-18T18:34:21.000Z"
+      }
+    },
+    {
+      "gameId": "296703",
+      "steamAppId": "3084280",
+      "title": "Threefold Recital",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3084280/capsule_231x87.jpg?t=1774870749",
+      "metacritic": 76,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 5190
+      },
+      "releaseDate": "2025-01-13T00:00:00.000Z",
+      "dealRating": 3.1,
+      "offers": [
+        {
+          "storeId": "27",
+          "dealId": "F9FNNob4YwgbYABJxg8nA%2FevAumuQkLokkljVQPQU7M%3D",
+          "price": 9.96,
+          "retailPrice": 14.99,
+          "savings": 34
+        },
+        {
+          "storeId": "30",
+          "dealId": "lmILhDIgRdl81bfTd%2FCRPOIIZtWagxqvFTdt8btTU7o%3D",
+          "price": 11.99,
+          "retailPrice": 14.99,
+          "savings": 20
+        },
+        {
+          "storeId": "1",
+          "dealId": "APK8fUVy7IJWR4%2FLkOxU%2Buus6COMtQ8kfFVAYZ56O%2Fo%3D",
+          "price": 11.99,
+          "retailPrice": 14.99,
+          "savings": 20
+        },
+        {
+          "storeId": "35",
+          "dealId": "tp3RMTIK18f%2BUHNZAExia8%2FMUs9%2FGTCNh65OMCXuWO8%3D",
+          "price": 11.99,
+          "retailPrice": 14.99,
+          "savings": 20
+        },
+        {
+          "storeId": "21",
+          "dealId": "Xlr8x%2BioNHjHJRleBbgIP9BMzp0Q5kago%2BNBNyxd4xQ%3D",
+          "price": 14.99,
+          "retailPrice": 14.99,
+          "savings": 0
+        }
+      ],
+      "allTimeLow": {
+        "price": 9.59,
+        "date": "2026-10-21T10:02:21.000Z"
+      }
+    },
+    {
+      "gameId": "311937",
+      "steamAppId": "3862670",
+      "title": "Shelldiver",
+      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3862670/4ffb6685d97f5427df16cc85804ef2845fb5b4ea/capsule_231x87.jpg?t=1790864377",
+      "metacritic": null,
+      "steamRating": {
+        "text": "Overwhelmingly Positive",
+        "percent": 98,
+        "count": 5140
+      },
+      "releaseDate": "2025-11-16T00:00:00.000Z",
+      "dealRating": 2.5,
+      "offers": [
+        {
+          "storeId": "1",
+          "dealId": "4PTBwJj54GHtbfUEsTQJJN81kfKlHSqEEgUXoinoeis%3D",
+          "price": 2.24,
+          "retailPrice": 4.99,
+          "savings": 55
+        },
+        {
+          "storeId": "15",
+          "dealId": "cKPRwjMXaXIjyGlD10Y%2F5BvMq1kxf5qsXORgZjyiwPs%3D",
+          "price": 4.49,
+          "retailPrice": 4.99,
+          "savings": 10
+        }
+      ],
+      "allTimeLow": {
+        "price": 2.24,
+        "date": "2026-12-17T20:36:03.000Z"
       }
     }
   ]
