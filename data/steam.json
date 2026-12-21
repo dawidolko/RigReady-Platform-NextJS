@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-21T05:55:01.589Z",
+  "updatedAt": "2026-12-21T15:47:47.017Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -4604,6 +4604,39 @@
         "notes": "55GB HD space includes DLC"
       },
       "fetchedAt": "2026-12-10T23:08:05.120Z"
+    },
+    "337340": {
+      "appId": "337340",
+      "name": "Finding Paradise",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/9ccd2472b64493cce208bb178d8c0705e849465a/header.jpg?t=1780927618",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "Dec 14, 2017",
+      "releaseIso": "2017-12-14",
+      "developers": [
+        "Freebird Games"
+      ],
+      "shortDescription": "Two doctors traverse backwards through a dying man's memories to fulfill his last wish. This is To the Moon's standalone sequel, but can also be played first.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "XP, Vista, 7, 8, 10",
+        "processor": "Intel Pentium III 800 MHz+",
+        "memory": "1 GB RAM",
+        "graphics": "1024x768 High Color +",
+        "notes": "Practically runs on a potato."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-21T15:47:41.901Z"
     },
     "337480": {
       "appId": "337480",
@@ -9891,6 +9924,39 @@
         "storage": "5 GB available space"
       },
       "fetchedAt": "2026-12-10T23:09:28.695Z"
+    },
+    "1067850": {
+      "appId": "1067850",
+      "name": "Kindergarten 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1067850/header.jpg?t=1780630431",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Jul 29, 2019",
+      "releaseIso": "2019-07-29",
+      "developers": [
+        "Con Man Games",
+        "Sean Young"
+      ],
+      "shortDescription": "Welcome to Kindergarten 2, which takes place on Tuesday! After the events of Monday, you'll find yourself in a new school with new friends...and new ways to get ruthlessly murdered.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo 2.1 ghz or equivalent",
+        "memory": "2 GB RAM",
+        "graphics": "2nd Generation Intel Core HD Graphics (2000/3000), 512MB",
+        "directx": "Version 9.0",
+        "storage": "300 MB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-21T15:47:45.415Z"
     },
     "1070710": {
       "appId": "1070710",
