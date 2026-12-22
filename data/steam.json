@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-21T15:47:47.017Z",
+  "updatedAt": "2026-12-22T00:49:05.623Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -14811,7 +14811,7 @@
         "storage": "12 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-03T13:05:30.512Z"
+      "fetchedAt": "2026-12-22T00:49:04.020Z"
     },
     "1931770": {
       "appId": "1931770",
@@ -16684,6 +16684,37 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T22:17:12.233Z"
+    },
+    "3444020": {
+      "appId": "3444020",
+      "name": "Demonic Mahjong",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3444020/d16ef5b0bff7814299237b279ae0f92bc7f86bcc/header.jpg?t=1793351047",
+      "genres": [
+        "Casual",
+        "Strategy"
+      ],
+      "releaseDate": "Jul 15, 2025",
+      "releaseIso": "2025-07-15",
+      "developers": [
+        "Boxed Lighting Games"
+      ],
+      "shortDescription": "Demonic Mahjong is a Roguelike deckbuilding game inspired by the timeless mechanics of Mahjong. Masterfully use the tiles in your hand to craft powerful combinations, reach staggering high scores, and develop strategies that are uniquely your own!",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "AMD Ryzen 5 5600X 6-Core Processor",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 1660 Ti",
+        "storage": "4 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-22T00:48:53.743Z"
     },
     "3534790": {
       "appId": "3534790",
