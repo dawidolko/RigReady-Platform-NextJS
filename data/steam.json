@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-22T14:22:12.200Z",
+  "updatedAt": "2026-12-22T23:19:51.406Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -907,7 +907,7 @@
         "storage": "1.1+ GB"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-10T03:23:52.098Z"
+      "fetchedAt": "2026-12-22T23:19:42.681Z"
     },
     "19980": {
       "appId": "19980",
@@ -5108,7 +5108,7 @@
         "storage": "12 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-10T23:07:58.035Z"
+      "fetchedAt": "2026-12-22T23:19:49.805Z"
     },
     "390290": {
       "appId": "390290",
@@ -7462,7 +7462,7 @@
         "directx": "Version 9.0c",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-10T03:22:27.978Z"
+      "fetchedAt": "2026-12-22T23:19:46.220Z"
     },
     "699670": {
       "appId": "699670",
@@ -13067,6 +13067,32 @@
       },
       "fetchedAt": "2026-12-10T23:09:17.781Z"
     },
+    "1572270": {
+      "appId": "1572270",
+      "name": "F.I.S.H.",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572270/header.jpg?t=1678492398",
+      "genres": [
+        "Indie"
+      ],
+      "releaseDate": "Mar 25, 2021",
+      "releaseIso": "2021-03-25",
+      "developers": [
+        "Tim Kashani"
+      ],
+      "shortDescription": "A very intense rhythm game where you enforce road safety on unsuspecting fish",
+      "pl": {
+        "genres": [
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Probably Windows 10",
+        "notes": "This game shouldn't be too taxing on your computer"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-22T23:19:30.262Z"
+    },
     "1574270": {
       "appId": "1574270",
       "name": "Sucker for Love: First Date",
@@ -15740,6 +15766,44 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T22:17:01.936Z"
+    },
+    "2356780": {
+      "appId": "2356780",
+      "name": "Dungeon Clawler",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356780/header.jpg?t=1795093669",
+      "genres": [
+        "Action",
+        "Casual",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 30, 2026",
+      "releaseIso": "2026-04-30",
+      "developers": [
+        "Stray Fawn Studio"
+      ],
+      "shortDescription": "Dungeon Clawler is a Roguelike Claw Machine Deckbuilder. Build your deck, grab weapons and items from the claw machine to battle enemies, discover powerful perks that create game-changing synergies and unleash crazy combos as you fight your way through the dungeon!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "RPG",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Dungeon Clawler to gra typu roguelike polegająca na budowaniu talii i obsłudze łapacza przedmiotów. Stwórz talię i chwyć za broń oraz przedmioty z łapacza, by walczyć z wrogami, odkrywaj potężne korzyści, które tworzą przełomowe synergie, i wykonuj szalone kombinacje podczas bojów w podziemiach!"
+      },
+      "minimum": {
+        "os": "Windows 7, Windows 10",
+        "processor": "Quad Core Processor",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 660, Radeon RX 460 or similar dedicated graphics card",
+        "directx": "Version 11",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-22T23:19:39.205Z"
     },
     "2379780": {
       "appId": "2379780",
