@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-22T00:49:05.623Z",
+  "updatedAt": "2026-12-22T14:22:12.200Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -4603,7 +4603,7 @@
         "storage": "55 GB available space",
         "notes": "55GB HD space includes DLC"
       },
-      "fetchedAt": "2026-12-10T23:08:05.120Z"
+      "fetchedAt": "2026-12-22T14:22:10.597Z"
     },
     "337340": {
       "appId": "337340",

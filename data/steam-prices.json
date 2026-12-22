@@ -1,7 +1,7 @@
 {
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
-  "fetchedAt": "2026-12-22T00:49:28.281Z",
+  "fetchedAt": "2026-12-22T14:22:33.296Z",
   "regions": {
     "PLN": {
       "70": {
@@ -44,9 +44,9 @@
         "initial": 314,
         "discount": 95
       },
-      "332250": {
-        "final": 3.59,
-        "initial": 35.95,
+      "337000": {
+        "final": 13.39,
+        "initial": 133.9,
         "discount": 90
       },
       "337340": {
@@ -142,6 +142,11 @@
       "1059990": {
         "final": 16.19,
         "initial": 53.99,
+        "discount": 70
+      },
+      "1067850": {
+        "final": 20.39,
+        "initial": 67.99,
         "discount": 70
       },
       "1070710": {
@@ -258,11 +263,6 @@
         "final": 14.99,
         "initial": 19.99,
         "discount": 25
-      },
-      "1919470": {
-        "final": 42.89,
-        "initial": 142.99,
-        "discount": 70
       },
       "1931770": {
         "final": 32.49,
@@ -506,9 +506,9 @@
         "initial": 69.99,
         "discount": 95
       },
-      "332250": {
-        "final": 1.29,
-        "initial": 12.99,
+      "337000": {
+        "final": 2.99,
+        "initial": 29.99,
         "discount": 90
       },
       "337340": {
@@ -604,6 +604,11 @@
       "1059990": {
         "final": 3.74,
         "initial": 12.49,
+        "discount": 70
+      },
+      "1067850": {
+        "final": 4.43,
+        "initial": 14.79,
         "discount": 70
       },
       "1070710": {
@@ -720,11 +725,6 @@
         "final": 3.74,
         "initial": 4.99,
         "discount": 25
-      },
-      "1919470": {
-        "final": 10.19,
-        "initial": 33.99,
-        "discount": 70
       },
       "1931770": {
         "final": 9.99,
@@ -968,9 +968,9 @@
         "initial": 59.99,
         "discount": 95
       },
-      "332250": {
-        "final": 0.99,
-        "initial": 9.99,
+      "337000": {
+        "final": 2.49,
+        "initial": 24.99,
         "discount": 90
       },
       "337340": {
@@ -1066,6 +1066,11 @@
       "1059990": {
         "final": 3.41,
         "initial": 11.39,
+        "discount": 70
+      },
+      "1067850": {
+        "final": 3.83,
+        "initial": 12.79,
         "discount": 70
       },
       "1070710": {
@@ -1182,11 +1187,6 @@
         "final": 2.99,
         "initial": 3.99,
         "discount": 25
-      },
-      "1919470": {
-        "final": 9.29,
-        "initial": 30.99,
-        "discount": 70
       },
       "1931770": {
         "final": 8.99,
@@ -1430,9 +1430,9 @@
         "initial": 69.99,
         "discount": 95
       },
-      "332250": {
-        "final": 1.29,
-        "initial": 12.99,
+      "337000": {
+        "final": 2.99,
+        "initial": 29.99,
         "discount": 90
       },
       "337340": {
@@ -1526,6 +1526,11 @@
         "discount": 45
       },
       "1059990": {
+        "final": 4.49,
+        "initial": 14.99,
+        "discount": 70
+      },
+      "1067850": {
         "final": 4.49,
         "initial": 14.99,
         "discount": 70
@@ -1644,11 +1649,6 @@
         "final": 3.74,
         "initial": 4.99,
         "discount": 25
-      },
-      "1919470": {
-        "final": 11.99,
-        "initial": 39.99,
-        "discount": 70
       },
       "1931770": {
         "final": 9.99,
