@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-23T14:03:50.773Z",
+  "updatedAt": "2026-12-23T23:15:32.005Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -9669,7 +9669,7 @@
         "storage": "35 GB available space",
         "notes": "Integrated Graphic Cards are not supported. Intel ARC series may not be supported yet."
       },
-      "fetchedAt": "2026-12-16T21:15:22.321Z"
+      "fetchedAt": "2026-12-23T23:15:23.345Z"
     },
     "1040420": {
       "appId": "1040420",
@@ -12984,7 +12984,7 @@
         "graphics": "NVIDIA GeForce GTX 750 Ti, 2 GB | AMD Radeon HD 7850, 2 GB",
         "storage": "6 GB available space"
       },
-      "fetchedAt": "2026-12-16T21:15:29.095Z"
+      "fetchedAt": "2026-12-23T23:15:30.402Z"
     },
     "1536620": {
       "appId": "1536620",
@@ -14909,7 +14909,7 @@
         "storage": "601 MB available space",
         "notes": "60 FPS average, 1920x1080 with High preset"
       },
-      "fetchedAt": "2026-12-16T21:15:25.701Z"
+      "fetchedAt": "2026-12-23T23:15:26.886Z"
     },
     "1939970": {
       "appId": "1939970",
@@ -17094,6 +17094,48 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-17T06:09:56.510Z"
+    },
+    "3874000": {
+      "appId": "3874000",
+      "name": "Fortune Seller",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3874000/d06b9be66026484ed6d8b52c4c9ff5dab79dfd6b/header.jpg?t=1797935172",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Apr 6, 2026",
+      "releaseIso": "2026-04-06",
+      "developers": [
+        "Kiwick"
+      ],
+      "shortDescription": "A gothic roguelike shopkeeping game where you sell antiques, read the tarot, and manage your inventory to survive crushing rent increases. Match strange customers with the relics they crave, unlock powerful cards, and gamble your way out of debt, one deal at a time.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 (64bit) or later",
+        "processor": "Intel Core i5 6600 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GTX 1050ti or equivalent",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 (64bit) or later",
+        "processor": "Intel Core i5 12600 or equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GTX 1080ti or equivalent",
+        "directx": "Version 12",
+        "storage": "4 GB available space",
+        "notes": "SSD Recommended"
+      },
+      "fetchedAt": "2026-12-23T23:15:19.732Z"
     },
     "4015730": {
       "appId": "4015730",
