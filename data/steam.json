@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-23T06:17:09.568Z",
+  "updatedAt": "2026-12-23T14:03:50.773Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -5680,7 +5680,7 @@
     "420530": {
       "appId": "420530",
       "name": "OneShot",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg?t=1785326211",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg?t=1797837920",
       "genres": [
         "Adventure",
         "Casual",
@@ -5689,7 +5689,7 @@
       "releaseDate": "Dec 8, 2016",
       "releaseIso": "2016-12-08",
       "developers": [
-        "Future Cat LLC"
+        "Future Cat Games"
       ],
       "shortDescription": "OneShot is a surreal top down Puzzle/Adventure game with unique gameplay capabilities. You are to guide a child through a mysterious world on a mission to restore its long-dead sun. The world knows you exist.",
       "pl": {
@@ -5708,7 +5708,7 @@
       "recommended": {
         "memory": "4 GB RAM"
       },
-      "fetchedAt": "2026-12-16T08:44:43.477Z"
+      "fetchedAt": "2026-12-23T14:03:49.170Z"
     },
     "421050": {
       "appId": "421050",
@@ -5820,7 +5820,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:44:40.038Z"
+      "fetchedAt": "2026-12-23T14:03:45.712Z"
     },
     "446840": {
       "appId": "446840",
@@ -6201,7 +6201,7 @@
         "storage": "6 GB available space",
         "notes": "Only runs on 64 bit systems"
       },
-      "fetchedAt": "2026-12-16T08:44:36.594Z"
+      "fetchedAt": "2026-12-23T14:03:42.213Z"
     },
     "517780": {
       "appId": "517780",
@@ -8459,7 +8459,7 @@
         "directx": "Version 9.0",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-16T08:44:19.271Z"
+      "fetchedAt": "2026-12-23T14:03:24.792Z"
     },
     "870780": {
       "appId": "870780",
@@ -9821,7 +9821,7 @@
         "storage": "400 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:43:58.506Z"
+      "fetchedAt": "2026-12-23T14:03:04.053Z"
     },
     "1057800": {
       "appId": "1057800",
@@ -11074,6 +11074,39 @@
       "recommended": null,
       "fetchedAt": "2026-12-10T03:24:26.771Z"
     },
+    "1199030": {
+      "appId": "1199030",
+      "name": "Tainted Grail: Conquest",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1199030/header.jpg?t=1797354216",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "releaseDate": "May 27, 2021",
+      "releaseIso": "2021-05-27",
+      "developers": [
+        "Questline"
+      ],
+      "shortDescription": "A unique, infinitely replayable, story-driven hybrid between a deck-building Roguelike and an RPG game. Explore the ever-changing maps, fight with deadly enemies, and learn what happened to the cursed island of Avalon.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne",
+          "RPG"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7/8/10 64-bit",
+        "processor": "3.2 GHz Dual Core Processor",
+        "memory": "8 GB RAM",
+        "graphics": "GTX 750 2GB / equivalent Radeon",
+        "storage": "8 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-23T14:02:57.132Z"
+    },
     "1201270": {
       "appId": "1201270",
       "name": "A Space for the Unbound",
@@ -11892,7 +11925,7 @@
         "os": "Windows 7 or later"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:44:05.459Z"
+      "fetchedAt": "2026-12-23T14:03:10.944Z"
     },
     "1309620": {
       "appId": "1309620",
@@ -14557,7 +14590,7 @@
     "1794680": {
       "appId": "1794680",
       "name": "Vampire Survivors",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1797451797",
       "genres": [
         "Action",
         "Casual",
@@ -14587,7 +14620,7 @@
         "storage": "2500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:44:29.761Z"
+      "fetchedAt": "2026-12-23T14:03:35.295Z"
     },
     "1796220": {
       "appId": "1796220",
@@ -15022,7 +15055,7 @@
         "storage": "100 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:44:12.344Z"
+      "fetchedAt": "2026-12-23T14:03:17.872Z"
     },
     "1969440": {
       "appId": "1969440",
@@ -15213,7 +15246,7 @@
         "graphics": "GTX 1050 or equivalent",
         "storage": "300 MB available space"
       },
-      "fetchedAt": "2026-12-16T08:44:08.910Z"
+      "fetchedAt": "2026-12-23T14:03:14.411Z"
     },
     "2097570": {
       "appId": "2097570",
@@ -15423,7 +15456,7 @@
         "storage": "800 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:44:15.819Z"
+      "fetchedAt": "2026-12-23T14:03:21.346Z"
     },
     "2187290": {
       "appId": "2187290",
@@ -15523,7 +15556,7 @@
         "storage": "3 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:44:26.270Z"
+      "fetchedAt": "2026-12-23T14:03:31.795Z"
     },
     "2208920": {
       "appId": "2208920",
@@ -15836,7 +15869,7 @@
         "storage": "150 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:44:33.182Z"
+      "fetchedAt": "2026-12-23T14:03:38.783Z"
     },
     "2393760": {
       "appId": "2393760",
@@ -16423,7 +16456,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-16T08:44:22.797Z"
+      "fetchedAt": "2026-12-23T14:03:28.246Z"
     },
     "3084280": {
       "appId": "3084280",
@@ -16494,7 +16527,7 @@
         "graphics": "Nvidia GTX 1060",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-16T08:44:01.973Z"
+      "fetchedAt": "2026-12-23T14:03:07.510Z"
     },
     "3144010": {
       "appId": "3144010",
@@ -17106,7 +17139,7 @@
     "4019220": {
       "appId": "4019220",
       "name": "Dressmaker",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796732691",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1797584132",
       "genres": [
         "Casual",
         "Simulation"
@@ -17133,7 +17166,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-16T08:43:55.056Z"
+      "fetchedAt": "2026-12-23T14:03:00.516Z"
     },
     "4064510": {
       "appId": "4064510",
