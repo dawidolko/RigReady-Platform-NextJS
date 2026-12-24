@@ -129,7 +129,7 @@ RigReady needs no API keys: every source is public.
 | ------------------------------------------------ | ------------------------------------------------------------- | -------------------------------------- | ----------------------------------------------------------- |
 | [CheapShark API](https://apidocs.cheapshark.com) | Deals, store prices, all-time lows (USD)                      | Public, no key, descriptive User-Agent | Store links go through CheapShark's redirect                |
 | [Steam store](https://store.steampowered.com)    | Requirements, genres, cover art, prices in PLN, EUR, GBP, USD | Public, unofficial endpoints           | Requirements cached for seven days, one request every 1.6 s |
-| [ZbudujKompa](https://zbudujkompa.dawidolko.pl)  | CPU, GPU and memory catalogue with scores and Polish prices   | Own project, MIT                       | Copied with attribution at a pinned commit                  |
+| [ZbudujKompa](https://zbudujkompa.dawidolko.pl)  | CPU, GPU and memory catalogue with scores and Polish prices   | Own project, MIT                       | Copied with attribution; the commit is recorded in the data |
 
 The [`data.yml`](.github/workflows/data.yml) workflow runs the jobs **every six hours**, checks the snapshot shape, commits `data/` and starts a deploy. Every screen names its sources and the time of the last update.
 
