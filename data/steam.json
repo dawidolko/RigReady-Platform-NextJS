@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-23T23:15:32.005Z",
+  "updatedAt": "2026-12-24T06:25:19.082Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -4120,7 +4120,7 @@
         "storage": "65 GB available space",
         "notes": "RAM: 16 GB (2x8); SSD Recommended"
       },
-      "fetchedAt": "2026-12-17T06:07:59.602Z"
+      "fetchedAt": "2026-12-24T06:24:22.296Z"
     },
     "319450": {
       "appId": "319450",
@@ -6654,7 +6654,7 @@
         "graphics": "1 GB",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-17T06:09:42.615Z"
+      "fetchedAt": "2026-12-24T06:24:56.876Z"
     },
     "599140": {
       "appId": "599140",
@@ -7118,7 +7118,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-17T06:08:25.047Z"
+      "fetchedAt": "2026-12-24T06:24:32.505Z"
     },
     "638000": {
       "appId": "638000",
@@ -10201,7 +10201,7 @@
         "graphics": "AMD RX 480, NVIDIA GTX 970, 4 GB of Video Memory and above",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-17T06:09:28.883Z"
+      "fetchedAt": "2026-12-24T06:24:42.942Z"
     },
     "1085220": {
       "appId": "1085220",
@@ -11110,7 +11110,7 @@
     "1201270": {
       "appId": "1201270",
       "name": "A Space for the Unbound",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1201270/header.jpg?t=1783577808",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1201270/header.jpg?t=1797560828",
       "genres": [
         "Adventure",
         "Indie"
@@ -11142,7 +11142,7 @@
         "graphics": "GeForce GTX 1050 or equivalent",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-17T06:09:59.953Z"
+      "fetchedAt": "2026-12-24T06:25:14.061Z"
     },
     "1205170": {
       "appId": "1205170",
@@ -12359,7 +12359,7 @@
         "notes": "Intel onboard video cards are not recommended"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:09:35.805Z"
+      "fetchedAt": "2026-12-24T06:24:49.857Z"
     },
     "1355090": {
       "appId": "1355090",
@@ -12653,7 +12653,7 @@
     "1424330": {
       "appId": "1424330",
       "name": "Wobbledogs",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/498b7789bba24acb8c172640e7604eb141d733c3/header_alt_assets_0.jpg?t=1796811542",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/31c0df09b6a9d4bebe1444bfbd3304504dd3ac89/header.jpg?t=1796811542",
       "genres": [
         "Casual",
         "Indie",
@@ -12683,7 +12683,7 @@
         "notes": "Lower-spec computers may still be able to run the game with fewer active dogs."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:09:32.378Z"
+      "fetchedAt": "2026-12-24T06:24:46.434Z"
     },
     "1446780": {
       "appId": "1446780",
@@ -13539,7 +13539,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:10:03.358Z"
+      "fetchedAt": "2026-12-24T06:25:17.481Z"
     },
     "1614270": {
       "appId": "1614270",
@@ -14098,7 +14098,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:09:49.443Z"
+      "fetchedAt": "2026-12-24T06:25:03.757Z"
     },
     "1681430": {
       "appId": "1681430",
@@ -14689,7 +14689,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:08:28.484Z"
+      "fetchedAt": "2026-12-24T06:24:35.938Z"
     },
     "1823930": {
       "appId": "1823930",
@@ -15720,7 +15720,7 @@
     "2290180": {
       "appId": "2290180",
       "name": "Riders Republic",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_6.jpg?t=1796892686",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_7.jpg?t=1796892686",
       "genres": [
         "Massively Multiplayer",
         "Sports"
@@ -15760,7 +15760,7 @@
         "storage": "20 GB available space",
         "notes": "Windows Compatible Mouse & Keyboard. Onmline Connection required. Controller highly recommended"
       },
-      "fetchedAt": "2026-12-14T14:32:44.658Z"
+      "fetchedAt": "2026-12-24T06:24:39.346Z"
     },
     "2291760": {
       "appId": "2291760",
@@ -16488,7 +16488,7 @@
         "storage": "3 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:09:52.975Z"
+      "fetchedAt": "2026-12-24T06:25:07.200Z"
     },
     "3097300": {
       "appId": "3097300",
@@ -16742,7 +16742,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:09:39.218Z"
+      "fetchedAt": "2026-12-24T06:24:53.305Z"
     },
     "3376990": {
       "appId": "3376990",
@@ -17093,7 +17093,7 @@
         "storage": "500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:09:56.510Z"
+      "fetchedAt": "2026-12-24T06:25:10.645Z"
     },
     "3874000": {
       "appId": "3874000",
@@ -17504,7 +17504,7 @@
         "notes": "16x9, 16x10, Ultrawide screens supported"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T06:09:46.018Z"
+      "fetchedAt": "2026-12-24T06:25:00.303Z"
     },
     "4585340": {
       "appId": "4585340",
