@@ -4,7 +4,7 @@
 
 # RigReady
 
-> 🎮 **Game deals that your PC can actually run**
+> **Game deals that your PC can actually run**
 
 **RigReady** joins two questions every PC player asks before buying a game: is this a good price, and will it run on my computer. It tracks current deals and all-time lows across stores, reads each game's minimum and recommended requirements from Steam, and compares them with your build part by part. When a game will not run well, it names the cheapest single part to upgrade, from the [ZbudujKompa](https://zbudujkompa.dawidolko.pl) catalogue with its Polish price.
 
@@ -19,26 +19,22 @@ There is no backend and no tracking. Scheduled jobs write JSON snapshots into `d
 ![WCAG](https://img.shields.io/badge/WCAG%202.2-AA-16A34A?logo=accessibleicon&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**[Live site](https://rigready.dawidolko.pl)** · [Screenshots](#️-screenshots) · [Getting started](#-getting-started) · [Data sources](#-data-sources)
+**[Live site](https://rigready.dawidolko.pl)** · [Screenshots](#screenshots) · [Getting started](#getting-started) · [Data sources](#data-sources)
 
----
+## Features
 
-## 🎯 Key Features
+- **Deals that fit**: every current deal gets a verdict for your build (runs well, runs, below minimum), with filters by verdict, store, price and title, and a meter showing how the whole snapshot fits your rig
+- **All-time lows**: each store's price through CheapShark, the lowest price on record with its date, and a "buy now or wait" hint
+- **Will it run**: processor, graphics card, memory and disk space checked against the minimum and recommended specs, part by part, with the requirement text shown as Steam lists it and how RigReady read it
+- **Upgrade path**: the cheapest single part from ZbudujKompa's catalogue that moves a game up one verdict, with its Polish price band and check date; a processor stays on your socket
+- **Wishlist alerts**: save games in the browser, set the price you would pay, and a game lights up when a snapshot finds it at or under that price
+- **Four regions**: Steam prices in PLN, EUR, GBP and USD, next to the cheapest store offer in dollars
+- **ZbudujKompa link-in**: a build opens from a link such as `/en/my-rig/?cpu=ryzen-5-7600&gpu=rtx-5060&ram=32` with ZbudujKompa part ids
+- **Bilingual**: Polish at `/`, English at `/en/`, the same English slugs under both, `hreflang` and canonical addresses; the old Polish paths redirect
+- **Easy to move around**: a hero with live numbers, a mobile drawer, a section sidebar with scroll-spy and pagination you can link to
+- **Accessible**: WCAG 2.2 AA in both themes, checked with axe with and without a build set
 
-- 🟢 **Deals that fit**: every current deal gets a verdict for your build (runs well, runs, below minimum), with filters by verdict, store, price and title, and a meter showing how the whole snapshot fits your rig
-- 📉 **All-time lows**: each store's price through CheapShark, the lowest price on record with its date, and a "buy now or wait" hint
-- 🧪 **Will it run**: processor, graphics card, memory and disk space checked against the minimum and recommended specs, part by part, with the requirement text shown as Steam lists it and how RigReady read it
-- 🔧 **Upgrade path**: the cheapest single part from ZbudujKompa's catalogue that moves a game up one verdict, with its Polish price band and check date; a processor stays on your socket
-- ❤️ **Wishlist alerts**: save games in the browser, set the price you would pay, and a game lights up when a snapshot finds it at or under that price
-- 💱 **Four regions**: Steam prices in PLN, EUR, GBP and USD, next to the cheapest store offer in dollars
-- 🔗 **ZbudujKompa link-in**: a build opens from a link such as `/en/my-rig/?cpu=ryzen-5-7600&gpu=rtx-5060&ram=32` with ZbudujKompa part ids
-- 🌐 **Bilingual**: Polish at `/`, English at `/en/`, the same English slugs under both, `hreflang` and canonical addresses; the old Polish paths redirect
-- 🧭 **Easy to move around**: a hero with live numbers, a mobile drawer, a section sidebar with scroll-spy and pagination you can link to
-- ♿ **Accessible**: WCAG 2.2 AA in both themes, checked with axe with and without a build set
-
----
-
-## 🖼️ Screenshots
+## Screenshots
 
 | Deals, dark theme                                                                       | Deals, light theme                                                                        |
 | --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
@@ -58,9 +54,7 @@ There is no backend and no tracking. Scheduled jobs write JSON snapshots into `d
 
 Screenshots are taken from the built site with `npm run screenshots`. The hero photograph is "Dual monitor setup in a gaming room with keyboard and mouse in focus" by Shixart1985, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg).
 
----
-
-## 🎨 Design
+## Design
 
 Liquid glass in a gaming key. The page sits behind tempered glass like the side panel of a PC case: two soft lights glow behind frosted cards. Every game card carries its verdict as a light strip along its left edge and a glow around it, green for runs well, amber for runs, red for below minimum, grey when there is not enough data. Each verdict also has its own shape (check, half circle, cross, question mark) and a word, so it never depends on colour.
 
@@ -68,9 +62,7 @@ Liquid glass in a gaming key. The page sits behind tempered glass like the side 
 - **Type**: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) for headings and prices, the system font stack for reading, which keeps the first paint fast. Chakra Petch is self-hosted by `next/font` with Polish glyphs.
 - **Colour**: teal neon accent on slate glass in the dark theme, deep teal on frosted white in the light one, with no purple or blue gradients. Tokens live in [`src/app/globals.css`](src/app/globals.css).
 
----
-
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Area      | Choice                                                        |
 | --------- | ------------------------------------------------------------- |
@@ -80,9 +72,7 @@ Liquid glass in a gaming key. The page sits behind tempered glass like the side 
 | Tests     | `node:test`, Playwright, axe-core                             |
 | Hosting   | GitHub Pages with a custom domain                             |
 
----
-
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -121,9 +111,7 @@ npm run fetch:all      # ZbudujKompa, CheapShark, then Steam
 
 RigReady needs no API keys: every source is public.
 
----
-
-## 📡 Data Sources
+## Data Sources
 
 | Source                                           | What it gives                                                 | Access                                 | Terms                                                       |
 | ------------------------------------------------ | ------------------------------------------------------------- | -------------------------------------- | ----------------------------------------------------------- |
@@ -137,9 +125,7 @@ The [`data.yml`](.github/workflows/data.yml) workflow runs the jobs **every six 
 
 Steam requirements are text ("GTX 1060 or RX 580"). [`src/lib/hardware/match.ts`](src/lib/hardware/match.ts) finds each named part and places it on one relative scale shared with ZbudujKompa's performance scores; when two parts are named, the easier one counts. Parts older than the ZbudujKompa catalogue sit on that scale in approximate tiers in [`src/lib/hardware/tiers.ts`](src/lib/hardware/tiers.ts): editorial groupings by generation and class, not benchmark results, and the site says so. Scores within five per cent count as met. Vague text ("dual core", "integrated graphics") falls back to a general class, and the verdict is marked as partly checked.
 
----
-
-## ♿ Accessibility
+## Accessibility
 
 The site targets WCAG 2.2 Level AA. [`tests/a11y.spec.mjs`](tests/a11y.spec.mjs) runs axe on every page type in both themes, with and without a saved build, because the verdict colours only appear once a build is set.
 
@@ -151,9 +137,7 @@ The site targets WCAG 2.2 Level AA. [`tests/a11y.spec.mjs`](tests/a11y.spec.mjs)
 
 Automated checks catch only part of the problems; the [accessibility statement](https://rigready.dawidolko.pl/en/accessibility/) lists the known limits.
 
----
-
-## 🧪 Testing
+## Testing
 
 ```bash
 npm run verify        # secrets, typecheck, lint, formatting, language files, unit tests, build
@@ -172,9 +156,7 @@ npm run audit         # npm audit, high and critical only
 | `tests/theme.spec.mjs`         | No theme flash, theme kept across the language switch, build, wishlist, link import     |
 | `tests/a11y.spec.mjs`          | axe on 14 pages, both themes, with and without a build                                  |
 
----
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 RigReady-Platform-NextJS/
@@ -194,32 +176,24 @@ RigReady-Platform-NextJS/
 └── tests/                  Unit, language, browser and axe tests
 ```
 
----
-
-## 🚢 Deployment
+## Deployment
 
 Pushing to `main` runs [`deploy.yml`](.github/workflows/deploy.yml): verify (secret scan, typecheck, lint, formatting, tests) → browser tests (theme, state, axe) → build → deploy to GitHub Pages. `public/CNAME` keeps `rigready.dawidolko.pl` in the published output.
 
----
-
-## 🔗 Related Projects
+## Related Projects
 
 - **[ZbudujKompa](https://zbudujkompa.dawidolko.pl)**: build your PC without guessing, and the source of RigReady's parts catalogue
 
----
-
-## 💖 Support
+## Support
 
 RigReady is free, without ads, without tracking and without affiliate links. If it helped you, you can support further work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) (monthly or one-time) or [Buy Coffee](https://buycoffee.to/dawidolko) (one-time, BLIK or card). Both links are in the footer and the header of every page and on the [support page](https://rigready.dawidolko.pl/en/support/).
 
-## 📄 License
+## License
 
-MIT, see [LICENSE](LICENSE). The data belongs to its sources and is used under the terms listed above. Steam is a trademark of Valve Corporation.
+[MIT](LICENSE) © [Dawid Olko](https://dawidolko.pl). The data belongs to its sources and is used under the terms listed above. Steam is a trademark of Valve Corporation.
 
----
+## Author
 
-## 👨‍💻 Author
+**Dawid Olko**, Fullstack / AI Developer
 
-**Dawid Olko** · Fullstack / AI Developer
-
-[Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
+[Website](https://dawidolko.pl) · [Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
