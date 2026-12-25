@@ -4,8 +4,8 @@
   "repository": "https://github.com/dawidolko/ZbudujKompa",
   "license": "MIT",
   "attribution": "Parts, performance scores and Polish price bands from ZbudujKompa by Dawid Olko.",
-  "commit": "fc03cd8e5f1666b8dfed5f6e71a50971867377bc",
-  "fetchedAt": "2026-12-24T18:57:07.413Z",
+  "commit": "a87b296b9efaa58784b89a0829d9214d202dd16b",
+  "fetchedAt": "2026-12-25T06:27:06.517Z",
   "currency": "PLN",
   "cpus": [
     {

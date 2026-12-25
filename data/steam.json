@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-24T18:57:50.446Z",
+  "updatedAt": "2026-12-25T06:30:30.322Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -25,7 +25,7 @@
       },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-18T05:37:58.816Z"
+      "fetchedAt": "2026-12-25T06:28:10.317Z"
     },
     "220": {
       "appId": "220",
@@ -77,7 +77,7 @@
       },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:43.594Z"
+      "fetchedAt": "2026-12-25T06:29:50.914Z"
     },
     "620": {
       "appId": "620",
@@ -109,7 +109,7 @@
         "storage": "8 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:16:21.966Z"
+      "fetchedAt": "2026-12-25T06:29:43.986Z"
     },
     "2500": {
       "appId": "2500",
@@ -2651,7 +2651,7 @@
         "directx": "Version 9.0c",
         "storage": "17 GB available space"
       },
-      "fetchedAt": "2026-12-18T05:38:02.262Z"
+      "fetchedAt": "2026-12-25T06:27:53.134Z"
     },
     "238320": {
       "appId": "238320",
@@ -3102,7 +3102,7 @@
         "directx": "Version 9.0c",
         "storage": "8 GB available space"
       },
-      "fetchedAt": "2026-12-18T05:38:14.319Z"
+      "fetchedAt": "2026-12-25T06:30:08.040Z"
     },
     "261470": {
       "appId": "261470",
@@ -3267,7 +3267,7 @@
         "storage": "200 MB available space",
         "notes": "Xbox 360 controller officially supported"
       },
-      "fetchedAt": "2026-12-17T22:19:11.271Z"
+      "fetchedAt": "2026-12-25T06:30:21.799Z"
     },
     "269650": {
       "appId": "269650",
@@ -4673,7 +4673,7 @@
     "341800": {
       "appId": "341800",
       "name": "Keep Talking and Nobody Explodes",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/header.jpg?t=1797457156",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/header.jpg?t=1797889593",
       "genres": [
         "Indie"
       ],
@@ -4698,7 +4698,7 @@
         "notes": "A printed copy of the Bomb Defusal Manual or an additional web-enabled device to view the Bomb Defusal Manual is required. The Bomb Defusal Manual is freely available at . HTC Vive or Oculus Rift/DK2 required for VR play. Gamepad or motion controllers required for VR play."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:19:14.917Z"
+      "fetchedAt": "2026-12-25T06:30:25.235Z"
     },
     "351970": {
       "appId": "351970",
@@ -5078,7 +5078,7 @@
         "directx": "Version 11",
         "storage": "10000 MB available space"
       },
-      "fetchedAt": "2026-12-17T22:16:04.596Z"
+      "fetchedAt": "2026-12-25T06:28:00.062Z"
     },
     "376300": {
       "appId": "376300",
@@ -5547,7 +5547,7 @@
         "storage": "500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:36.716Z"
+      "fetchedAt": "2026-12-25T06:29:40.524Z"
     },
     "416600": {
       "appId": "416600",
@@ -5675,7 +5675,7 @@
         "storage": "13 GB available space",
         "notes": "Installing the game on an SSD improves loading times."
       },
-      "fetchedAt": "2026-12-17T22:16:54.980Z"
+      "fetchedAt": "2026-12-25T06:27:56.562Z"
     },
     "420530": {
       "appId": "420530",
@@ -6377,7 +6377,7 @@
         "graphics": "GTX 1060 / RX 580 - 6GB VRAM"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:46.991Z"
+      "fetchedAt": "2026-12-25T06:29:54.346Z"
     },
     "556740": {
       "appId": "556740",
@@ -7269,7 +7269,7 @@
         "directx": "Version 11",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:19:00.927Z"
+      "fetchedAt": "2026-12-25T06:30:11.457Z"
     },
     "673880": {
       "appId": "673880",
@@ -7378,7 +7378,7 @@
         "notes": "*Windows 7 64-bit version 7601 supported only via the Vulkan launcher option."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-11T15:25:30.471Z"
+      "fetchedAt": "2026-12-25T06:28:06.915Z"
     },
     "698670": {
       "appId": "698670",
@@ -9586,7 +9586,7 @@
       "recommended": {
         "os": "Windows 7/8/8.1/10 (64bit)"
       },
-      "fetchedAt": "2026-12-17T22:17:40.900Z"
+      "fetchedAt": "2026-12-25T06:28:45.233Z"
     },
     "1037020": {
       "appId": "1037020",
@@ -9884,7 +9884,7 @@
         "storage": "723 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:19:18.403Z"
+      "fetchedAt": "2026-12-25T06:30:28.720Z"
     },
     "1067540": {
       "appId": "1067540",
@@ -10322,7 +10322,7 @@
         "graphics": "Dedicated Graphics",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:18:57.431Z"
+      "fetchedAt": "2026-12-25T06:30:04.612Z"
     },
     "1095120": {
       "appId": "1095120",
@@ -10790,7 +10790,7 @@
         "graphics": "2GB VRAM / DirectX 10+ support",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:18:40.166Z"
+      "fetchedAt": "2026-12-25T06:29:47.462Z"
     },
     "1158890": {
       "appId": "1158890",
@@ -11473,7 +11473,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:16:07.986Z"
+      "fetchedAt": "2026-12-25T06:28:03.496Z"
     },
     "1238840": {
       "appId": "1238840",
@@ -11512,7 +11512,7 @@
         "directx": "Version 11",
         "storage": "50 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:16:11.516Z"
+      "fetchedAt": "2026-12-25T06:28:13.795Z"
     },
     "1238860": {
       "appId": "1238860",
@@ -11660,7 +11660,7 @@
         "storage": "250 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:22.679Z"
+      "fetchedAt": "2026-12-25T06:28:34.691Z"
     },
     "1267540": {
       "appId": "1267540",
@@ -12468,7 +12468,7 @@
         "storage": "10 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:19:07.810Z"
+      "fetchedAt": "2026-12-25T06:30:18.368Z"
     },
     "1364100": {
       "appId": "1364100",
@@ -13990,7 +13990,7 @@
         "graphics": "512MB",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:18:50.484Z"
+      "fetchedAt": "2026-12-25T06:29:57.763Z"
     },
     "1675830": {
       "appId": "1675830",
@@ -14107,7 +14107,7 @@
         "directx": "Version 12",
         "storage": "100 GB available space"
       },
-      "fetchedAt": "2026-12-18T05:37:48.558Z"
+      "fetchedAt": "2026-12-25T06:27:44.457Z"
     },
     "1677770": {
       "appId": "1677770",
@@ -14207,7 +14207,7 @@
         "storage": "350 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:05.296Z"
+      "fetchedAt": "2026-12-25T06:29:09.396Z"
     },
     "1693040": {
       "appId": "1693040",
@@ -14324,7 +14324,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:15.662Z"
+      "fetchedAt": "2026-12-25T06:28:31.153Z"
     },
     "1698220": {
       "appId": "1698220",
@@ -14626,7 +14626,7 @@
         "notes": "Intel integrated graphics not supported"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:33.219Z"
+      "fetchedAt": "2026-12-25T06:29:37.092Z"
     },
     "1794680": {
       "appId": "1794680",
@@ -15384,7 +15384,7 @@
         "graphics": "OpenGL 3.0 or DirectX 11"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:12.322Z"
+      "fetchedAt": "2026-12-25T06:29:16.280Z"
     },
     "2161620": {
       "appId": "2161620",
@@ -15466,7 +15466,7 @@
         "directx": "Version 11",
         "storage": "50 MB available space"
       },
-      "fetchedAt": "2026-12-18T05:38:10.874Z"
+      "fetchedAt": "2026-12-25T06:29:05.957Z"
     },
     "2179170": {
       "appId": "2179170",
@@ -15756,7 +15756,7 @@
         "storage": "300 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:53.976Z"
+      "fetchedAt": "2026-12-25T06:30:01.184Z"
     },
     "2290180": {
       "appId": "2290180",
@@ -15839,7 +15839,7 @@
         "storage": "100 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:01.936Z"
+      "fetchedAt": "2026-12-25T06:28:17.314Z"
     },
     "2356780": {
       "appId": "2356780",
@@ -15946,7 +15946,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:15.769Z"
+      "fetchedAt": "2026-12-25T06:29:19.750Z"
     },
     "2478970": {
       "appId": "2478970",
@@ -16212,7 +16212,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:05.361Z"
+      "fetchedAt": "2026-12-25T06:28:20.759Z"
     },
     "2686570": {
       "appId": "2686570",
@@ -16285,7 +16285,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:08.778Z"
+      "fetchedAt": "2026-12-25T06:28:24.211Z"
     },
     "2825110": {
       "appId": "2825110",
@@ -16456,7 +16456,7 @@
         "directx": "Version 10"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:19.289Z"
+      "fetchedAt": "2026-12-25T06:29:23.191Z"
     },
     "2933200": {
       "appId": "2933200",
@@ -16604,7 +16604,7 @@
         "memory": "16 GB RAM",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:18:22.778Z"
+      "fetchedAt": "2026-12-25T06:29:26.651Z"
     },
     "3195790": {
       "appId": "3195790",
@@ -16641,7 +16641,7 @@
         "directx": "Version 9.0",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:19:04.409Z"
+      "fetchedAt": "2026-12-25T06:30:14.938Z"
     },
     "3238580": {
       "appId": "3238580",
@@ -16675,7 +16675,7 @@
         "storage": "600 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:26.331Z"
+      "fetchedAt": "2026-12-25T06:29:30.140Z"
     },
     "3247030": {
       "appId": "3247030",
@@ -16752,7 +16752,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:18:29.764Z"
+      "fetchedAt": "2026-12-25T06:29:33.601Z"
     },
     "3373660": {
       "appId": "3373660",
@@ -16821,7 +16821,7 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:12.233Z"
+      "fetchedAt": "2026-12-25T06:28:27.643Z"
     },
     "3444020": {
       "appId": "3444020",
@@ -16883,7 +16883,7 @@
         "storage": "200 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:30.659Z"
+      "fetchedAt": "2026-12-25T06:28:55.627Z"
     },
     "3548580": {
       "appId": "3548580",
@@ -16964,7 +16964,7 @@
         "graphics": "Vulkan support required",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:17:44.356Z"
+      "fetchedAt": "2026-12-25T06:28:52.162Z"
     },
     "3618850": {
       "appId": "3618850",
@@ -16996,7 +16996,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:37.135Z"
+      "fetchedAt": "2026-12-25T06:28:41.671Z"
     },
     "3699590": {
       "appId": "3699590",
@@ -17068,7 +17068,7 @@
         "graphics": "Washing machine",
         "storage": "2341234 MB available space"
       },
-      "fetchedAt": "2026-12-17T22:17:51.256Z"
+      "fetchedAt": "2026-12-25T06:28:59.066Z"
     },
     "3832490": {
       "appId": "3832490",
@@ -17327,7 +17327,7 @@
         "graphics": "Dedicated GPU (NVIDIA GTX 1050 or equivalent)",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:18:01.860Z"
+      "fetchedAt": "2026-12-25T06:29:02.512Z"
     },
     "4160210": {
       "appId": "4160210",
@@ -17406,7 +17406,7 @@
         "memory": "16 GB RAM",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-17T22:18:08.820Z"
+      "fetchedAt": "2026-12-25T06:29:12.818Z"
     },
     "4241920": {
       "appId": "4241920",
@@ -17477,7 +17477,7 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:47.818Z"
+      "fetchedAt": "2026-12-25T06:28:48.697Z"
     },
     "4348910": {
       "appId": "4348910",
@@ -17574,7 +17574,7 @@
         "storage": "300 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T22:17:26.230Z"
+      "fetchedAt": "2026-12-25T06:28:38.144Z"
     },
     "4893850": {
       "appId": "4893850",
