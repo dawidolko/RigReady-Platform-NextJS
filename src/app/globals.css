@@ -13,6 +13,11 @@
  * wins over the system preference. The support placements (footer block,
  * header pill and panel, drawer section), the install button and the
  * installable app's update notice share the controls' look at the end.
+ * .deal-card: Craft pass, 2026-12-04: cards fill their grid cell, the top-discounts list fills its tall
+ * widget, toggles show a chevron, the footer language key is a full control, and paired form actions share a
+ * row on phones.
+ * @media (max-width: 34rem): On a phone the notice is two rows: the words with the close button, then the
+ * action over the full width.
  */
 
 @import 'tailwindcss';
@@ -1874,12 +1879,6 @@ select.control {
   }
 }
 
-/*
- * Craft pass, 2026-12-04: cards fill their grid cell, the top-discounts list
- * fills its tall widget, toggles show a chevron, the footer language key is a
- * full control, and paired form actions share a row on phones.
- */
-
 .deal-card {
   height: 100%;
 }
@@ -2201,7 +2200,6 @@ html[data-pwa] .site-footer .footer-install {
   color: var(--bg);
 }
 
-/* On a phone the notice is two rows: the words with the close button, then the action over the full width. */
 @media (max-width: 34rem) {
   .pwa-toast {
     display: grid;
