@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-25T18:51:25.636Z",
+  "updatedAt": "2026-12-26T06:14:26.071Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -7742,6 +7742,41 @@
       },
       "fetchedAt": "2026-12-16T08:43:20.576Z"
     },
+    "773740": {
+      "appId": "773740",
+      "name": "Overpass",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/773740/header.jpg?t=1602139854",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Aug 15, 2019",
+      "releaseIso": "2019-08-15",
+      "developers": [
+        "Studio Bean"
+      ],
+      "shortDescription": "A rhythm adventure from a new perspective. Drive and drift to the beat on a futuristic road trip through the music, where the skyline is always in sync.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Dual Core 2.4Ghz",
+        "memory": "1 GB RAM",
+        "graphics": "Graphics card with DX10 (shader model 4.0) capabilities",
+        "directx": "Version 10",
+        "storage": "1 GB available space",
+        "notes": "Gamepad recommended"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-26T06:14:17.538Z"
+    },
     "774241": {
       "appId": "774241",
       "name": "Warhammer: Chaosbane",
@@ -7781,7 +7816,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-14T14:32:41.166Z"
+      "fetchedAt": "2026-12-26T06:14:07.126Z"
     },
     "774361": {
       "appId": "774361",
@@ -12221,7 +12256,7 @@
         "directx": "Version 12",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-18T22:12:38.235Z"
+      "fetchedAt": "2026-12-26T06:14:14.027Z"
     },
     "1338770": {
       "appId": "1338770",
@@ -14178,7 +14213,7 @@
         "storage": "51 GB available space",
         "notes": "Requires a 64-bit processor and operating system"
       },
-      "fetchedAt": "2026-12-10T23:09:43.111Z"
+      "fetchedAt": "2026-12-26T06:14:10.575Z"
     },
     "1684410": {
       "appId": "1684410",
@@ -16720,7 +16755,7 @@
         "directx": "Version 12",
         "storage": "500 MB available space"
       },
-      "fetchedAt": "2026-12-18T22:12:41.903Z"
+      "fetchedAt": "2026-12-26T06:14:21.020Z"
     },
     "3309750": {
       "appId": "3309750",
@@ -16925,6 +16960,41 @@
         "storage": "5 GB available space"
       },
       "fetchedAt": "2026-12-18T05:38:17.740Z"
+    },
+    "3591360": {
+      "appId": "3591360",
+      "name": "Bad Bitch Blasters",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3591360/5fd2fdfb374880b0ea1572562b19c2e6e3785a92/header.jpg?t=1794266484",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 26, 2025",
+      "releaseIso": "2025-10-26",
+      "developers": [
+        "Goiaba Megas Xellox"
+      ],
+      "shortDescription": "In this mind-blowing insane-arcade RPG, Jennyfer takes down \"The Organization\" and summons The Legendary Devourer of Dead in order to wipe the planet.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne",
+          "RPG",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7 onwards",
+        "processor": "Any",
+        "graphics": "If your machine can handle the Steam website, it can handle this game",
+        "storage": "600 MB available space",
+        "notes": "Slow computers might not load animations properly."
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-26T06:14:24.470Z"
     },
     "3599690": {
       "appId": "3599690",
