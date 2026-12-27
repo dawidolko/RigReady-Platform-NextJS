@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-26T22:04:10.168Z",
+  "updatedAt": "2026-12-27T06:01:16.841Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -11775,7 +11775,7 @@
         "directx": "Version 12",
         "storage": "30 GB available space"
       },
-      "fetchedAt": "2026-12-17T13:28:47.797Z"
+      "fetchedAt": "2026-12-27T06:01:15.238Z"
     },
     "1282100": {
       "appId": "1282100",
