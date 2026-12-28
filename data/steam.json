@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-27T22:28:36.534Z",
+  "updatedAt": "2026-12-28T06:58:58.237Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -133,6 +133,75 @@
       "minimum": null,
       "recommended": null,
       "fetchedAt": "2026-12-14T14:32:51.538Z"
+    },
+    "2810": {
+      "appId": "2810",
+      "name": "X3: Reunion",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2810/header.jpg?t=1762272013",
+      "genres": [
+        "Strategy"
+      ],
+      "releaseDate": "Jul 21, 2006",
+      "releaseIso": "2006-07-21",
+      "developers": [
+        "Egosoft"
+      ],
+      "shortDescription": "X3: Reunion continues the epic space saga, blending deep space trading and intense real-time combat. Explore a vast universe, establish your empire, and shape the new frontier. With enhanced graphics and intricate economies, it's a journey of strategy, simulation, and interstellar intrigue.",
+      "pl": {
+        "genres": [
+          "Strategie"
+        ],
+        "shortDescription": "X3: Reunion kontynuuje epicką sagę kosmiczną, łącząc handel w kosmosie z intensywną walką w czasie rzeczywistym. Eksploruj rozległy wszechświat, stwórz swoje imperium i kształtuj nową granicę. Dzięki ulepszonej grafice i skomplikowanej ekonomii jest to podróż pełna strategii, symulacji i międzygwiezdnych intryg."
+      },
+      "minimum": {
+        "os": "Windows 10 / 8 / 7 / Vista / XP / 2000 / ME / 98SE",
+        "processor": "Pentium IV 1.7GHz or same grade",
+        "memory": "512MB RAM",
+        "graphics": "128MB 3D card compatible with Direct X 9",
+        "directx": "9",
+        "storage": "4.5GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-28T06:58:39.263Z"
+    },
+    "2820": {
+      "appId": "2820",
+      "name": "X3: Terran Conflict",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820/header.jpg?t=1762272051",
+      "genres": [
+        "Action",
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Oct 16, 2008",
+      "releaseIso": "2008-10-16",
+      "developers": [
+        "Egosoft"
+      ],
+      "shortDescription": "It is the year 2938. The long wished-for encounter of the X Universe and the Earth holds both joy and sorrow for the people. Despite flourishing trade, the clash of the diverse races, cultures and life forms creates new tensions, mistrust and open conflict that need to be overcome!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Jest rok 2938. Długo oczekiwane spotkanie ze światem X i Ziemią przynosi ludziom jednocześnie radość i smutek. Mimo kwitnącego handlu, różnice między różnymi rasami, kulturami i formami życia tworzą napięcie, prowadzące do otwartego konfliktu, w którym ktoś musi zwyciężyć!"
+      },
+      "minimum": {
+        "os": "Windows 10 / 8 / 7 / Vista SP1 / XP SP2",
+        "processor": "Pentium IV or AMD equivalent at 2.0 GHz",
+        "memory": "1 GB RAM",
+        "graphics": "256 MB 3D DirectX 9 Compatible video card (not onboard) with Pixel Shader 1.1 support",
+        "storage": "10GB of free space"
+      },
+      "recommended": {
+        "os": "Windows 10 / 8 / 7 / Vista SP1",
+        "processor": "Intel Core 2 Duo or AMD equivalent at 2.0 GHz",
+        "memory": "3 GB RAM",
+        "graphics": "256 MB 3D DirectX 9 Compatible video card (not onboard) with Pixel Shader 3.0 support",
+        "storage": "10GB of free space"
+      },
+      "fetchedAt": "2026-12-28T06:58:32.427Z"
     },
     "3010": {
       "appId": "3010",
@@ -328,6 +397,37 @@
       "minimum": null,
       "recommended": null,
       "fetchedAt": "2026-12-12T09:46:36.686Z"
+    },
+    "4460": {
+      "appId": "4460",
+      "name": "City Life 2008",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460/header.jpg?t=1712848950",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "Sep 29, 2008",
+      "releaseIso": "2008-09-29",
+      "developers": [
+        "Monte Cristo"
+      ],
+      "shortDescription": "Construct the city of the 21st Century with City Life! City Life 2008 Edition is a next-generation City Builder. Its 3D game engine provides a level of detail and animation unprecedented in the City Builder genre, with total freedom of construction.",
+      "pl": {
+        "genres": [
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Zbuduj miasto XXI wieku w City Life!City Life 2008 Edition jest symulacją miasta następnej generacji. Silnik 3D gry zapewnia poziom detali i animacji przełomowy w gatunku symulatorów z całkowitą wolnością budowania."
+      },
+      "minimum": {
+        "processor": "1.5 GHz Processor or the equivalent",
+        "graphics": "DirectX 9.0c compatible 64 MB 3D graphic card (GeForce 4Ti or Radeon 8000)",
+        "directx": "DirectX 9.0c or better",
+        "memory": "256 MB RAM",
+        "storage": "4.5 GB free space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-28T06:58:42.769Z"
     },
     "6850": {
       "appId": "6850",
@@ -1513,6 +1613,36 @@
         "notes": "Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include Steam Client, DirectX 9, Microsoft .NET 4 Framework, Visual C++ Redistributable 2005, Visual C++ Redistributable 2008, Visual C++ Redistributable 2010, and AMD CPU Drivers (XP Only/AMD Only)"
       },
       "fetchedAt": "2026-12-17T22:16:25.470Z"
+    },
+    "58560": {
+      "appId": "58560",
+      "name": "Runaway: A Twist of Fate",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/58560/header.jpg?t=1650986999",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Apr 21, 2011",
+      "releaseIso": "2011-04-21",
+      "developers": [
+        "Pendulo Studios"
+      ],
+      "shortDescription": "Runaway: A Twist of Fate is the adventure game of the year! Featuring a production worthy of a big 2D animated movie, Runaway follows a story full of twists and turns, and packed with comical highlights. All in all, you will be confronted with more than 200 mysteries and puzzles to keep your brain running through a big adventure that you...",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows XP SP2/Vista SP1/Windows 7",
+        "processor": "Celeron 1.7GHZ/Duron 1.6GHZ",
+        "memory": "768 MB (XP)/1GB (Vista/7)",
+        "storage": "8 GB",
+        "graphics": "256 MB 100% DirectX 9 Compatible (1280x720 MINIMUM) ATI Radeon 9800/Intel GMA 3000/Nvidia GeForce FX 5900 or Higher*",
+        "directx": "DirectX 9"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-28T06:58:21.930Z"
     },
     "63910": {
       "appId": "63910",
@@ -4421,6 +4551,38 @@
       },
       "fetchedAt": "2026-12-11T15:26:02.378Z"
     },
+    "330180": {
+      "appId": "330180",
+      "name": "Pix the Cat",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330180/header.jpg?t=1728650247",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "releaseDate": "Jan 29, 2015",
+      "releaseIso": "2015-01-29",
+      "developers": [
+        "Pastagames"
+      ],
+      "shortDescription": "Pix the Cat is a critically acclaimed intense arcade game that will challenge your reflexes and your wits, pitting you against your friends and the world in a race to the highest score!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Niezależne"
+        ],
+        "shortDescription": "Pix the Cat jest zakręconą zręcznościówką wychwalaną przez krytyków. Wykaż się refleksem i sprytem i zmierz się z przyjaciółmi i z graczami z całego świata w rywalizacji o najwyższy wynik !"
+      },
+      "minimum": {
+        "os": "WINDOWS XP/VISTA/7/8",
+        "processor": "AMD/INTEL DUAL-CORE 2.2 GHZ",
+        "memory": "2048 MB RAM",
+        "graphics": "256 MB 100% OPENGL 3.0 COMPATIBLE AMD RADEON HD 5000 SERIES/NVIDIA GEFORCE 9000 SERIES/INTEL HD 4000 SERIES OR HIGHER",
+        "storage": "1 GB available space",
+        "notes": "INTERNET CONNECTION REQUIRED FOR THE GAME ACTIVATION"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-28T06:58:28.916Z"
+    },
     "330820": {
       "appId": "330820",
       "name": "2064: Read Only Memories",
@@ -4739,6 +4901,37 @@
       },
       "fetchedAt": "2026-12-10T23:09:39.514Z"
     },
+    "355800": {
+      "appId": "355800",
+      "name": "Space Run Galaxy",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/355800/header.jpg?t=1728650267",
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Jun 17, 2016",
+      "releaseIso": "2016-06-17",
+      "developers": [
+        "Passtech Games"
+      ],
+      "shortDescription": "Space Run Galaxy is the sequel to Space Run, the game from one-man studio Passtech, which seduced hundreds of thousands of players with its dynamic and original gameplay. By twisting the tower-defense game style, Space Run offered an addictive real-time spaceship construction strategy experience.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows Vista, 7, 8.1, 10",
+        "processor": "AMD/Intel Dual core 2.4 GHz",
+        "memory": "3 GB RAM",
+        "graphics": "1 GB, OpenGL 3.3 Compatible NVIDIA Geforce 9800 GT/AMD Radeon HD 3870/Intel Iris 5100",
+        "storage": "3 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-28T06:58:56.634Z"
+    },
     "359230": {
       "appId": "359230",
       "name": "Lethis - Path of Progress",
@@ -4820,6 +5013,38 @@
         "storage": "20 GB available space"
       },
       "fetchedAt": "2026-12-08T02:22:09.876Z"
+    },
+    "366320": {
+      "appId": "366320",
+      "name": "Seasons after Fall",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/366320/header.jpg?t=1727865184",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Sep 2, 2016",
+      "releaseIso": "2016-09-02",
+      "developers": [
+        "Swing Swing Submarine"
+      ],
+      "shortDescription": "Seasons After Fall is a 2D platform-puzzler game that will let you dive into a captivating universe and explore a land governed by magic and nature.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core 2 Duo E4500 (2.2GHz)/AMD Athlon 64 X2 5600+ (2.8GHz)",
+        "memory": "4 GB RAM",
+        "graphics": "1 GB, DirectX 11, AMD Radeon HD 6750/NVIDIA GeForce GT 640",
+        "directx": "Version 11",
+        "storage": "4 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-28T06:58:53.184Z"
     },
     "367450": {
       "appId": "367450",
@@ -7735,7 +7960,7 @@
         "graphics": "4 GB, GeForce GTX 970/Radeon RX 480",
         "storage": "50 GB available space"
       },
-      "fetchedAt": "2026-12-11T15:26:41.023Z"
+      "fetchedAt": "2026-12-28T06:58:07.942Z"
     },
     "761620": {
       "appId": "761620",
@@ -8060,6 +8285,47 @@
         "storage": "45 GB available space"
       },
       "fetchedAt": "2026-12-10T23:10:18.921Z"
+    },
+    "798490": {
+      "appId": "798490",
+      "name": "Othercide",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/header.jpg?t=1789047990",
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "Jul 27, 2020",
+      "releaseIso": "2020-07-27",
+      "developers": [
+        "Lightbulb Crew"
+      ],
+      "shortDescription": "As Humanity’s last hope, lead your army to combat in an intricate dance of spectacular actions and counters, using an original Dynamic Timeline System, and face fearsome bosses in epic battles.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Jako ostatnia nadzieja ludzkości tocz walki łączące widowiskowe ataki i kontrataki, korzystając z nowatorskiego dynamicznego systemu czasowego, i heroicznie stawiaj czoła straszliwym bossom."
+      },
+      "minimum": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "AMD Phenom 9950 (2.6GHz) / Intel Core2 Quad Q6600 (2.4GHz)",
+        "memory": "4 GB RAM",
+        "graphics": "AMD Radeon R7 260 / NVIDIA GeForce GTX 560",
+        "directx": "Version 11",
+        "storage": "6 GB available space",
+        "notes": "at least 30 FPS average in 1920x1080 with the lowest settings."
+      },
+      "recommended": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "AMD FX-6300 (3.5GHz) / Intel i5-2500 (3.3GHz)",
+        "memory": "8 GB RAM",
+        "graphics": "AMD Radeon R9 380/NVIDIA GeForce GTX 770",
+        "directx": "Version 11",
+        "storage": "6 GB available space",
+        "notes": "60 FPS in 1920x1080 with the highest settings."
+      },
+      "fetchedAt": "2026-12-28T06:58:49.708Z"
     },
     "807120": {
       "appId": "807120",
@@ -9997,7 +10263,7 @@
         "directx": "Version 11",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-10T23:09:28.695Z"
+      "fetchedAt": "2026-12-28T06:58:11.385Z"
     },
     "1067850": {
       "appId": "1067850",
@@ -10471,7 +10737,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-10T23:09:25.055Z"
+      "fetchedAt": "2026-12-28T06:58:18.344Z"
     },
     "1110050": {
       "appId": "1110050",
@@ -10513,6 +10779,45 @@
         "storage": "500 MB available space"
       },
       "fetchedAt": "2026-12-14T14:33:36.815Z"
+    },
+    "1116580": {
+      "appId": "1116580",
+      "name": "Shady Part of Me",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/header.jpg?t=1727793514",
+      "genres": [
+        "Indie"
+      ],
+      "releaseDate": "Dec 10, 2020",
+      "releaseIso": "2020-12-10",
+      "developers": [
+        "Douze Dixièmes"
+      ],
+      "shortDescription": "Overcome emotional struggles across a touching narrative filled with twists and surprises. Embark on a dream-like journey, with breathtaking artistic direction and the enthralling voice of Hannah Murray (Game of Thrones, Skins).",
+      "pl": {
+        "genres": [
+          "Niezależne"
+        ],
+        "shortDescription": "Pokonaj zmagania emocjonalne w tej wzruszającej opowieści pełnej zwrotów akcji i niespodzianek. Wybierz się w oniryczną podróż w zachwycającej oprawie graficznej, przez którą prowadzi hipnotyzujący głos Hannah Murray (Gra o tron, Kumple)."
+      },
+      "minimum": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "AMD Athlon II X2 250 / Intel Pentium Dual-Core G645",
+        "memory": "4 GB RAM",
+        "graphics": "1 GB VRAM, AMD Radeon HD 5670 / Nvidia GeForce GT 440 / Intel HD 5200",
+        "directx": "Version 11",
+        "storage": "3 GB available space",
+        "notes": "30 FPS on average in 1280x720 with the lowest settings."
+      },
+      "recommended": {
+        "os": "Windows 10 (64-bit)",
+        "processor": "AMD Athlon II X3 450 / Intel Core 2 Quad Q6600",
+        "memory": "8 GB RAM",
+        "graphics": "2 GB VRAM, AMD Radeon HD 7850 / Nvidia GeForce GTX 660",
+        "directx": "Version 11",
+        "storage": "3 GB available space",
+        "notes": "60 FPS in 1920x1080 with the highest settings."
+      },
+      "fetchedAt": "2026-12-28T06:58:35.850Z"
     },
     "1119700": {
       "appId": "1119700",
@@ -11855,7 +12160,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-17T06:08:50.822Z"
+      "fetchedAt": "2026-12-28T06:58:14.880Z"
     },
     "1291860": {
       "appId": "1291860",
@@ -12332,7 +12637,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-16T08:43:48.179Z"
+      "fetchedAt": "2026-12-28T06:58:46.266Z"
     },
     "1342620": {
       "appId": "1342620",
@@ -12617,7 +12922,7 @@
         "directx": "Version 12",
         "storage": "8 GB available space"
       },
-      "fetchedAt": "2026-12-21T05:54:49.605Z"
+      "fetchedAt": "2026-12-28T06:58:25.439Z"
     },
     "1374840": {
       "appId": "1374840",
