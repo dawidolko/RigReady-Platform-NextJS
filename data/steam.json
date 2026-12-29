@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-29T07:25:43.793Z",
+  "updatedAt": "2026-12-29T20:10:45.818Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -3740,6 +3740,47 @@
         "storage": "12 GB available space"
       },
       "fetchedAt": "2026-12-10T23:09:10.306Z"
+    },
+    "281990": {
+      "appId": "281990",
+      "name": "Stellaris",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1797529649",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "releaseDate": "May 9, 2016",
+      "releaseIso": "2016-05-09",
+      "developers": [
+        "Paradox Development Studio"
+      ],
+      "shortDescription": "Explore a galaxy full of wonders in this sci-fi grand strategy game from Paradox Development Studios. Interact with diverse alien races, discover strange new worlds with unexpected events and expand the reach of your empire. Each new adventure holds almost limitless possibilities.",
+      "pl": {
+        "genres": [
+          "Symulacje",
+          "Strategie"
+        ],
+        "shortDescription": "Odkryj fascynującą galaktykę w wielkiej grze strategicznej science fiction produkcji Paradox Development Studios. Poznaj rozmaite obce cywilizacje i nowe światy, przeżyj nieoczekiwane wydarzenia i zwiększ zasięg swojego imperium. Każda kolejna przygoda otwiera niemalże nieskończone możliwości."
+      },
+      "minimum": {
+        "os": "Windows 10 Home 64 Bit",
+        "processor": "Intel iCore i3-530 or AMD FX-6350",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 460 or AMD ATI Radeon HD 5870 (1GB VRAM), or AMD Radeon RX Vega 11 or Intel HD Graphics 4600",
+        "directx": "Version 9.0c",
+        "storage": "10 GB available space",
+        "notes": "Controller support: 3-button mouse, keyboard and speakers. Special multiplayer requirements: Internet Connection"
+      },
+      "recommended": {
+        "os": "Windows 10 Home 64 Bit",
+        "processor": "Intel iCore i5-3570K or AMD Ryzen 5 2400G",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTX 560 Ti (1GB VRAM) or AMD Radeon R7 370 (2 GB VRAM)",
+        "directx": "Version 12",
+        "storage": "10 GB available space",
+        "notes": "Controller support: 3-button mouse, keyboard and speakers. Special multiplayer requirements: Internet Connection"
+      },
+      "fetchedAt": "2026-12-29T20:10:44.215Z"
     },
     "282070": {
       "appId": "282070",
@@ -9113,6 +9154,45 @@
         "storage": "20 GB available space"
       },
       "fetchedAt": "2026-12-08T18:48:26.337Z"
+    },
+    "897450": {
+      "appId": "897450",
+      "name": "The Survivalists",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/header.jpg?t=1784119159",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Oct 9, 2020",
+      "releaseIso": "2020-10-09",
+      "developers": [
+        "Team17"
+      ],
+      "shortDescription": "A living world full of surprises, secrets and danger awaits in The Survivalists, an adventure-filled survival sandbox set in The Escapists universe. Explore, build, craft and even train monkeys with up to three friends in a desperate bid to survive. Have you got what it takes to be a Survivalist?",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Gra The Survivalists to tętniący życiem świat z mnóstwem niespodzianek, tajemnic i niebezpieczeństw — rozgrywka w trybie piaskownicy w uniwersum The Escapists. Walcz o przetrwanie, eksplorując, budując, a nawet szkoląc małpy wraz z trójką znajomych. Odważysz się dołączyć do grona surwiwalistów?"
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo E8400 | AMD Phenom II X2 550",
+        "memory": "2 GB RAM",
+        "graphics": "DirectX 11 Graphics Adapter with 1 GB VRAM"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2300 | AMD FX-4350",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTS 450, 1 GB | AMD Radeon HD 5770, 1 GB"
+      },
+      "fetchedAt": "2026-12-29T20:10:33.619Z"
     },
     "900270": {
       "appId": "900270",
