@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-30T06:51:22.708Z",
+  "updatedAt": "2026-12-30T19:45:43.490Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -4428,7 +4428,7 @@
         "notes": "Notice: We highly recommend playing Chariot with a controller."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-17T13:29:01.854Z"
+      "fetchedAt": "2026-12-30T19:44:47.235Z"
     },
     "320300": {
       "appId": "320300",
@@ -6078,7 +6078,7 @@
       "recommended": {
         "memory": "4 GB RAM"
       },
-      "fetchedAt": "2026-12-23T14:03:49.170Z"
+      "fetchedAt": "2026-12-30T19:45:41.889Z"
     },
     "421050": {
       "appId": "421050",
@@ -6190,7 +6190,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:45.712Z"
+      "fetchedAt": "2026-12-30T19:45:38.519Z"
     },
     "446840": {
       "appId": "446840",
@@ -6571,7 +6571,7 @@
         "storage": "6 GB available space",
         "notes": "Only runs on 64 bit systems"
       },
-      "fetchedAt": "2026-12-23T14:03:42.213Z"
+      "fetchedAt": "2026-12-30T19:45:35.086Z"
     },
     "517780": {
       "appId": "517780",
@@ -9024,7 +9024,7 @@
         "directx": "Version 9.0",
         "storage": "3 GB available space"
       },
-      "fetchedAt": "2026-12-23T14:03:24.792Z"
+      "fetchedAt": "2026-12-30T19:45:21.396Z"
     },
     "870780": {
       "appId": "870780",
@@ -10425,7 +10425,7 @@
         "storage": "400 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:04.053Z"
+      "fetchedAt": "2026-12-30T19:44:57.319Z"
     },
     "1057800": {
       "appId": "1057800",
@@ -12695,7 +12695,7 @@
         "os": "Windows 7 or later"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:10.944Z"
+      "fetchedAt": "2026-12-30T19:45:04.123Z"
     },
     "1309620": {
       "appId": "1309620",
@@ -13493,6 +13493,40 @@
         "notes": "1080p/30fps when graphics settings are set to \"Average\". If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
       },
       "fetchedAt": "2026-12-04T13:30:06.702Z"
+    },
+    "1458300": {
+      "appId": "1458300",
+      "name": "The Gap",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458300/6feafb391af1d2fddf07a52e83b92452f0134d23/header.jpg?t=1768413923",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Oct 19, 2023",
+      "releaseIso": "2023-10-19",
+      "developers": [
+        "Label This"
+      ],
+      "shortDescription": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful – seems to be the only way to get his life and family back together.",
+      "pl": {
+        "genres": [
+          "Przygodowe",
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Żeby znaleźć lek na rzadką dziedziczną chorobę, Joshua musi zmierzyć się ze swymi głęboko skrywanymi wspomnieniami – zarówno szczęśliwymi, jak i niezwykle trudnymi. Jedynym sposobem, by odzyskać pamięć, jest przeżycie różnych alternatywnych rzeczywistości poprzez deja vu."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2500 or AMD Ryzen 3 1200",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 760 or AMD Radeon HD 7950",
+        "directx": "Version 12",
+        "storage": "2 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-30T19:44:50.652Z"
     },
     "1462810": {
       "appId": "1462810",
@@ -15390,7 +15424,7 @@
         "storage": "2500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:35.295Z"
+      "fetchedAt": "2026-12-30T19:45:28.311Z"
     },
     "1796220": {
       "appId": "1796220",
@@ -15567,6 +15601,40 @@
         "notes": "1080p @ 60 FPS"
       },
       "fetchedAt": "2026-12-10T03:22:52.446Z"
+    },
+    "1887840": {
+      "appId": "1887840",
+      "name": "Another Crab's Treasure",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1887840/header.jpg?t=1785949147",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Apr 25, 2024",
+      "releaseIso": "2024-04-25",
+      "developers": [
+        "Aggro Crab"
+      ],
+      "shortDescription": "In a vibrant undersea kingdom on the verge of collapse, a hermit crab embarks on a treasure hunt to buy back his repossessed shell. The second game from AGGRO CRAB.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Niezależne"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 or newer",
+        "processor": "2.5 GHz or faster",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 970 or equivalent",
+        "directx": "Version 10",
+        "storage": "6 GB available space"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-30T19:44:36.969Z"
     },
     "1911360": {
       "appId": "1911360",
@@ -15825,7 +15893,7 @@
         "storage": "100 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:17.872Z"
+      "fetchedAt": "2026-12-30T19:45:10.855Z"
     },
     "1969440": {
       "appId": "1969440",
@@ -16016,7 +16084,7 @@
         "graphics": "GTX 1050 or equivalent",
         "storage": "300 MB available space"
       },
-      "fetchedAt": "2026-12-23T14:03:14.411Z"
+      "fetchedAt": "2026-12-30T19:45:07.489Z"
     },
     "2097570": {
       "appId": "2097570",
@@ -16226,7 +16294,7 @@
         "storage": "800 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:21.346Z"
+      "fetchedAt": "2026-12-30T19:45:14.236Z"
     },
     "2187290": {
       "appId": "2187290",
@@ -16326,7 +16394,7 @@
         "storage": "3 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:31.795Z"
+      "fetchedAt": "2026-12-30T19:45:24.894Z"
     },
     "2208920": {
       "appId": "2208920",
@@ -16669,7 +16737,7 @@
         "storage": "150 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:38.783Z"
+      "fetchedAt": "2026-12-30T19:45:31.722Z"
     },
     "2393760": {
       "appId": "2393760",
@@ -17256,7 +17324,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-23T14:03:28.246Z"
+      "fetchedAt": "2026-12-30T19:45:17.623Z"
     },
     "3084280": {
       "appId": "3084280",
@@ -17327,7 +17395,7 @@
         "graphics": "Nvidia GTX 1060",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-23T14:03:07.510Z"
+      "fetchedAt": "2026-12-30T19:45:00.703Z"
     },
     "3144010": {
       "appId": "3144010",
@@ -18043,7 +18111,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-23T14:03:00.516Z"
+      "fetchedAt": "2026-12-30T19:44:53.964Z"
     },
     "4064510": {
       "appId": "4064510",

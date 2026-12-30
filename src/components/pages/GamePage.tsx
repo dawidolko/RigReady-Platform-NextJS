@@ -10,6 +10,7 @@ import { SourceNote } from '@/components/common/SourceNote';
 import { PriceHistory } from '@/components/game/PriceHistory';
 import { GameCheck } from '@/components/game/GameCheck';
 import { GamePriceBox } from '@/components/game/GamePriceBox';
+import { StoreOffers } from '@/components/game/StoreOffers';
 import { catalogue, historyOf, sources } from '@/lib/data';
 import { INTL_LOCALE, translator, type MessageKey } from '@/lib/i18n';
 import { ratingLabel } from '@/lib/labels';
@@ -194,53 +195,7 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
 
       <section id="stores" tabIndex={-1} aria-labelledby="stores-title" className="space-y-4">
         <h2 id="stores-title">{t('game.storesTitle')}</h2>
-        <div
-          className="glass table-wrap"
-          role="region"
-          aria-label={t('game.storesCaption', { title: game.title })}
-          tabIndex={0}
-        >
-          <table className="data-table">
-            <caption className="visually-hidden">
-              {t('game.storesCaption', { title: game.title })}
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">{t('game.store')}</th>
-                <th scope="col">{t('game.price')}</th>
-                <th scope="col">{t('game.retail')}</th>
-                <th scope="col">{t('game.saving')}</th>
-                <th scope="col">
-                  <span className="visually-hidden">{t('game.link')}</span>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {game.offers.map((offer) => (
-                <tr key={offer.storeId}>
-                  <th scope="row" className="font-medium">
-                    <span className="inline-flex items-center gap-2">
-                      <img src={offer.storeIcon} alt="" width={16} height={16} />
-                      {offer.storeName}
-                    </span>
-                  </th>
-                  <td className="num font-semibold">{formatMoney(intl, 'USD', offer.price)}</td>
-                  <td className="num faint">{formatMoney(intl, 'USD', offer.retailPrice)}</td>
-                  <td className="num">{offer.savings > 0 ? `-${offer.savings}%` : '0%'}</td>
-                  <td>
-                    <a href={offer.dealUrl} rel="nofollow noopener" target="_blank">
-                      {t('game.open')}
-                      <span className="visually-hidden">
-                        {' '}
-                        {offer.storeName}, {t('a11y.newTab')}
-                      </span>
-                    </a>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <StoreOffers title={game.title} offers={game.offers} />
         {game.allTimeLow ? (
           <p>
             {t('game.allTimeLow', {

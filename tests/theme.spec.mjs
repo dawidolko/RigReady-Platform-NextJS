@@ -78,6 +78,43 @@ const browser = await chromium.launch();
 {
   const context = await browser.newContext();
   const page = await context.newPage();
+  await page.goto(`${BASE}/en/`);
+  const games = await page
+    .locator('.deal-card .card-link')
+    .evaluateAll((links) => links.map((link) => link.getAttribute('href')));
+  const column = (index) =>
+    page
+      .locator(`#stores tbody tr > :nth-child(${index})`)
+      .evaluateAll((cells) => cells.map((cell) => cell.textContent));
+  const number = (text) => Number(text.replace(/[^\d.]/g, ''));
+  for (const href of games) {
+    await page.goto(`${BASE}${href}`);
+    if ((await page.locator('#stores tbody tr').count()) > 2) break;
+  }
+  const prices = (await column(2)).map(number);
+  const cheapestFirst = prices.every((price, index) => !index || prices[index - 1] <= price);
+  const store = page.locator('#stores th button').first();
+  await store.focus();
+  await page.keyboard.press('Enter');
+  const names = await column(1);
+  await page.keyboard.press('Enter');
+  const turned = await column(1);
+  const state = await page.locator('#stores th[aria-sort]').getAttribute('aria-sort');
+  check(
+    'the store table starts with the cheapest offer and sorts from the keyboard',
+    cheapestFirst &&
+      state === 'descending' &&
+      names.length > 2 &&
+      names.join() === [...names].sort((a, b) => a.localeCompare(b, 'en-GB')).join() &&
+      turned.join() === [...names].reverse().join(),
+    `${names.length} stores, ${state}`,
+  );
+  await context.close();
+}
+
+{
+  const context = await browser.newContext();
+  const page = await context.newPage();
   await page.goto(`${BASE}/my-rig/?cpu=ryzen-7-7800x3d&gpu=rx-9070-xt&ram=fury-beast-32-6000`);
   await page.waitForFunction(() => localStorage.getItem('rigready:build') !== null);
   const build = await page.evaluate(() => JSON.parse(localStorage.getItem('rigready:build')));

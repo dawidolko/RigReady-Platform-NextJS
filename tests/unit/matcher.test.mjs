@@ -49,6 +49,30 @@ test('reads Intel and Ryzen model numbers with suffixes and odd dashes', () => {
   assert.deepEqual(matchTier('Ryzen 5 1600X', cpuTiers, scoreOf).matched, ['Ryzen 5 1600 / 1600X']);
 });
 
+test('keeps Radeon and Intel model numbers apart from the GeForce ones', () => {
+  const card = (text) => matchTier(text, gpuTiers, scoreOf)?.matched;
+  assert.deepEqual(card('AMD Radeon RX 460'), ['Radeon RX 460']);
+  assert.deepEqual(card('NVIDIA GTX 470'), ['GeForce GTX 460 / 470 / 480']);
+  assert.deepEqual(card('Radeon 380'), ['Radeon R9 380']);
+  assert.deepEqual(card('Intel HD Graphics 4000'), ['Intel HD Graphics 4000 / 4400 / 4600']);
+  assert.equal(card('AMD Radeon HD 5000 series'), undefined);
+});
+
+test('reads laptop parts as laptop parts', () => {
+  const processor = (text) => matchTier(text, cpuTiers, scoreOf).matched;
+  assert.deepEqual(processor('Intel i7-7700HQ or equivalent'), ['Core i7-7700HQ']);
+  assert.deepEqual(processor('Intel Core i5-8300H, 2.30 GHz'), ['Core i5-8300H']);
+  assert.deepEqual(processor('AMD Ryzen 5 2500U'), ['Ryzen 2000 / 3000 U series (laptop)']);
+  assert.deepEqual(matchTier('GeForce GTX 1050M', gpuTiers, scoreOf).matched, [
+    'GeForce GTX 1050 (laptop)',
+  ]);
+});
+
+test('does not take "not onboard" for integrated graphics', () => {
+  const result = matchTier('DirectX 9 compatible video card (not onboard)', gpuTiers, scoreOf);
+  assert.deepEqual(result.matched, ['Any DirectX 9-12 or OpenGL card']);
+});
+
 test('falls back to a generic class only when no model is named', () => {
   const vague = matchTier('2.4 GHz Dual Core Processor', cpuTiers, scoreOf);
   assert.equal(vague.generic, true);

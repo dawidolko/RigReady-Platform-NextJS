@@ -37,6 +37,7 @@
     "fetch:history": "node scripts/fetch/history.mjs",
     "history:backfill": "node scripts/fetch/history.mjs --backfill",
     "fetch:all": "npm run fetch:zbudujkompa && npm run fetch:cheapshark && npm run fetch:history && npm run fetch:steam",
+    "report:unread": "node .tools/scripts/unread-requirements.mjs",
     "test:unit": "node --test tests/unit/*.test.mjs",
     "test:theme": "node tests/theme.spec.mjs",
     "test:a11y": "node tests/a11y.spec.mjs",
