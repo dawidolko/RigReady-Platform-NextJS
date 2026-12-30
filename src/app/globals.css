@@ -875,6 +875,46 @@ select.control {
   color: var(--muted);
 }
 
+.data-table .sort-head {
+  padding: 0;
+}
+
+.sort-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.75rem;
+  color: inherit;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.sort-button:focus-visible {
+  outline-offset: -3px;
+}
+
+.sort-button:hover,
+.sort-head[aria-sort] .sort-button {
+  color: var(--text);
+}
+
+.sort-mark {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+}
+
+.sort-head[aria-sort] .sort-mark {
+  color: var(--accent);
+}
+
+.sort-head[aria-sort='ascending'] .sort-mark {
+  transform: rotate(180deg);
+}
+
 .table-wrap {
   overflow-x: auto;
 }

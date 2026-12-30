@@ -29,4 +29,4 @@ Refresh: every six hours (`.github/workflows/data.yml`, cron `23 */6 * * *`).
 
 ## Hardware tiers
 
-Requirement text names parts from twenty years of PC history; ZbudujKompa sells only current ones. `src/lib/hardware/tiers.ts` places older parts on the same 0-100 scale as ZbudujKompa's scores. These are editorial groupings by generation and class, not benchmark data, and the site labels them as approximate.
+Requirement text names parts from twenty years of PC history; ZbudujKompa sells only current ones. `src/lib/hardware/tiers.ts` places older parts on the same 0-100 scale as ZbudujKompa's scores. These are editorial groupings by generation and class, not benchmark data, and the site labels them as approximate. `npm run report:unread` lists the lines of the current snapshot that no row can read (`-- --vague` adds those read only as a general class).

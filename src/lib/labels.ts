@@ -35,6 +35,8 @@ const HARDWARE: Record<string, MessageKey> = {
   'Any processor of the last fifteen years': 'hw.anyCpu',
   'Radeon HD 4800 series': 'hw.hd4800',
   'Radeon HD 6000 series': 'hw.hd6000',
+  'Core i5 / i3 U series (laptop)': 'hw.laptopIntelU',
+  'Ryzen 2000 / 3000 U series (laptop)': 'hw.laptopRyzenU',
   'GeForce GTX 900 and older': 'hw.gtx900',
   'Radeon R9 / HD and older': 'hw.radeonOld',
   'Intel Core 12th-14th gen / Ultra': 'hw.intelNew',

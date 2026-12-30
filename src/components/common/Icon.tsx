@@ -27,7 +27,8 @@ export type IconName =
   | 'close'
   | 'chevronLeft'
   | 'chevronRight'
-  | 'chevronDown';
+  | 'chevronDown'
+  | 'sort';
 
 const paths: Record<IconName, React.ReactNode> = {
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
@@ -43,6 +44,7 @@ const paths: Record<IconName, React.ReactNode> = {
   chevronLeft: <path d="M15 5l-7 7 7 7" />,
   chevronRight: <path d="M9 5l7 7-7 7" />,
   chevronDown: <path d="M6 9.5l6 6 6-6" />,
+  sort: <path d="M8 9.5l4-4 4 4M8 14.5l4 4 4-4" />,
   question: (
     <>
       <path d="M9.2 9a3 3 0 015.6 1.4c0 2-2.8 2.4-2.8 4.1" />
