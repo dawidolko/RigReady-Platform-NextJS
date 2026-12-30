@@ -24,13 +24,13 @@ Version 1.0.0-rc.2, live at https://rigready.dawidolko.pl over HTTPS. Built and 
 
 - [ ] **Patronite.** Set `PATRONITE_URL` in `src/lib/site.ts` and add the `custom:` entry to `.github/FUNDING.yml` once the owner gives the address.
 - [ ] **ZbudujKompa link-in.** A "Check in RigReady" link from the configurator using `?cpu=&gpu=&ram=`.
-- [ ] **Tier table.** More parts in `src/lib/hardware/tiers.ts` as unread requirement lines show up in the snapshots.
-- [ ] **Sortable tables.** Sorting for the store offers table on game pages.
+- [ ] **Tier table, regularly.** `npm run report:unread` lists the requirement lines nobody can read; add the parts they name to `src/lib/hardware/tiers.ts`. On 2026-12-30 it left 6 of 255 lines, none of which names a part.
 - [ ] **Terms** of every source checked again before 1.0.0.
 - [ ] **Release 1.0.0** after the owner has used the live site.
 
 ## Done
 
+- [x] Store offers on game pages sort by store, price, regular price and discount.
 - [x] Data jobs, snapshot shape tests, six-hour workflow with rebuild.
 - [x] Deal grid with verdicts, filters, pagination in the address; build form with link import; game pages; wishlist; sources, support and accessibility pages.
 - [x] Hero with a licensed photograph, live numbers and the deal of the moment; widgets; how it works, FAQ and closing call to action.

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The store offers on a game page can be sorted by store, price, regular price and discount. The headings are buttons that work from the keyboard, and a screen reader hears the order.
+- The requirement check reads more parts: Radeon RX 460, GeForce GTX 470, 550 Ti, 560 Ti, 570 and the laptop GTX 1050, Core i7-3930K, i5-8300H, Ryzen 5 2400G, 7600X3D, 3800XT and the laptop Ryzen U series, Pentium G600 and Phenom X4.
+- Four readings were wrong and are fixed: Radeon RX 460 was taken for a GeForce GTX 460, Core i7-7700HQ for the desktop i7-7700, a "not onboard" card for integrated graphics, and a Radeon HD 5000 series for an Intel HD 5000.
+- `npm run report:unread` lists the requirement lines the tier table cannot read.
+
 ## 1.0.2 (2026-12-26)
 
 New pictures for shared links.
