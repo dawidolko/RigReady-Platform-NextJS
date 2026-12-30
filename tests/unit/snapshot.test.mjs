@@ -27,6 +27,31 @@ test('deals.json has stores and priced games with Steam app ids', () => {
   }
 });
 
+test('price-history.json holds ordered runs that end in the current prices', () => {
+  const history = read('price-history.json');
+  const deals = read('deals.json');
+  assert.deepEqual(history.checks, [...history.checks].sort());
+  assert.equal(new Set(history.checks).size, history.checks.length);
+  for (const [id, runs] of Object.entries(history.games)) {
+    assert.match(id, /^\d+$/);
+    let previous = -1;
+    for (const [from, to, price] of runs) {
+      assert.ok(from > previous && to >= from && to < history.checks.length, id);
+      assert.ok(price >= 0, id);
+      previous = to;
+    }
+  }
+  if (history.checks.at(-1) !== deals.fetchedAt) return;
+  for (const game of deals.games) {
+    const last = history.games[game.steamAppId].at(-1);
+    assert.equal(last[1], history.checks.length - 1, game.title);
+    assert.ok(
+      game.offers.some((offer) => offer.price === last[2]),
+      game.title,
+    );
+  }
+});
+
 test('steam.json keeps requirement lines as text', () => {
   const steam = read('steam.json');
   const apps = Object.values(steam.apps);

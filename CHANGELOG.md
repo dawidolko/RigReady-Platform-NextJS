@@ -6,6 +6,8 @@
 - The requirement check reads more parts: Radeon RX 460, GeForce GTX 470, 550 Ti, 560 Ti, 570 and the laptop GTX 1050, Core i7-3930K, i5-8300H, Ryzen 5 2400G, 7600X3D, 3800XT and the laptop Ryzen U series, Pentium G600 and Phenom X4.
 - Four readings were wrong and are fixed: Radeon RX 460 was taken for a GeForce GTX 460, Core i7-7700HQ for the desktop i7-7700, a "not onboard" card for integrated graphics, and a Radeon HD 5000 series for an Intel HD 5000.
 - `npm run report:unread` lists the requirement lines the tier table cannot read.
+- Game pages show how the price moved: the lowest and the highest store price since the game joined the list, a stepped chart and a table of the periods. The figures come from every snapshot the site has kept since 1 December 2026. A break in the line means the game was not among the deals at that time, and a price that never moved is said in one sentence.
+- `data/price-history.json` keeps the lowest price of each game per check for 180 days. The data workflow adds each new snapshot to it, and `npm run history:backfill` rebuilds it from the git history.
 
 ## 1.0.2 (2026-12-26)
 

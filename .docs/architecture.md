@@ -15,9 +15,10 @@ scripts/fetch/steam.mjs ───────┴──> data/*.json ──> asse
 
 1. `zbudujkompa.mjs` downloads ZbudujKompa's part modules at the current `main` commit and keeps CPU, GPU, memory and storage with scores and price bands (skipped when the commit has not moved).
 2. `cheapshark.mjs` reads active stores, up to 96 games with a Steam app id from several deal listings, and each game's offers and cheapest price ever.
-3. `steam.mjs` reads requirements for each game (cached seven days), the Polish genre names and short description, and the Steam price in PLN, EUR, GBP and USD.
-4. `src/lib/assemble.ts` joins the snapshots into `Game` records; `src/lib/hardware/match.ts` turns requirement text into scores using `src/lib/hardware/tiers.ts` and the ZbudujKompa scores.
-5. In the browser, `src/lib/verdict.ts` compares scores with the visitor's build and `src/lib/upgrade.ts` picks the cheapest catalogue part that lifts the verdict.
+3. `history.mjs` adds the lowest price of each game to `data/price-history.json`; it reads `data/deals.json` and asks no source for anything. `src/lib/history.ts` turns the log into the periods and the line on game pages.
+4. `steam.mjs` reads requirements for each game (cached seven days), the Polish genre names and short description, and the Steam price in PLN, EUR, GBP and USD.
+5. `src/lib/assemble.ts` joins the snapshots into `Game` records; `src/lib/hardware/match.ts` turns requirement text into scores using `src/lib/hardware/tiers.ts` and the ZbudujKompa scores.
+6. In the browser, `src/lib/verdict.ts` compares scores with the visitor's build and `src/lib/upgrade.ts` picks the cheapest catalogue part that lifts the verdict.
 
 ## Routes
 

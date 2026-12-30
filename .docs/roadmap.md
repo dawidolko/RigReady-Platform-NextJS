@@ -17,6 +17,10 @@
 - Polish pages show Polish data: Steam's Polish genres and descriptions, pl-PL dates and numbers, Polish review summaries and hardware classes, English-only text marked with an EN badge.
 - Photo page heroes, a game hero, a best-deals slider and a fuller home page. RigReady needs no API keys.
 
+## Done on 2026-12-30
+
+- Price history on game pages, built from the snapshots the site already keeps.
+
 ## Before v1.0.0
 
 - The Patronite address in `PATRONITE_URL` and in `.github/FUNDING.yml`.
@@ -25,4 +29,3 @@
 
 - A "Check in RigReady" link from the ZbudujKompa configurator using the `?cpu=&gpu=&ram=` format.
 - More parts in the tier table as unread requirement lines show up in the snapshots.
-- Price history charts built from the snapshots the site already keeps.

@@ -26,6 +26,7 @@ There is no backend and no tracking. Scheduled jobs write JSON snapshots into `d
 - **Deals that fit**: every current deal gets a verdict for your build (runs well, runs, below minimum), with filters by verdict, store, price and title, and a meter showing how the whole snapshot fits your rig
 - **All-time lows**: each store's price through CheapShark, the lowest price on record with its date, and a "buy now or wait" hint
 - **Will it run**: processor, graphics card, memory and disk space checked against the minimum and recommended specs, part by part, with the requirement text shown as Steam lists it and how RigReady read it
+- **Price history**: the lowest store price at every check since the game joined the list, as a chart and a table
 - **Upgrade path**: the cheapest single part from ZbudujKompa's catalogue that moves a game up one verdict, with its Polish price band and check date; a processor stays on your socket
 - **Wishlist alerts**: save games in the browser, set the price you would pay, and a game lights up when a snapshot finds it at or under that price
 - **Four regions**: Steam prices in PLN, EUR, GBP and USD, next to the cheapest store offer in dollars
@@ -152,8 +153,10 @@ npm run audit         # npm audit, high and critical only
 | `tests/unit/matcher.test.mjs`  | Reading requirement text: models, variants, generic fallbacks, memory and storage       |
 | `tests/unit/verdict.test.mjs`  | Verdicts, the upgrade path, and the real snapshot assembled into games                  |
 | `tests/unit/snapshot.test.mjs` | The shape of every file in `data/`, so a changed source fails before the site breaks    |
+| `tests/unit/history.test.mjs`  | The price log and the chart line: runs, breaks, dropped checks, the zero baseline       |
 | `tests/unit/routes.test.mjs`   | Every page has its partner in the other language                                        |
 | `tests/theme.spec.mjs`         | No theme flash, theme kept across the language switch, build, wishlist, link import     |
+| `tests/history.spec.mjs`       | The price history section: figures, table from the keyboard, width from 320 px, axe     |
 | `tests/a11y.spec.mjs`          | axe on 14 pages, both themes, with and without a build                                  |
 
 ## Project Structure

@@ -20,12 +20,13 @@ Refresh: every six hours (`.github/workflows/data.yml`, cron `23 */6 * * *`).
 
 ## Files
 
-| File                     | Written by  | Contents                                                                    |
-| ------------------------ | ----------- | --------------------------------------------------------------------------- |
-| `data/deals.json`        | cheapshark  | `fetchedAt`, `stores[]`, `games[]` with `offers[]` and `allTimeLow`         |
-| `data/steam.json`        | steam       | `apps{appId: {name, headerImage, genres, minimum, recommended, fetchedAt}}` |
-| `data/steam-prices.json` | steam       | `regions{PLN, EUR, GBP, USD: {appId: {final, initial, discount}}}`          |
-| `data/zbudujkompa.json`  | zbudujkompa | `commit`, `attribution`, `cpus[]`, `gpus[]`, `ram[]`, `storage[]`           |
+| File                      | Written by  | Contents                                                                                                     |
+| ------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------ |
+| `data/deals.json`         | cheapshark  | `fetchedAt`, `stores[]`, `games[]` with `offers[]` and `allTimeLow`                                          |
+| `data/price-history.json` | history     | `checks[]` and `games{appId: [[from, to, price]]}`, positions in `checks`; built from `deals.json`, 180 days |
+| `data/steam.json`         | steam       | `apps{appId: {name, headerImage, genres, minimum, recommended, fetchedAt}}`                                  |
+| `data/steam-prices.json`  | steam       | `regions{PLN, EUR, GBP, USD: {appId: {final, initial, discount}}}`                                           |
+| `data/zbudujkompa.json`   | zbudujkompa | `commit`, `attribution`, `cpus[]`, `gpus[]`, `ram[]`, `storage[]`                                            |
 
 ## Hardware tiers
 

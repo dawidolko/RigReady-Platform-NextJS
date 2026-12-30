@@ -31,6 +31,7 @@ Version 1.0.0-rc.2, live at https://rigready.dawidolko.pl over HTTPS. Built and 
 ## Done
 
 - [x] Store offers on game pages sort by store, price, regular price and discount.
+- [x] Price history on game pages from the kept snapshots (`npm run history:backfill` after a merge fills the checks made in the meantime).
 - [x] Data jobs, snapshot shape tests, six-hour workflow with rebuild.
 - [x] Deal grid with verdicts, filters, pagination in the address; build form with link import; game pages; wishlist; sources, support and accessibility pages.
 - [x] Hero with a licensed photograph, live numbers and the deal of the moment; widgets; how it works, FAQ and closing call to action.

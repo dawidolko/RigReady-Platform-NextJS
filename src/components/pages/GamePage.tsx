@@ -7,10 +7,11 @@
 import { JsonLd } from '@/components/common/JsonLd';
 import { PageLayout } from '@/components/layout/PageLayout';
 import { SourceNote } from '@/components/common/SourceNote';
+import { PriceHistory } from '@/components/game/PriceHistory';
 import { GameCheck } from '@/components/game/GameCheck';
 import { GamePriceBox } from '@/components/game/GamePriceBox';
 import { StoreOffers } from '@/components/game/StoreOffers';
-import { catalogue, sources } from '@/lib/data';
+import { catalogue, historyOf, sources } from '@/lib/data';
 import { INTL_LOCALE, translator, type MessageKey } from '@/lib/i18n';
 import { ratingLabel } from '@/lib/labels';
 import { formatDate, formatMoney } from '@/lib/price';
@@ -62,6 +63,7 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
   const t = translator(locale);
   const intl = INTL_LOCALE[locale];
   const parts = catalogue.parts.filter((part) => part.kind !== 'storage');
+  const history = historyOf(game.steamAppId);
   const genres = locale === 'pl' && game.genresPl.length ? game.genresPl : game.genres;
   const description = locale === 'pl' ? (game.descriptionPl ?? game.description) : game.description;
   const descriptionInEnglish = locale === 'pl' && !game.descriptionPl && Boolean(game.description);
@@ -77,6 +79,7 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
         ...(description ? [{ id: 'about', label: t('game.about') }] : []),
         { id: 'check', label: t('game.checkTitle') },
         { id: 'stores', label: t('game.storesTitle') },
+        ...(history ? [{ id: 'history', label: t('history.title') }] : []),
         { id: 'regional', label: t('game.regionalTitle') },
         { id: 'sources', label: t('section.sources') },
       ]}
@@ -203,6 +206,13 @@ export function GamePage({ locale, game }: { locale: Locale; game: Game }) {
         ) : null}
         <p className="faint text-sm">{t('game.redirectNote')}</p>
       </section>
+
+      {history ? (
+        <section id="history" tabIndex={-1} aria-labelledby="history-title" className="space-y-4">
+          <h2 id="history-title">{t('history.title')}</h2>
+          <PriceHistory locale={locale} title={game.title} history={history} />
+        </section>
+      ) : null}
 
       <section id="regional" tabIndex={-1} aria-labelledby="regional-title" className="space-y-4">
         <h2 id="regional-title">{t('game.regionalTitle')}</h2>

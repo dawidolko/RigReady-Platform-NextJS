@@ -7,6 +7,7 @@
  */
 
 import deals from '../../data/deals.json';
+import priceLog from '../../data/price-history.json';
 import steamPrices from '../../data/steam-prices.json';
 import steam from '../../data/steam.json';
 import zbudujkompa from '../../data/zbudujkompa.json';
@@ -17,6 +18,7 @@ import {
   type SteamSnapshot,
 } from './assemble.ts';
 import { createCatalogue, type ZbudujKompaSnapshot } from './hardware/catalogue.ts';
+import { priceHistory, type PriceLog } from './history.ts';
 import type { SourceStatus } from './types.ts';
 
 export const catalogue = createCatalogue(zbudujkompa as ZbudujKompaSnapshot);
@@ -32,6 +34,10 @@ export const stores = (deals as DealsSnapshot).stores;
 
 export function gameBySlug(slug: string) {
   return games.find((game) => game.slug === slug);
+}
+
+export function historyOf(steamAppId: string) {
+  return priceHistory(priceLog as unknown as PriceLog, steamAppId);
 }
 
 export const sources: Record<'cheapshark' | 'steam' | 'zbudujkompa', SourceStatus> = {
