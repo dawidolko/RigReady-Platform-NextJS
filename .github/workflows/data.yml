@@ -40,6 +40,9 @@ jobs:
       - name: CheapShark deals
         id: cheapshark
         run: npm run fetch:cheapshark
+      - name: Price history
+        id: history
+        run: npm run fetch:history
       - name: Steam requirements and regional prices
         id: steam
         run: npm run fetch:steam

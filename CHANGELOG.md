@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Game pages show how the price moved: the lowest and the highest store price since the game joined the list, a stepped chart and a table of the periods. The figures come from every snapshot the site has kept since 1 December 2026. A break in the line means the game was not among the deals at that time, and a price that never moved is said in one sentence.
+- `data/price-history.json` keeps the lowest price of each game per check for 180 days. The data workflow adds each new snapshot to it, and `npm run history:backfill` rebuilds it from the git history.
+
 ## 1.0.2 (2026-12-26)
 
 New pictures for shared links.
