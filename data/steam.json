@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-29T20:10:45.818Z",
+  "updatedAt": "2026-12-30T06:51:22.708Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -1007,7 +1007,7 @@
         "storage": "1.1+ GB"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-22T23:19:42.681Z"
+      "fetchedAt": "2026-12-30T06:51:21.106Z"
     },
     "19980": {
       "appId": "19980",
@@ -1172,6 +1172,38 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T03:24:05.991Z"
+    },
+    "26900": {
+      "appId": "26900",
+      "name": "Crayon Physics Deluxe",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26900/header.jpg?t=1667476228",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "May 6, 2009",
+      "releaseIso": "2009-05-06",
+      "developers": [
+        "Kloonigames"
+      ],
+      "shortDescription": "Crayon Physics Deluxe is a 2D physics puzzle / sandbox game, in which you get to experience what it would be like if your drawings would be magically transformed into real physical objects. Solve puzzles with your artistic vision and creative use of physics.",
+      "pl": {
+        "genres": [
+          "Rekreacyjne",
+          "Niezależne"
+        ],
+        "shortDescription": "Crayon Physics Deluxe jest łamigłówką z fizyką dwuwymiarową/grą sandboxową, dzięki której możesz dowiedzieć się jakby to było, gdyby to, co narysujesz, magicznie zamieniało się w rzeczywiste obiekty fizyczne. Rozwiązuj zagadki z artystyczną wizją oraz kreatywnie wykorzystuj fizykę."
+      },
+      "minimum": {
+        "os": "Microsoft Windows XP/Vista",
+        "processor": "1 Ghz",
+        "memory": "512 MB RAM",
+        "storage": "50 MB Available HDD Space",
+        "graphics": "Any 3D graphics accelerator with 128 MB of texture memory",
+        "directx": "DirectX 9.0c"
+      },
+      "recommended": null,
+      "fetchedAt": "2026-12-30T06:50:56.886Z"
     },
     "32370": {
       "appId": "32370",
@@ -2690,6 +2722,47 @@
         "notes": "*WARNING: 32-bit OS is NOT officially supported at this time"
       },
       "fetchedAt": "2026-12-02T17:13:34.054Z"
+    },
+    "236150": {
+      "appId": "236150",
+      "name": "Starpoint Gemini 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236150/header.jpg?t=1732638762",
+      "genres": [
+        "Action",
+        "RPG",
+        "Simulation"
+      ],
+      "releaseDate": "Sep 26, 2014",
+      "releaseIso": "2014-09-26",
+      "developers": [
+        "Little Green Men Games"
+      ],
+      "shortDescription": "Captain your own space ship and roam the galaxy in 3D in this tactical space simulator with tons of RPG depth ! Space has never looked so inviting - but images can betray...It has been two years since the end of the second Gemini war, the situation in the wartorn system is further from resolution than ever.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG",
+          "Symulacje"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Microsoft Windows 7, 8",
+        "processor": "2.2 GHz Dual core or equivalent",
+        "memory": "2 GB RAM",
+        "graphics": "DirectX 10 compliant graphics card with 512MB RAM",
+        "directx": "Version 10",
+        "storage": "8 GB available space"
+      },
+      "recommended": {
+        "os": "Microsoft Windows 7, 8",
+        "processor": "3.0 GHz Dual core or equivalent",
+        "memory": "4 GB RAM",
+        "graphics": "DirectX 11 compliant graphics card with 1GB RAM",
+        "directx": "Version 11",
+        "storage": "8 GB available space"
+      },
+      "fetchedAt": "2026-12-30T06:51:14.303Z"
     },
     "236730": {
       "appId": "236730",
@@ -5405,7 +5478,7 @@
         "storage": "12 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-22T23:19:49.805Z"
+      "fetchedAt": "2026-12-30T06:51:03.818Z"
     },
     "390290": {
       "appId": "390290",
@@ -5549,7 +5622,7 @@
     "396900": {
       "appId": "396900",
       "name": "GRIP: Combat Racing",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/header.jpg?t=1795193591",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/5199ed76062146738bd1742f4660171cb33d6263/header_alt_assets_4.jpg?t=1797508971",
       "genres": [
         "Action",
         "Indie",
@@ -5587,7 +5660,7 @@
         "storage": "8 GB available space",
         "notes": "Microsoft Xbox Controller for Windows (or equivalent) is recommended."
       },
-      "fetchedAt": "2026-12-08T02:20:10.602Z"
+      "fetchedAt": "2026-12-30T06:51:10.823Z"
     },
     "397540": {
       "appId": "397540",
@@ -6331,7 +6404,7 @@
         "storage": "1600 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-02T17:02:18.214Z"
+      "fetchedAt": "2026-12-30T06:51:00.315Z"
     },
     "475550": {
       "appId": "475550",
@@ -6718,6 +6791,47 @@
         "storage": "16 GB available space"
       },
       "fetchedAt": "2026-12-08T02:21:15.003Z"
+    },
+    "562500": {
+      "appId": "562500",
+      "name": "Warstone TD",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/562500/header.jpg?t=1773241080",
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "releaseDate": "May 23, 2018",
+      "releaseIso": "2018-05-23",
+      "developers": [
+        "Battlecruiser Games"
+      ],
+      "shortDescription": "Warstone is a Tower Defense game, with RPG, Strategy, and even city building elements. Detailed Hi-res graphics and beautiful illustrations combine with a deep storyline to draw you into the world.",
+      "pl": {
+        "genres": [
+          "Niezależne",
+          "Strategie"
+        ],
+        "shortDescription": "Warstone jest grą Tower Defense, z elementami RPG, strategii, a nawet budowania miasta. Szczegółowa grafika Hi-Res i piękne ilustracje łączą się z głęboką fabułą, która przyciąga cię do świata."
+      },
+      "minimum": {
+        "os": "Microsoft Windows 7",
+        "processor": "Pentium or AMD 1.8mhz",
+        "memory": "2048 MB RAM",
+        "graphics": "Video Card DX9 512mb",
+        "directx": "Version 9.0",
+        "storage": "1500 MB available space",
+        "notes": "Game requires a constant internet connection"
+      },
+      "recommended": {
+        "os": "Microsoft Windows 7",
+        "processor": "Pentium or AMD 2.2mhz",
+        "memory": "2048 MB RAM",
+        "graphics": "Video Card DX9 512mb",
+        "directx": "Version 9.0",
+        "storage": "1500 MB available space",
+        "notes": "Game requires a constant internet connection"
+      },
+      "fetchedAt": "2026-12-30T06:51:17.717Z"
     },
     "571310": {
       "appId": "571310",
@@ -8310,7 +8424,7 @@
         "directx": "Version 11",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-10T23:10:08.126Z"
+      "fetchedAt": "2026-12-30T06:51:07.321Z"
     },
     "792300": {
       "appId": "792300",
@@ -11320,6 +11434,49 @@
         "storage": "20 GB available space"
       },
       "fetchedAt": "2026-12-25T06:29:47.462Z"
+    },
+    "1154030": {
+      "appId": "1154030",
+      "name": "Titan Quest II",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154030/69b13a9febee8c648340391d11e61ccea65c4628/header.jpg?t=1798034373",
+      "genres": [
+        "Action",
+        "RPG",
+        "Early Access"
+      ],
+      "releaseDate": "Aug 1, 2025",
+      "releaseIso": "2025-08-01",
+      "developers": [
+        "Grimlore Games"
+      ],
+      "shortDescription": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her. Take up your weapon, fight alongside gods, and change fate itself in Titan Quest II, an action RPG inspired by Greek mythology.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG",
+          "Wczesny dostęp"
+        ],
+        "shortDescription": "Nemezis, bogini zemsty, wymknęła się spod kontroli – mąci nici przeznaczenia i karze wszystkich, którzy śmią się jej sprzeciwić. Dobądź broni, walcz ramię w ramię z bogami i zmień przeznaczenie w Titan Quest II – inspirowanej grecką mitologią grze RPG akcji."
+      },
+      "minimum": {
+        "os": "Windows 10 64bit / Windows 11 64bit",
+        "processor": "Intel Core i5-8600K / AMD Ryzen 5 2600X",
+        "memory": "16 GB RAM",
+        "graphics": "8 GB VRAM, AMD RX 6700 XT or NVIDIA GeForce RTX 2070",
+        "directx": "Version 12",
+        "storage": "50 GB available space",
+        "notes": "SSD required"
+      },
+      "recommended": {
+        "os": "Windows 10 64bit / Windows 11 64bit",
+        "processor": "Intel Core i5-12400 / Ryzen 5 5600X",
+        "memory": "32 GB RAM",
+        "graphics": "12 GB VRAM, Nvidia GeForce RTX 3070 Ti / Nvidia GeForce RTX 4070 / AMD Radeon RX 6800 XT",
+        "directx": "Version 12",
+        "storage": "50 GB available space",
+        "notes": "SSD required"
+      },
+      "fetchedAt": "2026-12-30T06:50:48.268Z"
     },
     "1158890": {
       "appId": "1158890",
