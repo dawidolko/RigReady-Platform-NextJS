@@ -4,8 +4,8 @@
   "repository": "https://github.com/dawidolko/ZbudujKompa",
   "license": "MIT",
   "attribution": "Parts, performance scores and Polish price bands from ZbudujKompa by Dawid Olko.",
-  "commit": "44482609ea43ad84bf5dcbb9cb589565058b8168",
-  "fetchedAt": "2026-12-30T19:44:01.007Z",
+  "commit": "0c08e2060827ec40bc6daa3660065a8b6f7d71da",
+  "fetchedAt": "2026-12-31T19:59:06.453Z",
   "currency": "PLN",
   "cpus": [
     {
@@ -20,9 +20,9 @@
       ],
       "gamingScore": 72,
       "price": {
-        "min": 649,
-        "max": 849,
-        "checkedAt": "2026-12-17"
+        "min": 848,
+        "max": 929,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -37,9 +37,9 @@
       ],
       "gamingScore": 96,
       "price": {
-        "min": 1352,
-        "max": 1419,
-        "checkedAt": "2026-12-17"
+        "min": 1381,
+        "max": 1528,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -54,9 +54,9 @@
       ],
       "gamingScore": 85,
       "price": {
-        "min": 1169,
-        "max": 1199,
-        "checkedAt": "2026-11-21"
+        "min": 1109,
+        "max": 1239,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -71,9 +71,9 @@
       ],
       "gamingScore": 90,
       "price": {
-        "min": 2099,
-        "max": 2299,
-        "checkedAt": "2026-12-17"
+        "min": 1939,
+        "max": 2089,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -88,9 +88,9 @@
       ],
       "gamingScore": 62,
       "price": {
-        "min": 1140,
-        "max": 1295,
-        "checkedAt": "2026-12-17"
+        "min": 1200,
+        "max": 1297,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -105,9 +105,9 @@
       ],
       "gamingScore": 58,
       "price": {
-        "min": 491,
-        "max": 499,
-        "checkedAt": "2026-11-21"
+        "min": 645,
+        "max": 659,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -122,9 +122,9 @@
       ],
       "gamingScore": 82,
       "price": {
-        "min": 1795,
-        "max": 2119,
-        "checkedAt": "2026-11-21"
+        "min": 1539,
+        "max": 1668,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -139,9 +139,9 @@
       ],
       "gamingScore": 78,
       "price": {
-        "min": 889,
-        "max": 942,
-        "checkedAt": "2026-11-21"
+        "min": 843,
+        "max": 897,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -156,9 +156,9 @@
       ],
       "gamingScore": 86,
       "price": {
-        "min": 1459,
-        "max": 1459,
-        "checkedAt": "2026-11-21"
+        "min": 1386,
+        "max": 1430,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -174,9 +174,9 @@
       ],
       "gamingScore": 68,
       "price": {
-        "min": 617,
-        "max": 669,
-        "checkedAt": "2026-11-21"
+        "min": 620,
+        "max": 706,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -192,9 +192,9 @@
       ],
       "gamingScore": 68,
       "price": {
-        "min": 699,
-        "max": 789,
-        "checkedAt": "2026-11-21"
+        "min": 741,
+        "max": 779,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -210,9 +210,9 @@
       ],
       "gamingScore": 80,
       "price": {
-        "min": 1036,
-        "max": 1077,
-        "checkedAt": "2026-11-21"
+        "min": 990,
+        "max": 1057,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -227,9 +227,9 @@
       ],
       "gamingScore": 79,
       "price": {
-        "min": 739,
-        "max": 749,
-        "checkedAt": "2026-11-21"
+        "min": 799,
+        "max": 845,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -244,9 +244,9 @@
       ],
       "gamingScore": 93,
       "price": {
-        "min": 2159,
-        "max": 2612,
-        "checkedAt": "2026-12-17"
+        "min": 2149,
+        "max": 2149,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -261,9 +261,9 @@
       ],
       "gamingScore": 98,
       "price": {
-        "min": 2300,
-        "max": 2879,
-        "checkedAt": "2026-11-21"
+        "min": 2699,
+        "max": 2827,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -278,9 +278,9 @@
       ],
       "gamingScore": 48,
       "price": {
-        "min": 359,
-        "max": 461,
-        "checkedAt": "2026-11-21"
+        "min": 434,
+        "max": 479,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -295,9 +295,9 @@
       ],
       "gamingScore": 63,
       "price": {
-        "min": 644,
-        "max": 673,
-        "checkedAt": "2026-11-21"
+        "min": 695,
+        "max": 799,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -312,9 +312,9 @@
       ],
       "gamingScore": 88,
       "price": {
-        "min": 2160,
-        "max": 2499,
-        "checkedAt": "2026-11-06"
+        "min": 2428,
+        "max": 2563,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -330,9 +330,9 @@
       ],
       "gamingScore": 83,
       "price": {
-        "min": 1337,
-        "max": 1592,
-        "checkedAt": "2026-11-21"
+        "min": 1300,
+        "max": 1649,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -348,9 +348,9 @@
       ],
       "gamingScore": 52,
       "price": {
-        "min": 399,
-        "max": 484,
-        "checkedAt": "2026-11-21"
+        "min": 380,
+        "max": 448,
+        "checkedAt": "2026-12-31"
       }
     }
   ],
@@ -363,9 +363,9 @@
       "performanceScore": 100,
       "targetResolution": "4K",
       "price": {
-        "min": 39472,
-        "max": 41997,
-        "checkedAt": "2026-11-21"
+        "min": 38902,
+        "max": 39266,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -376,9 +376,9 @@
       "performanceScore": 82,
       "targetResolution": "4K",
       "price": {
-        "min": 8142,
-        "max": 9499,
-        "checkedAt": "2026-11-21"
+        "min": 8682,
+        "max": 10144,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -389,9 +389,9 @@
       "performanceScore": 70,
       "targetResolution": "1440p",
       "price": {
-        "min": 5482,
-        "max": 7249,
-        "checkedAt": "2026-11-21"
+        "min": 6890,
+        "max": 8042,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -402,9 +402,9 @@
       "performanceScore": 58,
       "targetResolution": "1440p",
       "price": {
-        "min": 4099,
-        "max": 4399,
-        "checkedAt": "2026-11-21"
+        "min": 4399,
+        "max": 5145,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -415,9 +415,9 @@
       "performanceScore": 66,
       "targetResolution": "1440p",
       "price": {
-        "min": 3999,
-        "max": 4799,
-        "checkedAt": "2026-11-21"
+        "min": 5190,
+        "max": 5399,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -428,9 +428,9 @@
       "performanceScore": 44,
       "targetResolution": "1440p",
       "price": {
-        "min": 2975,
-        "max": 3788,
-        "checkedAt": "2026-11-21"
+        "min": 4015,
+        "max": 4500,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -441,9 +441,9 @@
       "performanceScore": 41,
       "targetResolution": "1080p",
       "price": {
-        "min": 2783,
-        "max": 3619,
-        "checkedAt": "2026-11-21"
+        "min": 3697,
+        "max": 3919,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -454,9 +454,9 @@
       "performanceScore": 34,
       "targetResolution": "1080p",
       "price": {
-        "min": 1888,
-        "max": 2300,
-        "checkedAt": "2026-11-21"
+        "min": 2499,
+        "max": 3002,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -468,8 +468,8 @@
       "targetResolution": "1080p",
       "price": {
         "min": 1698,
-        "max": 1899,
-        "checkedAt": "2026-11-21"
+        "max": 2299,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -480,9 +480,9 @@
       "performanceScore": 56,
       "targetResolution": "1440p",
       "price": {
-        "min": 3498,
-        "max": 4384,
-        "checkedAt": "2026-11-21"
+        "min": 4450,
+        "max": 4999,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -493,9 +493,9 @@
       "performanceScore": 26,
       "targetResolution": "1080p",
       "price": {
-        "min": 1768,
-        "max": 2189,
-        "checkedAt": "2026-11-21"
+        "min": 1377,
+        "max": 2190,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -506,9 +506,9 @@
       "performanceScore": 32,
       "targetResolution": "1080p",
       "price": {
-        "min": 1799,
-        "max": 2049,
-        "checkedAt": "2026-12-17"
+        "min": 2000,
+        "max": 2000,
+        "checkedAt": "2026-12-31"
       }
     }
   ],
@@ -534,9 +534,9 @@
       "capacity": 32,
       "speed": 6000,
       "price": {
-        "min": 2480,
-        "max": 2928,
-        "checkedAt": "2026-11-21"
+        "min": 3299,
+        "max": 3428,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -582,9 +582,9 @@
       "capacity": 16,
       "speed": 3200,
       "price": {
-        "min": 811,
-        "max": 909,
-        "checkedAt": "2026-11-21"
+        "min": 739,
+        "max": 742,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -626,9 +626,9 @@
       "capacity": 32,
       "speed": 5600,
       "price": {
-        "min": 3019,
-        "max": 3054,
-        "checkedAt": "2026-11-06"
+        "min": 3052,
+        "max": 3148,
+        "checkedAt": "2026-12-31"
       }
     }
   ],
@@ -652,9 +652,9 @@
       "kind": "nvme",
       "capacity": 2000,
       "price": {
-        "min": 1485,
-        "max": 1693,
-        "checkedAt": "2026-11-06"
+        "min": 1715,
+        "max": 2148,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -664,9 +664,9 @@
       "kind": "nvme",
       "capacity": 2000,
       "price": {
-        "min": 2299,
-        "max": 2371,
-        "checkedAt": "2026-11-21"
+        "min": 1879,
+        "max": 2299,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -688,9 +688,9 @@
       "kind": "nvme",
       "capacity": 2000,
       "price": {
-        "min": 2403,
-        "max": 2403,
-        "checkedAt": "2026-11-06"
+        "min": 1499,
+        "max": 1936,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -700,9 +700,9 @@
       "kind": "nvme",
       "capacity": 2000,
       "price": {
-        "min": 1189,
-        "max": 1217,
-        "checkedAt": "2026-11-21"
+        "min": 1259,
+        "max": 1399,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -712,9 +712,9 @@
       "kind": "nvme",
       "capacity": 4000,
       "price": {
-        "min": 2929,
-        "max": 3277,
-        "checkedAt": "2026-11-06"
+        "min": 3862,
+        "max": 4514,
+        "checkedAt": "2026-12-31"
       }
     },
     {
@@ -724,9 +724,9 @@
       "kind": "hdd",
       "capacity": 8000,
       "price": {
-        "min": 1115,
-        "max": 1649,
-        "checkedAt": "2026-11-21"
+        "min": 1396,
+        "max": 1827,
+        "checkedAt": "2026-12-31"
       }
     }
   ]
