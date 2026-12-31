@@ -2,9 +2,21 @@
 
 Work list for any coding agent or person. Read `AGENTS.md`, the README, [architecture](architecture.md), [data sources](data-sources.md) and [roadmap](roadmap.md) first. Tick a task only after its check passes.
 
-## State (2026-12-01)
+## State (2026-12-31)
 
-Version 1.0.0-rc.2, live at https://rigready.dawidolko.pl over HTTPS. Built and checked: PL and EN pages with English slugs (`/games/`, `/my-rig/`, `/wishlist/`, `/sources/`, `/support/`, `/accessibility/`; English under `/en/`), redirects from the old Polish paths, hero with a photograph and live numbers, widgets, mobile drawer, section sidebar with scroll-spy, pagination, strict CSP with script hashes, CheapShark, Steam and ZbudujKompa jobs on a six-hour workflow. `npm run verify`, `npm run test:browser` (theme and state, axe in both themes, overflow at 320 to 1440 px, crawl) and `npm run lighthouse` pass. Lighthouse on the built site: desktop 100/100/100/100, mobile 96 to 97 performance and 100 in the other three.
+Version 1.1.0, live at https://rigready.dawidolko.pl. CheapShark, Steam and ZbudujKompa, all without a key, on a six-hour workflow. The gates are `npm run verify`, `npm run test:browser` and `npm run lighthouse`.
+
+Progress: 71% (12 of 17 tasks of this list are done, each counts as one).
+
+## Who can take what
+
+| Who                              | Open tasks | Start with                                               |
+| -------------------------------- | ---------- | -------------------------------------------------------- |
+| An agent alone                   | 4          | ZbudujKompa link-in.<br>Tier table, regularly.<br>Terms. |
+| An agent, then a person reads it | 0          | nothing                                                  |
+| Any person                       | 0          | nothing                                                  |
+| The owner                        | 1          | Patronite.                                               |
+| The lawyer                       | 0          | nothing                                                  |
 
 ## Rules
 
@@ -22,14 +34,15 @@ Version 1.0.0-rc.2, live at https://rigready.dawidolko.pl over HTTPS. Built and 
 
 ## Tasks
 
-- [ ] **Patronite.** Set `PATRONITE_URL` in `src/lib/site.ts` and add the `custom:` entry to `.github/FUNDING.yml` once the owner gives the address.
-- [ ] **ZbudujKompa link-in.** A "Check in RigReady" link from the configurator using `?cpu=&gpu=&ram=`.
-- [ ] **Tier table, regularly.** `npm run report:unread` lists the requirement lines nobody can read; add the parts they name to `src/lib/hardware/tiers.ts`. On 2026-12-30 it left 6 of 255 lines, none of which names a part.
-- [ ] **Terms** of every source checked again before 1.0.0.
-- [ ] **Release 1.0.0** after the owner has used the live site.
+- [ ] **Patronite.** The owner gives the profile address, or decides that GitHub Sponsors and Buy Coffee are enough. Then set `PATRONITE_URL` in `src/lib/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`, or remove the constant. Who: person (the owner).
+- [ ] **ZbudujKompa link-in.** A "Check in RigReady" link from the configurator using `?cpu=&gpu=&ram=`. This side reads the link already; the change belongs to the ZbudujKompa repository. Who: agent.
+- [ ] **Tier table, regularly.** `npm run report:unread` lists the requirement lines nobody can read; add the parts they name to `src/lib/hardware/tiers.ts`. On 2026-12-30 it left 6 of 255 lines, none of which names a part. Who: agent.
+- [ ] **Terms** of every source checked again; planned before 1.0.0, the last check in `.docs/data-sources.md` is from 2026-12-01 and 1.1.0 is out. Who: agent.
+- [ ] **Start of the deploy after a data refresh.** On 2026-12-31 06:51 UTC the job saved new prices, then GitHub answered the start of `deploy.yml` with an error 500 and the job ended; the site waited for the next run. Try the start again a few times in `data.yml`. Who: agent.
 
 ## Done
 
+- [x] Release 1.0.0 and the versions after it, up to 1.1.0.
 - [x] Store offers on game pages sort by store, price, regular price and discount.
 - [x] Price history on game pages from the kept snapshots (`npm run history:backfill` after a merge fills the checks made in the meantime).
 - [x] Data jobs, snapshot shape tests, six-hour workflow with rebuild.
