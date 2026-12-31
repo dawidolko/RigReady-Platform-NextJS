@@ -21,10 +21,6 @@
 
 - Price history on game pages, built from the snapshots the site already keeps.
 
-## Before v1.0.0
-
-- The Patronite address in `PATRONITE_URL` and in `.github/FUNDING.yml`.
-
 ## Later
 
 - A "Check in RigReady" link from the ZbudujKompa configurator using the `?cpu=&gpu=&ram=` format.

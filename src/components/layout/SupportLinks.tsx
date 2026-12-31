@@ -4,13 +4,13 @@
  * Both open in a new tab, which the hidden text announces to screen readers.
  * Side by side where the column is wide enough, stacked otherwise, and a
  * label never wraps. The data-support attributes mark the two links for the
- * checks. Patronite joins as a plain link once PATRONITE_URL is set.
+ * checks.
  */
 
 import { SupportIcon } from '@/components/common/SupportIcon';
 import { translator } from '@/lib/i18n';
 import type { Locale } from '@/lib/routes';
-import { COFFEE_URL, PATRONITE_URL, SPONSORS_URL } from '@/lib/site';
+import { COFFEE_URL, SPONSORS_URL } from '@/lib/site';
 
 export function SupportLinks({ locale }: { locale: Locale }) {
   const t = translator(locale);
@@ -52,13 +52,6 @@ export function SupportLinks({ locale }: { locale: Locale }) {
           </a>
         </li>
       </ul>
-      {PATRONITE_URL ? (
-        <p className="mt-3 text-sm">
-          <a href={PATRONITE_URL} rel="noopener noreferrer">
-            {t('support.patronite')}
-          </a>
-        </p>
-      ) : null}
       <p className="muted mt-2 text-sm">{t('support.short')}</p>
     </section>
   );

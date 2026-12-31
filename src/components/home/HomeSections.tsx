@@ -8,7 +8,7 @@ import { Icon, type IconName } from '@/components/common/Icon';
 import type { MessageKey } from '@/lib/i18n';
 import { translator } from '@/lib/i18n';
 import { pagePath, type Locale } from '@/lib/routes';
-import { PATRONITE_URL, SPONSORS_URL } from '@/lib/site';
+import { SPONSORS_URL } from '@/lib/site';
 
 const STEPS: { icon: IconName; title: MessageKey; text: MessageKey }[] = [
   { icon: 'cpu', title: 'steps.1.title', text: 'steps.1.text' },
@@ -92,11 +92,6 @@ export function HomeSections({ locale }: { locale: Locale }) {
             <a href={SPONSORS_URL} rel="noopener noreferrer" className="btn btn-ghost">
               {t('support.sponsors')}
             </a>
-            {PATRONITE_URL ? (
-              <a href={PATRONITE_URL} rel="noopener noreferrer" className="btn btn-ghost">
-                {t('support.patronite')}
-              </a>
-            ) : null}
           </div>
         </div>
       </section>

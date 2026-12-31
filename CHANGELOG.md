@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Support has two choices, GitHub Sponsors and Buy Coffee. The empty place kept for a Patronite link is gone, together with its texts.
+- Support page: the card with the ways that cost nothing takes the full width under the two choices, so no empty place stands beside it.
+
 ## 1.1.0 (2026-12-31)
 
 - The store offers on a game page can be sorted by store, price, regular price and discount. The headings are buttons that work from the keyboard, and a screen reader hears the order.

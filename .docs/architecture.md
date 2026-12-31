@@ -29,7 +29,7 @@ scripts/fetch/steam.mjs ───────┴──> data/*.json ──> asse
 | `/games/<slug>/`  | `/en/games/<slug>/`  | Game: prices, hint, check, upgrade   |
 | `/wishlist/`      | `/en/wishlist/`      | Wishlist with price alerts (noindex) |
 | `/sources/`       | `/en/sources/`       | Sources, update times, method        |
-| `/support/`       | `/en/support/`       | Sponsors, Buy Coffee (Patronite)     |
+| `/support/`       | `/en/support/`       | Sponsors, Buy Coffee, code           |
 | `/accessibility/` | `/en/accessibility/` | Accessibility statement              |
 
 Each language has its own root layout (`src/app/(pl)/layout.tsx`, `src/app/(en)/layout.tsx`) so the HTML carries the right `lang`.
@@ -59,4 +59,4 @@ Each language has its own root layout (`src/app/(pl)/layout.tsx`, `src/app/(en)/
 - Header: `src/components/layout/NavSupport.tsx`, a heart pill with a panel (hover, focus or click; Escape, a click elsewhere or focus leaving closes it); icon only from 900 to 1099 px. Below 900 px the navigation folds into the menu drawer, which ends with the same options (`MenuSupport`).
 - Support page: both options in `src/components/pages/SupportPage.tsx`.
 - Floating button: `public/support/` is a byte-identical copy of the shared master (ignored by Prettier and ESLint), loaded next to the accessibility panel; the footer keeps 8rem of bottom padding up to 1320 px so neither floating button covers it.
-- The links live in `src/lib/site.ts` (`SPONSORS_URL`, `COFFEE_URL`); Patronite appears only once `PATRONITE_URL` is set.
+- The links live in `src/lib/site.ts` (`SPONSORS_URL`, `COFFEE_URL`).

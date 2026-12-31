@@ -108,7 +108,6 @@ npm run fetch:all      # ZbudujKompa, CheapShark, then Steam
 | Name                   | Where             | Purpose                                              |
 | ---------------------- | ----------------- | ---------------------------------------------------- |
 | `NEXT_PUBLIC_SITE_URL` | build environment | Absolute address for canonical links and the sitemap |
-| `PATRONITE_URL`        | `src/lib/site.ts` | Patronite page; the link appears only when it is set |
 
 RigReady needs no API keys: every source is public.
 

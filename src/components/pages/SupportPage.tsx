@@ -1,14 +1,13 @@
 /*
  * Support: how to help keep RigReady free, without ads and without tracking.
- * GitHub Sponsors and Buy Coffee sit side by side; the Patronite option
- * appears only once PATRONITE_URL is set.
+ * GitHub Sponsors and Buy Coffee sit side by side, the ways without money below.
  */
 
 import { PageLayout } from '@/components/layout/PageLayout';
 import { translator } from '@/lib/i18n';
 import { PAGES, type Locale } from '@/lib/routes';
 import { pageMetadata } from '@/lib/seo';
-import { COFFEE_URL, PATRONITE_URL, REPOSITORY_URL, SPONSORS_URL } from '@/lib/site';
+import { COFFEE_URL, REPOSITORY_URL, SPONSORS_URL } from '@/lib/site';
 
 export function supportMetadata(locale: Locale) {
   const t = translator(locale);
@@ -33,7 +32,6 @@ export function SupportPage({ locale }: { locale: Locale }) {
       sections={[
         { id: 'sponsors', label: 'GitHub Sponsors' },
         { id: 'coffee', label: 'Buy Coffee' },
-        ...(PATRONITE_URL ? [{ id: 'patronite', label: 'Patronite' }] : []),
         { id: 'other', label: t('support.otherTitle') },
       ]}
     >
@@ -66,26 +64,10 @@ export function SupportPage({ locale }: { locale: Locale }) {
             {t('support.coffee')}
           </a>
         </section>
-        {PATRONITE_URL ? (
-          <section
-            id="patronite"
-            tabIndex={-1}
-            className="glass space-y-3 p-5"
-            aria-labelledby="patronite-title"
-          >
-            <h2 id="patronite-title" className="text-xl">
-              Patronite
-            </h2>
-            <p>{t('support.patroniteText')}</p>
-            <a href={PATRONITE_URL} rel="noopener noreferrer" className="btn btn-primary">
-              {t('support.patronite')}
-            </a>
-          </section>
-        ) : null}
         <section
           id="other"
           tabIndex={-1}
-          className="glass space-y-3 p-5"
+          className="glass space-y-3 p-5 md:col-span-2"
           aria-labelledby="other-title"
         >
           <h2 id="other-title" className="text-xl">

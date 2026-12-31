@@ -1,12 +1,11 @@
 /*
  * Site footer: what RigReady is, where its data comes from and when it was
  * last refreshed, the pages, the support block (GitHub Sponsors and Buy
- * Coffee, and Patronite once its address is set in PATRONITE_URL) and the
- * author. The bottom bar holds the language switch, the install button and
- * back to top. The install button stays hidden until public/pwa.js marks the
- * page installable in <html data-pwa>. Up to 1320 px the footer ends with
- * room for the floating support and accessibility buttons, so they never
- * cover its last row.
+ * Coffee) and the author. The bottom bar holds the language switch, the
+ * install button and back to top. The install button stays hidden until
+ * public/pwa.js marks the page installable in <html data-pwa>. Up to 1320 px
+ * the footer ends with room for the floating support and accessibility
+ * buttons, so they never cover its last row.
  */
 
 import Link from 'next/link';
