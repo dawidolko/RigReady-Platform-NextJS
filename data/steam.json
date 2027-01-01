@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2027-01-01T07:18:18.630Z",
+  "updatedAt": "2027-01-01T20:04:13.380Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -77,7 +77,7 @@
       },
       "minimum": null,
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:50.914Z"
+      "fetchedAt": "2027-01-01T20:04:04.718Z"
     },
     "620": {
       "appId": "620",
@@ -1368,40 +1368,6 @@
       "recommended": null,
       "fetchedAt": "2026-12-03T13:07:30.194Z"
     },
-    "42140": {
-      "appId": "42140",
-      "name": "Hamilton's Great Adventure",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42140/header.jpg?t=1591085088",
-      "genres": [
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "releaseDate": "May 31, 2011",
-      "releaseIso": "2011-05-31",
-      "developers": [
-        "Fatshark"
-      ],
-      "shortDescription": "All new DLC, Retro Fever, Now Available!",
-      "pl": {
-        "genres": [
-          "Przygodowe",
-          "Rekreacyjne",
-          "Niezależne"
-        ],
-        "shortDescription": "Całkowicie nowe DLC, Retro Fever, już dostępne!"
-      },
-      "minimum": {
-        "os": "Windows Vista / Windows 7",
-        "processor": "Dual Core 2.4GHz processor",
-        "memory": "2GB",
-        "storage": "1GB",
-        "graphics": "Shader 4.0 compatible card (minimum: Nvidia GeForce 8xxx, AMD Radeon 2xxx)",
-        "directx": "Direct3D 11"
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:13:45.311Z"
-    },
     "45760": {
       "appId": "45760",
       "name": "Ultra Street Fighter® IV",
@@ -1470,36 +1436,6 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T18:48:33.845Z"
-    },
-    "46510": {
-      "appId": "46510",
-      "name": "Syberia II",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
-      "genres": [
-        "Adventure"
-      ],
-      "releaseDate": "May 19, 2011",
-      "releaseIso": "2011-05-19",
-      "developers": [
-        "Microids"
-      ],
-      "shortDescription": "Having searched Eastern and Western Europe for a missing heir, Kate Walker finally completed her long and arduous journey, obtaining the signature of Hans Voralberg and closing the automaton factory buyout.",
-      "pl": {
-        "genres": [
-          "Przygodowe"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows XP/Vista/7/10",
-        "processor": "1.5GHz CPU",
-        "memory": "512MB",
-        "storage": "1.5GB",
-        "graphics": "DirectX compatible graphics card with 128 MB memory",
-        "directx": "9.0c"
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:01:48.592Z"
     },
     "47780": {
       "appId": "47780",
@@ -2027,35 +1963,6 @@
       "recommended": null,
       "fetchedAt": "2026-12-03T13:05:55.764Z"
     },
-    "204120": {
-      "appId": "204120",
-      "name": "LEGO® Harry Potter: Years 5-7",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204120/header.jpg?t=1780599993",
-      "genres": [
-        "Adventure"
-      ],
-      "releaseDate": "Jan 5, 2012",
-      "releaseIso": "2012-01-05",
-      "developers": [
-        "Traveller's Tales"
-      ],
-      "shortDescription": "LEGO Harry Potter: Years 5-7 takes players through Harry Potter's heroic adventures in the Muggle and wizarding worlds.",
-      "pl": {
-        "genres": [
-          "Przygodowe"
-        ],
-        "shortDescription": "LEGO Harry Potter: Years 5-7 zabiera graczy do światów mugoli i czarodziejów, gdzie odbywają się heroiczne przygody Harry'ego Pottera."
-      },
-      "minimum": {
-        "os": "Windows XP SP3 Vista or Windows 7",
-        "processor": "Dual Core CPU @ 2GHz (Pentium D or better)",
-        "memory": "1GB RAM",
-        "storage": "8.5 GB free HDD space",
-        "graphics": "Shader Model 3 graphics card (NVIDIA GeForce 6800, 7800, 8xxx or better; ATI X1950 or better)"
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:03:17.208Z"
-    },
     "204450": {
       "appId": "204450",
       "name": "Call of Juarez: Gunslinger",
@@ -2124,40 +2031,6 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-03T13:07:09.864Z"
-    },
-    "209190": {
-      "appId": "209190",
-      "name": "Stealth Bastard Deluxe",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209190/header.jpg?t=1747738814",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "releaseDate": "Nov 28, 2012",
-      "releaseIso": "2012-11-28",
-      "developers": [
-        "Curve Studios"
-      ],
-      "shortDescription": "Armed with only your wits and a pair of Stealthing Goggles, it’s your job to sneak your way through a deadly facility that’s determined to extinguish your fragile little life.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Niezależne"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows XP SP2 or better, Vista, Win7",
-        "processor": "Dual Core 2.5Ghz",
-        "memory": "2 GB RAM",
-        "graphics": "DirectX 8.0 compatible",
-        "directx": "8.0",
-        "storage": "250 MB HD space"
-      },
-      "recommended": {
-        "notes": "Broadband Internet connection"
-      },
-      "fetchedAt": "2026-12-02T17:01:44.941Z"
     },
     "209630": {
       "appId": "209630",
@@ -2304,43 +2177,6 @@
       "recommended": null,
       "fetchedAt": "2026-12-11T15:27:23.503Z"
     },
-    "219910": {
-      "appId": "219910",
-      "name": "Edna & Harvey: Harvey's New Eyes",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219910/header.jpg?t=1793970305",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "releaseDate": "Oct 16, 2012",
-      "releaseIso": "2012-10-16",
-      "developers": [
-        "Daedalic Entertainment"
-      ],
-      "shortDescription": "From the creators of the award winning games “The Whispered World” and “Deponia” comes this extraordinary game Edna & Harvey: Harvey's New Eyes.",
-      "pl": {
-        "genres": [
-          "Przygodowe",
-          "Niezależne"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows Vista/7",
-        "processor": "2GHz (Single Core) or 1,8GHz (Dual Core)",
-        "memory": "1536 MB RAM",
-        "graphics": "ATI Radeon HD 3400 Series, Geforce 9400 Series with at least 256 MB VRAM",
-        "storage": "1100 MB HD space"
-      },
-      "recommended": {
-        "os": "Windows Vista/7/8",
-        "processor": "2.6 GHz Dual Core CPU",
-        "memory": "2 GB RAM",
-        "graphics": "ATI Radeon HD 4500 Series, Geforce 9400 GT or higher",
-        "storage": "1100 MB HD space"
-      },
-      "fetchedAt": "2026-12-02T17:13:04.161Z"
-    },
     "220240": {
       "appId": "220240",
       "name": "Far Cry 3",
@@ -2451,44 +2287,6 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-04T13:29:53.431Z"
-    },
-    "222880": {
-      "appId": "222880",
-      "name": "Insurgency",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222880/header.jpg?t=1758742858",
-      "genres": [
-        "Action",
-        "Indie",
-        "Strategy"
-      ],
-      "releaseDate": "Jan 22, 2014",
-      "releaseIso": "2014-01-22",
-      "developers": [
-        "New World Interactive"
-      ],
-      "shortDescription": "Take to the streets for intense close quarters combat, where a team's survival depends upon securing crucial strongholds and destroying enemy supply in this multiplayer and cooperative Source Engine based experience.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Niezależne",
-          "Strategie"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 7",
-        "processor": "Intel Core 2 Duo E6600 or AMD Phenom X3 8750 processor or better",
-        "memory": "4 GB RAM",
-        "graphics": "Video card must be 512 MB or more and should be a DirectX 9-compatible with support for Pixel Shader 3.0",
-        "storage": "10 GB HD space",
-        "directx": "9.0c"
-      },
-      "recommended": {
-        "memory": "8 GB RAM",
-        "graphics": "Video card 2048 MB or more",
-        "storage": "10 GB HD space on a SSD"
-      },
-      "fetchedAt": "2026-12-02T17:03:20.967Z"
     },
     "223730": {
       "appId": "223730",
@@ -2681,47 +2479,6 @@
         "storage": "13500 MB available space"
       },
       "fetchedAt": "2026-12-11T15:27:13.157Z"
-    },
-    "235540": {
-      "appId": "235540",
-      "name": "Warhammer: End Times - Vermintide",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/235540/27acad277d2820c818471ef415209c36c924b3dd/header.jpg?t=1761316136",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "releaseDate": "Oct 23, 2015",
-      "releaseIso": "2015-10-23",
-      "developers": [
-        "Fatshark"
-      ],
-      "shortDescription": "Vermintide is an epic co-operative action combat adventure set in the End Times of the iconic Warhammer Fantasy world.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Niezależne"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 7 64-bit, Windows 8/8.1 64-bit, Windows 10 64-bit*",
-        "processor": "Intel Core2 Quad Q9500 @ 2.83GHz or AMD Phenom II X4 940",
-        "memory": "6 GB RAM",
-        "graphics": "NVIDIA GeForce GTX 460 or AMD Radeon HD 5770 /w 1GB VRAM",
-        "directx": "Version 11",
-        "storage": "30 GB available space",
-        "notes": "*WARNING: 32-bit OS is NOT officially supported at this time"
-      },
-      "recommended": {
-        "os": "Windows 7 64-bit, Windows 8/8.1 64-bit, Windows 10 64-bit*",
-        "processor": "Intel Core i7-4790K @ 4.00 GHz or AMD FX-9590 @ 4.7 GHz",
-        "memory": "8 GB RAM",
-        "graphics": "NVIDIA GeForce GTX 780 or AMD GPU Radeon R9 290",
-        "directx": "Version 11",
-        "storage": "30 GB available space",
-        "notes": "*WARNING: 32-bit OS is NOT officially supported at this time"
-      },
-      "fetchedAt": "2026-12-02T17:13:34.054Z"
     },
     "236150": {
       "appId": "236150",
@@ -3003,51 +2760,6 @@
       "recommended": null,
       "fetchedAt": "2026-12-12T09:46:29.808Z"
     },
-    "241600": {
-      "appId": "241600",
-      "name": "Rogue Legacy",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241600/header.jpg?t=1743078622",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "RPG"
-      ],
-      "releaseDate": "Jun 27, 2013",
-      "releaseIso": "2013-06-27",
-      "developers": [
-        "Cellar Door Games"
-      ],
-      "shortDescription": "Rogue Legacy is a genealogical rogue-\"LITE\" where anyone can be a hero. Each time you die, your child will succeed you. Every child is unique. One child might be colorblind, another might be a dwarf with vertigo. But that's OK, because no one is perfect, and you don't have to be to succeed.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Niezależne",
-          "RPG"
-        ],
-        "shortDescription": "Rogue Legacy to genealogiczna gra „rogue-LITE”, w której każdy może być bohaterem. Kiedy giniesz w grze, zastępuje cię dziecko-spadkobierca. Każde dziecko jest wyjątkowe. Jedno może być daltonistą, inne mieć zawroty głowy, a jeszcze inne może nawet być karłem."
-      },
-      "minimum": {
-        "os": "Windows XP/Vista/7",
-        "processor": "1.6 Ghz",
-        "memory": "1 GB RAM",
-        "graphics": "X1950 Pro, 7900 GT",
-        "directx": "9.0c",
-        "storage": "400 MB HD space",
-        "notes": "Only available in desktop mode for Windows 8."
-      },
-      "recommended": {
-        "os": "Windows XP/Vista/7",
-        "processor": "2 Ghz",
-        "memory": "2 GB RAM",
-        "graphics": "HD 4770, 8800 GTX",
-        "directx": "9.0c",
-        "storage": "400 MB HD space",
-        "notes": "Only available in desktop mode for Windows 8."
-      },
-      "fetchedAt": "2026-12-02T17:01:33.811Z"
-    },
     "241910": {
       "appId": "241910",
       "name": "Goodbye Deponia",
@@ -3266,40 +2978,6 @@
         "storage": "1400 MB available space"
       },
       "fetchedAt": "2026-12-10T23:10:15.358Z"
-    },
-    "252410": {
-      "appId": "252410",
-      "name": "SteamWorld Dig",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252410/header.jpg?t=1750855239",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "releaseDate": "Dec 5, 2013",
-      "releaseIso": "2013-12-05",
-      "developers": [
-        "Image & Form Games"
-      ],
-      "shortDescription": "SteamWorld Dig is an action-adventure puzzler with strong Metroidvanian influences set in the SteamWorld Universe. You’ll need to dig deep into the earth, gather resources to upgrade your tools and abilities, take on enemies, solve challenging puzzles and uncover the secrets to save a dying town.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Niezależne"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows XP (or newer)",
-        "processor": "2 GHz",
-        "memory": "512 MB RAM",
-        "graphics": "OpenGL 2.1-compatible, 384 MB video memory, framebuffer object support",
-        "storage": "193 MB available space",
-        "notes": "You may need to update your graphics drivers for OpenGL 2.1 support."
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:14:15.065Z"
     },
     "253230": {
       "appId": "253230",
@@ -3548,39 +3226,6 @@
       },
       "fetchedAt": "2026-12-03T13:06:46.230Z"
     },
-    "269670": {
-      "appId": "269670",
-      "name": "BADLAND: Game of the Year Edition",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269670/header.jpg?t=1569395419",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "releaseDate": "May 26, 2015",
-      "releaseIso": "2015-05-26",
-      "developers": [
-        "Frogmind"
-      ],
-      "shortDescription": "With BADLAND: Game of the Year Edition, experience the multi-award-winning action adventure like never before - redesigned for Steam.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Niezależne"
-        ],
-        "shortDescription": "Wzbijaj się w powietrze i przeżywaj przygody w świecie gry roku BADLAND i odkrywaj po drodze zdumiewającą ilość pomysłowych pułapek, zagadek i przeszkód."
-      },
-      "minimum": {
-        "os": "Windows 7 or above",
-        "processor": "2.0 GHz CPU (Dual Core recommended)",
-        "memory": "1 GB RAM",
-        "graphics": "Graphics Card made within the last 5 years (Pixel Shader 2.0, Vertex Shader 2.0)",
-        "storage": "300 MB available space"
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:13:52.670Z"
-    },
     "272470": {
       "appId": "272470",
       "name": "The Incredible Adventures of Van Helsing II",
@@ -3737,47 +3382,6 @@
         "notes": "Internet connection required for online gaming and game activation"
       },
       "fetchedAt": "2026-12-11T15:26:48.124Z"
-    },
-    "279440": {
-      "appId": "279440",
-      "name": "Joe Dever's Lone Wolf HD Remastered",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/279440/header.jpg?t=1725898599",
-      "genres": [
-        "Adventure",
-        "Indie",
-        "RPG"
-      ],
-      "releaseDate": "Nov 27, 2014",
-      "releaseIso": "2014-11-27",
-      "developers": [
-        "Reply Game Studios"
-      ],
-      "shortDescription": "For Sommerlund and the Kai! Lone Wolf is back with an exclusive storyline, stunning graphics and a deep combat system. Make meaningful choices and carve your own path.",
-      "pl": {
-        "genres": [
-          "Przygodowe",
-          "Niezależne",
-          "RPG"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows XP SP3",
-        "processor": "Dual core 2.0 GHz",
-        "memory": "2 GB RAM",
-        "graphics": "256 MB VRAM",
-        "directx": "Version 9.0c",
-        "storage": "3 GB available space"
-      },
-      "recommended": {
-        "os": "Windows 7",
-        "processor": "Dual core 3.0 GHz",
-        "memory": "4 GB RAM",
-        "graphics": "512 MB VRAM",
-        "directx": "Version 9.0c",
-        "storage": "4 GB available space"
-      },
-      "fetchedAt": "2026-12-02T17:02:36.628Z"
     },
     "281610": {
       "appId": "281610",
@@ -4619,40 +4223,6 @@
       },
       "fetchedAt": "2026-12-10T23:09:50.161Z"
     },
-    "329380": {
-      "appId": "329380",
-      "name": "Stealth Inc 2: A Game of Clones",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329380/header.jpg?t=1747738919",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "releaseDate": "Apr 30, 2015",
-      "releaseIso": "2015-04-30",
-      "developers": [
-        "Carbon"
-      ],
-      "shortDescription": "In Stealth Inc 2, you play the role of a clone escaping a sinister and high-tech testing facility. Stealth Inc 2 tests both your brain and your reflexes over 60 varied levels linked together in a sprawling overworld.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Niezależne"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 7 and above",
-        "processor": "Intel Core 2 Quad @ 2.40Ghz",
-        "memory": "3 GB RAM",
-        "graphics": "Nvidia GTS 275",
-        "directx": "Version 10",
-        "storage": "410 MB available space"
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:03:24.692Z"
-    },
     "330020": {
       "appId": "330020",
       "name": "Children of Morta",
@@ -4802,44 +4372,6 @@
         "storage": "1 GB available space"
       },
       "fetchedAt": "2026-12-15T14:11:26.599Z"
-    },
-    "332310": {
-      "appId": "332310",
-      "name": "LEGO® Worlds",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332310/header.jpg?t=1794606367",
-      "genres": [
-        "Adventure"
-      ],
-      "releaseDate": "Mar 7, 2017",
-      "releaseIso": "2017-03-07",
-      "developers": [
-        "TT Games",
-        "Traveller's Tales"
-      ],
-      "shortDescription": "Experience a galaxy of Worlds made entirely from LEGO bricks. EXPLORE gigantic landscapes, DISCOVER countless surprises, and CREATE anything you can imagine by building with LEGO bricks.",
-      "pl": {
-        "genres": [
-          "Przygodowe"
-        ],
-        "shortDescription": "Odkryj galaktykę światów zbudowanych w całości z klocków LEGO. EKSPLORUJ gigantyczne światy, ODKRYJ niezliczone niespodzianki i TWÓRZ wszystko, co możesz sobie wyobrazisz, budując z klocków LEGO."
-      },
-      "minimum": {
-        "os": "Windows 7",
-        "processor": "Intel Dual Core 2GHz",
-        "memory": "4 GB RAM",
-        "graphics": "512MB GPU with Shaders 3.0",
-        "directx": "Version 9.0",
-        "storage": "10 GB available space"
-      },
-      "recommended": {
-        "os": "Windows 7",
-        "processor": "AMD or Intel Quad Core running at 2.6GHz",
-        "memory": "4 GB RAM",
-        "graphics": "NVIDIA GeForce GTX 480 or ATI Radeon HD 5850 or better",
-        "directx": "Version 11",
-        "storage": "10 GB available space"
-      },
-      "fetchedAt": "2026-12-02T17:14:03.997Z"
     },
     "334940": {
       "appId": "334940",
@@ -5334,7 +4866,7 @@
         "storage": "100 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T18:51:24.034Z"
+      "fetchedAt": "2027-01-01T20:04:01.260Z"
     },
     "368080": {
       "appId": "368080",
@@ -5958,49 +5490,6 @@
       "recommended": null,
       "fetchedAt": "2027-01-01T07:18:10.081Z"
     },
-    "416600": {
-      "appId": "416600",
-      "name": "Full Metal Furies",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/416600/header.jpg?t=1689347261",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "RPG"
-      ],
-      "releaseDate": "Jan 17, 2018",
-      "releaseIso": "2018-01-17",
-      "developers": [
-        "Cellar Door Games"
-      ],
-      "shortDescription": "From the creators of Rogue Legacy comes a \"true-cooperative\" action RPG. FULL METAL FURIES puts an emphasis on team play with a unique combat system where everyone is important. Play on the couch, alone or with friends, or make it an online party for up to four players!",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Niezależne",
-          "RPG"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 7",
-        "processor": "2.0 Ghz",
-        "memory": "2 GB RAM",
-        "graphics": "8800 GTS, HD 2900 Pro, Intel HD 530",
-        "directx": "Version 9.0",
-        "storage": "900 MB available space"
-      },
-      "recommended": {
-        "os": "Windows 10",
-        "processor": "2.4 Ghz",
-        "memory": "2 GB RAM",
-        "graphics": "GTX 285, HD 6850, Intel Iris 6200",
-        "directx": "Version 9.0",
-        "storage": "900 MB available space"
-      },
-      "fetchedAt": "2026-12-02T17:01:37.538Z"
-    },
     "417290": {
       "appId": "417290",
       "name": "Ghost of a Tale",
@@ -6118,45 +5607,6 @@
         "memory": "4 GB RAM"
       },
       "fetchedAt": "2026-12-30T19:45:41.889Z"
-    },
-    "421050": {
-      "appId": "421050",
-      "name": "Deponia Doomsday",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421050/header.jpg?t=1793896858",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "releaseDate": "Mar 1, 2016",
-      "releaseIso": "2016-03-01",
-      "developers": [
-        "Daedalic Entertainment"
-      ],
-      "shortDescription": "Can you change Deponia's fate? Do you have what it takes to change Rufus' past, present and future without accidently destroying the whole planet? Fight time itself in this action-packed, platypus-tastic and insanely hilarious story.",
-      "pl": {
-        "genres": [
-          "Przygodowe",
-          "Niezależne"
-        ],
-        "shortDescription": "Czy zdołasz odmienić losy Deponii? Czy wystarczy Ci odwagi, by odmienić przeszłość i teraźniejszość Rufusa, nie niszcząc przy okazji całej planety? Zmierz się z nieubłaganym czasem w pełnej akcji i rewelacyjnego humoru, dziobakostycznej opowieści."
-      },
-      "minimum": {
-        "os": "Windows Vista SP1",
-        "processor": "2 GHz Dual Core CPU",
-        "memory": "2 GB RAM",
-        "graphics": "ATI Radeon HD 3400 Series, Geforce 9400 Series with at least 512 MB VRAM",
-        "directx": "Version 9.0c",
-        "storage": "3500 MB available space"
-      },
-      "recommended": {
-        "os": "Win 7, 8, 10",
-        "processor": "2.6 GHz Dual Core CPU",
-        "memory": "3 GB RAM",
-        "graphics": "ATI Radeon HD 4500 Series, Geforce 9400 GT or higher",
-        "directx": "Version 9.0c",
-        "storage": "3500 MB available space"
-      },
-      "fetchedAt": "2026-12-02T17:13:00.345Z"
     },
     "421740": {
       "appId": "421740",
@@ -6342,47 +5792,6 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T23:08:41.130Z"
-    },
-    "447820": {
-      "appId": "447820",
-      "name": "Day of Infamy",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447820/header.jpg?t=1738783161",
-      "genres": [
-        "Action",
-        "Indie",
-        "Strategy"
-      ],
-      "releaseDate": "Mar 23, 2017",
-      "releaseIso": "2017-03-23",
-      "developers": [
-        "New World Interactive"
-      ],
-      "shortDescription": "Experience close-quarters battles in iconic WWII settings. Defend the line, storm the beach, torch the enemy, or use a radio to call in fire support. Day of Infamy is a teamwork-oriented shooter that will keep you on your toes and coming back for more with its diverse game modes and authentic arsenal.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Niezależne",
-          "Strategie"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 7",
-        "processor": "Intel Core 2 Duo E6600, AMD Phenom X3 8750 processor or better",
-        "memory": "4 GB RAM",
-        "graphics": "1024MB VRAM, DirectX 9-compatible with support for Pixel Shader 3.0",
-        "directx": "Version 9.0c",
-        "storage": "12 GB available space",
-        "notes": "Minimum Resolution: 1280x720"
-      },
-      "recommended": {
-        "os": "Windows 10",
-        "processor": "4+ cores",
-        "memory": "8 GB RAM",
-        "graphics": "2048MB VRAM or more",
-        "storage": "15 GB available space"
-      },
-      "fetchedAt": "2026-12-02T17:02:07.134Z"
     },
     "448510": {
       "appId": "448510",
@@ -6903,7 +6312,7 @@
         "graphics": "GTX 1060 / RX 580 - 6GB VRAM"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:54.346Z"
+      "fetchedAt": "2027-01-01T20:04:08.221Z"
     },
     "556740": {
       "appId": "556740",
@@ -7025,43 +6434,6 @@
         "graphics": "Geforce GTX 660 / Radeon 7870 or better."
       },
       "fetchedAt": "2026-12-11T15:25:18.302Z"
-    },
-    "578330": {
-      "appId": "578330",
-      "name": "LEGO® City Undercover",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578330/header.jpg?t=1780600124",
-      "genres": [
-        "Action"
-      ],
-      "releaseDate": "Apr 4, 2017",
-      "releaseIso": "2017-04-04",
-      "developers": [
-        "Traveller's Tales"
-      ],
-      "shortDescription": "Join the Chase! In LEGO CITY Undercover, play as Chase McCain, a police officer who's been tasked with going undercover to hunt down the notorious – and recently escaped – criminal Rex Fury and putting an end to his city-wide crime wave.",
-      "pl": {
-        "genres": [
-          "Akcja"
-        ],
-        "shortDescription": "Dołącz do pościgu! W LEGO CITY Undercover grasz jako Chase McCain – policjant, który schodzi do podziemia, aby wytropić niesławnego przestępcę Rexa Fury. Bandzior uciekł niedawno z więzienia i sprawił, że przez miasto przetoczyła się fala przestępstw. Czas z tym skończyć!"
-      },
-      "minimum": {
-        "os": "Windows 7/8/8.1/10 x64",
-        "processor": "Intel Core i5-760 (4 * 2800) or equivalent, AMD Athlon X4 740 (2 * 3200) or equivalent",
-        "memory": "4 GB RAM",
-        "graphics": "GeForce 560 Ti (1024 MB), Radeon HD 5850 (1024 MB)",
-        "directx": "Version 11",
-        "storage": "18 GB available space"
-      },
-      "recommended": {
-        "os": "Windows 7/8/8.1/10 x64",
-        "processor": "Intel Core i7-950 (4 * 3000) or equivalent, AMD FX-6100 (6 * 3300) or equivalent",
-        "memory": "4 GB RAM",
-        "graphics": "GeForce GTX 660 (2048 MB), Radeon HD 7850 (2048 MB)",
-        "directx": "Version 11",
-        "storage": "18 GB available space"
-      },
-      "fetchedAt": "2026-12-02T17:03:50.670Z"
     },
     "582160": {
       "appId": "582160",
@@ -7369,44 +6741,6 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-11T15:26:05.878Z"
-    },
-    "610370": {
-      "appId": "610370",
-      "name": "Desperados III",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/header.jpg?t=1725010859",
-      "genres": [
-        "Strategy"
-      ],
-      "releaseDate": "Jun 16, 2020",
-      "releaseIso": "2020-06-16",
-      "developers": [
-        "Mimimi Games"
-      ],
-      "shortDescription": "Desperados III is a story-driven, hardcore tactical stealth game, set in a ruthless Wild West scenario. Play smart if you want to succeed. A good plan can make the difference between survival and finding yourself at the business end of a pistol.",
-      "pl": {
-        "genres": [
-          "Strategie"
-        ],
-        "shortDescription": "Desperados III to wymagająca, fabularna, taktyczna skradanka osadzona w surowych realiach Dzikiego Zachodu. Aby wygrać, musisz wykazać się sprytem. Od dobrego planu działania będzie zależeć, czy przetrwasz, czy wylądujesz na czyjejś muszce."
-      },
-      "minimum": {
-        "os": "Windows 7 64-bit or higher",
-        "processor": "3.0 GHz Dual Core (Intel i3-530 / AMD Athlon II X3 460)",
-        "memory": "8 GB RAM",
-        "graphics": "Nvidia GTX 560 / Radeon HD 5850, 2GB",
-        "directx": "Version 11",
-        "storage": "20 GB available space"
-      },
-      "recommended": {
-        "os": "Windows 10",
-        "processor": "3.0 GHz Quad Core (Intel i5-750 / AMD Athlon X4 740)",
-        "memory": "12 GB RAM",
-        "graphics": "Nvidia GTX 760, AMD Radeon HD 7870, 3GB",
-        "directx": "Version 11",
-        "storage": "20 GB available space",
-        "notes": "It is recommended to install the game on an SSD to improve loading times"
-      },
-      "fetchedAt": "2026-12-02T17:02:58.751Z"
     },
     "611760": {
       "appId": "611760",
@@ -9922,47 +9256,6 @@
       },
       "fetchedAt": "2026-12-03T13:07:13.236Z"
     },
-    "960910": {
-      "appId": "960910",
-      "name": "Heavy Rain",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960910/header.jpg?t=1675271942",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "releaseDate": "Jun 18, 2020",
-      "releaseIso": "2020-06-18",
-      "developers": [
-        "Quantic Dream"
-      ],
-      "shortDescription": "Experience a gripping psychological thriller filled with innumerable twists and turns. The hunt is on for a murderer known only as the Origami Killer. Four characters, each following their own leads, must take part in a desperate attempt to prevent the killer from claiming a new victim.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe"
-        ],
-        "shortDescription": "Zanurz się w porywającym thrillerze psychologicznym z niezliczonymi zwrotami akcji. Pościg za mordercą zwanym \"Origami Killer\". Czterech bohaterów, przy czym każdy z nich podążający swoją własną ścieżką, musi wziąć udział w desperackiej próbie powstrzymania mordercy przed zabiciem kolejnej ofiary."
-      },
-      "minimum": {
-        "os": "Windows 7 or later (64 bit)",
-        "processor": "Intel Core i5-4430 @ 3.0 GHz or AMD FX-6300 @ 3.5 GHz",
-        "memory": "4 GB RAM",
-        "graphics": "Nvidia GeForce GTX 660 with 2GB VRAM or AMD Radeon HD 7870 with 2GB VRAM",
-        "directx": "Version 11",
-        "storage": "35 GB available space",
-        "notes": "720p, 30 FPS"
-      },
-      "recommended": {
-        "os": "Windows 7 or later (64 bit)",
-        "processor": "Intel Core i5-6600K @ 3.5GHz or AMD Ryzen 3 1300X @ 3.4GHz",
-        "memory": "8 GB RAM",
-        "graphics": "Nvidia GeForce GTX 970 with 4GB VRAM or AMD Radeon R9 390 with 4GB VRAM",
-        "directx": "Version 11",
-        "storage": "35 GB available space",
-        "notes": "1080p, 60 FPS"
-      },
-      "fetchedAt": "2026-12-02T17:03:09.810Z"
-    },
     "960990": {
       "appId": "960990",
       "name": "Beyond: Two Souls",
@@ -11834,34 +11127,6 @@
       },
       "fetchedAt": "2026-12-10T03:23:02.817Z"
     },
-    "1163060": {
-      "appId": "1163060",
-      "name": "The Making of Karateka",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1163060/header.jpg?t=1773073858",
-      "genres": [
-        "Action"
-      ],
-      "releaseDate": "Aug 29, 2023",
-      "releaseIso": "2023-08-29",
-      "developers": [
-        "Digital Eclipse"
-      ],
-      "shortDescription": "Play the history. Go behind the scenes of Jordan Mechner's landmark game Karateka in this interactive documentary from Digital Eclipse, with archival materials, video features, and more. Experience pixel-perfect versions of this legendary game, with all-new features.",
-      "pl": {
-        "genres": [
-          "Akcja"
-        ],
-        "shortDescription": "Poznaj historię. Zajrzyj za kulisy przełomowej gry Jordana Mechnera, Karateka, w interaktywnym dokumencie studia Digital Eclipse, zawierającym materiały archiwalne, klipy wideo i wiele więcej. Poznaj doskonałe wersje tej legendarnej gry, z zupełnie nowymi funkcjami."
-      },
-      "minimum": {
-        "os": "Windows 10",
-        "processor": "Intel i3 @ 3.0GHz or AMD equivalent.",
-        "memory": "8 GB RAM",
-        "graphics": "ATI Radeon HD 4800 Series, Nvidia GeForce 8800GT or greater"
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:02:40.288Z"
-    },
     "1163550": {
       "appId": "1163550",
       "name": "Captain Tsubasa: Rise of New Champions",
@@ -12676,47 +11941,6 @@
         "storage": "3 GB available space"
       },
       "fetchedAt": "2026-12-29T07:25:42.191Z"
-    },
-    "1252830": {
-      "appId": "1252830",
-      "name": "A Juggler's Tale",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252830/header.jpg?t=1785148149",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "releaseDate": "Sep 29, 2021",
-      "releaseIso": "2021-09-29",
-      "developers": [
-        "kaleidoscube"
-      ],
-      "shortDescription": "Lead Abby the string puppet through a bruised, but beautiful fairy tale world in this cinematic adventure. Solve riddles, evade traps and shake off pursuers on the way to find freedom. Can Abby take control of her fate with all the strings attached?",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Niezależne"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 7+ (64-bit OS required)",
-        "processor": "Intel Core 2 Quad Q6600",
-        "memory": "4 GB RAM",
-        "graphics": "NVIDIA Geforce GTX 660 / Radeon HD7870",
-        "directx": "Version 11",
-        "storage": "3 GB available space"
-      },
-      "recommended": {
-        "os": "Windows 7+ (64-bit OS required)",
-        "processor": "Intel Core i5-6600K",
-        "memory": "8 GB RAM",
-        "graphics": "NVIDIA Geforce GTX 980 / Radeon 5300",
-        "directx": "Version 11",
-        "storage": "3 GB available space"
-      },
-      "fetchedAt": "2026-12-02T17:14:11.396Z"
     },
     "1260520": {
       "appId": "1260520",
@@ -13714,49 +12938,6 @@
       },
       "fetchedAt": "2026-12-09T11:43:13.308Z"
     },
-    "1376760": {
-      "appId": "1376760",
-      "name": "Life of Delta",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376760/header.jpg?t=1793983091",
-      "genres": [
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "releaseDate": "Mar 13, 2023",
-      "releaseIso": "2023-03-13",
-      "developers": [
-        "Airo Games"
-      ],
-      "shortDescription": "Embark on a journey through a vast post-apocalyptic environment, full of interesting characters and engaging puzzle games in this sci-fi point-and-click adventure game.",
-      "pl": {
-        "genres": [
-          "Przygodowe",
-          "Rekreacyjne",
-          "Niezależne"
-        ],
-        "shortDescription": "Gra przygodowa science fiction typu point-and-click, w której wyruszysz w podróż po rozległym postapokaliptycznym świecie pełnym interesujących postaci i zajmujących łamigłówek."
-      },
-      "minimum": {
-        "os": "Microsoft Windows 10",
-        "processor": "Intel Core i5-6500",
-        "memory": "6 GB RAM",
-        "graphics": "NVIDIA GeForce GTX 960",
-        "directx": "Version 11",
-        "storage": "6 GB available space",
-        "notes": "Requires a 64-bit processor and operating system"
-      },
-      "recommended": {
-        "os": "Microsoft Windows 10",
-        "processor": "Intel Core i7-8700",
-        "memory": "8 GB RAM",
-        "graphics": "NVIDIA GeForce GTX 1070",
-        "directx": "Version 11",
-        "storage": "6 GB available space",
-        "notes": "Requires a 64-bit processor and operating system"
-      },
-      "fetchedAt": "2026-12-02T17:13:22.872Z"
-    },
     "1386870": {
       "appId": "1386870",
       "name": "Wraith: The Oblivion - Afterlife",
@@ -14189,50 +13370,6 @@
       },
       "fetchedAt": "2026-12-23T23:15:30.402Z"
     },
-    "1536620": {
-      "appId": "1536620",
-      "name": "Galactic Glitch",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536620/f620ea6c794aa1abcb7127e79ccfe20d095eba3f/header.jpg?t=1781070669",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "RPG",
-        "Simulation"
-      ],
-      "releaseDate": "Jun 3, 2025",
-      "releaseIso": "2025-06-03",
-      "developers": [
-        "Crunchy Leaf Games"
-      ],
-      "shortDescription": "A physics-powered action roguelike. Grab asteroids, catch missiles, and hurl them back at swarming enemies. Build wild loadouts, defeat colossal bosses, and push deeper into a collapsing galaxy.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Niezależne",
-          "RPG",
-          "Symulacje"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 10 / 11",
-        "processor": "Intel i5 or comparable",
-        "memory": "8 GB RAM",
-        "graphics": "GTX 1050 Ti or comparable",
-        "directx": "Version 11",
-        "storage": "900 MB available space"
-      },
-      "recommended": {
-        "os": "Windows 10 / 11",
-        "processor": "Intel i5 or comparable",
-        "graphics": "GTX 1660 or comparable",
-        "directx": "Version 12",
-        "storage": "900 MB available space"
-      },
-      "fetchedAt": "2026-12-02T17:03:02.443Z"
-    },
     "1546710": {
       "appId": "1546710",
       "name": "Vernal Edge",
@@ -14629,45 +13766,6 @@
       },
       "fetchedAt": "2026-12-08T02:21:46.035Z"
     },
-    "1607680": {
-      "appId": "1607680",
-      "name": "Bread & Fred",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/header.jpg?t=1773071421",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "releaseDate": "May 23, 2023",
-      "releaseIso": "2023-05-23",
-      "developers": [
-        "SandCastles Studio"
-      ],
-      "shortDescription": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Rekreacyjne",
-          "Niezależne"
-        ],
-        "shortDescription": null
-      },
-      "minimum": {
-        "os": "Windows 7",
-        "processor": "Dual Core 2.4 GhZ",
-        "memory": "2 GB RAM",
-        "storage": "1500 MB available space"
-      },
-      "recommended": {
-        "os": "Windows 7",
-        "processor": "Dual Core 2.4 GhZ",
-        "memory": "2 GB RAM",
-        "storage": "1500 MB available space"
-      },
-      "fetchedAt": "2026-12-02T17:00:15.211Z"
-    },
     "1608230": {
       "appId": "1608230",
       "name": "Planet of Lana",
@@ -14850,41 +13948,6 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T23:09:57.290Z"
-    },
-    "1634860": {
-      "appId": "1634860",
-      "name": "Minishoot' Adventures",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634860/header.jpg?t=1778570664",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual",
-        "RPG"
-      ],
-      "releaseDate": "Apr 2, 2024",
-      "releaseIso": "2024-04-02",
-      "developers": [
-        "SoulGame Studio"
-      ],
-      "shortDescription": "Fly into a charming handcrafted world and go on an adventure that mixes up open exploration with crispy twin-stick shooter action. Fight your way from the shiny overworld to the deepest caves, improve your ship and overcome the dungeons' bosses to rescue your friends!",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Przygodowe",
-          "Rekreacyjne",
-          "RPG"
-        ],
-        "shortDescription": "Leć do uroczego, misternie wykreowanego świata i przeżyj przygodę łączącą otwartą eksplorację z wyrazistą strzelanką na dwa drążki. Przedzieraj się przez różnorodne tereny, od urzekających krain po najgłębsze jaskinie, ulepszaj swój statek i pokonuj bossów w lochach, aby ocalić swoich przyjaciół!"
-      },
-      "minimum": {
-        "os": "Requires a 64-bit processor and operating system",
-        "processor": "Quad Core 2.6 GHZ",
-        "memory": "8 GB RAM",
-        "graphics": "2GB VRAM min",
-        "storage": "2 GB available space"
-      },
-      "recommended": null,
-      "fetchedAt": "2026-12-02T17:05:57.816Z"
     },
     "1644940": {
       "appId": "1644940",
@@ -15152,7 +14215,7 @@
         "graphics": "512MB",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:29:57.763Z"
+      "fetchedAt": "2027-01-01T20:04:11.778Z"
     },
     "1675830": {
       "appId": "1675830",
@@ -16624,43 +15687,6 @@
       },
       "recommended": null,
       "fetchedAt": "2027-01-01T07:17:45.860Z"
-    },
-    "2161620": {
-      "appId": "2161620",
-      "name": "Lysfanga: The Time Shift Warrior",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161620/header.jpg?t=1710436253",
-      "genres": [
-        "Action",
-        "Indie",
-        "Strategy"
-      ],
-      "releaseDate": "Feb 13, 2024",
-      "releaseIso": "2024-02-13",
-      "developers": [
-        "Sand Door Studio"
-      ],
-      "shortDescription": "Your Kingdom’s fate relies on you… you… and you. Rewind time to create clones of your past-selves, and fight with an army of your own. Become legion and triumph over hordes of monsters to rescue Antala in this tactical action game.",
-      "pl": {
-        "genres": [
-          "Akcja",
-          "Niezależne",
-          "Strategie"
-        ],
-        "shortDescription": "Los Królestwa zależy od ciebie... ciebie... i ciebie. Cofnij czas, by stworzyć kopie twoich «ja» z przeszłości, i walcz wraz z armią własnych siebie. Stań się legionem i triumfuj nad hordami potworów, by uratować Antalę w tej taktycznej grze hack’n’slash."
-      },
-      "minimum": {
-        "os": "Windows 10 64bit",
-        "processor": "Intel Core I5-2300 @ 2.80GHz / AMD Ryzen 3 3200G",
-        "memory": "8 GB RAM",
-        "graphics": "GeForce GX 780 [3GB] / Radeon RX 580"
-      },
-      "recommended": {
-        "os": "Windows 10 64bit",
-        "processor": "Intel Core 10700k @ 3.80GHz / AMD Ryzen 5 3600",
-        "memory": "16 GB RAM",
-        "graphics": "GeForce RTX 2060 / Radeon RX 5700 XT"
-      },
-      "fetchedAt": "2026-12-02T17:03:39.546Z"
     },
     "2166050": {
       "appId": "2166050",
