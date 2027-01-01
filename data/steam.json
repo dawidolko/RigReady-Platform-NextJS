@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2026-12-31T19:59:54.204Z",
+  "updatedAt": "2027-01-01T07:18:18.630Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -109,7 +109,7 @@
         "storage": "8 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:43.986Z"
+      "fetchedAt": "2027-01-01T07:18:13.539Z"
     },
     "2500": {
       "appId": "2500",
@@ -2885,7 +2885,7 @@
         "directx": "Version 9.0c",
         "storage": "17 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:27:53.134Z"
+      "fetchedAt": "2027-01-01T07:16:22.833Z"
     },
     "238320": {
       "appId": "238320",
@@ -5044,7 +5044,7 @@
         "storage": "12 GB available space",
         "notes": "Gamepad support"
       },
-      "fetchedAt": "2026-12-10T23:09:39.514Z"
+      "fetchedAt": "2027-01-01T07:15:57.058Z"
     },
     "352550": {
       "appId": "352550",
@@ -5487,7 +5487,7 @@
         "directx": "Version 11",
         "storage": "10000 MB available space"
       },
-      "fetchedAt": "2026-12-25T06:28:00.062Z"
+      "fetchedAt": "2027-01-01T07:16:46.978Z"
     },
     "376300": {
       "appId": "376300",
@@ -5956,7 +5956,7 @@
         "storage": "500 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:40.524Z"
+      "fetchedAt": "2027-01-01T07:18:10.081Z"
     },
     "416600": {
       "appId": "416600",
@@ -6084,7 +6084,7 @@
         "storage": "13 GB available space",
         "notes": "Installing the game on an SSD improves loading times."
       },
-      "fetchedAt": "2026-12-25T06:27:56.562Z"
+      "fetchedAt": "2027-01-01T07:16:33.187Z"
     },
     "420530": {
       "appId": "420530",
@@ -6195,6 +6195,45 @@
       },
       "fetchedAt": "2026-12-08T02:19:02.489Z"
     },
+    "424840": {
+      "appId": "424840",
+      "name": "Little Nightmares",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/facf9a7a675c6d7f210d96d6b111caffe0386cd5/header.jpg?t=1773135169",
+      "genres": [
+        "Adventure"
+      ],
+      "releaseDate": "Apr 27, 2017",
+      "releaseIso": "2017-04-27",
+      "developers": [
+        "Tarsier Studios"
+      ],
+      "shortDescription": "Take on the role of Six, a lone child lost in a massive metal vessel known as the Maw, surrounded by dangerous, distorted versions of adults. You’ll need to do your best to escape in one piece or your fate will be worse than you ever dared dream.",
+      "pl": {
+        "genres": [
+          "Przygodowe"
+        ],
+        "shortDescription": "Wkrocz do mrocznego świata Little Nightmares i przeżyj niezwykłą przygodę, podczas której zmierzysz się z lękami z dzieciństwa! Pomóż Szóstce uciec z Paszczy – wielkiego, tajemniczego statku pełnego niegodziwych, wiecznie głodnych istot..."
+      },
+      "minimum": {
+        "os": "Windows 7, 64-bit",
+        "processor": "Intel CPU Core i3",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GTX 460",
+        "directx": "Version 11",
+        "storage": "10 GB available space",
+        "notes": "SSE4.2 required"
+      },
+      "recommended": {
+        "os": "Windows 7, 64-bit",
+        "processor": "Intel CPU Core i7",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GPU GeForce GTX 660",
+        "directx": "Version 11",
+        "storage": "10 GB available space",
+        "notes": "SSE4.2 required"
+      },
+      "fetchedAt": "2027-01-01T07:16:36.651Z"
+    },
     "433340": {
       "appId": "433340",
       "name": "Slime Rancher",
@@ -6230,6 +6269,47 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-30T19:45:38.519Z"
+    },
+    "438490": {
+      "appId": "438490",
+      "name": "GOD EATER 2 Rage Burst",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438490/header.jpg?t=1781646071",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "releaseDate": "Aug 29, 2016",
+      "releaseIso": "2016-08-29",
+      "developers": [
+        "BANDAI NAMCO Studio",
+        "SHIFT",
+        "QLOC"
+      ],
+      "shortDescription": "Swear your oath as a GOD EATER and drive back the supernatural harbingers of Earth’s destruction. Buy GOD EATER 2 Rage Burst and get GOD EATER Resurrection FOR FREE",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "RPG"
+        ],
+        "shortDescription": "Wstąp do GOD EATERÓW i obroń Ziemię przed nadprzyrodzonymi stworzeniami pragnącymi ją zniszczyć. Kup GOD EATER 2 Rage Burst i zyskaj GOD EATER Resurrection ZA DARMO"
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core 2 Duo E7500 2.93 GHz / AMD Athlon 64 X2 Dual Core Processor 5600+ 2.9GHz",
+        "memory": "3 GB RAM",
+        "graphics": "NVIDIA GeForce 9800 GT 1GB / AMD Radeon HD 6670",
+        "directx": "Version 9.0",
+        "storage": "15 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7, 8, 10",
+        "processor": "Intel Core i3 4130 3.4 GHZ / AMD FX-4100 Quad-Core Processor 3.6GHz",
+        "memory": "8 GB RAM",
+        "graphics": "GEFORCE GTX560 1GB / AMD Radeon HD 6850 1 GB",
+        "directx": "Version 9.0",
+        "storage": "15 GB available space"
+      },
+      "fetchedAt": "2027-01-01T07:16:09.017Z"
     },
     "446840": {
       "appId": "446840",
@@ -6643,6 +6723,43 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-08T02:21:49.415Z"
+    },
+    "525480": {
+      "appId": "525480",
+      "name": ".hack//G.U. Last Recode",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/525480/header.jpg?t=1701322437",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "Nov 3, 2017",
+      "releaseIso": "2017-11-03",
+      "developers": [
+        "CyberConnect2"
+      ],
+      "shortDescription": ".hack//G.U. is back! This collection includes all 3 original .hack//G.U. titles, Rebirth, Reminisce, and Redemption, all fully restored and remastered. As well as an all new 4th Volume: .hack//G.U. Reconnection.",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": ".hack//G.U. powraca! Zaloguj się do trylogii .hack//G.U. i wróć do świata „The World”. Ta kolekcja obejmuje 3 oryginalne tytuły .hack//G.U.: Rebirth, Reminisce i Redemption, w pełni odświeżone i przygotowane. Można w niej też znaleźć nowość — czwarty tytuł: hack//G.U. Reconnection."
+      },
+      "minimum": {
+        "os": "Windows 7/8/10 (64-bit OS required)",
+        "processor": "AMD Phenom II X4 940, 3.0 GHz / Intel Core i3-2100, 3.10 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "Radeon HD 6870, 1 GB / GeForce GTX 460, 768 MB",
+        "directx": "Version 11",
+        "storage": "40 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 7/8/10 (64-bit OS required)",
+        "processor": "AMD A10-7850K, 3.7 GHz / Intel Core i3-2125, 3.30 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 660 TI 3GB or higher",
+        "directx": "Version 11",
+        "storage": "40 GB available space"
+      },
+      "fetchedAt": "2027-01-01T07:16:19.322Z"
     },
     "530950": {
       "appId": "530950",
@@ -8113,6 +8230,46 @@
       },
       "fetchedAt": "2026-12-08T02:21:35.745Z"
     },
+    "738540": {
+      "appId": "738540",
+      "name": "Tales of Vesperia: Definitive Edition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/738540/header.jpg?t=1701311642",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "Jan 10, 2019",
+      "releaseIso": "2019-01-10",
+      "developers": [
+        "QLOC",
+        "BANDAI NAMCO Studios Inc."
+      ],
+      "shortDescription": "Celebrate the 10th anniversary of Tales of Vesperia and the return of this fan-favorite with the Definitive Edition!",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": "Uczcij 10. rocznicę premiery Tales of Vesperia i wróć do ulubionej przez fanów gry w Definitive Edition!"
+      },
+      "minimum": {
+        "os": "Microsoft Windows 7/8/8.1/Windows 10 (64-bit)",
+        "processor": "Core i5-750, ～2.7GHz / AMD X6 FX-6350 3,9GHz AM3",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 660 2GB / Radeon HD 7950 3GB",
+        "directx": "Version 11",
+        "storage": "25 GB available space",
+        "notes": "Minimum Spec: Frame Fate: stable more than 60 Resolution: 1280x720 Setting: LOW/OFF Anti-aliasing: OFF The above conditions need to be met to achieve minimum system requirements."
+      },
+      "recommended": {
+        "os": "Microsoft Windows 7/8/8.1/ Windows 10 (64-bit)",
+        "processor": "Intel(R) Core(TM) i7-4770S、～3.1GHz / AMD Ryzen 7 1700",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970 / Radeon (TM) RX 470 Graphics",
+        "directx": "Version 11",
+        "storage": "25 GB available space",
+        "notes": "Reccomended Spec requirement: Frame Fate: stable more than 60 Resolution: 1920x1080 Setting: HIGH Anti-aliasing: 2x or more The above conditions need to be met to achieve recommended spec requirement."
+      },
+      "fetchedAt": "2027-01-01T07:16:26.297Z"
+    },
     "742300": {
       "appId": "742300",
       "name": "Mega Man 11",
@@ -8384,6 +8541,49 @@
         "storage": "4 GB available space"
       },
       "fetchedAt": "2026-12-03T13:05:45.638Z"
+    },
+    "775500": {
+      "appId": "775500",
+      "name": "SCARLET NEXUS",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/775500/header.jpg?t=1703662938",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Jun 24, 2021",
+      "releaseIso": "2021-06-24",
+      "developers": [
+        "BANDAI NAMCO Studios Inc."
+      ],
+      "shortDescription": "Choose between Yuito and Kasane, elite psionics each armed with a talent in psychokinesis and their own reason to fight. Complete both of their stories to unlock all the mysteries of a Brain Punk future caught between technology and psychic abilities.",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "RPG"
+        ],
+        "shortDescription": "Wybierz Yuito lub Kasane – są elitarnymi psionikami z talentem do psychokinezy i własnymi powodami do walki. Poznaj ich losy, by odkryć tajemnice brainpunkowej przyszłości schwytanej między technologią a parapsychicznymi zdolnościami."
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-3470 | AMD FX-8350",
+        "memory": "6 GB RAM",
+        "graphics": "Nvidia GeForce GTX 760, 2 GB | AMD Radeon HD 7970, 3 GB",
+        "directx": "Version 11",
+        "storage": "50 GB available space",
+        "notes": "Estimated performance: 1080p/60fps with graphics settings at \"Low\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required."
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-4690K | AMD Ryzen 5 2600X",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 970, 4 GB | AMD Radeon R9 290X, 4 GB",
+        "directx": "Version 11",
+        "storage": "50 GB available space",
+        "notes": "Estimated performance: 1080p/60fps with graphics settings at \"High\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required. - Windows 10 (Version 1809 or later) and a 4GB VRAM GPU (graphics board or video card) are required for DirectX 12 API."
+      },
+      "fetchedAt": "2027-01-01T07:16:15.874Z"
     },
     "779290": {
       "appId": "779290",
@@ -9105,6 +9305,43 @@
         "notes": "Additional Features: Widescreen support 21:9 / Remappable controls / Uncapped frame-rate / G-Sync / Freesync support"
       },
       "fetchedAt": "2026-12-16T21:15:12.170Z"
+    },
+    "871980": {
+      "appId": "871980",
+      "name": "Digimon Survive",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871980/header.jpg?t=1792446567",
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "Jul 28, 2022",
+      "releaseIso": "2022-07-28",
+      "developers": [
+        "HYDE, Inc."
+      ],
+      "shortDescription": "Digimon Survive presents a hybrid visual novel and tactical RPG set in a mysterious world filled with dangerous monsters and deadly battles that will test your ability to survive.",
+      "pl": {
+        "genres": [
+          "RPG"
+        ],
+        "shortDescription": "Digimon Survive to hybryda powieści wizualnej i taktycznej gry RPG z akcją osadzoną w tajemniczym świecie pełnym groźnych potworów i niebezpiecznych bitew, które sprawdzą twoje umiejętności przetrwania."
+      },
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i3-6300 or AMD FX-4350",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GT 1030 or AMD Radeon HD 7850",
+        "storage": "15 GB available space",
+        "notes": "Setting: Low"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i7-6700K or AMD Ryzen 3 3300X",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1080 or AMD Radeon RX 5700 XT",
+        "storage": "15 GB available space",
+        "notes": "Setting: High"
+      },
+      "fetchedAt": "2027-01-01T07:16:03.887Z"
     },
     "874260": {
       "appId": "874260",
@@ -10229,7 +10466,7 @@
       "recommended": {
         "os": "Windows 7/8/8.1/10 (64bit)"
       },
-      "fetchedAt": "2026-12-25T06:28:45.233Z"
+      "fetchedAt": "2027-01-01T07:17:18.265Z"
     },
     "1037020": {
       "appId": "1037020",
@@ -10497,6 +10734,45 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-15T14:11:43.679Z"
+    },
+    "1058450": {
+      "appId": "1058450",
+      "name": "MY HERO ONE'S JUSTICE 2",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058450/header.jpg?t=1752248468",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Mar 12, 2020",
+      "releaseIso": "2020-03-12",
+      "developers": [
+        "BYKING"
+      ],
+      "shortDescription": "MY HERO ONE'S JUSTICE 2, the over-the-top follow-up to the smash hit 3D arena fighter MY HERO ONE'S JUSTICE, makes its heroic debut! Make full use of characters' Quirks as you clash head-to-head in epic battles across huge arenas!",
+      "pl": {
+        "genres": [
+          "Akcja"
+        ],
+        "shortDescription": "MY HERO ONE'S JUSTICE 2, szalona kontynuacja kultowych walk na arenie 3D, MY HERO ONE'S JUSTICE, dokonuje bohaterskiego debiutu! Skorzystaj ze specjalnych zdolności postaci i weź udział w epickich starciach jeden na jeden na ogromnych arenach!"
+      },
+      "minimum": {
+        "os": "WINDOWS 7, 64 bit",
+        "processor": "Intel Core i5-750 / AMD Phenom II X4 940",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 460 / AMD Radeon HD 6870",
+        "directx": "Version 11",
+        "storage": "12 GB available space",
+        "notes": "*The game does not support 11th Generation Intel Core processors"
+      },
+      "recommended": {
+        "os": "Windows 10, 64 bits",
+        "processor": "Intel Core i5-3470or AMD FX-6300",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 660or AMD Radeon HD 7870",
+        "directx": "Version 11",
+        "storage": "12 GB available space",
+        "notes": "*The game does not support 11th Generation Intel Core processors"
+      },
+      "fetchedAt": "2027-01-01T07:16:29.740Z"
     },
     "1059990": {
       "appId": "1059990",
@@ -11472,7 +11748,7 @@
         "graphics": "2GB VRAM / DirectX 10+ support",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:29:47.462Z"
+      "fetchedAt": "2027-01-01T07:18:17.026Z"
     },
     "1154030": {
       "appId": "1154030",
@@ -11585,6 +11861,49 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-02T17:02:40.288Z"
+    },
+    "1163550": {
+      "appId": "1163550",
+      "name": "Captain Tsubasa: Rise of New Champions",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1163550/header.jpg?t=1718965999",
+      "genres": [
+        "Action",
+        "Casual",
+        "RPG",
+        "Sports"
+      ],
+      "releaseDate": "Sep 28, 2020",
+      "releaseIso": "2020-09-28",
+      "developers": [
+        "TAMSOFT CORPORATION"
+      ],
+      "shortDescription": "Captain Tsubasa: Rise of New Champions is an arcade football game bringing a refreshing look to the football genre with the exhilarating action and over the top shots that made the license famous. Defy The Laws of Football Become Legend",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Rekreacyjne",
+          "RPG",
+          "Sportowe"
+        ],
+        "shortDescription": "Captain Tsubasa: Rise of New Champions to gra piłkarska, będąca powiewem świeżości w gatunku produkcji futbolowych, zawierająca porywającą akcję i wyśmienite strzały, z których znana jest ta licencja. Złam zasady futbolu Zostań legendą"
+      },
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Intel Core i5-650 | AMD Phenom II X4 965",
+        "memory": "4 GB RAM",
+        "graphics": "Nvidia GeForce GTS 450, 1 GB | AMD Radeon HD 6970, 2 GB",
+        "directx": "Version 11",
+        "storage": "37 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-6100 | AMD Ryzen 3 1300X",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 750 Ti, 2 GB | AMD Radeon HD 7870, 2 GB",
+        "directx": "Version 11",
+        "storage": "37 GB available space"
+      },
+      "fetchedAt": "2027-01-01T07:16:12.441Z"
     },
     "1174180": {
       "appId": "1174180",
@@ -12198,7 +12517,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:28:03.496Z"
+      "fetchedAt": "2027-01-01T07:16:50.410Z"
     },
     "1238840": {
       "appId": "1238840",
@@ -12428,7 +12747,7 @@
         "storage": "250 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:34.691Z"
+      "fetchedAt": "2027-01-01T07:17:07.828Z"
     },
     "1267540": {
       "appId": "1267540",
@@ -14950,7 +15269,7 @@
         "directx": "Version 12",
         "storage": "100 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:27:44.457Z"
+      "fetchedAt": "2027-01-01T07:15:53.585Z"
     },
     "1677770": {
       "appId": "1677770",
@@ -15050,7 +15369,7 @@
         "storage": "350 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:09.396Z"
+      "fetchedAt": "2027-01-01T07:17:38.892Z"
     },
     "1693040": {
       "appId": "1693040",
@@ -15167,7 +15486,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:31.153Z"
+      "fetchedAt": "2027-01-01T07:17:04.363Z"
     },
     "1698220": {
       "appId": "1698220",
@@ -15469,7 +15788,7 @@
         "notes": "Intel integrated graphics not supported"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:37.092Z"
+      "fetchedAt": "2027-01-01T07:18:06.650Z"
     },
     "1794680": {
       "appId": "1794680",
@@ -15604,6 +15923,49 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-10T03:23:13.555Z"
+    },
+    "1859470": {
+      "appId": "1859470",
+      "name": "PAC-MAN WORLD Re-PAC",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859470/header.jpg?t=1708327445",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "releaseDate": "Aug 25, 2022",
+      "releaseIso": "2022-08-25",
+      "developers": [
+        "NOW PRODUCTION"
+      ],
+      "shortDescription": "PAC-MAN arrives home on his birthday to find the Ghosts have kidnapped PAC-MAN’s family and ruined his party! Off to the rescue, PAC-MAN sets out to Ghost Island!",
+      "pl": {
+        "genres": [
+          "Akcja",
+          "Przygodowe",
+          "Rekreacyjne"
+        ],
+        "shortDescription": "W dzień swoich urodzin PAC-MAN wraca do domu i odkrywa, że duchy porwały jego rodzinę i przyjaciół oraz popsuły przyjęcie! PAC-MAN musi wyruszyć na ratunek na wyspę duchów!"
+      },
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-2100、AMD A8-5600K",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 460、Radeon R7 250",
+        "directx": "Version 11",
+        "storage": "10 GB available space",
+        "notes": "Estimated performance: 1080p/60fps with graphics settings at \"Low\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required."
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2300、AMD FX-4350",
+        "memory": "4 GB RAM",
+        "graphics": "GeForce GTX 650 Ti、Radeon HD 7770",
+        "directx": "Version 11",
+        "storage": "10 GB available space",
+        "notes": "Estimated performance: 1080p/60fps with graphics settings at \"High\". Framerate might drop in graphics-intensive scenes. - 64-bit processor and operating system are required. - Windows 10 (Version 1809 or later) and a 4GB VRAM GPU (graphics board or video card) are required for DirectX 12 API."
+      },
+      "fetchedAt": "2027-01-01T07:16:43.516Z"
     },
     "1867510": {
       "appId": "1867510",
@@ -16261,7 +16623,7 @@
         "graphics": "OpenGL 3.0 or DirectX 11"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:16.280Z"
+      "fetchedAt": "2027-01-01T07:17:45.860Z"
     },
     "2161620": {
       "appId": "2161620",
@@ -16746,7 +17108,7 @@
         "storage": "100 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:17.314Z"
+      "fetchedAt": "2027-01-01T07:16:53.862Z"
     },
     "2356780": {
       "appId": "2356780",
@@ -16853,7 +17215,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:19.750Z"
+      "fetchedAt": "2027-01-01T07:17:49.375Z"
     },
     "2478970": {
       "appId": "2478970",
@@ -17192,7 +17554,46 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:24.211Z"
+      "fetchedAt": "2027-01-01T07:16:57.330Z"
+    },
+    "2711180": {
+      "appId": "2711180",
+      "name": "Undead: Rise of the Betrayed King",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2711180/fdad50d3aec2c7af56311fe89f4288a2907a74aa/header.jpg?t=1791238218",
+      "genres": [
+        "RPG",
+        "Early Access"
+      ],
+      "releaseDate": "Dec 10, 2025",
+      "releaseIso": "2025-12-10",
+      "developers": [
+        "Artak Avetisyan"
+      ],
+      "shortDescription": "An action RPG with realistic visuals where you play as a dragon hiding in the form of a barbarian, fighting the undead using magic, combat companions, and a deep progression system.",
+      "pl": {
+        "genres": [
+          "RPG",
+          "Wczesny dostęp"
+        ],
+        "shortDescription": null
+      },
+      "minimum": {
+        "os": "Windows 10 x64",
+        "processor": "Intel I7-11700",
+        "memory": "12 GB RAM",
+        "graphics": "GeForce RTX 3060",
+        "directx": "Version 12",
+        "storage": "50 GB available space"
+      },
+      "recommended": {
+        "os": "Windows 10 x64",
+        "processor": "Intel I7-13700",
+        "memory": "32 GB RAM",
+        "graphics": "GeForce RTX 5070",
+        "directx": "Version 12",
+        "storage": "50 GB available space"
+      },
+      "fetchedAt": "2027-01-01T07:16:40.070Z"
     },
     "2825110": {
       "appId": "2825110",
@@ -17363,7 +17764,7 @@
         "directx": "Version 10"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:23.191Z"
+      "fetchedAt": "2027-01-01T07:17:52.827Z"
     },
     "2933200": {
       "appId": "2933200",
@@ -17480,7 +17881,7 @@
     "3144010": {
       "appId": "3144010",
       "name": "Usagi Shima: Bunny Island",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144010/header.jpg?t=1796431781",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144010/header.jpg?t=1798681286",
       "genres": [
         "Casual",
         "Simulation"
@@ -17511,7 +17912,7 @@
         "memory": "16 GB RAM",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:29:26.651Z"
+      "fetchedAt": "2027-01-01T07:17:56.303Z"
     },
     "3195790": {
       "appId": "3195790",
@@ -17582,7 +17983,7 @@
         "storage": "600 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:30.140Z"
+      "fetchedAt": "2027-01-01T07:18:03.185Z"
     },
     "3247030": {
       "appId": "3247030",
@@ -17659,7 +18060,7 @@
         "storage": "2 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:29:33.601Z"
+      "fetchedAt": "2027-01-01T07:17:59.759Z"
     },
     "3373660": {
       "appId": "3373660",
@@ -17728,7 +18129,7 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:27.643Z"
+      "fetchedAt": "2027-01-01T07:17:00.857Z"
     },
     "3444020": {
       "appId": "3444020",
@@ -17790,7 +18191,7 @@
         "storage": "200 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:55.627Z"
+      "fetchedAt": "2027-01-01T07:17:21.720Z"
     },
     "3548580": {
       "appId": "3548580",
@@ -17906,7 +18307,7 @@
         "graphics": "Vulkan support required",
         "storage": "2 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:28:52.162Z"
+      "fetchedAt": "2027-01-01T07:17:25.163Z"
     },
     "3618850": {
       "appId": "3618850",
@@ -17938,7 +18339,7 @@
         "storage": "1 GB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:41.671Z"
+      "fetchedAt": "2027-01-01T07:17:14.846Z"
     },
     "3699590": {
       "appId": "3699590",
@@ -18010,7 +18411,7 @@
         "graphics": "Washing machine",
         "storage": "2341234 MB available space"
       },
-      "fetchedAt": "2026-12-25T06:28:59.066Z"
+      "fetchedAt": "2027-01-01T07:17:32.001Z"
     },
     "3832490": {
       "appId": "3832490",
@@ -18269,7 +18670,7 @@
         "graphics": "Dedicated GPU (NVIDIA GTX 1050 or equivalent)",
         "storage": "1 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:29:02.512Z"
+      "fetchedAt": "2027-01-01T07:17:28.575Z"
     },
     "4160210": {
       "appId": "4160210",
@@ -18348,7 +18749,7 @@
         "memory": "16 GB RAM",
         "storage": "4 GB available space"
       },
-      "fetchedAt": "2026-12-25T06:29:12.818Z"
+      "fetchedAt": "2027-01-01T07:17:42.337Z"
     },
     "4241920": {
       "appId": "4241920",
@@ -18419,7 +18820,7 @@
         "notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:48.697Z"
+      "fetchedAt": "2027-01-01T07:17:35.469Z"
     },
     "4348910": {
       "appId": "4348910",
@@ -18516,7 +18917,7 @@
         "storage": "300 MB available space"
       },
       "recommended": null,
-      "fetchedAt": "2026-12-25T06:28:38.144Z"
+      "fetchedAt": "2027-01-01T07:17:11.429Z"
     },
     "4893850": {
       "appId": "4893850",
