@@ -2,7 +2,7 @@
   "source": "Steam store",
   "sourceUrl": "https://store.steampowered.com",
   "attribution": "System requirements and regional prices from the Steam store. Steam is a trademark of Valve Corporation.",
-  "updatedAt": "2027-01-01T20:04:13.380Z",
+  "updatedAt": "2027-01-02T06:47:18.213Z",
   "apps": {
     "70": {
       "appId": "70",
@@ -2065,6 +2065,40 @@
       },
       "recommended": null,
       "fetchedAt": "2026-12-03T13:07:06.453Z"
+    },
+    "212410": {
+      "appId": "212410",
+      "name": "Inversion™",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212410/header.jpg?t=1654696247",
+      "genres": [
+        "Action"
+      ],
+      "releaseDate": "Jul 26, 2012",
+      "releaseIso": "2012-07-26",
+      "developers": [
+        "Saber Interactive"
+      ],
+      "shortDescription": "Don't just defy gravity. Command it. Master the fundamental forces of gravity and save the world.",
+      "pl": null,
+      "minimum": {
+        "os": "Windows XP, Vista, Windows 7",
+        "processor": "Intel Core2 Duo, AMD Athlon 64 X2, 2GHz",
+        "memory": "2 GB RAM",
+        "graphics": "NVIDIA Geforce 8800, ATI Radeon 2900 XT, 512 mb Graphics Memory",
+        "directx": "9.0c",
+        "storage": "5 GB HD space",
+        "notes": "Internet connection required for online matchmaking."
+      },
+      "recommended": {
+        "os": "Windows XP, Vista, Windows 7",
+        "processor": "Intel Core2 Quad, AMD Phenom X4 9950, 2.6GHz",
+        "memory": "3 GB RAM",
+        "graphics": "NVIDIA Geforce GTX 460, ATI Radeon 5850, 1gb Graphics Memory",
+        "directx": "11",
+        "storage": "5 GB HD space",
+        "notes": "Internet connection required for online matchmaking."
+      },
+      "fetchedAt": "2027-01-02T06:47:16.612Z"
     },
     "215530": {
       "appId": "215530",
@@ -7835,7 +7869,7 @@
         "directx": "Version 11",
         "storage": "20 GB available space"
       },
-      "fetchedAt": "2026-12-26T06:14:07.126Z"
+      "fetchedAt": "2027-01-02T06:47:09.798Z"
     },
     "774361": {
       "appId": "774361",
@@ -12573,7 +12607,7 @@
         "directx": "Version 12",
         "storage": "5 GB available space"
       },
-      "fetchedAt": "2026-12-26T06:14:14.027Z"
+      "fetchedAt": "2027-01-02T06:47:06.321Z"
     },
     "1338770": {
       "appId": "1338770",
@@ -14403,7 +14437,7 @@
         "storage": "51 GB available space",
         "notes": "Requires a 64-bit processor and operating system"
       },
-      "fetchedAt": "2026-12-26T06:14:10.575Z"
+      "fetchedAt": "2027-01-02T06:47:13.203Z"
     },
     "1684410": {
       "appId": "1684410",
